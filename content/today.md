@@ -1,8 +1,11 @@
 # 今日安全资讯（2026-11-29）
 
+- construction-physics.com
+  - [Reading List 11/28/2026](https://www.construction-physics.com/p/reading-list-11282026)
 - Hacker News Frontpage
   - [Computer Disease](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/)
 - johndcook.com
+  - [Measures of graph robustness](https://www.johndcook.com/blog/2026/11/28/graph-robustness/)
   - [Sets of equiangular lines](https://www.johndcook.com/blog/2026/11/28/equiangular-lines/)
 - simonwillison.net
   - [Code-driven AI illustrations are more useful than images from dedicated image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)
@@ -12,9 +15,14 @@
 - TechCrunch
   - [OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/)
   - [This new sports app is designed specifically for women’s sports](https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/)
+- The Decoder
+  - [New study casts doubt on how AI companies test the safety systems meant to keep their agents in check](https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/)
 - The Verge
+  - [Almost every great Black Friday deal is still happening this weekend](https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas)
   - [Here’s what other Verge readers bought during Black Friday](https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday)
+  - [Samsung is testing a feature that changes the angle of photos you’ve already taken](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera)
   - [You can get a Pixel 11 Pro for what flagship phones used to cost](https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale)
+  - [You can save $20 on Nimble’s splittable 10,000mAh power bank right now](https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale)
 - Vulners.com RSS Feed
   - [CVE-2026-138074](https://vulners.com/nvd/NVD:CVE-2026-138074?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138075](https://vulners.com/nvd/NVD:CVE-2026-138075?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -30,6 +38,8 @@
   - [Vulners Software Audit](https://vulners.com/kittysploit/KS:SCANNER-VULNERS-SOFTWARE_AUDIT?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
   - [2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM](https://www.wired.com/story/best-black-friday-deals-11-28-2026/)
+  - [Best Black Friday Meal Kit Deals: CookUnity, Green Chef, & More](https://www.wired.com/story/black-friday-meal-kit-deals-11-28-2026/)
+  - [Best JBL Black Friday Deals (2026): Save on JBL Flip 7 and More](https://www.wired.com/story/best-black-friday-jbl-deals-11-28-26/)
   - [The Best Hatch Black Friday Deals (2026)](https://www.wired.com/story/hatch-black-friday-deals-11-28-2026/)
 - 代码审计星球
   - [原域名已变更且将在2024年彻底废弃，请访问 https://govuln.com/news/ 查看新的RSS订阅](https://govuln.com/news/url/x8dB)
