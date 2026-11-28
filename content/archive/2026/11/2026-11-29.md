@@ -7,22 +7,27 @@
 - Hacker News Frontpage
   - [Computer Disease](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/)
   - [Gmail "Send as" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing)
+  - [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)
   - [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/)
   - [Show HN: Venndetta, daily Venn diagram puzzles about real-world data](https://trost.co/venndetta/)
 - johndcook.com
+  - [An elementary refutation of ETH](https://www.johndcook.com/blog/2026/11/28/elementary-refutation-of-eth/)
   - [Cryptography in the Age of AI](https://www.johndcook.com/blog/2026/11/28/cryptography-and-ai/)
   - [Measures of graph robustness](https://www.johndcook.com/blog/2026/11/28/graph-robustness/)
   - [Sets of equiangular lines](https://www.johndcook.com/blog/2026/11/28/equiangular-lines/)
 - simonwillison.net
   - [Code-driven AI illustrations are more useful than images from dedicated image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)
 - Sploitus.com Exploits RSS Feed
+  - [CrownRecon exploit](https://sploitus.com/exploit?id=65227342-FA35-5220-9232-B0C8C85CD8AD&utm_source=rss&utm_medium=rss)
   - [Exploit for Improper Restriction of Operations within the Bounds of a Memory Buffer in Google Chrome](https://sploitus.com/exploit?id=93FAB99F-E216-543B-8A2D-095B72DF116A&utm_source=rss&utm_medium=rss)
   - [melaton1ne exploit](https://sploitus.com/exploit?id=8FD9A9EF-6A62-5CF1-ADE0-3ACCF3E41729&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [Anthropic denies that Claude is ‘trained to sabotage work’](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)
+  - [Iran reportedly used Starlink in military operations against U.S.](https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/)
   - [OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/)
   - [This new sports app is designed specifically for women’s sports](https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/)
 - The Block
+  - [Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT](https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607)
   - [WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO](https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602)
 - The Decoder
   - [New study casts doubt on how AI companies test the safety systems meant to keep their agents in check](https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/)
@@ -70,6 +75,7 @@
   - [Air Purifier Black Friday Sale: Levoit, Blueair (2026)](https://www.wired.com/story/black-friday-air-purifier-sale-11-28-2026/)
   - [Best Black Friday Meal Kit Deals: CookUnity, Green Chef, & More](https://www.wired.com/story/black-friday-meal-kit-deals-11-28-2026/)
   - [Best JBL Black Friday Deals (2026): Save on JBL Flip 7 and More](https://www.wired.com/story/best-black-friday-jbl-deals-11-28-26/)
+  - [The 30 Very Best Amazon Black Friday Deals (2026): Up to 60% Off](https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/)
   - [The Best Black Friday MacBook Deals Take Up to $300 Off](https://www.wired.com/story/best-black-friday-macbook-deals-11-28-2026/)
   - [The Best Hatch Black Friday Deals (2026)](https://www.wired.com/story/hatch-black-friday-deals-11-28-2026/)
   - [The Peak Design Gear We Love Is Up to 40 Percent Off at Shop.com](https://www.wired.com/story/peak-design-black-friday-11-28-2026/)
