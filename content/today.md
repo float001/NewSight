@@ -1,12 +1,35 @@
 # 今日安全资讯（2026-11-29）
 
+- Hacker News Frontpage
+  - [Computer Disease](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/)
 - johndcook.com
   - [Sets of equiangular lines](https://www.johndcook.com/blog/2026/11/28/equiangular-lines/)
+- simonwillison.net
+  - [Code-driven AI illustrations are more useful than images from dedicated image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)
+- Sploitus.com Exploits RSS Feed
+  - [Exploit for Improper Restriction of Operations within the Bounds of a Memory Buffer in Google Chrome](https://sploitus.com/exploit?id=93FAB99F-E216-543B-8A2D-095B72DF116A&utm_source=rss&utm_medium=rss)
+  - [melaton1ne exploit](https://sploitus.com/exploit?id=8FD9A9EF-6A62-5CF1-ADE0-3ACCF3E41729&utm_source=rss&utm_medium=rss)
 - TechCrunch
+  - [OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/)
   - [This new sports app is designed specifically for women’s sports](https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/)
 - The Verge
   - [Here’s what other Verge readers bought during Black Friday](https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday)
+  - [You can get a Pixel 11 Pro for what flagship phones used to cost](https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale)
+- Vulners.com RSS Feed
+  - [CVE-2026-138074](https://vulners.com/nvd/NVD:CVE-2026-138074?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138075](https://vulners.com/nvd/NVD:CVE-2026-138075?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138293](https://vulners.com/nvd/NVD:CVE-2026-138293?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138294](https://vulners.com/nvd/NVD:CVE-2026-138294?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138295](https://vulners.com/nvd/NVD:CVE-2026-138295?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138299](https://vulners.com/nvd/NVD:CVE-2026-138299?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138300](https://vulners.com/nvd/NVD:CVE-2026-138300?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138301](https://vulners.com/nvd/NVD:CVE-2026-138301?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Exploit for CVE-2026-125812](https://vulners.com/githubexploit/4564C8A2-0287-5435-A654-FFDF6F8F4066?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Exploit for Improper Restriction of Operations within the Bounds of a Memory Buffer in Google Chrome](https://vulners.com/githubexploit/93FAB99F-E216-543B-8A2D-095B72DF116A?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [melaton1ne](https://vulners.com/githubexploit/8FD9A9EF-6A62-5CF1-ADE0-3ACCF3E41729?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Vulners Software Audit](https://vulners.com/kittysploit/KS:SCANNER-VULNERS-SOFTWARE_AUDIT?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
   - [2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM](https://www.wired.com/story/best-black-friday-deals-11-28-2026/)
+  - [The Best Hatch Black Friday Deals (2026)](https://www.wired.com/story/hatch-black-friday-deals-11-28-2026/)
 - 代码审计星球
   - [原域名已变更且将在2024年彻底废弃，请访问 https://govuln.com/news/ 查看新的RSS订阅](https://govuln.com/news/url/x8dB)
