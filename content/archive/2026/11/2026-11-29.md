@@ -2,6 +2,8 @@
 
 - construction-physics.com
   - [Reading List 11/28/2026](https://www.construction-physics.com/p/reading-list-11282026)
+- gilesthomas.com
+  - [The Shaving of Yaks is a difficult matter](https://www.gilesthomas.com/2026/11/yak-shaving)
 - Hacker News Frontpage
   - [Computer Disease](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/)
 - johndcook.com
@@ -19,13 +21,21 @@
   - [New study casts doubt on how AI companies test the safety systems meant to keep their agents in check](https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/)
 - The Verge
   - [Almost every great Black Friday deal is still happening this weekend](https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas)
+  - [Birdbuddy’s latest smart feeders are still at their low Black Friday prices](https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale)
   - [Here’s what other Verge readers bought during Black Friday](https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday)
   - [Samsung is testing a feature that changes the angle of photos you’ve already taken](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera)
   - [You can get a Pixel 11 Pro for what flagship phones used to cost](https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale)
   - [You can save $20 on Nimble’s splittable 10,000mAh power bank right now](https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale)
 - Vulners.com RSS Feed
+  - [CVE-2026-126988 Database for Contact Form 7, WPforms, Elementor forms <= 1.5.6 - Unauthenticated Stored Cross-Site Scripting via 'post_id' Parameter via Elementor Pro Form Submission](https://vulners.com/cve/CVE-2026-126988?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-126988 Database for Contact Form 7, WPforms, Elementor forms <= 1.5.6 - Unauthenticated Stored Cross-Site Scripting via 'post_id' Parameter via Elementor Pro Form Submission](https://vulners.com/cvelist/CVELIST:CVE-2026-126988?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138074](https://vulners.com/nvd/NVD:CVE-2026-138074?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138075](https://vulners.com/nvd/NVD:CVE-2026-138075?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138078 0x2E fusion Fever API fever.go hard-coded credentials](https://vulners.com/cve/CVE-2026-138078?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138078 0x2E fusion Fever API fever.go hard-coded credentials](https://vulners.com/cvelist/CVELIST:CVE-2026-138078?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138079 TencentCloud Octop Workspace File API workspace.py _workspace_io_path path traversal](https://vulners.com/cve/CVE-2026-138079?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138079 TencentCloud Octop Workspace File API workspace.py _workspace_io_path path traversal](https://vulners.com/cvelist/CVELIST:CVE-2026-138079?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138080 TencentCloud Octop Setup Wizard setup.py _enforce_wizard_token_phase missing authentication](https://vulners.com/cvelist/CVELIST:CVE-2026-138080?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138293](https://vulners.com/nvd/NVD:CVE-2026-138293?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138294](https://vulners.com/nvd/NVD:CVE-2026-138294?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138295](https://vulners.com/nvd/NVD:CVE-2026-138295?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -34,6 +44,9 @@
   - [CVE-2026-138301](https://vulners.com/nvd/NVD:CVE-2026-138301?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for CVE-2026-125812](https://vulners.com/githubexploit/4564C8A2-0287-5435-A654-FFDF6F8F4066?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for Improper Restriction of Operations within the Bounds of a Memory Buffer in Google Chrome](https://vulners.com/githubexploit/93FAB99F-E216-543B-8A2D-095B72DF116A?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Exploit for Out-of-bounds Write in Ffmpeg](https://vulners.com/githubexploit/A34938CB-EDA1-5781-AF65-676EDE19E450?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [MAL-2026-20745 Malicious code in skilldrop-cli (npm)](https://vulners.com/osv_mal/OSV:MAL-2026-20745?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Malware in skilldrop-cli](https://vulners.com/github/GHSA-M84R-3742-MC89?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [melaton1ne](https://vulners.com/githubexploit/8FD9A9EF-6A62-5CF1-ADE0-3ACCF3E41729?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Vulners Software Audit](https://vulners.com/kittysploit/KS:SCANNER-VULNERS-SOFTWARE_AUDIT?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
