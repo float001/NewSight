@@ -6,7 +6,10 @@
   - [The Shaving of Yaks is a difficult matter](https://www.gilesthomas.com/2026/11/yak-shaving)
 - Hacker News Frontpage
   - [Computer Disease](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/)
+  - [Gmail "Send as" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing)
+  - [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/)
 - johndcook.com
+  - [Cryptography in the Age of AI](https://www.johndcook.com/blog/2026/11/28/cryptography-and-ai/)
   - [Measures of graph robustness](https://www.johndcook.com/blog/2026/11/28/graph-robustness/)
   - [Sets of equiangular lines](https://www.johndcook.com/blog/2026/11/28/equiangular-lines/)
 - simonwillison.net
@@ -15,11 +18,15 @@
   - [Exploit for Improper Restriction of Operations within the Bounds of a Memory Buffer in Google Chrome](https://sploitus.com/exploit?id=93FAB99F-E216-543B-8A2D-095B72DF116A&utm_source=rss&utm_medium=rss)
   - [melaton1ne exploit](https://sploitus.com/exploit?id=8FD9A9EF-6A62-5CF1-ADE0-3ACCF3E41729&utm_source=rss&utm_medium=rss)
 - TechCrunch
+  - [Anthropic denies that Claude is ‘trained to sabotage work’](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)
   - [OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/)
   - [This new sports app is designed specifically for women’s sports](https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/)
+- The Block
+  - [WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO](https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602)
 - The Decoder
   - [New study casts doubt on how AI companies test the safety systems meant to keep their agents in check](https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/)
 - The Verge
+  - [A tech girlie’s Black Friday guide to fabulous nails](https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday)
   - [Almost every great Black Friday deal is still happening this weekend](https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas)
   - [Birdbuddy’s latest smart feeders are still at their low Black Friday prices](https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale)
   - [Here’s what other Verge readers bought during Black Friday](https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday)
@@ -51,8 +58,10 @@
   - [Vulners Software Audit](https://vulners.com/kittysploit/KS:SCANNER-VULNERS-SOFTWARE_AUDIT?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
   - [2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM](https://www.wired.com/story/best-black-friday-deals-11-28-2026/)
+  - [Air Purifier Black Friday Sale: Levoit, Blueair (2026)](https://www.wired.com/story/black-friday-air-purifier-sale-11-28-2026/)
   - [Best Black Friday Meal Kit Deals: CookUnity, Green Chef, & More](https://www.wired.com/story/black-friday-meal-kit-deals-11-28-2026/)
   - [Best JBL Black Friday Deals (2026): Save on JBL Flip 7 and More](https://www.wired.com/story/best-black-friday-jbl-deals-11-28-26/)
+  - [The Best Black Friday MacBook Deals Take Up to $300 Off](https://www.wired.com/story/best-black-friday-macbook-deals-11-28-2026/)
   - [The Best Hatch Black Friday Deals (2026)](https://www.wired.com/story/hatch-black-friday-deals-11-28-2026/)
 - 代码审计星球
   - [原域名已变更且将在2024年彻底废弃，请访问 https://govuln.com/news/ 查看新的RSS订阅](https://govuln.com/news/url/x8dB)
