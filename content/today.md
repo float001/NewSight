@@ -7,9 +7,11 @@
 - ByteByteGo
   - [Last Call: Cyber Monday Sale on ByteByteGo Live Courses Ends Soon](https://blog.bytebytego.com/p/last-call-cyber-monday-sale-on-bytebytego)
 - daringfireball.net
+  - [Finalist](https://www.finalist.works/iphone-duo-planner/?utm_source=df-nov-2026)
   - [Ladybird Is Now in Alpha](https://ladybird.org/posts/alpha/)
 - Hacker News Frontpage
   - [How the US Economy Works – an interactive map](https://economy.fogpier.com/)
+  - [ICE Is Spiking Its Use of Flock Cameras to Apprehend Immigrants](https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops)
   - [Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/)
   - [Russia's War Transforms Ukraine into a World-Leading Military Producer](https://jamestown.org/russias-war-transforms-ukraine-into-a-world-leading-military-producer/)
   - [Salesforce: Turning a Freescale Dev Board into a Macintosh](https://bbenchoff.com/pages/Salesforce.html)
@@ -45,6 +47,7 @@
   - [Qobuz is my streaming service of choice and it’s on sale during Cyber Monday](https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale)
   - [RuneScape breached, dev says change your password ASAP](https://www.theverge.com/tech/1045947/runescape-breach)
   - [Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday](https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026)
+  - [The best Cyber Monday deals you can already shop](https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas)
   - [The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday](https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale)
   - [These are some of our favorite Cyber Monday deals under $100](https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026)
   - [These Cyber Monday deals help take some of the sting out of buying a laptop](https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026)
