@@ -3,7 +3,10 @@
 - 2Libra
   - [免费吃 gemini3.8、gpt-6-luna、deepseek-v4.1](https://2libra.com/post/transfer-station/n7pIqp2)
   - [加密货币市场集体跳水 近 24 小时 10 万人爆仓](https://2libra.com/post/cryptocurrency/XjZNF0I)
+  - [极简生活的 25 条建议](https://2libra.com/post/personal-life/8-PaztW)
+  - [每日微知天下 11 月 29 日](https://2libra.com/post/social-observation/9LjmgCG)
   - [装修](https://2libra.com/post/personal-life/y6JrhVK)
+  - [让 AI 垃圾评论号 review PR](https://2libra.com/post/ai-programming/dka-fx1)
 - CoinTelegraph
   - [AI agents can already move money — who is accountable when they get it wrong?](https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Musk says Google is interested in renting more computing capacity from SpaceX](https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -27,6 +30,8 @@
   - [Cryptography in the Age of AI](https://www.johndcook.com/blog/2026/11/28/cryptography-and-ai/)
   - [Measures of graph robustness](https://www.johndcook.com/blog/2026/11/28/graph-robustness/)
   - [Sets of equiangular lines](https://www.johndcook.com/blog/2026/11/28/equiangular-lines/)
+- shkspr.mobi
+  - [Your family should have a shared two-factor authentication code](https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/)
 - simonwillison.net
   - [Code-driven AI illustrations are more useful than images from dedicated image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)
 - Sploitus.com Exploits RSS Feed
@@ -48,6 +53,7 @@
 - The Decoder
   - [AI's 22-minute archive find has historians wondering whether their math moment has arrived](https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/)
   - [Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data](https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/)
+  - [Anthropic rejects claims that Claude sabotages coding work tied to AI development](https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/)
   - [New study casts doubt on how AI companies test the safety systems meant to keep their agents in check](https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/)
   - [Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows](https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/)
 - The Verge
@@ -57,6 +63,7 @@
   - [Govee’s smart outdoor lights are 30 percent off just in time for the holidays](https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale)
   - [Here’s what other Verge readers bought during Black Friday](https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday)
   - [Samsung is testing a feature that changes the angle of photos you’ve already taken](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera)
+  - [The best Cyber Monday deals you can already shop](https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas)
   - [You can get a Pixel 11 Pro for what flagship phones used to cost](https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale)
   - [You can save $20 on Nimble’s splittable 10,000mAh power bank right now](https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale)
 - Vulners.com RSS Feed
@@ -169,8 +176,10 @@
   - [19 Best Buy Black Friday Deals on Hot Tech (2026): Up to 65% Off](https://www.wired.com/story/black-friday-best-buy-deals-11-29-2026/)
   - [2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM](https://www.wired.com/story/best-black-friday-deals-11-28-2026/)
   - [Air Purifier Black Friday Sale: Levoit, Blueair (2026)](https://www.wired.com/story/black-friday-air-purifier-sale-11-28-2026/)
+  - [Apple Black Friday Deals (2026): AirPods, iPads, MacBooks, and More](https://www.wired.com/story/black-friday-apple-deals-11-27-2026/)
   - [Best Black Friday Espresso Machine Deals: Up to 38% Off (2026)](https://www.wired.com/story/black-friday-coffee-espresso-deals-11-29-2026/)
   - [Best Black Friday Meal Kit Deals: CookUnity, Green Chef, & More](https://www.wired.com/story/black-friday-meal-kit-deals-11-28-2026/)
+  - [Best Black Friday Nintendo Switch 2 Deals (2026): Up to $50 Off Bundles, Games, Accessories](https://www.wired.com/story/best-black-friday-nintendo-switch-deals-11-29-2026/)
   - [Best JBL Black Friday Deals (2026): Save on JBL Flip 7 and More](https://www.wired.com/story/best-black-friday-jbl-deals-11-28-26/)
   - [Best Keychron Black Friday Deals I’ve Found on Our Favorite Keyboards (2026)](https://www.wired.com/story/best-keychron-black-friday-deals-11-2026/)
   - [I Found the 44 Best Black Friday Tech Deals, Up to 50% Off (2026)](https://www.wired.com/story/best-black-friday-tech-deals-11-29-26/)
@@ -184,10 +193,13 @@
   - [The Peak Design Gear We Love Is Up to 40 Percent Off at Shop.com](https://www.wired.com/story/peak-design-black-friday-11-28-2026/)
 - 不安全
   - [JDK21 –add-opens –add-exports](https://buaq.net/go-457961.html)
+  - [juice-shop v20.5.0](https://buaq.net/go-457983.html)
 - 代码审计星球
   - [原域名已变更且将在2024年彻底废弃，请访问 https://govuln.com/news/ 查看新的RSS订阅](https://govuln.com/news/url/x8dB)
 - 博客
   - [E: Unable to locate package libgpgme11](https://dyrnq.com/e-unable-to-locate-package-libgpgme11/)
   - [JDK21 –add-opens –add-exports](https://dyrnq.com/jdk21-add-opens-add-exports/)
+- 奇客Solidot–传递最新科技情报
+  - [天文学家在月球表面下发现巨大隧道证据](https://www.solidot.org/story?sid=86022)
 - 量子位 QbitAI
   - [刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错](https://www.qbitai.com/2026/11/513611.html)
