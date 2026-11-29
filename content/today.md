@@ -9,7 +9,9 @@
 - daringfireball.net
   - [Ladybird Is Now in Alpha](https://ladybird.org/posts/alpha/)
 - Hacker News Frontpage
+  - [How the US Economy Works – an interactive map](https://economy.fogpier.com/)
   - [Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/)
+  - [Russia's War Transforms Ukraine into a World-Leading Military Producer](https://jamestown.org/russias-war-transforms-ukraine-into-a-world-leading-military-producer/)
   - [Salesforce: Turning a Freescale Dev Board into a Macintosh](https://bbenchoff.com/pages/Salesforce.html)
   - [Spectral imaging through time – Elad Orbach](https://eladorbach.com/writing/rolling-shutter-multispectral/)
   - [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425)
@@ -20,6 +22,7 @@
 - Microsoft Security Blog
   - [Defending against ARTEX with Microsoft Perception](https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/)
 - TechCrunch
+  - [Is the newsletter business slowing down?](https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/)
   - [QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe](https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/)
   - [SpaceX denies that Starlink was used by Iranian military against U.S.](https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/)
   - [TechCrunch Mobility: Uber and Nuro enter Waymo’s turf](https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/)
@@ -32,6 +35,8 @@
   - [Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday](https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026)
   - [How GoPro built a better action camera at the exact right time](https://www.theverge.com/podcast/1045768/gopro-action-camera-version-history)
   - [Iran reportedly used Starlink in war with US](https://www.theverge.com/science/1045688/iran-starlink-war)
+  - [Lip Critic’s Theft World is a thrilling blast of electro-punk](https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review)
+  - [My Frame TV died on Black Friday, so I bought a Hisense instead](https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday)
   - [Qobuz is my streaming service of choice and it’s on sale during Cyber Monday](https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale)
   - [RuneScape breached, dev says change your password ASAP](https://www.theverge.com/tech/1045947/runescape-breach)
   - [Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday](https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026)
@@ -68,6 +73,7 @@
   - [pwn-cybersecurity](https://vulners.com/githubexploit/B5E7FF24-41C2-5FDB-A781-4165C9C5C9E9?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Vulners Software Audit](https://vulners.com/kittysploit/KS:SCANNER-VULNERS-SOFTWARE_AUDIT?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
+  - [197 Best Black Friday Deals (2026): Discounts on Our Editors’ Favs](https://www.wired.com/story/best-black-friday-deals-11-29-2026/)
   - [Cyber Monday Deals, Curated Live By Our Experts (2026)](https://www.wired.com/live/cyber-monday-live-2026/)
   - [I Found the 55 Best Black Friday Tech Deals, Up to 50% Off (2026)](https://www.wired.com/story/best-black-friday-tech-deals-11-29-26/)
   - [The 31+ Very Best Amazon Black Friday Deals (2026): Up to 50% Off](https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/)
