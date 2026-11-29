@@ -4,6 +4,8 @@
   - [免费吃 gemini3.8、gpt-6-luna、deepseek-v4.1](https://2libra.com/post/transfer-station/n7pIqp2)
   - [加密货币市场集体跳水 近 24 小时 10 万人爆仓](https://2libra.com/post/cryptocurrency/XjZNF0I)
   - [装修](https://2libra.com/post/personal-life/y6JrhVK)
+- CoinTelegraph
+  - [Musk says Google is interested in renting more computing capacity from SpaceX](https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - construction-physics.com
   - [Reading List 11/28/2026](https://www.construction-physics.com/p/reading-list-11282026)
 - Emergent Minds | paddo.dev
@@ -103,6 +105,13 @@
   - [CVE-2026-138169 itsourcecode Insurance Management System updateNominee.php sql injection](https://vulners.com/cvelist/CVELIST:CVE-2026-138169?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138170 itsourcecode Event Management System view_event.php sql injection](https://vulners.com/cve/CVE-2026-138170?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138170 itsourcecode Event Management System view_event.php sql injection](https://vulners.com/cvelist/CVELIST:CVE-2026-138170?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138200](https://vulners.com/nvd/NVD:CVE-2026-138200?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138201](https://vulners.com/nvd/NVD:CVE-2026-138201?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138202](https://vulners.com/nvd/NVD:CVE-2026-138202?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138203 itsourcecode Event Management System Registration Endpoint registration.php cross site scripting](https://vulners.com/cve/CVE-2026-138203?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138203 itsourcecode Event Management System Registration Endpoint registration.php cross site scripting](https://vulners.com/cvelist/CVELIST:CVE-2026-138203?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138205 shareAI-lab Kode-CLI Permission Settings Loader files.ts readSettingsFile improper authorization](https://vulners.com/cve/CVE-2026-138205?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138205 shareAI-lab Kode-CLI Permission Settings Loader files.ts readSettingsFile improper authorization](https://vulners.com/cvelist/CVELIST:CVE-2026-138205?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138293](https://vulners.com/nvd/NVD:CVE-2026-138293?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138294](https://vulners.com/nvd/NVD:CVE-2026-138294?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138295](https://vulners.com/nvd/NVD:CVE-2026-138295?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -111,7 +120,9 @@
   - [CVE-2026-138301](https://vulners.com/nvd/NVD:CVE-2026-138301?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138340](https://vulners.com/nvd/NVD:CVE-2026-138340?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138341](https://vulners.com/nvd/NVD:CVE-2026-138341?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138346](https://vulners.com/nvd/NVD:CVE-2026-138346?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-84040](https://vulners.com/nvd/NVD:CVE-2026-84040?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [DHI-QWDD-HSFO-DI5W-5QSV Net-SNMP snmpd through 5.9.5.2 and 5.10.pre1 before 5.10.pre3 contains a heap out-of-bounds write vulnerability in…](https://vulners.com/osv_dhi/OSV:DHI-QWDD-HSFO-DI5W-5QSV?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [EUVD-2026-137652](https://vulners.com/euvd/EUVD-2026-137652?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for Code Injection in Apache Commons_Text](https://vulners.com/githubexploit/2801A93C-C7FF-54B4-8D3C-E5E5B641F071?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for CVE-2026-125812](https://vulners.com/githubexploit/4564C8A2-0287-5435-A654-FFDF6F8F4066?utm_source=rss&utm_medium=rss&utm_campaign=rss)
