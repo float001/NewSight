@@ -2,6 +2,8 @@
 
 - construction-physics.com
   - [Reading List 11/28/2026](https://www.construction-physics.com/p/reading-list-11282026)
+- Emergent Minds | paddo.dev
+  - [Nobody Broke In: Optimizely, 1Password and the Microsoft PyPI Hijack](https://paddo.dev/blog/nobody-broke-in/)
 - gilesthomas.com
   - [The Shaving of Yaks is a difficult matter](https://www.gilesthomas.com/2026/11/yak-shaving)
 - Hacker News Frontpage
@@ -56,12 +58,23 @@
   - [CVE-2026-138085](https://vulners.com/nvd/NVD:CVE-2026-138085?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138086 wonderunit storyboarder app.js MobileServer missing authentication](https://vulners.com/cve/CVE-2026-138086?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138086 wonderunit storyboarder app.js MobileServer missing authentication](https://vulners.com/cvelist/CVELIST:CVE-2026-138086?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138088](https://vulners.com/nvd/NVD:CVE-2026-138088?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138089](https://vulners.com/nvd/NVD:CVE-2026-138089?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138090](https://vulners.com/nvd/NVD:CVE-2026-138090?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138091](https://vulners.com/nvd/NVD:CVE-2026-138091?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138092 ggml-org llama.cpp Ggml Tensor Library Roll Operation ggml.c ggml_roll integer overflow](https://vulners.com/cve/CVE-2026-138092?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138092 ggml-org llama.cpp Ggml Tensor Library Roll Operation ggml.c ggml_roll integer overflow](https://vulners.com/cvelist/CVELIST:CVE-2026-138092?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138093 alexander-torosh yona-cms Admin Login Endpoint IndexController.php loginAction sql injection](https://vulners.com/cve/CVE-2026-138093?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138093 alexander-torosh yona-cms Admin Login Endpoint IndexController.php loginAction sql injection](https://vulners.com/cvelist/CVELIST:CVE-2026-138093?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138094 ggml-org llama.cpp ggml ggml.c ggml_acc_impl numeric truncation error](https://vulners.com/cve/CVE-2026-138094?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138094 ggml-org llama.cpp ggml ggml.c ggml_acc_impl numeric truncation error](https://vulners.com/cvelist/CVELIST:CVE-2026-138094?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138293](https://vulners.com/nvd/NVD:CVE-2026-138293?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138294](https://vulners.com/nvd/NVD:CVE-2026-138294?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138295](https://vulners.com/nvd/NVD:CVE-2026-138295?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138299](https://vulners.com/nvd/NVD:CVE-2026-138299?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138300](https://vulners.com/nvd/NVD:CVE-2026-138300?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138301](https://vulners.com/nvd/NVD:CVE-2026-138301?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-84040](https://vulners.com/nvd/NVD:CVE-2026-84040?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for Code Injection in Apache Commons_Text](https://vulners.com/githubexploit/2801A93C-C7FF-54B4-8D3C-E5E5B641F071?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for CVE-2026-125812](https://vulners.com/githubexploit/4564C8A2-0287-5435-A654-FFDF6F8F4066?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for Improper Restriction of Operations within the Bounds of a Memory Buffer in Google Chrome](https://vulners.com/githubexploit/93FAB99F-E216-543B-8A2D-095B72DF116A?utm_source=rss&utm_medium=rss&utm_campaign=rss)
