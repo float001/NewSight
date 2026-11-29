@@ -6,6 +6,7 @@
   - [装修](https://2libra.com/post/personal-life/y6JrhVK)
 - CoinTelegraph
   - [Musk says Google is interested in renting more computing capacity from SpaceX](https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Pots Money IBS exploit drains $5.71M in USDT on BNB Chain](https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - construction-physics.com
   - [Reading List 11/28/2026](https://www.construction-physics.com/p/reading-list-11282026)
 - Emergent Minds | paddo.dev
@@ -44,6 +45,7 @@
   - [Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT](https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607)
   - [WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO](https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602)
 - The Decoder
+  - [AI's 22-minute archive find has historians wondering whether their math moment has arrived](https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/)
   - [Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data](https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/)
   - [New study casts doubt on how AI companies test the safety systems meant to keep their agents in check](https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/)
 - The Verge
@@ -156,6 +158,7 @@
   - [Best Black Friday Meal Kit Deals: CookUnity, Green Chef, & More](https://www.wired.com/story/black-friday-meal-kit-deals-11-28-2026/)
   - [Best JBL Black Friday Deals (2026): Save on JBL Flip 7 and More](https://www.wired.com/story/best-black-friday-jbl-deals-11-28-26/)
   - [Best Keychron Black Friday Deals I’ve Found on Our Favorite Keyboards (2026)](https://www.wired.com/story/best-keychron-black-friday-deals-11-2026/)
+  - [Setting Up Apple’s New Parental Controls Was an Absolute Bloody Nightmare](https://www.wired.com/story/apple-new-ios-parental-controls-nightmare/)
   - [The 30 Very Best Amazon Black Friday Deals (2026): Up to 60% Off](https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/)
   - [The Best Black Friday Deals of 2026: Deepest Discounts on Our Editor's Favorite Gadgets](https://www.wired.com/story/best-black-friday-deals-11-29-2026/)
   - [The Best Black Friday MacBook Deals Take Up to $300 Off](https://www.wired.com/story/best-black-friday-macbook-deals-11-28-2026/)
