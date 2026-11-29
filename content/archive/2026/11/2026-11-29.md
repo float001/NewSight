@@ -25,6 +25,7 @@
   - [Computer Disease](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/)
   - [Gmail "Send as" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing)
   - [Lua as a Query Language](https://remy.wang/blog/lua-ql.html)
+  - [Netflix viewers to pay BBC license fee even if they don't watch BBC](https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates)
   - [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)
   - [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/)
   - [Show HN: Venndetta, daily Venn diagram puzzles about real-world data](https://trost.co/venndetta/)
@@ -68,7 +69,9 @@
   - [GTA VI’s Instagram clone is a time waster that’s worth your time](https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests)
   - [Here’s what other Verge readers bought during Black Friday](https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday)
   - [Samsung is testing a feature that changes the angle of photos you’ve already taken](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera)
+  - [The best Cyber Monday deals on our favorite smart home gear](https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday)
   - [The best Cyber Monday deals you can already shop](https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas)
+  - [The tech blogger’s portable espresso grinder of choice is on sale](https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026)
   - [You can get a Pixel 11 Pro for what flagship phones used to cost](https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale)
   - [You can save $20 on Nimble’s splittable 10,000mAh power bank right now](https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale)
 - Vulners.com RSS Feed
@@ -232,6 +235,7 @@
   - [Best Keychron Black Friday Deals I’ve Found on Our Favorite Keyboards (2026)](https://www.wired.com/story/best-keychron-black-friday-deals-11-2026/)
   - [I Found the 44 Best Black Friday Tech Deals, Up to 50% Off (2026)](https://www.wired.com/story/best-black-friday-tech-deals-11-29-26/)
   - [I Found the Best Black Friday Deals on Phones (2026): iPhone, Pixel, and Moto Up to 50% Off](https://www.wired.com/story/best-black-friday-phone-deals-11-29-26/)
+  - [I Found the Best Black Friday Streaming Deals (2026): Apple TV, Disney, HBO Max](https://www.wired.com/story/black-friday-streaming-deals-11-29-2026/)
   - [Mathematicians Spent Decades Making a Sandwich—Well Sort Of](https://www.wired.com/story/mathematicians-spent-decades-making-a-sandwich-well-sort-of/)
   - [Setting Up Apple’s New Parental Controls Was an Absolute Bloody Nightmare](https://www.wired.com/story/apple-new-ios-parental-controls-nightmare/)
   - [The 30 Very Best Amazon Black Friday Deals (2026): Up to 60% Off](https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/)
@@ -243,6 +247,7 @@
 - 不安全
   - [JDK21 –add-opens –add-exports](https://buaq.net/go-457961.html)
   - [juice-shop v20.5.0](https://buaq.net/go-457983.html)
+  - [masstin](https://buaq.net/go-457994.html)
 - 代码审计星球
   - [原域名已变更且将在2024年彻底废弃，请访问 https://govuln.com/news/ 查看新的RSS订阅](https://govuln.com/news/url/x8dB)
 - 博客
