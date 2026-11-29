@@ -9,6 +9,7 @@
 - Hacker News Frontpage
   - [Computer Disease](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/)
   - [Gmail "Send as" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing)
+  - [Lua as a Query Language](https://remy.wang/blog/lua-ql.html)
   - [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)
   - [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/)
   - [Show HN: Venndetta, daily Venn diagram puzzles about real-world data](https://trost.co/venndetta/)
@@ -23,6 +24,7 @@
   - [CrownRecon exploit](https://sploitus.com/exploit?id=65227342-FA35-5220-9232-B0C8C85CD8AD&utm_source=rss&utm_medium=rss)
   - [Exploit for Improper Restriction of Operations within the Bounds of a Memory Buffer in Google Chrome](https://sploitus.com/exploit?id=93FAB99F-E216-543B-8A2D-095B72DF116A&utm_source=rss&utm_medium=rss)
   - [melaton1ne exploit](https://sploitus.com/exploit?id=8FD9A9EF-6A62-5CF1-ADE0-3ACCF3E41729&utm_source=rss&utm_medium=rss)
+  - [shadow-fleet-tracker-light exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-FORMERLAB-SHADOW-FLEET-TRACKER-LIGHT&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [Anthropic denies that Claude is ‘trained to sabotage work’](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)
   - [Iran reportedly used Starlink in military operations against U.S.](https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/)
