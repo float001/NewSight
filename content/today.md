@@ -1,5 +1,7 @@
 # 今日安全资讯（2026-11-29）
 
+- 2Libra
+  - [加密货币市场集体跳水 近 24 小时 10 万人爆仓](https://2libra.com/post/cryptocurrency/XjZNF0I)
 - construction-physics.com
   - [Reading List 11/28/2026](https://www.construction-physics.com/p/reading-list-11282026)
 - Emergent Minds | paddo.dev
@@ -70,6 +72,15 @@
   - [CVE-2026-138093 alexander-torosh yona-cms Admin Login Endpoint IndexController.php loginAction sql injection](https://vulners.com/cvelist/CVELIST:CVE-2026-138093?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138094 ggml-org llama.cpp ggml ggml.c ggml_acc_impl numeric truncation error](https://vulners.com/cve/CVE-2026-138094?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138094 ggml-org llama.cpp ggml ggml.c ggml_acc_impl numeric truncation error](https://vulners.com/cvelist/CVELIST:CVE-2026-138094?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138097](https://vulners.com/nvd/NVD:CVE-2026-138097?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138098](https://vulners.com/nvd/NVD:CVE-2026-138098?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138099](https://vulners.com/nvd/NVD:CVE-2026-138099?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138100](https://vulners.com/nvd/NVD:CVE-2026-138100?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138101 MassGen Subagent Delegation System manager.py _generate_subagent_yaml_config improper authorization](https://vulners.com/cve/CVE-2026-138101?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138101 MassGen Subagent Delegation System manager.py _generate_subagent_yaml_config improper authorization](https://vulners.com/cvelist/CVELIST:CVE-2026-138101?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138102 D-Link DIR-620S Diagnostic anweb os command injection](https://vulners.com/cve/CVE-2026-138102?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138102 D-Link DIR-620S Diagnostic anweb os command injection](https://vulners.com/cvelist/CVELIST:CVE-2026-138102?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138103 ssssssss-team magic-api magic-api-core resource save API MagicResourceController.java saveFile code injection](https://vulners.com/cvelist/CVELIST:CVE-2026-138103?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138293](https://vulners.com/nvd/NVD:CVE-2026-138293?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138294](https://vulners.com/nvd/NVD:CVE-2026-138294?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138295](https://vulners.com/nvd/NVD:CVE-2026-138295?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -90,9 +101,15 @@
   - [Air Purifier Black Friday Sale: Levoit, Blueair (2026)](https://www.wired.com/story/black-friday-air-purifier-sale-11-28-2026/)
   - [Best Black Friday Meal Kit Deals: CookUnity, Green Chef, & More](https://www.wired.com/story/black-friday-meal-kit-deals-11-28-2026/)
   - [Best JBL Black Friday Deals (2026): Save on JBL Flip 7 and More](https://www.wired.com/story/best-black-friday-jbl-deals-11-28-26/)
+  - [Best Keychron Black Friday Deals I’ve Found on Our Favorite Keyboards (2026)](https://www.wired.com/story/best-keychron-black-friday-deals-11-2026/)
   - [The 30 Very Best Amazon Black Friday Deals (2026): Up to 60% Off](https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/)
   - [The Best Black Friday MacBook Deals Take Up to $300 Off](https://www.wired.com/story/best-black-friday-macbook-deals-11-28-2026/)
   - [The Best Hatch Black Friday Deals (2026)](https://www.wired.com/story/hatch-black-friday-deals-11-28-2026/)
+  - [The Best Herman Miller Black Friday Deals on Office Chairs, Desks, and More](https://www.wired.com/story/herman-miller-black-friday-sale-11-28-2026/)
   - [The Peak Design Gear We Love Is Up to 40 Percent Off at Shop.com](https://www.wired.com/story/peak-design-black-friday-11-28-2026/)
+- 不安全
+  - [JDK21 –add-opens –add-exports](https://buaq.net/go-457961.html)
 - 代码审计星球
   - [原域名已变更且将在2024年彻底废弃，请访问 https://govuln.com/news/ 查看新的RSS订阅](https://govuln.com/news/url/x8dB)
+- 博客
+  - [JDK21 –add-opens –add-exports](https://dyrnq.com/jdk21-add-opens-add-exports/)
