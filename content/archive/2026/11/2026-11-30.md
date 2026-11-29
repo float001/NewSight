@@ -2,6 +2,8 @@
 
 - 2Libra
   - [广州百邦更换手机电池体验，续航提升明显](https://2libra.com/post/apple/bKCVxj8)
+- Ars Technica
+  - [Review: VisionQuest is a satisfying end to WandaVision trilogy](https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/)
 - ByteByteGo
   - [Last Call: Cyber Monday Sale on ByteByteGo Live Courses Ends Soon](https://blog.bytebytego.com/p/last-call-cyber-monday-sale-on-bytebytego)
 - daringfireball.net
@@ -13,10 +15,13 @@
   - [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425)
 - Kali Linux Tutorials
   - [How to Turn On UEFI Secure Boot in Windows 11](https://kalilinuxtutorials.com/how-to-turn-on-uefi-secure-boot-in-windows-11/)
+- Microsoft Security Blog
+  - [Defending against ARTEX with Microsoft Perception](https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/)
 - TechCrunch
   - [QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe](https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/)
   - [TechCrunch Mobility: Uber and Nuro enter Waymo’s turf](https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/)
   - [The Cadillac Vistiq is a luxuriously good deal, but maybe not for long](https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/)
+  - [Trump-backed crypto token takes another dive](https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/)
 - The Verge
   - [Apple’s AirPods Pro 3 are a whopping $100 off ahead of Cyber Monday](https://www.theverge.com/gadgets/1039978/airpods-pro-3-apple-earbuds-black-friday-2026-deal-sale)
   - [Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday](https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026)
@@ -25,6 +30,7 @@
   - [Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday](https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026)
   - [The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday](https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale)
   - [These Cyber Monday deals help take some of the sting out of buying a laptop](https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026)
+  - [These early Cyber Monday gaming laptop deals offer the most GPU for the least money](https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer)
 - Vulners.com RSS Feed
   - [CVE-2026-138286](https://vulners.com/nvd/NVD:CVE-2026-138286?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138287](https://vulners.com/nvd/NVD:CVE-2026-138287?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -43,6 +49,7 @@
   - [Vulners Software Audit](https://vulners.com/kittysploit/KS:SCANNER-VULNERS-SOFTWARE_AUDIT?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
   - [Cyber Monday Deals, Curated Live By Our Experts (2026)](https://www.wired.com/live/cyber-monday-live-2026/)
+  - [I Found the 55 Best Black Friday Tech Deals, Up to 50% Off (2026)](https://www.wired.com/story/best-black-friday-tech-deals-11-29-26/)
   - [The 31+ Very Best Amazon Black Friday Deals (2026): Up to 50% Off](https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/)
 - 代码审计星球
   - [原域名已变更且将在2024年彻底废弃，请访问 https://govuln.com/news/ 查看新的RSS订阅](https://govuln.com/news/url/x8dB)
