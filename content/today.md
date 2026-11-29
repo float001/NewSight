@@ -1,6 +1,7 @@
 # 今日安全资讯（2026-11-29）
 
 - 2Libra
+  - [免费吃 gemini3.8、gpt-6-luna、deepseek-v4.1](https://2libra.com/post/transfer-station/n7pIqp2)
   - [加密货币市场集体跳水 近 24 小时 10 万人爆仓](https://2libra.com/post/cryptocurrency/XjZNF0I)
   - [装修](https://2libra.com/post/personal-life/y6JrhVK)
 - construction-physics.com
@@ -82,6 +83,15 @@
   - [CVE-2026-138102 D-Link DIR-620S Diagnostic anweb os command injection](https://vulners.com/cve/CVE-2026-138102?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138102 D-Link DIR-620S Diagnostic anweb os command injection](https://vulners.com/cvelist/CVELIST:CVE-2026-138102?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138103 ssssssss-team magic-api magic-api-core resource save API MagicResourceController.java saveFile code injection](https://vulners.com/cvelist/CVELIST:CVE-2026-138103?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138105](https://vulners.com/nvd/NVD:CVE-2026-138105?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138106](https://vulners.com/nvd/NVD:CVE-2026-138106?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138107](https://vulners.com/nvd/NVD:CVE-2026-138107?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138108](https://vulners.com/nvd/NVD:CVE-2026-138108?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138109 davenardella snap7 S7 Server WriteVar Request s7_server.cpp PerformFunctionWrite stack-based overflow](https://vulners.com/cve/CVE-2026-138109?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138109 davenardella snap7 S7 Server WriteVar Request s7_server.cpp PerformFunctionWrite stack-based overflow](https://vulners.com/cvelist/CVELIST:CVE-2026-138109?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138110 VXControl PentAGI Docker API sandbox.go parseSandboxReport failing open](https://vulners.com/cve/CVE-2026-138110?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138110 VXControl PentAGI Docker API sandbox.go parseSandboxReport failing open](https://vulners.com/cvelist/CVELIST:CVE-2026-138110?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138111 Armur-Ai Pentest-Swarm-AI Exploit Executor executor.go executeWithVars improper authorization](https://vulners.com/cvelist/CVELIST:CVE-2026-138111?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138293](https://vulners.com/nvd/NVD:CVE-2026-138293?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138294](https://vulners.com/nvd/NVD:CVE-2026-138294?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138295](https://vulners.com/nvd/NVD:CVE-2026-138295?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -89,6 +99,7 @@
   - [CVE-2026-138300](https://vulners.com/nvd/NVD:CVE-2026-138300?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138301](https://vulners.com/nvd/NVD:CVE-2026-138301?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-84040](https://vulners.com/nvd/NVD:CVE-2026-84040?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [EUVD-2026-137652](https://vulners.com/euvd/EUVD-2026-137652?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for Code Injection in Apache Commons_Text](https://vulners.com/githubexploit/2801A93C-C7FF-54B4-8D3C-E5E5B641F071?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for CVE-2026-125812](https://vulners.com/githubexploit/4564C8A2-0287-5435-A654-FFDF6F8F4066?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for Improper Restriction of Operations within the Bounds of a Memory Buffer in Google Chrome](https://vulners.com/githubexploit/93FAB99F-E216-543B-8A2D-095B72DF116A?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -115,3 +126,5 @@
 - 博客
   - [E: Unable to locate package libgpgme11](https://dyrnq.com/e-unable-to-locate-package-libgpgme11/)
   - [JDK21 –add-opens –add-exports](https://dyrnq.com/jdk21-add-opens-add-exports/)
+- 量子位 QbitAI
+  - [刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错](https://www.qbitai.com/2026/11/513611.html)
