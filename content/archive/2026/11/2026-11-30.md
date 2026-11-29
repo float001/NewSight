@@ -2,15 +2,45 @@
 
 - 2Libra
   - [广州百邦更换手机电池体验，续航提升明显](https://2libra.com/post/apple/bKCVxj8)
+- ByteByteGo
+  - [Last Call: Cyber Monday Sale on ByteByteGo Live Courses Ends Soon](https://blog.bytebytego.com/p/last-call-cyber-monday-sale-on-bytebytego)
+- daringfireball.net
+  - [Ladybird Is Now in Alpha](https://ladybird.org/posts/alpha/)
 - Hacker News Frontpage
   - [Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/)
   - [Salesforce: Turning a Freescale Dev Board into a Macintosh](https://bbenchoff.com/pages/Salesforce.html)
   - [Spectral imaging through time – Elad Orbach](https://eladorbach.com/writing/rolling-shutter-multispectral/)
+  - [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425)
 - Kali Linux Tutorials
   - [How to Turn On UEFI Secure Boot in Windows 11](https://kalilinuxtutorials.com/how-to-turn-on-uefi-secure-boot-in-windows-11/)
+- TechCrunch
+  - [QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe](https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/)
+  - [TechCrunch Mobility: Uber and Nuro enter Waymo’s turf](https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/)
+  - [The Cadillac Vistiq is a luxuriously good deal, but maybe not for long](https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/)
 - The Verge
+  - [Apple’s AirPods Pro 3 are a whopping $100 off ahead of Cyber Monday](https://www.theverge.com/gadgets/1039978/airpods-pro-3-apple-earbuds-black-friday-2026-deal-sale)
+  - [Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday](https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026)
+  - [How GoPro built a better action camera at the exact right time](https://www.theverge.com/podcast/1045768/gopro-action-camera-version-history)
   - [Iran reportedly used Starlink in war with US](https://www.theverge.com/science/1045688/iran-starlink-war)
+  - [Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday](https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026)
   - [The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday](https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale)
+  - [These Cyber Monday deals help take some of the sting out of buying a laptop](https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026)
+- Vulners.com RSS Feed
+  - [CVE-2026-138286](https://vulners.com/nvd/NVD:CVE-2026-138286?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138287](https://vulners.com/nvd/NVD:CVE-2026-138287?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138288](https://vulners.com/nvd/NVD:CVE-2026-138288?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138289](https://vulners.com/nvd/NVD:CVE-2026-138289?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138290 D-Link DSL-2640B IP Filter scinflt os command injection](https://vulners.com/cve/CVE-2026-138290?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138290 D-Link DSL-2640B IP Filter scinflt os command injection](https://vulners.com/cvelist/CVELIST:CVE-2026-138290?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138291 Droidrun Mobilerun FastAgent Coordinate-Action Guard fast_agent.py handle_llm_input failing open](https://vulners.com/cve/CVE-2026-138291?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138291 Droidrun Mobilerun FastAgent Coordinate-Action Guard fast_agent.py handle_llm_input failing open](https://vulners.com/cvelist/CVELIST:CVE-2026-138291?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138292 Droidrun Mobilerun loader.py load insecure default initialization of resource](https://vulners.com/cve/CVE-2026-138292?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138292 Droidrun Mobilerun loader.py load insecure default initialization of resource](https://vulners.com/cvelist/CVELIST:CVE-2026-138292?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Exploit for CVE-2026-98260](https://vulners.com/githubexploit/36B7326B-2722-5483-BA2A-9BEBC1E6C8D2?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [GUARDIAN-Bosch-Hackathon-](https://vulners.com/githubexploit/3F92F298-5404-5234-AFBD-D8AC785B5BCA?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Mumindzhanov_Istam_DZ8](https://vulners.com/githubexploit/BE2979A6-189A-5F21-8BAC-F5A0B35050B0?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [pwn-cybersecurity](https://vulners.com/githubexploit/B5E7FF24-41C2-5FDB-A781-4165C9C5C9E9?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Vulners Software Audit](https://vulners.com/kittysploit/KS:SCANNER-VULNERS-SOFTWARE_AUDIT?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
   - [Cyber Monday Deals, Curated Live By Our Experts (2026)](https://www.wired.com/live/cyber-monday-live-2026/)
   - [The 31+ Very Best Amazon Black Friday Deals (2026): Up to 50% Off](https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/)
