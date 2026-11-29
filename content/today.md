@@ -2,6 +2,7 @@
 
 - 2Libra
   - [加密货币市场集体跳水 近 24 小时 10 万人爆仓](https://2libra.com/post/cryptocurrency/XjZNF0I)
+  - [装修](https://2libra.com/post/personal-life/y6JrhVK)
 - construction-physics.com
   - [Reading List 11/28/2026](https://www.construction-physics.com/p/reading-list-11282026)
 - Emergent Minds | paddo.dev
@@ -112,4 +113,5 @@
 - 代码审计星球
   - [原域名已变更且将在2024年彻底废弃，请访问 https://govuln.com/news/ 查看新的RSS订阅](https://govuln.com/news/url/x8dB)
 - 博客
+  - [E: Unable to locate package libgpgme11](https://dyrnq.com/e-unable-to-locate-package-libgpgme11/)
   - [JDK21 –add-opens –add-exports](https://dyrnq.com/jdk21-add-opens-add-exports/)
