@@ -29,8 +29,11 @@
   - [Code-driven AI illustrations are more useful than images from dedicated image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)
 - Sploitus.com Exploits RSS Feed
   - [CrownRecon exploit](https://sploitus.com/exploit?id=65227342-FA35-5220-9232-B0C8C85CD8AD&utm_source=rss&utm_medium=rss)
+  - [Exploit for CVE-2006-3464](https://sploitus.com/exploit?id=4A3B5638-9684-5FB1-9972-37E7ACC5E968&utm_source=rss&utm_medium=rss)
+  - [Exploit for CVE-2026-111183](https://sploitus.com/exploit?id=00A4432B-D2AE-5B12-B0D5-154AF499A366&utm_source=rss&utm_medium=rss)
   - [Exploit for Improper Restriction of Operations within the Bounds of a Memory Buffer in Google Chrome](https://sploitus.com/exploit?id=93FAB99F-E216-543B-8A2D-095B72DF116A&utm_source=rss&utm_medium=rss)
   - [melaton1ne exploit](https://sploitus.com/exploit?id=8FD9A9EF-6A62-5CF1-ADE0-3ACCF3E41729&utm_source=rss&utm_medium=rss)
+  - [quarry exploit](https://sploitus.com/exploit?id=DBDED9E3-AADA-5085-B8B6-E97A582201E4&utm_source=rss&utm_medium=rss)
   - [shadow-fleet-tracker-light exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-FORMERLAB-SHADOW-FLEET-TRACKER-LIGHT&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [Anthropic denies that Claude is ‘trained to sabotage work’](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)
