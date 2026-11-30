@@ -7,6 +7,8 @@
   - [Anthropic delays AI model training to address safety, "self improvement" concerns](https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/)
   - [F1 in Qatar: You can tell this track was made for motorbikes](https://arstechnica.com/cars/2026/11/f1-in-qatar-you-can-tell-this-track-was-made-for-motorbikes/)
   - [Google announces expansion of SMS verification to unlock suspended accounts](https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/)
+  - [Nvidia pressured to release Trump transcript before Congress grills Jensen Huang](https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/)
+  - [The Star Wars: Starfighter teaser is finally here](https://arstechnica.com/culture/2026/11/the-star-wars-starfighter-teaser-is-finally-here/)
 - ByteByteGo
   - [Airbnb’s Same-Day Bug Fix Pipeline for Prod LLMs](https://blog.bytebytego.com/p/airbnbs-same-day-bug-fix-pipeline)
 - CoinTelegraph
@@ -17,13 +19,19 @@
 - GuidePoint Security
   - [Is Speed a Virtue?](https://www.guidepointsecurity.com/blog/is-speed-a-virtue/)
 - Hacker News Frontpage
+  - [A 5090 has more transistors than existed on the planet in 1968](https://piyh.github.io/transistor-history-vs-flagship-devices/)
   - [Americans Don't Like Being Told What to Think](https://www.wakeuptopolitics.com/p/americans-dont-like-being-told-what)
   - [Artex, go hack yourself: How we got RCE in ARTEX](https://baldur.dk/blog/artex-go-hack-yourself/)
   - [Compare AI models side by side in a spreadsheet format](https://gentable.ai/)
+  - [DoorDash Reduced LLM Search Costs by 98% Without Losing Accuracy](https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/)
+  - [No WiFi on British Airways today cause their SSL certificate expired 4 days ago](https://twitter.com/andrewjscott/status/2127358922671497266)
+  - [Now It Can Be Told](https://scottaaronson.blog/?p=10405)
+  - [People must remain in control of the future](https://openai.com/index/people-must-remain-in-control-of-the-future/)
   - [Six questions Jensen Huang will be grilled on by Congress tomorrow](https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill)
 - infosecurity-magazine.com
   - [Ordinary Telegram Job Ads Tied to Iran-Branded Recruitment Network](https://www.infosecurity-magazine.com/news/telegram-job-ads-iran-recruitment/)
 - MIT Technology Review
+  - [AI has helped crack the No. 1 problem in math. What now?](https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/)
   - [Here’s what you need to know about AI’s potential threat to encryption](https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/)
 - Sploitus.com Exploits RSS Feed
   - [Exploit for Improper Authorization in Hackerbay Oneuptime](https://sploitus.com/exploit?id=63096121-D194-50E7-BAD3-7FCBB691808F&utm_source=rss&utm_medium=rss)
@@ -36,8 +44,10 @@
   - [Galaxy-led investors agree to buy $103 million in SKY to replenish stUSDS pool](https://www.theblock.co/news/defi/2026-11-30-galaxy-led-investors-agree-buy-103-million-sky-replenish-stusds-pool-448105)
   - [TD Cowen expects Democrats to investigate World Liberty Financial after token plunge](https://www.theblock.co/news/business/2026-11-30-td-cowen-democrats-investigate-world-liberty-financial-wlfi-clarity-act-448119)
 - The Verge
+  - [Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday](https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026)
   - [Star Wars: Starfighter’s first trailer kicks off ‘an entirely new era’](https://www.theverge.com/entertainment/1046815/star-wars-starfighter-trailer-ryan-gosling)
   - [The best Cyber Monday Apple deals on watches, iPads, and other gear](https://www.theverge.com/gadgets/1046473/apple-cyber-monday-deals-2026)
+  - [The best Cyber Monday deals we’ve found so far](https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas)
 - Vulners.com RSS Feed
   - [CVE-2026-120705 GeoServer: Unauthenticated WFS GetFeatureById XML injection](https://vulners.com/cve/CVE-2026-120705?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-120705 GeoServer: Unauthenticated WFS GetFeatureById XML injection](https://vulners.com/cvelist/CVELIST:CVE-2026-120705?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -88,7 +98,9 @@
   - [WordPress WP Remote Users Sync plugin <= 2.3.0 - Unauthenticated Privilege Escalation vulnerability](https://vulners.com/patchstack/PATCHSTACK:AA870A40F56C5217BD92A1EBBB2BAF28?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [WordPress WPvivid Plugins Pro plugin <= 2.2.53 - Authenticated (Subscriber+) Arbitrary File Read vulnerability](https://vulners.com/patchstack/PATCHSTACK:32E9C5D7EDF3AB9B8F4ADD02313024F0?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
+  - [Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More](https://www.wired.com/story/cyber-monday-apple-deals-11-30-2026/)
   - [Best Cyber Monday AirPods Deals (2026): Up to $150 Off](https://www.wired.com/story/best-cyber-monday-airpods-deals-11-30-2026/)
+  - [Best Cyber Monday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys](https://www.wired.com/story/best-cyber-monday-toy-deals-11-30-26/)
   - [Last Call for Black Friday iPad Deals (2026): Save Up to $150](https://www.wired.com/story/best-cyber-monday-ipad-deals-11-30-2026/)
   - [The Best Cyber Monday Sonos Deals (2026): Up to 34% Off](https://www.wired.com/story/best-cyber-monday-sonos-deals-11-30-26/)
 - 代码审计星球
