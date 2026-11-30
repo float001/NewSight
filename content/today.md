@@ -32,10 +32,13 @@
   - [来看看我头像](https://2libra.com/post/slacking-off/Vqj_Qgl)
   - [每天首次点击广告，送 100-500 不等的金币](https://2libra.com/post/forum-function/O-SYef3)
   - [深夜蜜罐红灯救了一命：一次网关注入引发的跨站追杀与 15 小时全栈反杀](https://2libra.com/post/network-security/n31k0ru)
+  - [该说不说，京东的售后是得吹一下的](https://2libra.com/post/networking/IHbqFWH)
   - [谷歌承认因为需求量过大，在黑五之前结束了黑五活动](https://2libra.com/post/tech-news/8DD4KhO)
   - [这个潘多拉太搞笑了](https://2libra.com/post/forum-function/iAe2qTT)
 - Ars Technica
   - [Review: VisionQuest is a satisfying end to WandaVision trilogy](https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/)
+- berthub.eu
+  - [DNA identificatie met het Y-chromosoom](https://berthub.eu/articles/posts/dna-identificatie-y-chromosoom/)
 - ByteByteGo
   - [Last Call: Cyber Monday Sale on ByteByteGo Live Courses Ends Soon](https://blog.bytebytego.com/p/last-call-cyber-monday-sale-on-bytebytego)
 - CoinTelegraph
@@ -47,6 +50,7 @@
   - [Worst November since 2018: Three things to know in Bitcoin this week](https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [YZi Labs invested more in robotics than crypto in 2025 and 2026](https://cointelegraph.com/news/yzi-labs-poured-more-capital-robotics-crypto-two-years?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CyberNews
+  - [America’s massive appetite for game cheats is fueling a malware epidemic](https://cybernews.com/security-hub/us-game-cheats-malware-epidemic/)
   - [The creepy Android app you can’t delete hides under different names across 2 billion devices](https://cybernews.com/security/super-creepy-android-app-users-cant-get-rid-of/)
 - daringfireball.net
   - [Finalist](https://www.finalist.works/iphone-duo-planner/?utm_source=df-nov-2026)
@@ -62,12 +66,15 @@
   - [ICE Is Spiking Its Use of Flock Cameras to Apprehend Immigrants](https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops)
   - [Increased Capacity Amplifies Direction](https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html)
   - [Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/)
+  - [People report Claude sabotages any ML-related projects/tasks](https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/)
   - [Russia's War Transforms Ukraine into a World-Leading Military Producer](https://jamestown.org/russias-war-transforms-ukraine-into-a-world-leading-military-producer/)
   - [Salesforce: Turning a Freescale Dev Board into a Macintosh](https://bbenchoff.com/pages/Salesforce.html)
   - [Self-hosted software development factory](https://kudmitry.com/articles/self-hosted-software-development-factory/)
   - [Software Is Dead, Dying, or on Notice](https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html)
   - [Spectral imaging through time – Elad Orbach](https://eladorbach.com/writing/rolling-shutter-multispectral/)
   - [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425)
+- Horizon3.ai
+  - [10 Projects That Explain What Comes After ARTEX](https://horizon3.ai/intelligence/blogs/what-comes-after-artex/)
 - InfoSec Write-ups - Medium
   - [Ghost SIM attack: cloning a SIM without the secret key](https://infosecwriteups.com/ghost-sim-attack-cloning-a-sim-without-the-secret-key-52a04651f8ae?source=rss----7b722bfd1b8d---4)
   - [I Passed the Retake- The Other Side of 3%](https://infosecwriteups.com/i-passed-the-retake-the-other-side-of-3-f30402272b6d?source=rss----7b722bfd1b8d---4)
@@ -85,12 +92,16 @@
   - [How to Turn On UEFI Secure Boot in Windows 11](https://kalilinuxtutorials.com/how-to-turn-on-uefi-secure-boot-in-windows-11/)
 - Microsoft Security Blog
   - [Defending against ARTEX with Microsoft Perception](https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/)
+- pluralistic.net
+  - [Pluralistic: Personal computing (30 Nov 2026)](https://pluralistic.net/2026/11/30/rainbows-end/)
 - rtl-sdr.com
   - [LinHT: FARTing TCP/IP Over a 162 km 70 cm Link with the Open-Source M17 SDR Handheld](https://www.rtl-sdr.com/linht-farting-tcp-ip-over-a-162-km-70-cm-link-with-the-open-source-m17-sdr-handheld/)
   - [Meridian: A Live TDoA Map that Locates FT8, DCF77 and Unknown Signals with Public KiwiSDRs](https://www.rtl-sdr.com/meridian-a-live-tdoa-map-that-locates-ft8-dcf77-and-unknown-signals-with-public-kiwisdrs/)
   - [OrbitNight Adds In-Browser RTL-SDR Satellite Reception with Automatic Doppler Tracking](https://www.rtl-sdr.com/orbitnight-adds-in-browser-rtl-sdr-satellite-reception-with-automatic-doppler-tracking/)
   - [USRadioguy goestools: An Updated goestools with GeoColor, Fire Maps and Himawari-9 Imagery for GOES Ground Stations](https://www.rtl-sdr.com/usradioguy-goestools-an-updated-goestools-with-geocolor-fire-maps-and-himawari-9-imagery-for-goes-ground-stations/)
   - [vara-by-ear: An Open-Source VARA HF Decoder That Works Out Its Own Seeds and Tables from the Signal](https://www.rtl-sdr.com/vara-by-ear-an-open-source-vara-hf-decoder-that-works-out-its-own-seeds-and-tables-from-the-signal/)
+- shkspr.mobi
+  - [Concert Review: in the dark PULSE under Cutty Sark ★★★★★](https://shkspr.mobi/blog/2026/11/concert-review-in-the-dark-pulse-under-cutty-sark/)
 - simonwillison.net
   - [Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison](https://simonwillison.net/2026/Nov/29/lennys-podcast/)
 - Sploitus.com Exploits RSS Feed
@@ -126,6 +137,7 @@
   - [Whatever you do with AI, don’t use it to secretly record your dates](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/)
 - The Block
   - [CZ-backed YZi Labs sent more capital to robotics startups than crypto firms over the last two years](https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626)
+  - [DeFi Basics](https://www.theblock.co/learn/defi/defi-basics-444901)
   - [LayerZero developing hash-based prover to add second post-quantum path](https://www.theblock.co/news/ecosystems/2026-11-30-layerzero-second-post-quantum-path-447648)
   - [Leading cryptography researchers launch group for disclosing cryptographic breaks](https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622)
 - The Verge
@@ -143,6 +155,7 @@
   - [The best Cyber Monday deals we’ve found so far](https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas)
   - [The best Cyber Monday deals you can already shop](https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas)
   - [The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday](https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale)
+  - [The very fun Nex Playground is 30 percent off during Cyber Monday](https://www.theverge.com/gadgets/1045983/nex-playground-console-bundle-cyber-monday-deal-2026)
   - [These are some of our favorite Cyber Monday deals under $100](https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026)
   - [These Cyber Monday deals help take some of the sting out of buying a laptop](https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026)
   - [These early Cyber Monday gaming laptop deals offer the most GPU for the least money](https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer)
