@@ -1,6 +1,7 @@
 # 今日安全资讯（2026-11-30）
 
 - 2Libra
+  - [【第一帖】周一](https://2libra.com/post/touch-fish/2-Hp40H)
   - [广州百邦更换手机电池体验，续航提升明显](https://2libra.com/post/apple/bKCVxj8)
 - Ars Technica
   - [Review: VisionQuest is a satisfying end to WandaVision trilogy](https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/)
@@ -162,6 +163,7 @@
   - [Vulners Software Audit](https://vulners.com/kittysploit/KS:SCANNER-VULNERS-SOFTWARE_AUDIT?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
   - [197 Best Black Friday Deals (2026): Discounts on Our Editors’ Favs](https://www.wired.com/story/best-black-friday-deals-11-29-2026/)
+  - [Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More](https://www.wired.com/story/cyber-monday-apple-deals-11-29-2026/)
   - [Cyber Monday Deals, Curated Live By Our Experts (2026)](https://www.wired.com/live/cyber-monday-live-2026/)
   - [I Found the 55 Best Black Friday Tech Deals, Up to 50% Off (2026)](https://www.wired.com/story/best-black-friday-tech-deals-11-29-26/)
   - [Last Call for Black Friday iPad Deals (2026): Save Up to $100](https://www.wired.com/story/best-black-friday-ipad-deals-11-29-2026/)
@@ -169,3 +171,5 @@
   - [The 8 Best Black Friday Deals on Expert-Tested Laptops (2026): Up to $470 Off](https://www.wired.com/story/black-friday-laptop-deals-11-29-2026/)
 - 代码审计星球
   - [原域名已变更且将在2024年彻底废弃，请访问 https://govuln.com/news/ 查看新的RSS订阅](https://govuln.com/news/url/x8dB)
+- 爱范儿
+  - [早报｜iOS 27.3测试版收紧Siri AI额度/曝SpaceX与特斯拉接近达成合并协议/张朝阳：庆幸搜狐没做大模型](https://www.ifanr.com/1696099?utm_source=rss&utm_medium=rss&utm_campaign)
