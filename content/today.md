@@ -1,27 +1,98 @@
 # 今日安全资讯（2026-12-01）
 
+- 404 Media
+  - [Government Malware Was Just Sitting on the Apple App Store for Months](https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/)
+  - [Waymo Is Trying To Find Whoever Left a Loaded Gun in One of Its Cars](https://www.404media.co/waymo-is-trying-to-find-whoever-left-a-loaded-gun-in-one-of-its-cars/)
 - Ars Technica
+  - [Anthropic delays AI model training to address safety, "self improvement" concerns](https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/)
   - [F1 in Qatar: You can tell this track was made for motorbikes](https://arstechnica.com/cars/2026/11/f1-in-qatar-you-can-tell-this-track-was-made-for-motorbikes/)
+  - [Google announces expansion of SMS verification to unlock suspended accounts](https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/)
 - ByteByteGo
   - [Airbnb’s Same-Day Bug Fix Pipeline for Prod LLMs](https://blog.bytebytego.com/p/airbnbs-same-day-bug-fix-pipeline)
+- CoinTelegraph
+  - [Bitcoin misses tech rally as Anthropic reclaims $100](https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
+  - [Claude Fable 5.2 API Pricing, 5.1 Migration Breaking Changes, and Effort Tuning Guide](https://www.cyberkendra.com/2026/11/claude-fable-5-2-api-pricing-5-1-migration-breaking-changes-and-effort-tuning-guide.html)
   - [Rumors of AI Breaking RSA-2048 Encryption Circulate Without Proof](https://www.cyberkendra.com/2026/11/anthropic-lattice-paper-not-rsa-quantum-cryptanalysis.html)
+- GuidePoint Security
+  - [Is Speed a Virtue?](https://www.guidepointsecurity.com/blog/is-speed-a-virtue/)
 - Hacker News Frontpage
   - [Americans Don't Like Being Told What to Think](https://www.wakeuptopolitics.com/p/americans-dont-like-being-told-what)
+  - [Artex, go hack yourself: How we got RCE in ARTEX](https://baldur.dk/blog/artex-go-hack-yourself/)
+  - [Compare AI models side by side in a spreadsheet format](https://gentable.ai/)
   - [Six questions Jensen Huang will be grilled on by Congress tomorrow](https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill)
 - infosecurity-magazine.com
   - [Ordinary Telegram Job Ads Tied to Iran-Branded Recruitment Network](https://www.infosecurity-magazine.com/news/telegram-job-ads-iran-recruitment/)
 - MIT Technology Review
   - [Here’s what you need to know about AI’s potential threat to encryption](https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/)
+- Sploitus.com Exploits RSS Feed
+  - [Exploit for Improper Authorization in Hackerbay Oneuptime](https://sploitus.com/exploit?id=63096121-D194-50E7-BAD3-7FCBB691808F&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [Google backtracks on controversial AI training policy](https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/)
   - [New AI-driven chemistry discovery points the way to ‘alien science’](https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/)
   - [Nvidia tightens chip controls with new hires and tracking requirements](https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/)
+  - [UK says cyberattack on welfare department was ‘AI-enabled’](https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/)
 - The Block
   - [Galaxy-led investors agree to buy $103 million in SKY to replenish stUSDS pool](https://www.theblock.co/news/defi/2026-11-30-galaxy-led-investors-agree-buy-103-million-sky-replenish-stusds-pool-448105)
+  - [TD Cowen expects Democrats to investigate World Liberty Financial after token plunge](https://www.theblock.co/news/business/2026-11-30-td-cowen-democrats-investigate-world-liberty-financial-wlfi-clarity-act-448119)
+- The Verge
+  - [Star Wars: Starfighter’s first trailer kicks off ‘an entirely new era’](https://www.theverge.com/entertainment/1046815/star-wars-starfighter-trailer-ryan-gosling)
+  - [The best Cyber Monday Apple deals on watches, iPads, and other gear](https://www.theverge.com/gadgets/1046473/apple-cyber-monday-deals-2026)
+- Vulners.com RSS Feed
+  - [CVE-2026-120705 GeoServer: Unauthenticated WFS GetFeatureById XML injection](https://vulners.com/cve/CVE-2026-120705?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-120705 GeoServer: Unauthenticated WFS GetFeatureById XML injection](https://vulners.com/cvelist/CVELIST:CVE-2026-120705?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-123085](https://vulners.com/cve/CVE-2026-123085?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-124997](https://vulners.com/cve/CVE-2026-124997?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-129243 GeoServer: Service security rules bypassed with a prefixed service name such as x/WFS](https://vulners.com/cve/CVE-2026-129243?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-129243 GeoServer: Service security rules bypassed with a prefixed service name such as x/WFS](https://vulners.com/cvelist/CVELIST:CVE-2026-129243?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-137028 enclave-os-mini: sealed KV value AAD did not bind the key identity, letting a malicious host swap stored values](https://vulners.com/cve/CVE-2026-137028?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-137028 enclave-os-mini: sealed KV value AAD did not bind the key identity, letting a malicious host swap stored values](https://vulners.com/cvelist/CVELIST:CVE-2026-137028?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-137029 enclave-os-mini: FIDO2 clone detection was bypassed by an authenticator reporting a zero sign count](https://vulners.com/cve/CVE-2026-137029?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-137029 enclave-os-mini: FIDO2 clone detection was bypassed by an authenticator reporting a zero sign count](https://vulners.com/cvelist/CVELIST:CVE-2026-137029?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-137030 enclave-os-mini: JWT exp claim was optional, giving accepted tokens no upper bound on lifetime](https://vulners.com/cvelist/CVELIST:CVE-2026-137030?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-137031 arduino-esp32: Path traversal in Webserver's `serveStatic()`](https://vulners.com/cvelist/CVELIST:CVE-2026-137031?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-137179 arduino-esp32: Webserver Authentication bypass](https://vulners.com/cvelist/CVELIST:CVE-2026-137179?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138670 TOTOLINK X6000R shttpd arp_bind authentication bypass](https://vulners.com/cve/CVE-2026-138670?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138670 TOTOLINK X6000R shttpd arp_bind authentication bypass](https://vulners.com/cvelist/CVELIST:CVE-2026-138670?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [GHSA-CV5Q-7543-48Q4 node-opcua-client is vulnerable to prototype pollution via fieldsToJson()](https://vulners.com/osv_ghsa/OSV:GHSA-CV5Q-7543-48Q4?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Important: Red Hat Security Advisory: mrtg security update](https://vulners.com/redhat/RHSA-2026:105068?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Important: Red Hat Security Advisory: postgresql:16 security update](https://vulners.com/redhat/RHSA-2026:105015?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Important: Red Hat Security Advisory: squid security update](https://vulners.com/redhat/RHSA-2026:105059?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Important: Red Hat Security Advisory: squid security update](https://vulners.com/redhat/RHSA-2026:105060?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [k8s.io/kubectl: Kubernetes kubectl: Arbitrary file write via path traversal on Windows](https://vulners.com/redhat/RHSA-2026:103451-CVE-2026-19444?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Moderate: Red Hat Security Advisory: OpenShift Container Platform 4.22.24 packages and security update](https://vulners.com/redhat/RHSA-2026:103451?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [mrtg: MRTG daemon symlink-following chown allows local privilege escalation via PID file path manipulation](https://vulners.com/redhat/RHSA-2026:105068-CVE-2026-72694?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [net/http: golang.org/x/net/http2: golang: net/http: Denial of Service via HTTP/2 trailer header memory exhaustion](https://vulners.com/redhat/RHSA-2026:103451-CVE-2026-78659?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [npm: node-opcua-client is vulnerable to prototype pollution via fieldsToJson()](https://vulners.com/patchstack/PATCHSTACK:F842E66EDDF8B1BFE1CB5DA97EB5A6B8?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [postgresql: postgresql: Arbitrary code execution via composite-value field assignment type confusion](https://vulners.com/redhat/RHSA-2026:105015-CVE-2026-116306?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [postgresql: postgresql: Arbitrary code execution via crafted archive in pg_restore](https://vulners.com/redhat/RHSA-2026:105015-CVE-2026-116314?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [postgresql: postgresql: Arbitrary code execution via foreign batch inserts](https://vulners.com/redhat/RHSA-2026:105015-CVE-2026-120149?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [postgresql: postgresql: Arbitrary code execution via heap-based buffer overflow in ts_rank_cd()](https://vulners.com/redhat/RHSA-2026:105015-CVE-2026-116317?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [postgresql: postgresql: Arbitrary code execution via heap-based buffer overflow in tsvector_delete()](https://vulners.com/redhat/RHSA-2026:105015-CVE-2026-116315?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [postgresql: postgresql: Arbitrary code execution via integer wraparound in tuple-size calculations](https://vulners.com/redhat/RHSA-2026:105015-CVE-2026-120139?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [postgresql: postgresql: Arbitrary code execution via predictable restriction key in pg_dump restore script](https://vulners.com/redhat/RHSA-2026:105015-CVE-2026-116330?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [postgresql: postgresql: Arbitrary code execution via type confusion in data definition commands](https://vulners.com/redhat/RHSA-2026:105015-CVE-2026-6460?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [postgresql: postgresql: Arbitrary code execution via type confusion in materialized set-returning functions](https://vulners.com/redhat/RHSA-2026:105015-CVE-2026-120141?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [postgresql: postgresql: Arbitrary code execution via use-after-free during portal setup](https://vulners.com/redhat/RHSA-2026:105015-CVE-2026-116332?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [postgresql: postgresql: Arbitrary code execution via use-after-free in expanded-record domain checks](https://vulners.com/redhat/RHSA-2026:105015-CVE-2026-120150?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [postgresql: postgresql: Arbitrary code execution via use-after-free in parallel worker coordination](https://vulners.com/redhat/RHSA-2026:105015-CVE-2026-116304?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [postgresql: postgresql: Arbitrary code execution via use-after-free in PL/Perl](https://vulners.com/redhat/RHSA-2026:105015-CVE-2026-116320?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [postgresql: postgresql: Arbitrary code execution via use-after-free in PL/Tcl](https://vulners.com/redhat/RHSA-2026:105015-CVE-2026-116323?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [postgresql: postgresql: Arbitrary code execution via use-after-free in plperl](https://vulners.com/redhat/RHSA-2026:105015-CVE-2026-116307?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [postgresql: postgresql: Arbitrary code execution via use-after-free in trigger functions](https://vulners.com/redhat/RHSA-2026:105015-CVE-2026-120143?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [postgresql: postgresql: Privilege escalation via uncontrolled search path in extension management](https://vulners.com/redhat/RHSA-2026:105015-CVE-2026-6467?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [postgresql: PostgreSQL: Privilege escalation via unqualified type resolution in temporary schema](https://vulners.com/redhat/RHSA-2026:105015-CVE-2026-116316?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Spark](https://vulners.com/githubexploit/167F0567-0107-5E04-BD58-B95E37D30DA4?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [squid: squid: Request Smuggling in HTTP Transfer-Encoding](https://vulners.com/redhat/RHSA-2026:105059-CVE-2026-61642?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [squid: squid: Request Smuggling in HTTP Transfer-Encoding](https://vulners.com/redhat/RHSA-2026:105060-CVE-2026-61642?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [WordPress WP Remote Users Sync plugin <= 2.3.0 - Unauthenticated Privilege Escalation vulnerability](https://vulners.com/patchstack/PATCHSTACK:AA870A40F56C5217BD92A1EBBB2BAF28?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [WordPress WPvivid Plugins Pro plugin <= 2.2.53 - Authenticated (Subscriber+) Arbitrary File Read vulnerability](https://vulners.com/patchstack/PATCHSTACK:32E9C5D7EDF3AB9B8F4ADD02313024F0?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
   - [Best Cyber Monday AirPods Deals (2026): Up to $150 Off](https://www.wired.com/story/best-cyber-monday-airpods-deals-11-30-2026/)
   - [Last Call for Black Friday iPad Deals (2026): Save Up to $150](https://www.wired.com/story/best-cyber-monday-ipad-deals-11-30-2026/)
   - [The Best Cyber Monday Sonos Deals (2026): Up to 34% Off](https://www.wired.com/story/best-cyber-monday-sonos-deals-11-30-26/)
 - 代码审计星球
   - [原域名已变更且将在2024年彻底废弃，请访问 https://govuln.com/news/ 查看新的RSS订阅](https://govuln.com/news/url/x8dB)
+- 安全客
+  - [AI智能体打进电网水厂，欧洲两国同时拉响警报](https://www.anquanke.com/post/id/316586)
+  - [Nature一篇报道RSA已被攻破  ，让全球密码圈一夜没睡](https://www.anquanke.com/post/id/316589)
