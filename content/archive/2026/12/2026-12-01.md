@@ -7,7 +7,9 @@
   - [Amazon takes another shot at productivity software, this time with AI agents](https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/)
   - [Anthropic delays AI model training to address safety, "self improvement" concerns](https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/)
   - [Apple launches its first (RED) products in three years](https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/)
+  - [China’s new export rules may block US access to robotics hardware](https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/)
   - [F1 in Qatar: You can tell this track was made for motorbikes](https://arstechnica.com/cars/2026/11/f1-in-qatar-you-can-tell-this-track-was-made-for-motorbikes/)
+  - [February's Steam Next Fest is canceled as Valve is swamped by AI slop](https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/)
   - [Google announces expansion of SMS verification to unlock suspended accounts](https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/)
   - [Nvidia pressured to release Trump transcript before Congress grills Jensen Huang](https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/)
   - [The Star Wars: Starfighter teaser is finally here](https://arstechnica.com/culture/2026/11/the-star-wars-starfighter-teaser-is-finally-here/)
@@ -17,11 +19,18 @@
 - CoinTelegraph
   - [Anthropic plans announcement on post-quantum encryption security: Reuters](https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin misses tech rally as Anthropic reclaims $100](https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch](https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Mercado Bitcoin restores more trading services after $49M hack](https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [USD1 recovered its peg, but can Gate’s customers get their tokens back on time?](https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds](https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
   - [Claude Fable 5.2 API Pricing, 5.1 Migration Breaking Changes, and Effort Tuning Guide](https://www.cyberkendra.com/2026/11/claude-fable-5-2-api-pricing-5-1-migration-breaking-changes-and-effort-tuning-guide.html)
   - [Rumors of AI Breaking RSA-2048 Encryption Circulate Without Proof](https://www.cyberkendra.com/2026/11/anthropic-lattice-paper-not-rsa-quantum-cryptanalysis.html)
+- daringfireball.net
+  - [A Closer Look at Claude’s Mac ‘Apps’](https://www.macstories.net/stories/a-closer-look-at-claudes-mac-apps/)
 - darkreading
+  - [Android Fraud Toolkit Puts 182 Banks in Crosshairs](https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs)
   - [The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights](https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026)
 - GuidePoint Security
   - [Is Speed a Virtue?](https://www.guidepointsecurity.com/blog/is-speed-a-virtue/)
@@ -53,6 +62,7 @@
   - [Automattic’s troubles continue with more layoffs, sources say](https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/)
   - [Google backtracks on controversial AI training policy](https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/)
   - [New AI-driven chemistry discovery points the way to ‘alien science’](https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/)
+  - [Nine European gadgets worth gifting this holiday season](https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/)
   - [Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis](https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/)
   - [Nvidia tightens chip controls with new hires and tracking requirements](https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/)
   - [OpenAI echoes Anthropic’s call to pace AI, minus the details](https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/)
@@ -229,6 +239,7 @@
   - [Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More](https://www.wired.com/story/cyber-monday-apple-deals-11-30-2026/)
   - [Best Amazon Device Cyber Monday Deals I’ve Found (2026): Kindles, Echo Speakers](https://www.wired.com/story/best-amazon-device-cyber-monday-deals-11-30-2026/)
   - [Best Cyber Monday AirPods Deals (2026): Up to $150 Off](https://www.wired.com/story/best-cyber-monday-airpods-deals-11-30-2026/)
+  - [Best Cyber Monday Meal Kit Deals: CookUnity, Green Chef, & More](https://www.wired.com/story/cyber-monday-meal-kit-deals-11-30-2026/)
   - [Best Cyber Monday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys](https://www.wired.com/story/best-cyber-monday-toy-deals-11-30-26/)
   - [Last Call for Black Friday iPad Deals (2026): Save Up to $150](https://www.wired.com/story/best-cyber-monday-ipad-deals-11-30-2026/)
   - [The Best Cyber Monday MacBook Deals Take Up to $300 Off](https://www.wired.com/story/best-cyber-monday-macbook-deals-11-30-2026/)
@@ -239,3 +250,5 @@
 - 安全客
   - [AI智能体打进电网水厂，欧洲两国同时拉响警报](https://www.anquanke.com/post/id/316586)
   - [Nature一篇报道RSA已被攻破  ，让全球密码圈一夜没睡](https://www.anquanke.com/post/id/316589)
+- 爱范儿
+  - [刚刚，Claude 宣布推迟新模型训练，ChatGPT 也开始劝大家别卷了](https://www.ifanr.com/1696778?utm_source=rss&utm_medium=rss&utm_campaign)
