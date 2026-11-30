@@ -1,12 +1,17 @@
 # 今日安全资讯（2026-11-30）
 
 - 2Libra
+  - [Telegram 警告 iPhone 用户可能遭大规模攻击](https://2libra.com/post/network-security/UN508ye)
   - [【第一帖】周一](https://2libra.com/post/touch-fish/2-Hp40H)
+  - [【💰】求推荐零食](https://2libra.com/post/recommendations/hOKtyS0)
   - [你站在厨房 鱼就是食材； 你站在佛寺 鱼就是生命； 你站在河边 鱼就是没有。](https://2libra.com/post/idea/UGAHlfh)
   - [全飞秒手术](https://2libra.com/post/health-consultation/9xzOWEU)
+  - [即使使用 AI，WinUI 3 的开发成本仍然远超跨端框架。](https://2libra.com/post/ai-programming/Yd4UVUL)
   - [发现一个 bug](https://2libra.com/post/community/5H12izH)
   - [广州百邦更换手机电池体验，续航提升明显](https://2libra.com/post/apple/bKCVxj8)
   - [快点我头像](https://2libra.com/post/slacking-off/GyPNa9P)
+  - [懒人饿肚子减肥心得后续-晚上需要吃点红肉](https://2libra.com/post/health-consultation/cRs1TYW)
+  - [谷歌承认因为需求量过大，在黑五之前结束了黑五活动](https://2libra.com/post/tech-news/8DD4KhO)
 - Ars Technica
   - [Review: VisionQuest is a satisfying end to WandaVision trilogy](https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/)
 - ByteByteGo
@@ -36,6 +41,8 @@
   - [How to Turn On UEFI Secure Boot in Windows 11](https://kalilinuxtutorials.com/how-to-turn-on-uefi-secure-boot-in-windows-11/)
 - Microsoft Security Blog
   - [Defending against ARTEX with Microsoft Perception](https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/)
+- rtl-sdr.com
+  - [LinHT: FARTing TCP/IP Over a 162 km 70 cm Link with the Open-Source M17 SDR Handheld](https://www.rtl-sdr.com/linht-farting-tcp-ip-over-a-162-km-70-cm-link-with-the-open-source-m17-sdr-handheld/)
 - simonwillison.net
   - [Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison](https://simonwillison.net/2026/Nov/29/lennys-podcast/)
 - TechCrunch
@@ -191,9 +198,12 @@
   - [Last Call for Black Friday iPad Deals (2026): Save Up to $100](https://www.wired.com/story/best-black-friday-ipad-deals-11-29-2026/)
   - [The 31+ Very Best Amazon Black Friday Deals (2026): Up to 50% Off](https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/)
   - [The 8 Best Black Friday Deals on Expert-Tested Laptops (2026): Up to $470 Off](https://www.wired.com/story/black-friday-laptop-deals-11-29-2026/)
+  - [The Best Cyber Monday MacBook Deals Take Up to $300 Off](https://www.wired.com/story/best-cyber-monday-macbook-deals-11-29-2026/)
 - 不安全
   - [密码管理器pCloud Pass部分用户遭到攻击 官方称没有泄露用户保险库和密码](https://buaq.net/go-458040.html)
 - 代码审计星球
   - [原域名已变更且将在2024年彻底废弃，请访问 https://govuln.com/news/ 查看新的RSS订阅](https://govuln.com/news/url/x8dB)
+- 博客
+  - [App Armor profile stacking in Ubuntu 26.04](https://dyrnq.com/app-armor-profile-stacking-in-ubuntu-26-04/)
 - 爱范儿
   - [早报｜iOS 27.3测试版收紧Siri AI额度/曝SpaceX与特斯拉接近达成合并协议/张朝阳：庆幸搜狐没做大模型](https://www.ifanr.com/1696099?utm_source=rss&utm_medium=rss&utm_campaign)
