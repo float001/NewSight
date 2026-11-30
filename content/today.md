@@ -44,6 +44,7 @@
   - [Buda says hacker accessed 190K customers’ data by guessing a password](https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [French Senate advances 2027 budget with higher proposed crypto fines](https://cointelegraph.com/news/french-senate-approves-first-2027-budget-penalties-crypto-platforms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Worst November since 2018: Three things to know in Bitcoin this week](https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CyberNews
   - [The creepy Android app you can’t delete hides under different names across 2 billion devices](https://cybernews.com/security/super-creepy-android-app-users-cant-get-rid-of/)
 - daringfireball.net
@@ -51,6 +52,8 @@
   - [Ladybird Is Now in Alpha](https://ladybird.org/posts/alpha/)
 - Data Breach
   - [Open Directories Expose a Crew Targeting US Hospitals and Law Firms](https://securityaffairs.com/204278/cyber-crime/open-directories-expose-a-crew-targeting-us-hospitals-and-law-firms.html)
+- Fuzzing Labs
+  - [FuzzingLabs joins GIFAS and its StartAir startup club](https://fuzzinglabs.com/fuzzinglabs-joins-gifas-startair/)
 - Hacker News Frontpage
   - [Claude and I Found a Dwarf Planet Candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
   - [Cyanobacterium can adapt to simulated Martian conditions](https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/)
@@ -71,6 +74,7 @@
   - [PortSwigger MCP Server Vulnerabilities: 6 Hands-On Lab Writeups](https://infosecwriteups.com/portswigger-mcp-server-vulnerabilities-6-hands-on-lab-writeups-6af545ec18b9?source=rss----7b722bfd1b8d---4)
   - [TryHackMe — Lian_Yu: From a Hidden Ticket to Root on the Island](https://infosecwriteups.com/tryhackme-lian-yu-from-a-hidden-ticket-to-root-on-the-island-68221d05b751?source=rss----7b722bfd1b8d---4)
 - infosecurity-magazine.com
+  - [AI-Linked Attack on College Board Disrupts Financial Aid Applications](https://www.infosecurity-magazine.com/news/ai-attack-college-board-financial/)
   - [Boston Scientific Notifies Customers About Personal Data Breach](https://www.infosecurity-magazine.com/news/boston-scientific-customers/)
   - [New Balance Japan Discloses Cyber Incident Affecting Online Store Customers](https://www.infosecurity-magazine.com/news/new-balance-japan-breach/)
 - johndcook.com
@@ -139,6 +143,7 @@
   - [These are some of our favorite Cyber Monday deals under $100](https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026)
   - [These Cyber Monday deals help take some of the sting out of buying a laptop](https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026)
   - [These early Cyber Monday gaming laptop deals offer the most GPU for the least money](https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer)
+  - [US county court is now paper-only following cybersecurity incident](https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings)
 - troyhunt.com
   - [Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis](https://www.troyhunt.com/weekly-update-532/)
 - Vulners.com RSS Feed
@@ -434,18 +439,22 @@
 - Wired
   - [193 Best Cyber Monday Deals (2026) to Shop Before They Disappear](https://www.wired.com/story/best-cyber-monday-deals-11-30-2026/)
   - [197 Best Black Friday Deals (2026): Discounts on Our Editors’ Favs](https://www.wired.com/story/best-black-friday-deals-11-29-2026/)
+  - [Add Almost Anything to Your Apple Wallet or Google Wallet](https://www.wired.com/story/add-almost-anything-to-your-apple-wallet-or-google-wallet/)
   - [Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More](https://www.wired.com/story/cyber-monday-apple-deals-11-29-2026/)
   - [Best Cyber Monday Robot Vacuum Deals from Roborock (2026): Up to 60% Off](https://www.wired.com/story/cyber-monday-robot-vacuum-deals-11-30-2026/)
+  - [Best Cyber Monday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys](https://www.wired.com/story/best-cyber-monday-toy-deals-11-30-26/)
   - [Best Dyson Vacuum Cyber Monday Deals (2026): Up to $400 Off](https://www.wired.com/story/best-cyber-monday-dyson-vacuum-deals-11-30-2026/)
   - [Best Kindle and E-Reader Cyber Monday Deals (2026): Up to $180 Off](https://www.wired.com/story/best-kindle-ereader-cyber-monday-deals-11-30-2026/)
   - [Cyber Monday Deals, Curated Live By Our Experts (2026)](https://www.wired.com/live/cyber-monday-live-2026/)
   - [I Found the 55 Best Black Friday Tech Deals, Up to 50% Off (2026)](https://www.wired.com/story/best-black-friday-tech-deals-11-29-26/)
+  - [I Found the 55 Best Cyber Monday Tech Deals, Up to 50% Off (2026)](https://www.wired.com/story/best-cyber-monday-tech-deals-11-29-26/)
   - [Last Call for Black Friday iPad Deals (2026): Save Up to $100](https://www.wired.com/story/best-black-friday-ipad-deals-11-29-2026/)
   - [The 31+ Very Best Amazon Black Friday Deals (2026): Up to 50% Off](https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/)
   - [The 31+ Very Best Amazon Cyber Monday Deals (2026): Up to 50% Off](https://www.wired.com/story/amazon-cyber-monday-deals-11-30-2026/)
   - [The 8 Best Black Friday Deals on Expert-Tested Laptops (2026): Up to $470 Off](https://www.wired.com/story/black-friday-laptop-deals-11-29-2026/)
   - [The Best Cyber Monday MacBook Deals Take Up to $300 Off](https://www.wired.com/story/best-cyber-monday-macbook-deals-11-29-2026/)
   - [The New Amazon Kindle is On Sale for Cyber Monday (2026)](https://www.wired.com/story/amazon-kindle-2026-cyber-monday-sale/)
+  - [Trump Media Is in a World of Trouble](https://www.wired.com/story/trump-media-is-in-a-world-of-trouble/)
 - 不安全
   - [hashcat v8.1.0](https://buaq.net/go-458095.html)
   - [密码管理器pCloud Pass部分用户遭到攻击 官方称没有泄露用户保险库和密码](https://buaq.net/go-458040.html)
@@ -457,6 +466,7 @@
   - [RuneScape 用户密码泄露](https://www.solidot.org/story?sid=86027)
   - [全世界 20 年内净减少 1.77 亿公顷天然林](https://www.solidot.org/story?sid=86026)
   - [微软将弃用其 Telnet 应用](https://www.solidot.org/story?sid=86028)
+  - [韩国交易所上市信息公示系统被入侵](https://www.solidot.org/story?sid=86029)
 - 爱范儿
   - [Claude 连生图模型都没有，为什么能做出史上最牛 PPT](https://www.ifanr.com/1696529?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜iOS 27.3测试版收紧Siri AI额度/曝SpaceX与特斯拉接近达成合并协议/张朝阳：庆幸搜狐没做大模型](https://www.ifanr.com/1696099?utm_source=rss&utm_medium=rss&utm_campaign)
