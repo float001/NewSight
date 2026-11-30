@@ -5,6 +5,7 @@
   - [【周末家常菜】周六 or 周日，哪个更想吃？ 🍺🍺🍺](https://2libra.com/post/personal-life/XZQoOoy)
   - [【第一帖】周一](https://2libra.com/post/touch-fish/2-Hp40H)
   - [【💰】求推荐零食](https://2libra.com/post/recommendations/hOKtyS0)
+  - [你家乡的家常菜是什么？](https://2libra.com/post/personal-life/D4h8tKx)
   - [你站在厨房 鱼就是食材； 你站在佛寺 鱼就是生命； 你站在河边 鱼就是没有。](https://2libra.com/post/idea/UGAHlfh)
   - [全飞秒手术](https://2libra.com/post/health-consultation/9xzOWEU)
   - [单曲红人，涨知识了](https://2libra.com/post/forum-function/HZEx3e1)
@@ -15,7 +16,9 @@
   - [快点我头像](https://2libra.com/post/slacking-off/GyPNa9P)
   - [感觉被 Google 耍了， 冲了个 Pro, 一天就干了 一周 50% 的量！](https://2libra.com/post/ai-tools/vIAaOfd)
   - [懒人饿肚子减肥心得后续-晚上需要吃点红肉](https://2libra.com/post/health-consultation/cRs1TYW)
+  - [深夜蜜罐红灯救了一命：一次网关注入引发的跨站追杀与 15 小时全栈反杀](https://2libra.com/post/network-security/n31k0ru)
   - [谷歌承认因为需求量过大，在黑五之前结束了黑五活动](https://2libra.com/post/tech-news/8DD4KhO)
+  - [这个潘多拉太搞笑了](https://2libra.com/post/forum-function/iAe2qTT)
 - Ars Technica
   - [Review: VisionQuest is a satisfying end to WandaVision trilogy](https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/)
 - ByteByteGo
@@ -40,6 +43,8 @@
   - [Software Is Dead, Dying, or on Notice](https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html)
   - [Spectral imaging through time – Elad Orbach](https://eladorbach.com/writing/rolling-shutter-multispectral/)
   - [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425)
+- InfoSec Write-ups - Medium
+  - [Ghost SIM attack: cloning a SIM without the secret key](https://infosecwriteups.com/ghost-sim-attack-cloning-a-sim-without-the-secret-key-52a04651f8ae?source=rss----7b722bfd1b8d---4)
 - johndcook.com
   - [Block designs as matrices](https://www.johndcook.com/blog/2026/11/29/block-designs-as-matrices/)
   - [Extending the Riemann Hypothesis](https://www.johndcook.com/blog/2026/11/29/extending-the-riemann-hypothesis/)
@@ -318,3 +323,4 @@
   - [App Armor profile stacking in Ubuntu 26.04](https://dyrnq.com/app-armor-profile-stacking-in-ubuntu-26-04/)
 - 爱范儿
   - [早报｜iOS 27.3测试版收紧Siri AI额度/曝SpaceX与特斯拉接近达成合并协议/张朝阳：庆幸搜狐没做大模型](https://www.ifanr.com/1696099?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [豆包工作 × 即梦：把上下文变成创作资产，视觉创作简单到「对话即成片」](https://www.ifanr.com/1696167?utm_source=rss&utm_medium=rss&utm_campaign)
