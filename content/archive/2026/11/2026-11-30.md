@@ -2,7 +2,11 @@
 
 - 2Libra
   - [【第一帖】周一](https://2libra.com/post/touch-fish/2-Hp40H)
+  - [你站在厨房 鱼就是食材； 你站在佛寺 鱼就是生命； 你站在河边 鱼就是没有。](https://2libra.com/post/idea/UGAHlfh)
+  - [全飞秒手术](https://2libra.com/post/health-consultation/9xzOWEU)
+  - [发现一个 bug](https://2libra.com/post/community/5H12izH)
   - [广州百邦更换手机电池体验，续航提升明显](https://2libra.com/post/apple/bKCVxj8)
+  - [快点我头像](https://2libra.com/post/slacking-off/GyPNa9P)
 - Ars Technica
   - [Review: VisionQuest is a satisfying end to WandaVision trilogy](https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/)
 - ByteByteGo
@@ -27,6 +31,7 @@
   - [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425)
 - johndcook.com
   - [Block designs as matrices](https://www.johndcook.com/blog/2026/11/29/block-designs-as-matrices/)
+  - [Extending the Riemann Hypothesis](https://www.johndcook.com/blog/2026/11/29/extending-the-riemann-hypothesis/)
 - Kali Linux Tutorials
   - [How to Turn On UEFI Secure Boot in Windows 11](https://kalilinuxtutorials.com/how-to-turn-on-uefi-secure-boot-in-windows-11/)
 - Microsoft Security Blog
@@ -71,6 +76,9 @@
   - [CVE-2026-104929](https://vulners.com/nvd/NVD:CVE-2026-104929?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-104930](https://vulners.com/nvd/NVD:CVE-2026-104930?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-105415](https://vulners.com/nvd/NVD:CVE-2026-105415?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-120359](https://vulners.com/nvd/NVD:CVE-2026-120359?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-120361](https://vulners.com/nvd/NVD:CVE-2026-120361?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-120362](https://vulners.com/nvd/NVD:CVE-2026-120362?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-124290 Net::Server versions through 2.018 for Perl allow CPU exhaustion via a read_until loop that keeps reading after the client disconnects](https://vulners.com/cve/CVE-2026-124290?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-124290 Net::Server versions through 2.018 for Perl allow CPU exhaustion via a read_until loop that keeps reading after the client disconnects](https://vulners.com/cvelist/CVELIST:CVE-2026-124290?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-124291 Net::Server::Proto::SSL versions through 2.018 for Perl allow clients to hold server processes indefinitely via a TLS handshake that has no timeout and runs before allow/deny checks](https://vulners.com/cve/CVE-2026-124291?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -108,6 +116,8 @@
   - [CVE-2026-130477](https://vulners.com/nvd/NVD:CVE-2026-130477?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-130488 PAGI::FastAPI versions from 1.0.0 before 1.4.0 for Perl serve requests without registered authentication or CSRF middleware in applications built with to_app](https://vulners.com/cve/CVE-2026-130488?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-130488 PAGI::FastAPI versions from 1.0.0 before 1.4.0 for Perl serve requests without registered authentication or CSRF middleware in applications built with to_app](https://vulners.com/cvelist/CVELIST:CVE-2026-130488?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-131924](https://vulners.com/cve/CVE-2026-131924?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-131924](https://vulners.com/cvelist/CVELIST:CVE-2026-131924?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-135843 Net::Server::PSGI versions through 2.018 for Perl allow a client that stops reading a response to hold a server process indefinitely, as the timeout_idle alarm cannot end a blocked write](https://vulners.com/cve/CVE-2026-135843?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-135843 Net::Server::PSGI versions through 2.018 for Perl allow a client that stops reading a response to hold a server process indefinitely, as the timeout_idle alarm cannot end a blocked write](https://vulners.com/cvelist/CVELIST:CVE-2026-135843?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138286](https://vulners.com/nvd/NVD:CVE-2026-138286?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -143,6 +153,15 @@
   - [CVE-2026-138334 zellij-org zellij WASM Plugin Host zellij_exports.rs delete_dead_session_and_reply path traversal](https://vulners.com/cvelist/CVELIST:CVE-2026-138334?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138335 cshum imagor filestorage.go Path path traversal](https://vulners.com/cve/CVE-2026-138335?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138335 cshum imagor filestorage.go Path path traversal](https://vulners.com/cvelist/CVELIST:CVE-2026-138335?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138337](https://vulners.com/nvd/NVD:CVE-2026-138337?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138354](https://vulners.com/nvd/NVD:CVE-2026-138354?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138355](https://vulners.com/nvd/NVD:CVE-2026-138355?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138356 D-Link DMS-3130/DXS-3130 369_copyfile.lua os command injection](https://vulners.com/cve/CVE-2026-138356?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138356 D-Link DMS-3130/DXS-3130 369_copyfile.lua os command injection](https://vulners.com/cvelist/CVELIST:CVE-2026-138356?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138357 D-Link DMS-3130/DXS-3130 SSL Certificate Import Endpoint 898_ssl_global.lua os command injection](https://vulners.com/cve/CVE-2026-138357?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138357 D-Link DMS-3130/DXS-3130 SSL Certificate Import Endpoint 898_ssl_global.lua os command injection](https://vulners.com/cvelist/CVELIST:CVE-2026-138357?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138358 D-Link DMS-3130/DXS-3130 Nuclias Manager Profile Import 464_Nuclias_Manager_Settings.lua http_import_nuclias_manager_profile os command injection](https://vulners.com/cve/CVE-2026-138358?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138358 D-Link DMS-3130/DXS-3130 Nuclias Manager Profile Import 464_Nuclias_Manager_Settings.lua http_import_nuclias_manager_profile os command injection](https://vulners.com/cvelist/CVELIST:CVE-2026-138358?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138404](https://vulners.com/nvd/NVD:CVE-2026-138404?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138405](https://vulners.com/nvd/NVD:CVE-2026-138405?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138406](https://vulners.com/nvd/NVD:CVE-2026-138406?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -151,16 +170,19 @@
   - [CVE-2026-23744](https://vulners.com/kitploit/KITPLOIT:TOOLS-GITHUB-LEAST-SIGNIFICANT-BIT-CVE-2026-23744?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-95821](https://vulners.com/nvd/NVD:CVE-2026-95821?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [dbeaver](https://vulners.com/kitploit/KITPLOIT:TOOLS-GITHUB-DBEAVER-DBEAVER?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Exploit for Code Injection in Ibm Db2](https://vulners.com/githubexploit/41DE9FEF-5A50-57AD-AF81-3C4EC4F04AC0?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for CVE-2026-98260](https://vulners.com/githubexploit/36B7326B-2722-5483-BA2A-9BEBC1E6C8D2?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for CVE-2026-99477](https://vulners.com/githubexploit/6E08A379-0188-5CA8-AC35-A484D0FCDDA0?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for Use After Free in F5 Dos](https://vulners.com/githubexploit/FC9FE28D-CE7E-5C95-96A4-24D5D2F9D1BF?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [GUARDIAN-Bosch-Hackathon-](https://vulners.com/githubexploit/3F92F298-5404-5234-AFBD-D8AC785B5BCA?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [heartbleed-poc](https://vulners.com/githubexploit/B5BCA45C-CE6E-5754-8B2C-40B0A9EA9E68?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Mumindzhanov_Istam_DZ8](https://vulners.com/githubexploit/BE2979A6-189A-5F21-8BAC-F5A0B35050B0?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [poc-pipeline](https://vulners.com/githubexploit/14B6BA19-607E-50FF-B96C-F78E4C292C10?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [pwn-cybersecurity](https://vulners.com/githubexploit/B5E7FF24-41C2-5FDB-A781-4165C9C5C9E9?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [ScreenShot](https://vulners.com/kitploit/KITPLOIT:TOOLS-GITHUB-GMH5225-SCREENSHOT?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [telecom-ont-vuln-disclosure](https://vulners.com/githubexploit/4ACF9DC8-04EC-5F12-8C00-F7EA9F5D78B7?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Vulners Software Audit](https://vulners.com/kittysploit/KS:SCANNER-VULNERS-SOFTWARE_AUDIT?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [XboxMode-Eyefinity-PoC](https://vulners.com/githubexploit/529BAA68-8878-53C6-90AA-77CB41132565?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
   - [197 Best Black Friday Deals (2026): Discounts on Our Editors’ Favs](https://www.wired.com/story/best-black-friday-deals-11-29-2026/)
   - [Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More](https://www.wired.com/story/cyber-monday-apple-deals-11-29-2026/)
@@ -169,6 +191,8 @@
   - [Last Call for Black Friday iPad Deals (2026): Save Up to $100](https://www.wired.com/story/best-black-friday-ipad-deals-11-29-2026/)
   - [The 31+ Very Best Amazon Black Friday Deals (2026): Up to 50% Off](https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/)
   - [The 8 Best Black Friday Deals on Expert-Tested Laptops (2026): Up to $470 Off](https://www.wired.com/story/black-friday-laptop-deals-11-29-2026/)
+- 不安全
+  - [密码管理器pCloud Pass部分用户遭到攻击 官方称没有泄露用户保险库和密码](https://buaq.net/go-458040.html)
 - 代码审计星球
   - [原域名已变更且将在2024年彻底废弃，请访问 https://govuln.com/news/ 查看新的RSS订阅](https://govuln.com/news/url/x8dB)
 - 爱范儿
