@@ -4,6 +4,7 @@
   - [Government Malware Was Just Sitting on the Apple App Store for Months](https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/)
   - [Waymo Is Trying To Find Whoever Left a Loaded Gun in One of Its Cars](https://www.404media.co/waymo-is-trying-to-find-whoever-left-a-loaded-gun-in-one-of-its-cars/)
 - Ars Technica
+  - [Amazon takes another shot at productivity software, this time with AI agents](https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/)
   - [Anthropic delays AI model training to address safety, "self improvement" concerns](https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/)
   - [F1 in Qatar: You can tell this track was made for motorbikes](https://arstechnica.com/cars/2026/11/f1-in-qatar-you-can-tell-this-track-was-made-for-motorbikes/)
   - [Google announces expansion of SMS verification to unlock suspended accounts](https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/)
@@ -26,6 +27,7 @@
   - [A 5090 has more transistors than existed on the planet in 1968](https://piyh.github.io/transistor-history-vs-flagship-devices/)
   - [Americans Don't Like Being Told What to Think](https://www.wakeuptopolitics.com/p/americans-dont-like-being-told-what)
   - [Artex, go hack yourself: How we got RCE in ARTEX](https://baldur.dk/blog/artex-go-hack-yourself/)
+  - [Behringer shuts down its German development center after 37 Years](https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html)
   - [Compare AI models side by side in a spreadsheet format](https://gentable.ai/)
   - [DoorDash Reduced LLM Search Costs by 98% Without Losing Accuracy](https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/)
   - [No WiFi on British Airways today cause their SSL certificate expired 4 days ago](https://twitter.com/andrewjscott/status/2127358922671497266)
@@ -40,12 +42,15 @@
   - [AI has helped crack the No. 1 problem in math. What now?](https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/)
   - [Here’s what you need to know about AI’s potential threat to encryption](https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/)
 - Sploitus.com Exploits RSS Feed
+  - [Exploit for CVE-2026-120435](https://sploitus.com/exploit?id=D2A2FBC7-D38C-5CC6-9D7A-9B27C36F726D&utm_source=rss&utm_medium=rss)
   - [Exploit for Improper Authorization in Hackerbay Oneuptime](https://sploitus.com/exploit?id=63096121-D194-50E7-BAD3-7FCBB691808F&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [Automattic’s troubles continue with more layoffs, sources say](https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/)
   - [Google backtracks on controversial AI training policy](https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/)
   - [New AI-driven chemistry discovery points the way to ‘alien science’](https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/)
+  - [Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis](https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/)
   - [Nvidia tightens chip controls with new hires and tracking requirements](https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/)
+  - [OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.](https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/)
   - [UK says cyberattack on welfare department was ‘AI-enabled’](https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/)
 - The Block
   - [Crypto mining and AI-related stocks surge as bitcoin trades below $60,000](https://www.theblock.co/news/markets/2026-11-30-mining-ai-stocks-surge-bitcoin-trades-below-60000-448135)
@@ -56,12 +61,15 @@
   - [OpenAI would rather have no superintelligence than one that takes control from humanity](https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/)
   - [SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August](https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/)
 - The Verge
+  - [Get into vinyl for less with these Cyber Monday deals](https://www.theverge.com/gadgets/1046035/best-record-player-turntable-deals-cyber-monday-2026)
   - [My favorite Govee lamps are more than 30 percent off today](https://www.theverge.com/gadgets/1046688/govee-table-lamp-2-cyber-monday-2026-deal-sale)
   - [OpenAI countersues Apple for allegedly stealing trade secrets](https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit)
   - [Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday](https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026)
   - [Star Wars: Starfighter’s first trailer kicks off ‘an entirely new era’](https://www.theverge.com/entertainment/1046815/star-wars-starfighter-trailer-ryan-gosling)
   - [The best Cyber Monday Apple deals on watches, iPads, and other gear](https://www.theverge.com/gadgets/1046473/apple-cyber-monday-deals-2026)
   - [The best Cyber Monday deals we’ve found so far](https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas)
+  - [The College Board says SAT test taker data was breached with help from AI](https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach)
+  - [These gaming laptop Cyber Monday deals offer much better prices for the latest Nvidia GPUs](https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer)
 - Vulners.com RSS Feed
   - [CVE-2026-104815 Local text file read into a document through a Calc data source](https://vulners.com/cve/CVE-2026-104815?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-104815 Local text file read into a document through a Calc data source](https://vulners.com/cvelist/CVELIST:CVE-2026-104815?utm_source=rss&utm_medium=rss&utm_campaign=rss)
