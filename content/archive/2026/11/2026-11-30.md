@@ -37,7 +37,10 @@
   - [该说不说，京东的售后是得吹一下的](https://2libra.com/post/networking/IHbqFWH)
   - [谷歌承认因为需求量过大，在黑五之前结束了黑五活动](https://2libra.com/post/tech-news/8DD4KhO)
   - [这个潘多拉太搞笑了](https://2libra.com/post/forum-function/iAe2qTT)
+- 404 Media
+  - [Support CYBER JOURNALISM With Our Cyber Monday Sale](https://www.404media.co/support-cyber-journalism-with-our-cyber-monday-sale/)
 - Ars Technica
+  - [OpenAI says Apple is trying to crush its hardware ambitions](https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/)
   - [Review: VisionQuest is a satisfying end to WandaVision trilogy](https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/)
 - berthub.eu
   - [DNA identificatie met het Y-chromosoom](https://berthub.eu/articles/posts/dna-identificatie-y-chromosoom/)
@@ -90,6 +93,7 @@
   - [AI-Linked Attack on College Board Disrupts Financial Aid Applications](https://www.infosecurity-magazine.com/news/ai-attack-college-board-financial/)
   - [Boston Scientific Notifies Customers About Personal Data Breach](https://www.infosecurity-magazine.com/news/boston-scientific-customers/)
   - [New Balance Japan Discloses Cyber Incident Affecting Online Store Customers](https://www.infosecurity-magazine.com/news/new-balance-japan-breach/)
+  - [RuneScape Developer Jagex Urges Password Changes After Breach](https://www.infosecurity-magazine.com/news/jagex-runescape-breach/)
 - johndcook.com
   - [Block designs as matrices](https://www.johndcook.com/blog/2026/11/29/block-designs-as-matrices/)
   - [Extending the Riemann Hypothesis](https://www.johndcook.com/blog/2026/11/29/extending-the-riemann-hypothesis/)
@@ -101,6 +105,8 @@
   - [The Download: AI’s prediction revolution and Starlink’s Iran controversy](https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/)
 - pluralistic.net
   - [Pluralistic: Personal computing (30 Nov 2026)](https://pluralistic.net/2026/11/30/rainbows-end/)
+- PortSwigger Blog
+  - [A difficult change at PortSwigger](https://portswigger.net/blog/a-difficult-change-at-portswigger)
 - rtl-sdr.com
   - [LinHT: FARTing TCP/IP Over a 162 km 70 cm Link with the Open-Source M17 SDR Handheld](https://www.rtl-sdr.com/linht-farting-tcp-ip-over-a-162-km-70-cm-link-with-the-open-source-m17-sdr-handheld/)
   - [Meridian: A Live TDoA Map that Locates FT8, DCF77 and Unknown Signals with Public KiwiSDRs](https://www.rtl-sdr.com/meridian-a-live-tdoa-map-that-locates-ft8-dcf77-and-unknown-signals-with-public-kiwisdrs/)
@@ -114,6 +120,7 @@
 - Sploitus.com Exploits RSS Feed
   - [AndroTickler exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-ERNW-ANDROTICKLER&utm_source=rss&utm_medium=rss)
   - [ARTist exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-PROJECT-ARTIST-ARTIST&utm_source=rss&utm_medium=rss)
+  - [CTF解题 exploit](https://sploitus.com/exploit?id=E2258F99-EFD1-50BC-B755-B16B8AAD9C47&utm_source=rss&utm_medium=rss)
   - [CVE-2019-11043 exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-CORIFEO-CVE-2019-11043&utm_source=rss&utm_medium=rss)
   - [cve-2021-21985_exp exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-XNIANQ-CVE-2021-21985_EXP&utm_source=rss&utm_medium=rss)
   - [CVE-2025-27591-PoC exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-MOTECHSTORE-CVE-2025-27591-POC&utm_source=rss&utm_medium=rss)
@@ -137,13 +144,17 @@
   - [From smart contact lenses to smart bandages, tech is getting closer to the human body](https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/)
   - [India’s Astrobase raises $75M to build SpaceX-style reusable rockets](https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/)
   - [Is the newsletter business slowing down?](https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/)
+  - [Next-gen CPU startup Nuvacore hits $2.2B valuation](https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/)
   - [QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe](https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/)
   - [SpaceX denies that Starlink was used by Iranian military against U.S.](https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/)
   - [TechCrunch Mobility: Uber and Nuro enter Waymo’s turf](https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/)
   - [The Cadillac Vistiq is a luxuriously good deal, but maybe not for long](https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/)
+  - [This startup uses AI to predict building and bridge collapses from space](https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/)
   - [Trump-backed crypto token takes another dive](https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/)
   - [Whatever you do with AI, don’t use it to secretly record your dates](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/)
 - The Block
+  - [Bitmine adds 7,640 ETH as Tom Lee warns AI threats could speed blockchain shift](https://www.theblock.co/news/business/2026-11-30-bitmine-adds-7640-eth-tom-lee-warns-ai-threats-speed-blockchain-shift-448095)
+  - [Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum](https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079)
   - [CZ-backed YZi Labs sent more capital to robotics startups than crypto firms over the last two years](https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626)
   - [DeFi Basics](https://www.theblock.co/learn/defi/defi-basics-444901)
   - [LayerZero developing hash-based prover to add second post-quantum path](https://www.theblock.co/news/ecosystems/2026-11-30-layerzero-second-post-quantum-path-447648)
@@ -152,12 +163,15 @@
 - The Decoder
   - [Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027](https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/)
   - [Amazon starts rolling out AI office tools in December, betting AI will take over most document work](https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/)
+  - [Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation](https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/)
+  - [Clearing an accused author took early drafts, emails, and interviews after an AI detector got it wrong](https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/)
 - The Verge
   - [Amazon launches AI office apps to challenge Microsoft and Google](https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides)
   - [Apple’s AirPods Pro 3 are a whopping $100 off ahead of Cyber Monday](https://www.theverge.com/gadgets/1039978/airpods-pro-3-apple-earbuds-black-friday-2026-deal-sale)
   - [Apple’s latest Product Red lineup includes HomePod Mini 2, AirPods, and an AirTag](https://www.theverge.com/tech/1046299/apple-red-homepod-mini-2-airpods-max-apple-watch-airtag)
   - [Apple’s trusty USB-C EarPods are half off during Cyber Monday](https://www.theverge.com/gadgets/1046222/apple-usbc-earpods-wired-earbuds-cyber-monday-deal-sale)
   - [Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday](https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026)
+  - [Grindr’s CEO says straight dating apps are doing it wrong](https://www.theverge.com/podcast/1041806/grindr-ceo-george-arison-gay-dating-lgbt-android-app-privacy-interview)
   - [GTA VI just got a gigantic update with all kinds of fixes](https://www.theverge.com/entertainment/1046322/gta-6-update-november-30)
   - [How GoPro built a better action camera at the exact right time](https://www.theverge.com/podcast/1045768/gopro-action-camera-version-history)
   - [Inside the Amazon warehouse where 4,000 robots are stress-testing your Eeros](https://www.theverge.com/report/1045994/eero-enterprise-amazon-warehouse-robots-wifi)
@@ -167,10 +181,12 @@
   - [My Frame TV died on Black Friday, so I bought a Hisense instead](https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday)
   - [Qobuz is my streaming service of choice and it’s on sale during Cyber Monday](https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale)
   - [RuneScape breached, dev says change your password ASAP](https://www.theverge.com/tech/1045947/runescape-breach)
+  - [Six questions Jensen Huang will be grilled on by Congress tomorrow](https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill)
   - [Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday](https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026)
   - [The best Cyber Monday deals we’ve found so far](https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas)
   - [The best Cyber Monday deals you can already shop](https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas)
   - [The OLED gaming monitor deals are plentiful during Cyber Monday](https://www.theverge.com/gadgets/1045263/oled-gaming-monitor-deal-sale-cyber-monday)
+  - [The Project Hail Mary Lego set is $30 off and I can’t wait to build it with my son](https://www.theverge.com/gadgets/1045985/project-hail-mary-lego-set-cyber-monday-deal-sale)
   - [The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday](https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale)
   - [The Verge’s guide to Cyber Monday 2026](https://www.theverge.com/gadgets/1027765/black-friday-cyber-monday-guide-2026)
   - [The very fun Nex Playground is 30 percent off during Cyber Monday](https://www.theverge.com/gadgets/1045983/nex-playground-console-bundle-cyber-monday-deal-2026)
@@ -194,6 +210,7 @@
   - [Critical: Red Hat Security Advisory: mysql:8.4 security update](https://vulners.com/redhat/RHSA-2026:104804?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Critical: Red Hat Security Advisory: ruby security update](https://vulners.com/redhat/RHSA-2026:104034?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [ctfr](https://vulners.com/kitploit/KITPLOIT:TOOLS-GITHUB-UNAPIBAGEEK-CTFR?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CTF解题](https://vulners.com/gitee/E2258F99-EFD1-50BC-B755-B16B8AAD9C47?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2019-11043](https://vulners.com/kitploit/KITPLOIT:TOOLS-GITHUB-CORIFEO-CVE-2019-11043?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2019-14314](https://vulners.com/kitploit/KITPLOIT:TOOLS-GITHUB-IMTHOE-CVE-2019-14314?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2019-9745](https://vulners.com/kitploit/KITPLOIT:TOOLS-GITHUB-KPN-CISO-CVE-2019-9745?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -565,10 +582,14 @@
   - [XboxMode-Eyefinity-PoC](https://vulners.com/githubexploit/529BAA68-8878-53C6-90AA-77CB41132565?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [xori](https://vulners.com/kitploit/KITPLOIT:1743427549831659510?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
+  - [17 Best Cyber Monday Headphone Deals (2026): Up to 57% Off](https://www.wired.com/story/cyber-monday-headphone-deals-11-30-26/)
+  - [19 Best Buy Cyber Monday Deals on Hot Tech (2026): Up to 65% Off](https://www.wired.com/story/cyber-monday-best-buy-deals-11-30-2026/)
   - [193 Best Cyber Monday Deals (2026) to Shop Before They Disappear](https://www.wired.com/story/best-cyber-monday-deals-11-30-2026/)
   - [197 Best Black Friday Deals (2026): Discounts on Our Editors’ Favs](https://www.wired.com/story/best-black-friday-deals-11-29-2026/)
+  - [30 Best Cyber Monday Deals Under $100 (2026)](https://www.wired.com/story/best-cyber-monday-deals-under-100-11-30-2026/)
   - [Add Almost Anything to Your Apple Wallet or Google Wallet](https://www.wired.com/story/add-almost-anything-to-your-apple-wallet-or-google-wallet/)
   - [Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More](https://www.wired.com/story/cyber-monday-apple-deals-11-29-2026/)
+  - [Best Cyber Monday Espresso Machine Deals: Up to 38% Off (2026)](https://www.wired.com/story/cyber-monday-coffee-espresso-deals-11-30-2026/)
   - [Best Cyber Monday Nintendo Switch 2 Deals (2026): Up to $50 Off](https://www.wired.com/story/best-cyber-monday-nintendo-switch-deals-11-30-2026/)
   - [Best Cyber Monday Robot Vacuum Deals from Roborock (2026): Up to 60% Off](https://www.wired.com/story/cyber-monday-robot-vacuum-deals-11-30-2026/)
   - [Best Cyber Monday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys](https://www.wired.com/story/best-cyber-monday-toy-deals-11-30-26/)
@@ -579,6 +600,7 @@
   - [I Found the 55 Best Cyber Monday Tech Deals, Up to 50% Off (2026)](https://www.wired.com/story/best-cyber-monday-tech-deals-11-29-26/)
   - [I Found the Best Cyber Monday Phone Deals (2026): Up to 50% Off](https://www.wired.com/story/best-cyber-monday-phone-deals-11-30-26/)
   - [Last Call for Black Friday iPad Deals (2026): Save Up to $100](https://www.wired.com/story/best-black-friday-ipad-deals-11-29-2026/)
+  - [The 18 Best Cyber Monday TV Deals (2026): Up to 60% Off](https://www.wired.com/story/best-cyber-monday-tv-deals-11-30-2026/)
   - [The 31+ Very Best Amazon Black Friday Deals (2026): Up to 50% Off](https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/)
   - [The 31+ Very Best Amazon Cyber Monday Deals (2026): Up to 50% Off](https://www.wired.com/story/amazon-cyber-monday-deals-11-30-2026/)
   - [The 36 Best REI Holiday Sale Outdoor Deals (2026)](https://www.wired.com/story/best-rei-cyber-week-outdoor-deals-2026/)
