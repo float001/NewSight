@@ -1,5 +1,7 @@
 # 今日安全资讯（2026-12-01）
 
+- 2Libra
+  - [懒人版空气炸锅红薯干测评](https://2libra.com/post/personal-life/SZHhpeG)
 - 404 Media
   - [Government Malware Was Just Sitting on the Apple App Store for Months](https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/)
   - [Waymo Is Trying To Find Whoever Left a Loaded Gun in One of Its Cars](https://www.404media.co/waymo-is-trying-to-find-whoever-left-a-loaded-gun-in-one-of-its-cars/)
@@ -19,6 +21,7 @@
   - [Airbnb’s Same-Day Bug Fix Pipeline for Prod LLMs](https://blog.bytebytego.com/p/airbnbs-same-day-bug-fix-pipeline)
 - CoinTelegraph
   - [Anthropic plans announcement on post-quantum encryption security: Reuters](https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Anthropic tests 14-day ‘speed limit’ on AI models building successors](https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin misses tech rally as Anthropic reclaims $100](https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Cosmos Hub validators halt blockchain to patch security flaw](https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch](https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -43,6 +46,7 @@
   - [Behringer shuts down its German development center after 37 Years](https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html)
   - [Compare AI models side by side in a spreadsheet format](https://gentable.ai/)
   - [DoorDash Reduced LLM Search Costs by 98% Without Losing Accuracy](https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/)
+  - [GPT-6 Astra sabotages AI safety efforts](https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/)
   - [No WiFi on British Airways today cause their SSL certificate expired 4 days ago](https://twitter.com/andrewjscott/status/2127358922671497266)
   - [Now It Can Be Told](https://scottaaronson.blog/?p=10405)
   - [People must remain in control of the future](https://openai.com/index/people-must-remain-in-control-of-the-future/)
@@ -61,6 +65,7 @@
   - [Exploit for Improper Authorization in Hackerbay Oneuptime](https://sploitus.com/exploit?id=63096121-D194-50E7-BAD3-7FCBB691808F&utm_source=rss&utm_medium=rss)
   - [Exploit for Time-of-check Time-of-use (TOCTOU) Race Condition in Wordpress](https://sploitus.com/exploit?id=439B61C2-B21F-5EFD-B751-13597EAA2BE2&utm_source=rss&utm_medium=rss)
   - [penetration-testing-security-lab exploit](https://sploitus.com/exploit?id=1FA572F2-7898-5C6C-B11F-7F498AFABF69&utm_source=rss&utm_medium=rss)
+  - [sharemylogin exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-ELANDIO-COM-SHAREMYLOGIN&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [Allstate’s tech outage enters second week as some systems come back online](https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/)
   - [Automattic’s troubles continue with more layoffs, sources say](https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/)
@@ -87,13 +92,16 @@
   - [A mystery cybersecurity paper is sowing panic in the AI world](https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world)
   - [Get into vinyl for less with these Cyber Monday deals](https://www.theverge.com/gadgets/1046035/best-record-player-turntable-deals-cyber-monday-2026)
   - [I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too](https://www.theverge.com/games/1047177/asus-rog-flow-z13-gaming-laptop-tablet-cyber-monday-2026-deal-sale)
+  - [Many of our favorite holiday gifts are heavily discounted for Cyber Monday](https://www.theverge.com/gadgets/1046897/best-cyber-monday-gift-deals-2026)
   - [My favorite Govee lamps are more than 30 percent off today](https://www.theverge.com/gadgets/1046688/govee-table-lamp-2-cyber-monday-2026-deal-sale)
   - [OpenAI countersues Apple for allegedly stealing trade secrets](https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit)
   - [Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday](https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026)
   - [Star Wars: Starfighter’s first trailer kicks off ‘an entirely new era’](https://www.theverge.com/entertainment/1046815/star-wars-starfighter-trailer-ryan-gosling)
+  - [The 72 best last-minute Cyber Monday deals still available for $100 or less](https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026)
   - [The best Cyber Monday Apple deals on watches, iPads, and other gear](https://www.theverge.com/gadgets/1046473/apple-cyber-monday-deals-2026)
   - [The best Cyber Monday deals we’ve found so far](https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas)
   - [The College Board says SAT test taker data was breached with help from AI](https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach)
+  - [The SE 3 is the Apple Watch most people should buy on Cyber Monday](https://www.theverge.com/gadgets/1040313/apple-watch-se-3-black-friday-2026-deal-sale)
   - [These gaming laptop Cyber Monday deals offer much better prices for the latest Nvidia GPUs](https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer)
   - [Ugreen’s 240W USB-C cable with a built-in screen is a Cyber Monday bargain at $16](https://www.theverge.com/gadgets/1046974/ugreen-usb-c-cable-with-screen-240w-cyber-monday-2026-deal-sale)
 - Vulners.com RSS Feed
@@ -299,11 +307,15 @@
   - [Best Cyber Monday Meal Kit Deals: CookUnity, Green Chef, & More](https://www.wired.com/story/cyber-monday-meal-kit-deals-11-30-2026/)
   - [Best Cyber Monday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys](https://www.wired.com/story/best-cyber-monday-toy-deals-11-30-26/)
   - [Last Call for Black Friday iPad Deals (2026): Save Up to $150](https://www.wired.com/story/best-cyber-monday-ipad-deals-11-30-2026/)
+  - [Los Angeles Faces an ‘Extreme Amount of Water’ From a Massive Storm](https://www.wired.com/story/los-angeles-faces-flash-flooding-from-massive-storm/)
+  - [Save Up to 40% on WIRED’s Favorite Carry-Ons and Packing Essentials](https://www.wired.com/story/cyber-monday-travel-deals-11-30-2026/)
   - [The Best Cyber Monday MacBook Deals Take Up to $300 Off](https://www.wired.com/story/best-cyber-monday-macbook-deals-11-30-2026/)
   - [The Best Cyber Monday Sonos Deals (2026): Up to 34% Off](https://www.wired.com/story/best-cyber-monday-sonos-deals-11-30-26/)
   - [Up to 30% Off Alo Yoga—Shop Before the Cyber Monday Sale Ends (2026)](https://www.wired.com/story/alo-yoga-cyber-monday-deals-11-30-2026/)
 - 代码审计星球
   - [原域名已变更且将在2024年彻底废弃，请访问 https://govuln.com/news/ 查看新的RSS订阅](https://govuln.com/news/url/x8dB)
+- 博客
+  - [Kubernetes Ingress  Prefix and ImplementationSpecific](https://dyrnq.com/kubernetes-ingress-prefix-and-implementationspecific/)
 - 安全客
   - [AI智能体打进电网水厂，欧洲两国同时拉响警报](https://www.anquanke.com/post/id/316586)
   - [Nature一篇报道RSA已被攻破  ，让全球密码圈一夜没睡](https://www.anquanke.com/post/id/316589)
