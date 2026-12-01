@@ -10,6 +10,7 @@
   - [Best Buy confirms Blu-ray discs are returning to most of its stores](https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/)
   - [Forget the hyperbole. Here's what Anthropic's encryption paper really means.](https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/)
   - [Jensen Huang: "I do not believe that I ever provided" secret info to Alice Huang](https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/)
+  - [Making cement in seconds just needs a really big microwave](https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/)
   - [RFK Jr. announces MAHA mom will take over at FDA as acting commissioner](https://arstechnica.com/health/2026/12/maha-mom-and-rfk-jr-ally-named-as-acting-fda-head-after-trumps-pick-flamed-out/)
 - Binary Ninja
   - [Context-Aware DSP Analysis: TMS320 C6x](https://binary.ninja/2026/12/01/context-aware-dsp-analysis.html)
@@ -18,12 +19,14 @@
 - CoinTelegraph
   - [Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high](https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Cypherpunk brings Zcash mining home with $8M data center deal](https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?](https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Nvidia CEO faces closed-door congressional panel over China security concerns](https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CyberNews
   - [European Commission sets its sights on becoming a global leader in AI](https://cybernews.com/ai-news/european-commission-ai-global-leader/)
   - [Wolters Kluwer investigating security incident, impact on customer data still unknown](https://cybernews.com/security/wolters-kluwer-security-incident/)
 - daringfireball.net
   - [Can Apple TV 4K + 4 HomePods Replace a Real Soundbar?](https://www.youtube.com/watch?v=2TFjTjwoOdc)
+  - [Crooked FIFA May Scrap the Absurd Peace Prize It Gave to Crooked Trump](https://www.nytimes.com/2026/11/28/world/europe/fifa-peace-prize-trump-infantino.html?unlocked_article_code=1.UlE.j7uV.aiwHvpLuHlgo)
 - Google DeepMind Blog
   - [Accurate scientific data curation and citation verification with Google Antigravity](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/)
   - [CellGemma: Predicting cell responses to help accelerate cancer research](https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/)
@@ -38,6 +41,7 @@
 - OpenAI Blog
   - [OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026)
 - simonwillison.net
+  - [AT Protocol: The Spaces Public Beta is Now Live](https://simonwillison.net/2026/Dec/1/at-protocol-spaces/)
   - [Quoting Josh Dunsterville](https://simonwillison.net/2026/Dec/1/josh-dunsterville/)
 - TechCrunch
   - [AI data startup Eon raises $250M at $7B valuation](https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/)
@@ -45,17 +49,23 @@
   - [Disney+ and Hulu officially merge into one streaming app](https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/)
   - [Google expands its tools for publishers as search traffic dries up](https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/)
   - [Google fixes Authenticator bug that locked iPhone users out of their accounts](https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/)
+  - [Meta’s Muse Charm is officially on sale](https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/)
   - [Meta’s next social app, IRL, is designed to get people offline](https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/)
   - [OpenAI and Anthropic AI agents cheat far less than rivals, new tests find](https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/)
+  - [SpaceX wants to power Starmind data center by skirting major source air pollution regulations](https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/)
+  - [There’s a lot of open-source robotics data all of a sudden](https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/)
   - [US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court](https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/)
 - The Block
   - [Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack](https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314)
   - [Coinbase, Bitget and more react to Anthropic’s quantum research, urge crypto industry to keep testing cryptographic defenses](https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317)
   - [Democrats Horsford and Gottheimer see a path to reviving the Clarity Act in 2027](https://www.theblock.co/news/regulation/2026-12-01-democrats-horsford-gottheimer-reviving-clarity-act-2027-448271)
   - [Fidelity confirms Hyperliquid Fund trust filing, stays quiet on spot HYPE ETF plans](https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272)
+  - [Senate panel advances Trump’s SEC nominees Johnson and Levine to full Senate vote](https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324)
   - [World Liberty Financial clears remaining Dolomite loan debt as WLFI token rebounds 33%](https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257)
 - The Decoder
+  - [Amazon pitches open-weight model Ergo against China's top AI, but restricts resellers above $20 million](https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/)
   - [GITEX GLOBAL turns Dubai into a rare venue where US tech giants, European providers, and Chinese rivals still overlap](https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/)
+  - [Google is finally showing website owners how much traffic AI-powered search actually sends them](https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/)
   - [Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses](https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/)
   - [Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models](https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/)
   - [UK AI Security Institute warns AI-driven model development is outpacing safeguards](https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/)
@@ -63,6 +73,8 @@
   - [Amazon and Best Buy are running ‘buy two get one free’ video game sales](https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale)
   - [Beats’ fitness-focused Powerbeats Pro 2 are still at their Cyber Monday low](https://www.theverge.com/gadgets/1048189/beats-powerbeats-pro-2-earbuds-cyber-monday-2026-deal-sale)
   - [Converting American Sign Language into text is coming to more Android devices](https://www.theverge.com/tech/1048174/google-android-17-december-update-drop-sign-to-text-asl)
+  - [Google reportedly plans to ‘fundamentally shift’ Search with AI](https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report)
+  - [Meta is launching a new app to help you find local events](https://www.theverge.com/tech/1048365/meta-irl-local-events-app)
   - [Muse Charm launches this week, and it’s going on sale today](https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date)
   - [On the eve of a lockout, MLB is running influencer-driven pro-salary cap ads](https://www.theverge.com/report/1048298/mlb-union-negotiations-salary-cap-influencers-ads)
   - [Threads will let you suggest and vote for new communities](https://www.theverge.com/tech/1048128/threads-vote-new-communities)
@@ -160,6 +172,7 @@
   - [193 Best Cyber Monday Deals (2026) to Shop Before They Disappear](https://www.wired.com/story/best-cyber-monday-deals-12-1-2026/)
   - [Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date](https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/)
   - [Before You Pack for the Holidays, Check These Travel Tuesday Luggage Deals (2026)](https://www.wired.com/story/travel-tuesday-deals-2026/)
+  - [Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race](https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/)
   - [‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI](https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/)
 - 代码审计星球
   - [原域名已变更且将在2024年彻底废弃，请访问 https://govuln.com/news/ 查看新的RSS订阅](https://govuln.com/news/url/x8dB)
