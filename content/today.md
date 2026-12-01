@@ -23,6 +23,7 @@
   - [懒人版空气炸锅红薯干测评](https://2libra.com/post/personal-life/SZHhpeG)
   - [成功注册并开了甲骨文机器](https://2libra.com/post/remote-access/tU0f62a)
   - [我是 Cha.la 每天都在线](https://2libra.com/post/promotion/CXbTDKO)
+  - [我没招了，这 AI 审查这么严的吗？](https://2libra.com/post/ai-gateway/b3YzBsa)
   - [才刚到周二，我都开始摸鱼了](https://2libra.com/post/outsourcing/MGo2lVe)
   - [早上差点顶着一脸血出门](https://2libra.com/post/small-things/wO8DmGn)
   - [昨天爬山，腿酸爽不行](https://2libra.com/post/sports/4b5rfOV)
@@ -30,6 +31,7 @@
   - [潘多拉：凑凑小丑 🤡](https://2libra.com/post/forum-function/eGhVYdi)
   - [短剧新规](https://2libra.com/post/movie-sharing/N66t4e3)
   - [装修问题之柔光砖 or 亮光砖！](https://2libra.com/post/interaction/rZiZx4b)
+  - [这不就无签证合法出国了嘛，各位不参一手](https://2libra.com/post/social-observation/ucUC1Ec)
   - [这是一篇吐槽稿](https://2libra.com/post/social-observation/W6SQ1qn)
   - [重复造轮子，拼拼凑凑搞了个桌面端的盯盘工具](https://2libra.com/post/open-source-sharing/ED6RMTB)
   - [鉴于 GPT 降智太狠，太蠢了，谷歌账号被风控了，还有什么好的 ai 使用，opencode go 咋样](https://2libra.com/post/ai-tools/7s3GyIa)
@@ -55,6 +57,7 @@
   - [Anthropic tests 14-day ‘speed limit’ on AI models building successors](https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin ETFs post worst month on record with $6.2B in outflows](https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin misses tech rally as Anthropic reclaims $100](https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Bitcoin price rebounds to $61K after worst monthly loss since June 2022](https://cointelegraph.com/markets/bitcoin-price-rebounds-biggest-monthly-loss-june-2022?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Cosmos Hub validators halt blockchain to patch security flaw](https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant](https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [French bank’s $133M hack tops November crypto-linked thefts: PeckShield](https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -68,6 +71,8 @@
   - [Anthropic Lattice Papers: Quantum Attack on ML-KEM Math](https://www.cyberkendra.com/2026/12/anthropic-lattice-papers-quantum-attack-ml-kem.html)
   - [Claude Fable 5.2 API Pricing, 5.1 Migration Breaking Changes, and Effort Tuning Guide](https://www.cyberkendra.com/2026/11/claude-fable-5-2-api-pricing-5-1-migration-breaking-changes-and-effort-tuning-guide.html)
   - [Rumors of AI Breaking RSA-2048 Encryption Circulate Without Proof](https://www.cyberkendra.com/2026/11/anthropic-lattice-paper-not-rsa-quantum-cryptanalysis.html)
+- CyberNews
+  - [Odido sued over data breach, foundation demands €500 compensation per victim](https://cybernews.com/security/odido-data-breach-lawsuit/)
 - daringfireball.net
   - [[Sponsor] WorkOS: Internal Apps, Protected From Day One](http://www.workos.com/atlas?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026)
   - [A Closer Look at Claude’s Mac ‘Apps’](https://www.macstories.net/stories/a-closer-look-at-claudes-mac-apps/)
@@ -97,10 +102,14 @@
   - [Six questions Jensen Huang will be grilled on by Congress tomorrow](https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill)
   - [Usb2shell: Root on Linux from a USB Plug-In](https://usb2shell.com/)
   - [Writing a paper is no longer a signal](https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/)
+- HackerNoon
+  - [Modernizing AI-Written Codebases Without a Rewrite](https://hackernoon.com/modernizing-ai-written-codebases-without-a-rewrite?source=rss)
 - infosecurity-magazine.com
+  - [Experts Urge Firms to Continue PQC Transition Amid Anthropic Rumors](https://www.infosecurity-magazine.com/news/experts-continue-pqc-transition/)
   - [Ordinary Telegram Job Ads Tied to Iran-Branded Recruitment Network](https://www.infosecurity-magazine.com/news/telegram-job-ads-iran-recruitment/)
 - MIT Technology Review
   - [AI has helped crack the No. 1 problem in math. What now?](https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/)
+  - [Anthropic’s bombshell cryptography breakthrough is kind of fine, actually](https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/)
   - [Here’s what you need to know about AI’s potential threat to encryption](https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/)
 - Securelist
   - [Exploits and vulnerabilities in Q3 2026](https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124/)
@@ -153,6 +162,7 @@
   - [Trump Media clears $883.5 million debt with bitcoin-backed loan as WLFI and TRUMP tokens slide](https://www.theblock.co/news/business/2026-11-30-trump-media-clears-883-5-million-debt-with-bitcoin-backed-loan-as-wlfi-and-trump-tokens-slide-448153)
 - The Decoder
   - [Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers](https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/)
+  - [OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness](https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/)
   - [OpenAI would rather have no superintelligence than one that takes control from humanity](https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/)
   - [SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August](https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/)
 - The Verge
@@ -162,6 +172,7 @@
   - [Get into vinyl for less with these Cyber Monday deals](https://www.theverge.com/gadgets/1046035/best-record-player-turntable-deals-cyber-monday-2026)
   - [I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too](https://www.theverge.com/games/1047177/asus-rog-flow-z13-gaming-laptop-tablet-cyber-monday-2026-deal-sale)
   - [Ikea’s new Bluetooth speaker looks like a curvy sculpture wrapped in shiny chrome](https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf)
+  - [Is this working?](https://www.theverge.com/cs/features/1038425/human-resources-conference-hr)
   - [Many of our favorite holiday gifts are heavily discounted for Cyber Monday](https://www.theverge.com/gadgets/1046897/best-cyber-monday-gift-deals-2026)
   - [My favorite Govee lamps are more than 30 percent off today](https://www.theverge.com/gadgets/1046688/govee-table-lamp-2-cyber-monday-2026-deal-sale)
   - [OpenAI countersues Apple for allegedly stealing trade secrets](https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit)
@@ -605,17 +616,21 @@
   - [Best Cyber Monday AirPods Deals (2026): Up to $150 Off](https://www.wired.com/story/best-cyber-monday-airpods-deals-11-30-2026/)
   - [Best Cyber Monday Meal Kit Deals: CookUnity, Green Chef, & More](https://www.wired.com/story/cyber-monday-meal-kit-deals-11-30-2026/)
   - [Best Cyber Monday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys](https://www.wired.com/story/best-cyber-monday-toy-deals-11-30-26/)
+  - [Congress Wants to Know What Jensen Huang Knew, and When](https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/)
+  - [Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo](https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/)
   - [Ikea Flips Out With a New $71 Kulturell Speaker](https://www.wired.com/story/ikea-flips-out-with-a-new-bendy-kulturell-speaker/)
   - [Last Call for Black Friday iPad Deals (2026): Save Up to $150](https://www.wired.com/story/best-cyber-monday-ipad-deals-11-30-2026/)
   - [Los Angeles Faces an ‘Extreme Amount of Water’ From a Massive Storm](https://www.wired.com/story/los-angeles-faces-flash-flooding-from-massive-storm/)
   - [Save Up to 40% on WIRED’s Favorite Carry-Ons and Packing Essentials](https://www.wired.com/story/cyber-monday-travel-deals-11-30-2026/)
   - [The Best Cyber Monday MacBook Deals Take Up to $300 Off](https://www.wired.com/story/best-cyber-monday-macbook-deals-11-30-2026/)
   - [The Best Cyber Monday Sonos Deals (2026): Up to 34% Off](https://www.wired.com/story/best-cyber-monday-sonos-deals-11-30-26/)
+  - [The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds](https://www.wired.com/story/blade-runner-2099-behind-the-scenes/)
   - [Up to 30% Off Alo Yoga—Shop Before the Cyber Monday Sale Ends (2026)](https://www.wired.com/story/alo-yoga-cyber-monday-deals-11-30-2026/)
 - 不安全
   - [123 云盘免费用户已无法上传、下载文件，取回自己的文件也要付费](https://buaq.net/go-458304.html)
   - [123云盘官宣：不再支持免费用户上传和下载文件 即便自己账号的文件也不能免费取回](https://buaq.net/go-458322.html)
   - [ARP Spoofing as an Attack Vector for Network Traffic Interception](https://buaq.net/go-458332.html)
+  - [ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets](https://buaq.net/go-458379.html)
   - [openclaw v2026.12.1-beta.3](https://buaq.net/go-458348.html)
   - [Optimizely Scripts Compromise Plays on Trust, Leads to Global Website Hacks, Challenges Security to Recognize Code Changes](https://buaq.net/go-458361.html)
   - [烦不胜烦！Linux Kernel删除近9000行旧代码 因为AI不断给冷门驱动找漏洞](https://buaq.net/go-458311.html)
@@ -634,6 +649,7 @@
   - [48小时，150 个复杂具身任务，自变量举办的黑客松更像是一场开发者大会](https://www.ifanr.com/1696839?utm_source=rss&utm_medium=rss&utm_campaign)
   - [刚刚，Claude 宣布推迟新模型训练，ChatGPT 也开始劝大家别卷了](https://www.ifanr.com/1696778?utm_source=rss&utm_medium=rss&utm_campaign)
   - [后 AI 时代，创造力即生产力](https://www.ifanr.com/1697035?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [实测 LibTV APP：把「无限画布」装进口袋，随时随地都能开始创作](https://www.ifanr.com/1697071?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜曝iPhone Duo小幅减产/Claude宣布推迟新模型训练/AI素养将纳入中小学综合素质评价](https://www.ifanr.com/1696015?utm_source=rss&utm_medium=rss&utm_campaign)
   - [突发！Claude连发4篇密码学论文，揭秘「互联网差点熔化」的48小时](https://www.ifanr.com/1696846?utm_source=rss&utm_medium=rss&utm_campaign)
   - [逐际动力提出机器人岗位价值的衡量标准，开始回答「一台机器人，究竟值多少钱？」](https://www.ifanr.com/1696879?utm_source=rss&utm_medium=rss&utm_campaign)
