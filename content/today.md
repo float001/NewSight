@@ -13,14 +13,18 @@
   - [Jensen Huang: "I do not believe that I ever provided" secret info to Alice Huang](https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/)
   - [Making cement in seconds just needs a really big microwave](https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/)
   - [RFK Jr. announces MAHA mom will take over at FDA as acting commissioner](https://arstechnica.com/health/2026/12/maha-mom-and-rfk-jr-ally-named-as-acting-fda-head-after-trumps-pick-flamed-out/)
+  - [US plan to fix root cause of air traffic ground stop misses need for oversight](https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/)
   - [Xerox printers’ QR codes send UK users to Chinese porn](https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/)
 - Binary Ninja
   - [Context-Aware DSP Analysis: TMS320 C6x](https://binary.ninja/2026/12/01/context-aware-dsp-analysis.html)
 - ByteByteGo
   - [How Pinterest Built LLM-Powered Search in 20 Languages With Minimal Training](https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search)
 - CoinTelegraph
+  - [Binance admits delay in firing executive over suspicious transfers](https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high](https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Cypherpunk brings Zcash mining home with $8M data center deal](https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date](https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?](https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Nvidia CEO faces closed-door congressional panel over China security concerns](https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CyberNews
@@ -39,6 +43,7 @@
   - [15% of Black Friday and Cyber Monday Deals Were Fake](https://pricelasso.com/blog/black-friday-cyber-monday-fake-deals)
   - [ATProto's private data protocol is now in beta](https://atproto.com/blog/the-spaces-public-beta-is-now-live)
   - [CellGemma: Predicting cell responses to help accelerate cancer research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/)
+  - [How to Dehumanize AI Chatbots](https://www.machinesociety.ai/p/how-to-dehumanize-ai-chatbots)
   - [Jovial J73 Compiler](https://github.com/Zaneham/jovial-compiler)
   - [We detail the cost of a story, and how it's gone since we removed the paywall](https://www.sltrib.com/annual-report-2026/)
 - infosecurity-magazine.com
@@ -46,6 +51,11 @@
   - [Highest Paid US CISOs Earn Seven Times the Median Salary](https://www.infosecurity-magazine.com/news/us-ciso-salaries-drop/)
 - Kali Linux Tutorials
   - [Best SOC Automation Tools for Faster Incident Response](https://kalilinuxtutorials.com/best-soc-automation-tools-for-faster-incident-response/)
+- Microsoft Security Blog
+  - [Threat actors use AI-assisted framework to target Linux systems](https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/)
+- NVIDIA AI Blog
+  - [NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+  - [NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents](https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/)
 - OpenAI Blog
   - [OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026)
 - simonwillison.net
@@ -65,6 +75,7 @@
   - [OpenAI and Anthropic AI agents cheat far less than rivals, new tests find](https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/)
   - [SpaceX is planning to launch $19 billion of chips into space every year](https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/)
   - [SpaceX wants to power Starmind data center by skirting major source air pollution regulations](https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/)
+  - [Tariffs and taxes push battery prices up, but maybe not for long](https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/)
   - [There’s a lot of open-source robotics data all of a sudden](https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/)
   - [US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court](https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/)
 - The Block
@@ -87,8 +98,12 @@
   - [Anthropic seemed poised to end privacy — then its research dropped](https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped)
   - [Beats’ fitness-focused Powerbeats Pro 2 are still at their Cyber Monday low](https://www.theverge.com/gadgets/1048189/beats-powerbeats-pro-2-earbuds-cyber-monday-2026-deal-sale)
   - [Best Buy is selling physical movies in stores again](https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores)
+  - [Congress passed a giant infrastructure bill](https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers)
   - [Converting American Sign Language into text is coming to more Android devices](https://www.theverge.com/tech/1048174/google-android-17-december-update-drop-sign-to-text-asl)
   - [Google reportedly plans to ‘fundamentally shift’ Search with AI](https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report)
+  - [Google will allow you to opt out of AI training without losing your search history](https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history)
+  - [Itch.io announces indie game festival after Steam cancellation](https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest)
+  - [Jensen Huang’s congressional gauntlet is just getting started](https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill)
   - [Meta is launching a new app to help you find local events](https://www.theverge.com/tech/1048365/meta-irl-local-events-app)
   - [Muse Charm launches this week, and it’s going on sale today](https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date)
   - [On the eve of a lockout, MLB is running influencer-driven pro-salary cap ads](https://www.theverge.com/report/1048298/mlb-union-negotiations-salary-cap-influencers-ads)
@@ -239,6 +254,8 @@
   - [Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date](https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/)
   - [Before You Pack for the Holidays, Check These Travel Tuesday Luggage Deals (2026)](https://www.wired.com/story/travel-tuesday-deals-2026/)
   - [Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race](https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/)
+  - [The Best Google Pixel Phones of 2026: Comparison, Features, and Accessories](https://www.wired.com/story/best-google-pixel-phone/)
+  - [The Best Samsung Phones of 2026: Ultra, Fold, Budget](https://www.wired.com/gallery/best-samsung-phones/)
   - [‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI](https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/)
 - 代码审计星球
   - [原域名已变更且将在2024年彻底废弃，请访问 https://govuln.com/news/ 查看新的RSS订阅](https://govuln.com/news/url/x8dB)
