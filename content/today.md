@@ -6,6 +6,7 @@
   - [【💰】 AI Passport 好玩吗？](https://2libra.com/post/ai-tools/vMzqSzt)
   - [【💰】Gemini4 最近挺火热啊，有没有日常使用的来说说到底怎么样？](https://2libra.com/post/large-models/neMJv2f)
   - [【💰】庆祝成为 10 级大佬](https://2libra.com/post/forum-function/bmE2RSi)
+  - [【💰】问个情感两性话题](https://2libra.com/post/questions/ylA25O1)
   - [上海地铁次卡大家用的怎么样？](https://2libra.com/post/small-things/w_l6sIQ)
   - [中国移动口令，我领了充 30 送 5](https://2libra.com/post/deal-hunter/mv_od40)
   - [合租室友太吵了怎么办](https://2libra.com/post/help-requests/Mnx8gi7)
@@ -38,6 +39,7 @@
   - [Anthropic tests 14-day ‘speed limit’ on AI models building successors](https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin misses tech rally as Anthropic reclaims $100](https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Cosmos Hub validators halt blockchain to patch security flaw](https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant](https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch](https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Mercado Bitcoin restores more trading services after $49M hack](https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -79,7 +81,9 @@
   - [AI has helped crack the No. 1 problem in math. What now?](https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/)
   - [Here’s what you need to know about AI’s potential threat to encryption](https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/)
 - Sploitus.com Exploits RSS Feed
+  - [CVE-2012-5321 exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-CAPPRICIO-SECURITIES-CVE-2012-5321&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-120435](https://sploitus.com/exploit?id=D2A2FBC7-D38C-5CC6-9D7A-9B27C36F726D&utm_source=rss&utm_medium=rss)
+  - [Exploit for CVE-2026-61500](https://sploitus.com/exploit?id=61C4AAA6-F3E3-512A-84EC-27335E9E6961&utm_source=rss&utm_medium=rss)
   - [Exploit for Improper Authorization in Hackerbay Oneuptime](https://sploitus.com/exploit?id=63096121-D194-50E7-BAD3-7FCBB691808F&utm_source=rss&utm_medium=rss)
   - [Exploit for Time-of-check Time-of-use (TOCTOU) Race Condition in Wordpress](https://sploitus.com/exploit?id=439B61C2-B21F-5EFD-B751-13597EAA2BE2&utm_source=rss&utm_medium=rss)
   - [penetration-testing-security-lab exploit](https://sploitus.com/exploit?id=1FA572F2-7898-5C6C-B11F-7F498AFABF69&utm_source=rss&utm_medium=rss)
@@ -96,6 +100,7 @@
   - [OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.](https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/)
   - [UK says cyberattack on welfare department was ‘AI-enabled’](https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/)
 - The Block
+  - [Bitcoin, Ethereum appear safe from Anthropic result, TD Cowen sees Democrats probing World Liberty, and more](https://www.theblock.co/newsletters/the-daily/2026-11-30-bitcoin-ethereum-anthropic-democrats-world-liberty-more-crypto-news-448147)
   - [CFTC nominees clear Senate Committee as prediction markets, staffing take center stage](https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148)
   - [Crypto mining and AI-related stocks surge as bitcoin trades below $60,000](https://www.theblock.co/news/markets/2026-11-30-mining-ai-stocks-surge-bitcoin-trades-below-60000-448135)
   - [Galaxy-led investors agree to buy $103 million in SKY to replenish stUSDS pool](https://www.theblock.co/news/defi/2026-11-30-galaxy-led-investors-agree-buy-103-million-sky-replenish-stusds-pool-448105)
@@ -429,3 +434,4 @@
   - [刚刚，Claude 宣布推迟新模型训练，ChatGPT 也开始劝大家别卷了](https://www.ifanr.com/1696778?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜曝iPhone Duo小幅减产/Claude宣布推迟新模型训练/AI素养将纳入中小学综合素质评价](https://www.ifanr.com/1696015?utm_source=rss&utm_medium=rss&utm_campaign)
   - [突发！Claude连发4篇密码学论文，揭秘「互联网差点熔化」的48小时](https://www.ifanr.com/1696846?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [逐际动力提出机器人岗位价值的衡量标准，开始回答「一台机器人，究竟值多少钱？」](https://www.ifanr.com/1696879?utm_source=rss&utm_medium=rss&utm_campaign)
