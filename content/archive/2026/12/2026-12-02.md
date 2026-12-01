@@ -2,15 +2,23 @@
 
 - 404 Media
   - [We Are Living in a Golden Era of Stupid Tech Advertisements](https://www.404media.co/the-golden-era-of-bad-tech-ads/)
+- Ars Technica
+  - [RFK Jr. announces MAHA mom will take over at FDA as acting commissioner](https://arstechnica.com/health/2026/12/maha-mom-and-rfk-jr-ally-named-as-acting-fda-head-after-trumps-pick-flamed-out/)
 - ByteByteGo
   - [How Pinterest Built LLM-Powered Search in 20 Languages With Minimal Training](https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search)
+- CoinTelegraph
+  - [Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high](https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Nvidia CEO faces closed-door congressional panel over China security concerns](https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CyberNews
   - [European Commission sets its sights on becoming a global leader in AI](https://cybernews.com/ai-news/european-commission-ai-global-leader/)
+  - [Wolters Kluwer investigating security incident, impact on customer data still unknown](https://cybernews.com/security/wolters-kluwer-security-incident/)
 - daringfireball.net
   - [Can Apple TV 4K + 4 HomePods Replace a Real Soundbar?](https://www.youtube.com/watch?v=2TFjTjwoOdc)
 - Google DeepMind Blog
   - [Accurate scientific data curation and citation verification with Google Antigravity](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/)
   - [CellGemma: Predicting cell responses to help accelerate cancer research](https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/)
+- Hacker News Frontpage
+  - [CellGemma: Predicting cell responses to help accelerate cancer research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/)
 - infosecurity-magazine.com
   - [FBI Launches Countershift to Combat AI Cyber-Attacks Using ARTEX-Like Tools](https://www.infosecurity-magazine.com/news/fbi-countershift-combat-ai/)
   - [Highest Paid US CISOs Earn Seven Times the Median Salary](https://www.infosecurity-magazine.com/news/us-ciso-salaries-drop/)
@@ -21,19 +29,77 @@
 - simonwillison.net
   - [Quoting Josh Dunsterville](https://simonwillison.net/2026/Dec/1/josh-dunsterville/)
 - TechCrunch
+  - [Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/)
   - [Disney+ and Hulu officially merge into one streaming app](https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/)
   - [Google expands its tools for publishers as search traffic dries up](https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/)
   - [Google fixes Authenticator bug that locked iPhone users out of their accounts](https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/)
+  - [Meta’s next social app, IRL, is designed to get people offline](https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/)
+  - [US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court](https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/)
 - The Block
   - [Democrats Horsford and Gottheimer see a path to reviving the Clarity Act in 2027](https://www.theblock.co/news/regulation/2026-12-01-democrats-horsford-gottheimer-reviving-clarity-act-2027-448271)
   - [Fidelity confirms Hyperliquid Fund trust filing, stays quiet on spot HYPE ETF plans](https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272)
   - [World Liberty Financial clears remaining Dolomite loan debt as WLFI token rebounds 33%](https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257)
 - The Decoder
   - [GITEX GLOBAL turns Dubai into a rare venue where US tech giants, European providers, and Chinese rivals still overlap](https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/)
+  - [Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models](https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/)
 - The Verge
+  - [Beats’ fitness-focused Powerbeats Pro 2 are still at their Cyber Monday low](https://www.theverge.com/gadgets/1048189/beats-powerbeats-pro-2-earbuds-cyber-monday-2026-deal-sale)
+  - [Muse Charm launches this week, and it’s going on sale today](https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date)
   - [Threads will let you suggest and vote for new communities](https://www.theverge.com/tech/1048128/threads-vote-new-communities)
   - [Xbox finds a way forward for its Blade game and Arkane](https://www.theverge.com/tech/1047869/xbox-arkane-lyon-blade-buyer-notepad)
+- Vulners.com RSS Feed
+  - [CVE-2026-140044 Alpine Linux busybox-extras-openrc 1.38.0-r8 - httpd exposes root files](https://vulners.com/cvelist/CVELIST:CVE-2026-140044?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-140118](https://vulners.com/nvd/NVD:CVE-2026-140118?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-140119](https://vulners.com/nvd/NVD:CVE-2026-140119?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-140230](https://vulners.com/nvd/NVD:CVE-2026-140230?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-140233](https://vulners.com/nvd/NVD:CVE-2026-140233?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-140237 node-tar: ReadEntry: pending PAX size reapplication permits metadata-body file smuggling](https://vulners.com/cve/CVE-2026-140237?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-140237 node-tar: ReadEntry: pending PAX size reapplication permits metadata-body file smuggling](https://vulners.com/cvelist/CVELIST:CVE-2026-140237?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-140238 node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite → npm postinstall RCE on Windows)](https://vulners.com/cve/CVE-2026-140238?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-140238 node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite → npm postinstall RCE on Windows)](https://vulners.com/cvelist/CVELIST:CVE-2026-140238?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-140239 node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation](https://vulners.com/cve/CVE-2026-140239?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-140239 node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation](https://vulners.com/cvelist/CVELIST:CVE-2026-140239?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-140240 node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping](https://vulners.com/cve/CVE-2026-140240?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-140240 node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping](https://vulners.com/cvelist/CVELIST:CVE-2026-140240?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-140241 node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd](https://vulners.com/cve/CVE-2026-140241?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-140241 node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd](https://vulners.com/cvelist/CVELIST:CVE-2026-140241?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-140242 node-tar: non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing](https://vulners.com/cve/CVE-2026-140242?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-140242 node-tar: non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing](https://vulners.com/cvelist/CVELIST:CVE-2026-140242?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-140243 node-tar: Symlink escape from the extraction directory via a trailing `/.` in the entry path](https://vulners.com/cve/CVE-2026-140243?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-140243 node-tar: Symlink escape from the extraction directory via a trailing `/.` in the entry path](https://vulners.com/cvelist/CVELIST:CVE-2026-140243?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-140244 node-tar: symlink containment bypass via nested symlink + '..' (lexical linkpath check)](https://vulners.com/cve/CVE-2026-140244?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-140244 node-tar: symlink containment bypass via nested symlink + '..' (lexical linkpath check)](https://vulners.com/cvelist/CVELIST:CVE-2026-140244?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-140245 node-tar: Symlink linkpath containment bypass via entry paths ending in '/.'](https://vulners.com/cvelist/CVELIST:CVE-2026-140245?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-140246 node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential](https://vulners.com/cvelist/CVELIST:CVE-2026-140246?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-140247 node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory](https://vulners.com/cvelist/CVELIST:CVE-2026-140247?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-140248 node-tar: Nested symlink target can escape node-tar extraction root](https://vulners.com/cvelist/CVELIST:CVE-2026-140248?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-141362](https://vulners.com/nvd/NVD:CVE-2026-141362?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-141372](https://vulners.com/nvd/NVD:CVE-2026-141372?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-141382](https://vulners.com/cve/CVE-2026-141382?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-141382](https://vulners.com/cvelist/CVELIST:CVE-2026-141382?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-15268](https://vulners.com/nvd/NVD:CVE-2026-15268?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-67190](https://vulners.com/nvd/NVD:CVE-2026-67190?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-67280](https://vulners.com/nvd/NVD:CVE-2026-67280?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-67603](https://vulners.com/nvd/NVD:CVE-2026-67603?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-67604](https://vulners.com/nvd/NVD:CVE-2026-67604?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-67605](https://vulners.com/nvd/NVD:CVE-2026-67605?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-67606](https://vulners.com/nvd/NVD:CVE-2026-67606?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-85464](https://vulners.com/nvd/NVD:CVE-2026-85464?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [GHSA-CG9W-R5G6-CXQ5 Bahmni Core High Risk Patient Search is Vulnerable to SQL Injection](https://vulners.com/osv_ghsa/OSV:GHSA-CG9W-R5G6-CXQ5?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [GHSA-F858-585Q-V7XP FlexViz: Cross-site scripting through a map style in a shared or imported dashboard spec](https://vulners.com/osv_ghsa/OSV:GHSA-F858-585Q-V7XP?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [GHSA-PMW7-2MFV-4592 Bahmni-Core: Path traversal enables arbitrary file write via admin CSV import](https://vulners.com/osv_ghsa/OSV:GHSA-PMW7-2MFV-4592?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [JLSEC-2026-1713](https://vulners.com/osv_jlsec/OSV:JLSEC-2026-1713?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [JLSEC-2026-1714](https://vulners.com/osv_jlsec/OSV:JLSEC-2026-1714?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [JLSEC-2026-1715](https://vulners.com/osv_jlsec/OSV:JLSEC-2026-1715?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [JLSEC-2026-1716](https://vulners.com/osv_jlsec/OSV:JLSEC-2026-1716?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [JLSEC-2026-1717](https://vulners.com/osv_jlsec/OSV:JLSEC-2026-1717?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [JLSEC-2026-1718](https://vulners.com/osv_jlsec/OSV:JLSEC-2026-1718?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [JLSEC-2026-1719](https://vulners.com/osv_jlsec/OSV:JLSEC-2026-1719?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [JLSEC-2026-1720](https://vulners.com/osv_jlsec/OSV:JLSEC-2026-1720?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [JLSEC-2026-1721](https://vulners.com/osv_jlsec/OSV:JLSEC-2026-1721?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Vulners Software Audit](https://vulners.com/kittysploit/KS:SCANNER-VULNERS-SOFTWARE_AUDIT?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
+  - [Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date](https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/)
   - [‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI](https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/)
 - 代码审计星球
   - [原域名已变更且将在2024年彻底废弃，请访问 https://govuln.com/news/ 查看新的RSS订阅](https://govuln.com/news/url/x8dB)
