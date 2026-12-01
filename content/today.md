@@ -1,8 +1,14 @@
 # 今日安全资讯（2026-12-02）
 
+- 2Libra
+  - [大量收谷歌 ai ultra 20x 的 100 刀赠金](https://2libra.com/post/ai-tools/ISPaQDz)
 - 404 Media
   - [We Are Living in a Golden Era of Stupid Tech Advertisements](https://www.404media.co/the-golden-era-of-bad-tech-ads/)
+  - [Who asked for this?](https://www.404media.co/who-asked-for-this/)
 - Ars Technica
+  - [Behold, the trailer for Amazon MGM's live-action Voltron](https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron/)
+  - [Best Buy confirms Blu-ray discs are returning to most of its stores](https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/)
+  - [Jensen Huang: "I do not believe that I ever provided" secret info to Alice Huang](https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/)
   - [RFK Jr. announces MAHA mom will take over at FDA as acting commissioner](https://arstechnica.com/health/2026/12/maha-mom-and-rfk-jr-ally-named-as-acting-fda-head-after-trumps-pick-flamed-out/)
 - ByteByteGo
   - [How Pinterest Built LLM-Powered Search in 20 Languages With Minimal Training](https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search)
@@ -34,17 +40,22 @@
   - [Google expands its tools for publishers as search traffic dries up](https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/)
   - [Google fixes Authenticator bug that locked iPhone users out of their accounts](https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/)
   - [Meta’s next social app, IRL, is designed to get people offline](https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/)
+  - [OpenAI and Anthropic AI agents cheat far less than rivals, new tests find](https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/)
   - [US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court](https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/)
 - The Block
+  - [Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack](https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314)
   - [Democrats Horsford and Gottheimer see a path to reviving the Clarity Act in 2027](https://www.theblock.co/news/regulation/2026-12-01-democrats-horsford-gottheimer-reviving-clarity-act-2027-448271)
   - [Fidelity confirms Hyperliquid Fund trust filing, stays quiet on spot HYPE ETF plans](https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272)
   - [World Liberty Financial clears remaining Dolomite loan debt as WLFI token rebounds 33%](https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257)
 - The Decoder
   - [GITEX GLOBAL turns Dubai into a rare venue where US tech giants, European providers, and Chinese rivals still overlap](https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/)
+  - [Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses](https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/)
   - [Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models](https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/)
 - The Verge
   - [Beats’ fitness-focused Powerbeats Pro 2 are still at their Cyber Monday low](https://www.theverge.com/gadgets/1048189/beats-powerbeats-pro-2-earbuds-cyber-monday-2026-deal-sale)
+  - [Converting American Sign Language into text is coming to more Android devices](https://www.theverge.com/tech/1048174/google-android-17-december-update-drop-sign-to-text-asl)
   - [Muse Charm launches this week, and it’s going on sale today](https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date)
+  - [On the eve of a lockout, MLB is running influencer-driven pro-salary cap ads](https://www.theverge.com/report/1048298/mlb-union-negotiations-salary-cap-influencers-ads)
   - [Threads will let you suggest and vote for new communities](https://www.theverge.com/tech/1048128/threads-vote-new-communities)
   - [Xbox finds a way forward for its Blade game and Arkane](https://www.theverge.com/tech/1047869/xbox-arkane-lyon-blade-buyer-notepad)
 - Vulners.com RSS Feed
@@ -100,6 +111,7 @@
   - [Vulners Software Audit](https://vulners.com/kittysploit/KS:SCANNER-VULNERS-SOFTWARE_AUDIT?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
   - [Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date](https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/)
+  - [Before You Pack for the Holidays, Check These Travel Tuesday Luggage Deals (2026)](https://www.wired.com/story/travel-tuesday-deals-2026/)
   - [‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI](https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/)
 - 代码审计星球
   - [原域名已变更且将在2024年彻底废弃，请访问 https://govuln.com/news/ 查看新的RSS订阅](https://govuln.com/news/url/x8dB)
