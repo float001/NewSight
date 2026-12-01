@@ -2,12 +2,17 @@
 
 - 2Libra
   - [WorkBuddy 国际版: DeepSeek V4.1 Flash 12.1-12.14 免费](https://2libra.com/post/ai-tools/BAoq9BV)
+  - [“路过”徽章展示似乎有 bug](https://2libra.com/post/forum-function/UdAHMWV)
+  - [【💰】Gemini4 最近挺火热啊，有没有日常使用的来说说到底怎么样？](https://2libra.com/post/large-models/neMJv2f)
   - [上海地铁次卡大家用的怎么样？](https://2libra.com/post/small-things/w_l6sIQ)
+  - [中国移动口令，我领了充 30 送 5](https://2libra.com/post/deal-hunter/mv_od40)
   - [合租室友太吵了怎么办](https://2libra.com/post/help-requests/Mnx8gi7)
   - [哈基米的 JIO 套餐是阉割版的吗](https://2libra.com/post/ai-tools/86Sz_aV)
   - [墨雪飘影远程——又一个开源远程工具：单文件、局域网+公网、支持自建服务器](https://2libra.com/post/open-source-sharing/j6JGYG2)
   - [好困好困好困好困好困好困](https://2libra.com/post/slacking-off/cwUU0wo)
+  - [如何评价到期时间？](https://2libra.com/post/social-observation/VXSEsDf)
   - [懒人版空气炸锅红薯干测评](https://2libra.com/post/personal-life/SZHhpeG)
+  - [重复造轮子，拼拼凑凑搞了个桌面端的盯盘工具](https://2libra.com/post/open-source-sharing/ED6RMTB)
   - [鉴于 GPT 降智太狠，太蠢了，谷歌账号被风控了，还有什么好的 ai 使用，opencode go 咋样](https://2libra.com/post/ai-tools/7s3GyIa)
 - 404 Media
   - [Government Malware Was Just Sitting on the Apple App Store for Months](https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/)
@@ -37,6 +42,7 @@
   - [USD1 recovered its peg, but can Gate’s customers get their tokens back on time?](https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds](https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
+  - [Anthropic Lattice Papers: Quantum Attack on ML-KEM Math](https://www.cyberkendra.com/2026/12/anthropic-lattice-papers-quantum-attack-ml-kem.html)
   - [Claude Fable 5.2 API Pricing, 5.1 Migration Breaking Changes, and Effort Tuning Guide](https://www.cyberkendra.com/2026/11/claude-fable-5-2-api-pricing-5-1-migration-breaking-changes-and-effort-tuning-guide.html)
   - [Rumors of AI Breaking RSA-2048 Encryption Circulate Without Proof](https://www.cyberkendra.com/2026/11/anthropic-lattice-paper-not-rsa-quantum-cryptanalysis.html)
 - daringfireball.net
