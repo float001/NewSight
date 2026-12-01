@@ -1,9 +1,41 @@
 # 今日安全资讯（2026-12-02）
 
+- 404 Media
+  - [We Are Living in a Golden Era of Stupid Tech Advertisements](https://www.404media.co/the-golden-era-of-bad-tech-ads/)
+- ByteByteGo
+  - [How Pinterest Built LLM-Powered Search in 20 Languages With Minimal Training](https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search)
+- CyberNews
+  - [European Commission sets its sights on becoming a global leader in AI](https://cybernews.com/ai-news/european-commission-ai-global-leader/)
+- daringfireball.net
+  - [Can Apple TV 4K + 4 HomePods Replace a Real Soundbar?](https://www.youtube.com/watch?v=2TFjTjwoOdc)
+- Google DeepMind Blog
+  - [Accurate scientific data curation and citation verification with Google Antigravity](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/)
+  - [CellGemma: Predicting cell responses to help accelerate cancer research](https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/)
+- infosecurity-magazine.com
+  - [FBI Launches Countershift to Combat AI Cyber-Attacks Using ARTEX-Like Tools](https://www.infosecurity-magazine.com/news/fbi-countershift-combat-ai/)
+  - [Highest Paid US CISOs Earn Seven Times the Median Salary](https://www.infosecurity-magazine.com/news/us-ciso-salaries-drop/)
+- Kali Linux Tutorials
+  - [Best SOC Automation Tools for Faster Incident Response](https://kalilinuxtutorials.com/best-soc-automation-tools-for-faster-incident-response/)
+- OpenAI Blog
+  - [OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026)
+- simonwillison.net
+  - [Quoting Josh Dunsterville](https://simonwillison.net/2026/Dec/1/josh-dunsterville/)
 - TechCrunch
   - [Disney+ and Hulu officially merge into one streaming app](https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/)
   - [Google expands its tools for publishers as search traffic dries up](https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/)
+  - [Google fixes Authenticator bug that locked iPhone users out of their accounts](https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/)
+- The Block
+  - [Democrats Horsford and Gottheimer see a path to reviving the Clarity Act in 2027](https://www.theblock.co/news/regulation/2026-12-01-democrats-horsford-gottheimer-reviving-clarity-act-2027-448271)
+  - [Fidelity confirms Hyperliquid Fund trust filing, stays quiet on spot HYPE ETF plans](https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272)
+  - [World Liberty Financial clears remaining Dolomite loan debt as WLFI token rebounds 33%](https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257)
 - The Decoder
   - [GITEX GLOBAL turns Dubai into a rare venue where US tech giants, European providers, and Chinese rivals still overlap](https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/)
+- The Verge
+  - [Threads will let you suggest and vote for new communities](https://www.theverge.com/tech/1048128/threads-vote-new-communities)
+  - [Xbox finds a way forward for its Blade game and Arkane](https://www.theverge.com/tech/1047869/xbox-arkane-lyon-blade-buyer-notepad)
+- Wired
+  - [‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI](https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/)
 - 代码审计星球
   - [原域名已变更且将在2024年彻底废弃，请访问 https://govuln.com/news/ 查看新的RSS订阅](https://govuln.com/news/url/x8dB)
+- 安全客
+  - [Agent安全危机，瑞数信息击破“致命三要素”](https://www.anquanke.com/post/id/316601)
