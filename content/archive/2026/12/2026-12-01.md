@@ -2,6 +2,7 @@
 
 - 2Libra
   - [ChatGPT 发布 4 周年](https://2libra.com/post/ai-trends/3eiYeIk)
+  - [Muse 就是让人更容易和 TA 聊天](https://2libra.com/post/ai-tools/i_zrfWG)
   - [platform.deepseek.com 是不是挂了](https://2libra.com/post/ai-tools/B_gkQhM)
   - [WorkBuddy 国际版: DeepSeek V4.1 Flash 12.1-12.14 免费](https://2libra.com/post/ai-tools/BAoq9BV)
   - [“路过”徽章展示似乎有 bug](https://2libra.com/post/forum-function/UdAHMWV)
@@ -30,6 +31,7 @@
   - [有没有光电领域的大佬能给点建议](https://2libra.com/post/job-hunting/DGlF8pB)
   - [潘多拉：凑凑小丑 🤡](https://2libra.com/post/forum-function/eGhVYdi)
   - [短剧新规](https://2libra.com/post/movie-sharing/N66t4e3)
+  - [网上买全麦吐司,有什么牌子好推荐的吗?](https://2libra.com/post/recommendations/9Y8zVg5)
   - [装修问题之柔光砖 or 亮光砖！](https://2libra.com/post/interaction/rZiZx4b)
   - [这不就无签证合法出国了嘛，各位不参一手](https://2libra.com/post/social-observation/ucUC1Ec)
   - [这是一篇吐槽稿](https://2libra.com/post/social-observation/W6SQ1qn)
@@ -64,6 +66,7 @@
   - [Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch](https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Mercado Bitcoin restores more trading services after $49M hack](https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support](https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Trump Media borrows $450M against Bitcoin to repay convertible debt](https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [USD1 recovered its peg, but can Gate’s customers get their tokens back on time?](https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds](https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -74,6 +77,8 @@
   - [Claude Fable 5.2 API Pricing, 5.1 Migration Breaking Changes, and Effort Tuning Guide](https://www.cyberkendra.com/2026/11/claude-fable-5-2-api-pricing-5-1-migration-breaking-changes-and-effort-tuning-guide.html)
   - [Rumors of AI Breaking RSA-2048 Encryption Circulate Without Proof](https://www.cyberkendra.com/2026/11/anthropic-lattice-paper-not-rsa-quantum-cryptanalysis.html)
 - CyberNews
+  - [Developer reverse-engineers Nvidia driver, unlocks more performance by removing artificial software locks](https://cybernews.com/tech/developer-reverse-engineers-nvidia-driver-unlocks-more-performance/)
+  - [Did AI break encryption? What Anthropic’s findings mean for your credit card](https://cybernews.com/ai-news/anthropic-lattice-cryptography/)
   - [Odido sued over data breach, foundation demands €500 compensation per victim](https://cybernews.com/security/odido-data-breach-lawsuit/)
 - daringfireball.net
   - [[Sponsor] WorkOS: Internal Apps, Protected From Day One](http://www.workos.com/atlas?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026)
@@ -104,10 +109,13 @@
   - [Show HN: A GUI for polishing the text your coding agent writes](https://draftmux.raine.dev/)
   - [Show HN: Device, a free open-source DAW for Mac, Windows and Linux](https://devicedaw.github.io/)
   - [Six questions Jensen Huang will be grilled on by Congress tomorrow](https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill)
+  - [Squashfs: Fix a lot of AI issues and AI style issues](https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html)
   - [Usb2shell: Root on Linux from a USB Plug-In](https://usb2shell.com/)
   - [Writing a paper is no longer a signal](https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/)
 - HackerNoon
   - [Modernizing AI-Written Codebases Without a Rewrite](https://hackernoon.com/modernizing-ai-written-codebases-without-a-rewrite?source=rss)
+- Horizon3.ai
+  - [Your First 100 Days as CISO](https://horizon3.ai/downloads/ebook/your-first-100-days-ciso-guide/)
 - infosecurity-magazine.com
   - [Experts Urge Firms to Continue PQC Transition Amid Anthropic Rumors](https://www.infosecurity-magazine.com/news/experts-continue-pqc-transition/)
   - [Ordinary Telegram Job Ads Tied to Iran-Branded Recruitment Network](https://www.infosecurity-magazine.com/news/telegram-job-ads-iran-recruitment/)
@@ -117,6 +125,8 @@
   - [Here’s what you need to know about AI’s potential threat to encryption](https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/)
 - Securelist
   - [Exploits and vulnerabilities in Q3 2026](https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124/)
+- shkspr.mobi
+  - [Gadget Review: Meross MS700 and MS220 - paired with MSH450P ★⯪☆☆☆](https://shkspr.mobi/blog/2026/12/gadget-review-meross-ms700-and-ms220-paired-with-msh450p/)
 - Sploitus.com Exploits RSS Feed
   - [CVE-2012-5321 exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-CAPPRICIO-SECURITIES-CVE-2012-5321&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-106803](https://sploitus.com/exploit?id=216363D3-47DD-5EF6-B74C-9F554C2A2555&utm_source=rss&utm_medium=rss)
@@ -154,18 +164,23 @@
   - [OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.](https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/)
   - [UK says cyberattack on welfare department was ‘AI-enabled’](https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/)
 - The Block
+  - [Bitcoin flirts with $60,000 after worst month since June 2022](https://www.theblock.co/news/markets/2026-12-01-bitcoin-flirts-with-60000-after-worst-month-since-june-2022-448213)
   - [Bitcoin, Ethereum appear safe from Anthropic result, TD Cowen sees Democrats probing World Liberty, and more](https://www.theblock.co/newsletters/the-daily/2026-11-30-bitcoin-ethereum-anthropic-democrats-world-liberty-more-crypto-news-448147)
   - [CFTC nominees clear Senate Committee as prediction markets, staffing take center stage](https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148)
   - [Crypto mining and AI-related stocks surge as bitcoin trades below $60,000](https://www.theblock.co/news/markets/2026-11-30-mining-ai-stocks-surge-bitcoin-trades-below-60000-448135)
   - [Galaxy-led investors agree to buy $103 million in SKY to replenish stUSDS pool](https://www.theblock.co/news/defi/2026-11-30-galaxy-led-investors-agree-buy-103-million-sky-replenish-stusds-pool-448105)
   - [House Democrats seek broader prediction market ban for top officials](https://www.theblock.co/news/regulation/2026-12-01-house-democrats-seek-broader-prediction-market-ban-for-top-officials-448189)
   - [Las Vegas businessman sentenced to 12 years over $24 million AI-crypto fraud](https://www.theblock.co/news/regulation/2026-12-01-las-vegas-businessman-sentenced-12-years-crypto-fraud-448207)
+  - [Paradigm-backed Symbiotic launches Merkle Adapter for institutional DeFi strategies](https://www.theblock.co/news/defi/2026-12-01-symbiotic-launches-merkle-adapter-446830)
   - [South Korean gaming giant Netmarble teams up with Kakao to build stablecoin payment ecosystem for games](https://www.theblock.co/news/business/2026-12-01-netmarble-kakao-stablecoin-448201)
   - [Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows](https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656)
   - [TD Cowen expects Democrats to investigate World Liberty Financial after token plunge](https://www.theblock.co/news/business/2026-11-30-td-cowen-democrats-investigate-world-liberty-financial-wlfi-clarity-act-448119)
   - [Trump Media clears $883.5 million debt with bitcoin-backed loan as WLFI and TRUMP tokens slide](https://www.theblock.co/news/business/2026-11-30-trump-media-clears-883-5-million-debt-with-bitcoin-backed-loan-as-wlfi-and-trump-tokens-slide-448153)
+  - [‘A complete nothingburger’: Anthropic releases lattice cryptography research, says findings pose no practical threat today](https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218)
 - The Decoder
   - [Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers](https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/)
+  - [Codex gains browser and desktop control, letting it build and test web apps autonomously](https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/)
+  - [Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral](https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/)
   - [OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness](https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/)
   - [OpenAI would rather have no superintelligence than one that takes control from humanity](https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/)
   - [SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August](https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/)
