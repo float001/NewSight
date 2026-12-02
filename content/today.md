@@ -1,8 +1,26 @@
 # 今日安全资讯（2026-12-03）
 
+- Ars Technica
+  - [Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines](https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/)
+- ByteByteGo
+  - [How LLMs See a Picture](https://blog.bytebytego.com/p/how-llms-see-a-picture)
+- daringfireball.net
+  - [Christopher Nolan on Michael Caine](https://deadline.com/2026/12/christopher-nolan-michael-caine-tribute-1237237204/)
+- Hacker News Frontpage
+  - [B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP](https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396)
+  - [Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge](https://www.msn.com/en-us/news/other/ar-AA2ixkub)
 - infosecurity-magazine.com
   - [DevGating PyPI Malware Hides Until it Reaches Developers](https://www.infosecurity-magazine.com/news/devgating-pypi-malware-devs/)
 - TechCrunch
+  - [AI software factories still need human help, says Sonar CEO Tariq Shaukat](https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/)
+  - [Android’s new voice broadcasting feature could make noisy places more accessible](https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/)
   - [Instagram cracks down on undisclosed realistic AI-generated content](https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/)
+  - [Nvidia CEO Jensen Huang’s hearing in a word: Yikes](https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/)
+- The Block
+  - [Alpaca wins FINRA approval to custody and clear tokenized stocks](https://www.theblock.co/news/regulation/2026-12-02-alpaca-finra-approval-custody-clear-tokenized-stocks-449510)
 - The Verge
   - [Instagram bans ‘unlabeled realistic AI content’ from recommendations](https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked)
+- Wired
+  - [Lots of Popular Deepfake Nude Apps Are Still Available in Europe Despite Ban](https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/)
+- 奇客Solidot–传递最新科技情报
+  - [玩家在 Steam 上减少原价购买游戏](https://www.solidot.org/story?sid=86058)
