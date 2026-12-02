@@ -2,12 +2,16 @@
 
 - 2Libra
   - [38 元/年！腾讯云 4 核 4G 特价活动，看到价格我愣了一下](https://2libra.com/post/servers/2yany6R)
+  - [Agy 额度不够用，Gemini 额度用不完](https://2libra.com/post/ai-programming/VD0EZNs)
   - [docker 有什么好玩的容器吗？](https://2libra.com/post/tech-qa/uJn1iXf)
   - [【💰】大家都关注巴菲特，很少人关注迈克尔凯恩](https://2libra.com/post/hotspot-tracking/mvEOJK1)
   - [【💰】想买个二手笔记本，是闲鱼还是转转合适？](https://2libra.com/post/recommendations/UDsoera)
+  - [【💰】现在大家都在哪充话费啊？ ！！！](https://2libra.com/post/recommendations/5guBzU0)
   - [【💰】谁家的 codingplan 性价比高一些](https://2libra.com/post/ai-programming/PqVS3yE)
   - [之前给老人买手机都是 1500 左右的入门型手机，现在突然想买 1-2 年的二手旗舰手机](https://2libra.com/post/phone/XnrluHj)
+  - [今天终于升到 10 级了，金币全补签了，本站最穷 10 级了](https://2libra.com/post/forum-function/NkbRUmM)
   - [大量收谷歌 ai ultra 20x 的 100 刀赠金](https://2libra.com/post/ai-tools/ISPaQDz)
+  - [奇思妙想：代码越来越不值钱，或者说，未来不再需要单独的个体用代码去创作功能性产品](https://2libra.com/post/ai-trends/Lkn-0KC)
   - [巴菲特走了 看看他的战绩吧](https://2libra.com/post/stock-market/laYJrCd)
   - [徽章获取](https://2libra.com/post/forum-function/-NR3WEa)
   - [怎么让 AI 在编程时解决需求冲突的？](https://2libra.com/post/ai-programming/X5J0Py5)
@@ -21,6 +25,7 @@
   - [编译 iOS 和 macOS 的应用只能用 macOS 的 XCODE 吗？](https://2libra.com/post/questions/whbsTfp)
   - [草原上的小木屋](https://2libra.com/post/movie-sharing/U9aLhzh)
   - [被 xhs 种草买空气炸锅，买完立马给我推避雷帖](https://2libra.com/post/worth-buying/STRFVzy)
+  - [计划开发一个第三方的打赏系统/SDK，是否可行？](https://2libra.com/post/forum-function/bEj8YBN)
   - [让我看看小丑是什么样的](https://2libra.com/post/forum-function/_ir4fsz)
   - [谁不知道修路好，谁也不提“占着地是没得补偿的”](https://2libra.com/post/social-observation/dQZ1H4D)
   - [谷歌的学生认证，咸鱼上的靠谱不](https://2libra.com/post/questions/egTcRvA)
@@ -51,6 +56,7 @@
 - CoinTelegraph
   - [Amazon enters open-weight AI race with first frontier model, Ergo](https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Binance admits delay in firing executive over suspicious transfers](https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Bitcoin ETF outflow streak nears record as holders face 25% losses](https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high](https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Cypherpunk brings Zcash mining home with $8M data center deal](https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date](https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -84,6 +90,7 @@
   - [15% of Black Friday and Cyber Monday Deals Were Fake](https://pricelasso.com/blog/black-friday-cyber-monday-fake-deals)
   - [ATProto's private data protocol is now in beta](https://atproto.com/blog/the-spaces-public-beta-is-now-live)
   - [CellGemma: Predicting cell responses to help accelerate cancer research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/)
+  - [DeepMind's Model for Cancer Therapies](https://deepmind.google/models/gemma/cellgemma/)
   - [How to Dehumanize AI Chatbots](https://www.machinesociety.ai/p/how-to-dehumanize-ai-chatbots)
   - [Jovial J73 Compiler](https://github.com/Zaneham/jovial-compiler)
   - [Tell HN: Warren Buffet Dies at 96](https://news.ycombinator.com/item?id=50722441)
@@ -140,6 +147,7 @@
   - [Senate panel advances Trump’s SEC nominees Johnson and Levine to full Senate vote](https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324)
   - [US OCC will examine World Liberty Financial’s USD1 stablecoin following depegging and Dolomite concerns, Comptroller Gould says](https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986)
   - [World Liberty Financial clears remaining Dolomite loan debt as WLFI token rebounds 33%](https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257)
+  - [‘I am not going away’: AMC CEO Adam Aron targets Robinhood with new SEC letter regarding tokenized stocks](https://www.theblock.co/news/business/2026-12-02-amc-ceo-adam-aron-targets-robinhood-new-sec-letter-448992)
 - The Decoder
   - [Amazon pitches open-weight model Ergo against China's top AI, but restricts resellers above $20 million](https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/)
   - [GITEX GLOBAL turns Dubai into a rare venue where US tech giants, European providers, and Chinese rivals still overlap](https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/)
@@ -512,6 +520,7 @@
 - 不安全
   - [reverse-engineering-assistant](https://buaq.net/go-458559.html)
   - [satmux – 为飞机上的 Wi-Fi 加速，最高提速5.2倍](https://buaq.net/go-458589.html)
+  - [scancode-toolkit v33.0.0](https://buaq.net/go-458608.html)
   - [贡水大拐弯](https://buaq.net/go-458583.html)
 - 代码审计星球
   - [原域名已变更且将在2024年彻底废弃，请访问 https://govuln.com/news/ 查看新的RSS订阅](https://govuln.com/news/url/x8dB)
@@ -526,6 +535,7 @@
   - [「股神」巴菲特去世，享年 96 岁：他用一生证明了长期主义](https://www.ifanr.com/1697143?utm_source=rss&utm_medium=rss&utm_campaign)
   - [保时捷纯电 718 即将发布，用上模拟换挡，就能留住老车迷吗？](https://www.ifanr.com/1697178?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜巴菲特逝世，享年96岁/「词元」「手搓」领衔十大流行语/追觅否认业务停摆两个月](https://www.ifanr.com/1697104?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [阶跃 Step 5 登场，实测后我发现它专治 AI「雷霆大思考」](https://www.ifanr.com/1697546?utm_source=rss&utm_medium=rss&utm_campaign)
   - [骁龙与野生生物影像年赛合作的第 7 年，我看到了影像创作的自由边界被再一次拓宽了](https://www.ifanr.com/1697383?utm_source=rss&utm_medium=rss&utm_campaign)
 - 量子位 QbitAI
   - [蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿](https://www.qbitai.com/2026/12/514369.html)
