@@ -1,17 +1,23 @@
 # 今日安全资讯（2026-12-02）
 
 - 2Libra
+  - [38 元/年！腾讯云 4 核 4G 特价活动，看到价格我愣了一下](https://2libra.com/post/servers/2yany6R)
   - [【💰】想买个二手笔记本，是闲鱼还是转转合适？](https://2libra.com/post/recommendations/UDsoera)
   - [之前给老人买手机都是 1500 左右的入门型手机，现在突然想买 1-2 年的二手旗舰手机](https://2libra.com/post/phone/XnrluHj)
   - [大量收谷歌 ai ultra 20x 的 100 刀赠金](https://2libra.com/post/ai-tools/ISPaQDz)
   - [巴菲特走了 看看他的战绩吧](https://2libra.com/post/stock-market/laYJrCd)
   - [突然看到新闻说巴菲特去世了。呃，朋友们分享一条投资建议吧](https://2libra.com/post/financial-management/FqGNOsk)
   - [第一次大成功。](https://2libra.com/post/personal-life/fRPU_gm)
+  - [编译 iOS 和 macOS 的应用只能用 macOS 的 XCODE 吗？](https://2libra.com/post/questions/whbsTfp)
   - [谁不知道修路好，谁也不提“占着地是没得补偿的”](https://2libra.com/post/social-observation/dQZ1H4D)
+  - [这个浓眉大眼的也投奔 Rust 了——Laravel 官方发布 Rust 版 Beta](https://2libra.com/post/programming-languages/KsQgmyM)
   - [金币贴回复越晚中奖概率越高？](https://2libra.com/post/forum-function/Mfriu8W)
 - 404 Media
   - [We Are Living in a Golden Era of Stupid Tech Advertisements](https://www.404media.co/the-golden-era-of-bad-tech-ads/)
   - [Who asked for this?](https://www.404media.co/who-asked-for-this/)
+- anildash.com
+  - [How to install an app on your Commodore 64](https://anildash.com/2026/10/08/install-an-app-commodore-64/)
+  - [NYC’s venture capitalists need to love themselves](https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/)
 - Ars Technica
   - [Behold, the trailer for Amazon MGM's live-action Voltron](https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron/)
   - [Best Buy confirms Blu-ray discs are returning to most of its stores](https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/)
@@ -79,6 +85,8 @@
   - [Large CSV imports in Datasette (Datasette Advent Day 1)](https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/)
   - [Quoting Josh Dunsterville](https://simonwillison.net/2026/Dec/1/josh-dunsterville/)
   - [ty 1.0](https://simonwillison.net/2026/Dec/1/ty/)
+- Sploitus.com Exploits RSS Feed
+  - [Exploit for CVE-2026-134019](https://sploitus.com/exploit?id=C6A239E2-B253-588A-B815-56435A9B0A4F&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [AI data startup Eon raises $250M at $7B valuation](https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/)
   - [Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/)
@@ -349,10 +357,15 @@
   - [The Best Google Pixel Phones of 2026: Comparison, Features, and Accessories](https://www.wired.com/story/best-google-pixel-phone/)
   - [The Best Samsung Phones of 2026: Ultra, Fold, Budget](https://www.wired.com/gallery/best-samsung-phones/)
   - [‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI](https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/)
+- 不安全
+  - [reverse-engineering-assistant](https://buaq.net/go-458559.html)
 - 代码审计星球
   - [原域名已变更且将在2024年彻底废弃，请访问 https://govuln.com/news/ 查看新的RSS订阅](https://govuln.com/news/url/x8dB)
 - 安全客
   - [Agent安全危机，瑞数信息击破“致命三要素”](https://www.anquanke.com/post/id/316601)
 - 爱范儿
   - [「股神」巴菲特去世，享年 96 岁：他用一生证明了长期主义](https://www.ifanr.com/1697143?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [保时捷纯电 718 即将发布，用上模拟换挡，就能留住老车迷吗？](https://www.ifanr.com/1697178?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜巴菲特逝世，享年96岁/「词元」「手搓」领衔十大流行语/追觅否认业务停摆两个月](https://www.ifanr.com/1697104?utm_source=rss&utm_medium=rss&utm_campaign)
+- 量子位 QbitAI
+  - [蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿](https://www.qbitai.com/2026/12/514369.html)
