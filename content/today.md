@@ -4,8 +4,12 @@
   - [大量收谷歌 ai ultra 20x 的 100 刀赠金](https://2libra.com/post/ai-gateway/r4Wd4CV)
 - 404 Media
   - [Flock to Layoff More Than a Quarter of Staff After the Company’s ‘Most Challenging’ Year Yet](https://www.404media.co/flock-to-layoff-more-than-a-quarter-of-staff-after-the-companys-most-challenging-year-yet/)
+- anildash.com
+  - [How to install an app on your Commodore 64](https://anildash.com/2026/10/08/install-an-app-commodore-64/)
+  - [NYC’s venture capitalists need to love themselves](https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/)
 - Ars Technica
   - [Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines](https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/)
+  - [Court forces Kalshi to stop offering underage sports gambling in New York](https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/)
   - [Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost](https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/)
 - blog.jim-nielsen.com
   - [A(I)rt-Directed Blog Posts](https://blog.jim-nielsen.com/2026/art-directed-blog-posts/)
@@ -16,41 +20,52 @@
   - [Frozen USD1 from Binance hack returned to exchange](https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Metaplanet expands into US as Bitcoin treasury firms face growing pressure](https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [South Korean parliament passes bill delaying crypto tax until 2029](https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Why Coinbase took its stablecoin rewards case to the Fed](https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - daringfireball.net
   - [Christopher Nolan on Michael Caine](https://deadline.com/2026/12/christopher-nolan-michael-caine-tribute-1237237204/)
 - Der Flounder
   - [Jamf Pro federated accounts versus local accounts](https://derflounder.wordpress.com/2026/12/02/jamf-pro-federated-accounts-versus-local-accounts/)
+- Dhole Moments
+  - [Rumors Will Metastasize](https://soatok.blog/2026/12/02/rumors-will-metastasize/)
 - Hacker News Frontpage
   - [Amber Eye: a Slay the Spire engine approaching top-level play](https://8e9f.github.io/amber_eye/)
   - [B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP](https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396)
   - [Ford Recalls over 700k Cars After Two Deaths from Carbon Monoxide Poisoning](https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8)
   - [Gemini 4 Live and Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)
+  - [How we secure Figma's multiplayer agent platform](https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/)
   - [Kagi Us-East4 Outage](https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95)
   - [Laravel Go](https://github.com/laravel/go)
   - [Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge](https://www.msn.com/en-us/news/other/ar-AA2ixkub)
 - infosecurity-magazine.com
   - [DevGating PyPI Malware Hides Until it Reaches Developers](https://www.infosecurity-magazine.com/news/devgating-pypi-malware-devs/)
+- Linux Foundation Blogs
+  - [Navigating AI and Digital Sovereignty Through Open Governance: Perspectives on the 2026 State of Open Source in Europe Report](https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report)
 - TechCrunch
   - [AI software factories still need human help, says Sonar CEO Tariq Shaukat](https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/)
   - [Android’s new voice broadcasting feature could make noisy places more accessible](https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/)
+  - [Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/)
   - [Flock to lay off 28% of its staff](https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/)
   - [Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients](https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/)
   - [Instagram cracks down on undisclosed realistic AI-generated content](https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/)
   - [Mastodon redesigns its app, putting custom feeds in the spotlight](https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/)
   - [Nvidia CEO Jensen Huang’s hearing in a word: Yikes](https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/)
   - [Perplexity caught an autonomous AI hacker trying to steal tokens](https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/)
+  - [Someone made a website to help you find your Spotify Wrapped Audio Twin](https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/)
   - [Twitch CEO Dan Clancy is stepping down after nearly four years at the helm](https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/)
 - The Block
   - [Alpaca wins FINRA approval to custody and clear tokenized stocks](https://www.theblock.co/news/regulation/2026-12-02-alpaca-finra-approval-custody-clear-tokenized-stocks-449510)
   - [B2C2 wins BitLicense for New York OTC crypto trading](https://www.theblock.co/news/regulation/2026-12-02-b2c2-wins-bitlicense-for-new-york-otc-crypto-trading-449011)
+  - [California AG sues Kalshi, accusing the prediction market of putting ‘a casino inside consumers’ pockets’](https://www.theblock.co/news/regulation/2026-12-02-california-ag-sues-kalshi-accusing-prediction-market-putting-casino-inside-consumers-pockets-449540)
   - [CryptoQuant says bitcoin price could fall toward $50,000 if demand stays weak](https://www.theblock.co/news/markets/2026-12-02-cryptoquant-bitcoin-price-could-fall-50000-if-demand-stays-weak-449531)
   - [GoMining buys first wholly owned US Bitcoin mine in Texas for $7 million](https://www.theblock.co/news/business/2026-12-02-gomining-buys-texas-bitcoin-mining-facility-reeves-county-449514)
   - [NSA urges faster post-quantum shift as crypto weighs Anthropic’s lattice research](https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534)
   - [Telegram adds Gram staking and AI agent, backs TON prediction market in ‘new era’ overhaul](https://www.theblock.co/news/ecosystems/2026-12-02-telegram-adds-gram-staking-backs-ton-prediction-market-new-era-overhaul-449524)
 - The Decoder
+  - [Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake](https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/)
   - [Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate](https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/)
   - [Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof](https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/)
 - The Verge
+  - [Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects](https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale)
   - [Instagram bans ‘unlabeled realistic AI content’ from recommendations](https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked)
   - [Jensen Huang&#8217;s 11-hour crash course on how to lose friends and alienate Congress](https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress)
   - [Mastodon launches a big update with pop-out composer and a visual refresh](https://www.theverge.com/tech/1048839/mastodon-redesign-5-update)
