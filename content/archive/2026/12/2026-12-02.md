@@ -4,6 +4,7 @@
   - [38 元/年！腾讯云 4 核 4G 特价活动，看到价格我愣了一下](https://2libra.com/post/servers/2yany6R)
   - [Agy 额度不够用，Gemini 额度用不完](https://2libra.com/post/ai-programming/VD0EZNs)
   - [docker 有什么好玩的容器吗？](https://2libra.com/post/tech-qa/uJn1iXf)
+  - [Povnomad 100mb 7 天 52 国含中国大陆免绑卡](https://2libra.com/post/deal-hunter/3ut_5I2)
   - [【💰】大家都关注巴菲特，很少人关注迈克尔凯恩](https://2libra.com/post/hotspot-tracking/mvEOJK1)
   - [【💰】想买个二手笔记本，是闲鱼还是转转合适？](https://2libra.com/post/recommendations/UDsoera)
   - [【💰】现在大家都在哪充话费啊？ ！！！](https://2libra.com/post/recommendations/5guBzU0)
@@ -67,10 +68,12 @@
   - [New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?](https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [New York judge bars Kalshi from offering sports contracts to under-21s](https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Nvidia CEO faces closed-door congressional panel over China security concerns](https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Trump-backed World Liberty faces OCC review over USD1 depeg](https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Warren Buffett, billionaire investor and Berkshire icon, dies at 96](https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CyberNews
   - [Accenture faces new ransomware claims over alleged 35GB data leak](https://cybernews.com/security/accenture-inc-ransom-claims-data-breach/)
   - [European Commission sets its sights on becoming a global leader in AI](https://cybernews.com/ai-news/european-commission-ai-global-leader/)
+  - [Hackers claim to leak 2.1 million US mental health patients’ data](https://cybernews.com/security/lifestance-data-leak-claims/)
   - [Hackers use AI to steal 125K sensitive files from Canadian government](https://cybernews.com/security/hackers-steal-125000-files-canadian-government/)
   - [Meta agrees to easier reporting of illegal content following EU pressure](https://cybernews.com/tech/meta-illegal-content-reporting/)
   - [Ofcom hits porn sites with $1.1M in fines over age verification failures](https://cybernews.com/news/ofcom-fines-porn-sites-age-checks/)
@@ -102,6 +105,7 @@
   - [We detail the cost of a story, and how it's gone since we removed the paywall](https://www.sltrib.com/annual-report-2026/)
 - infosecurity-magazine.com
   - [FBI Launches Countershift to Combat AI Cyber-Attacks Using ARTEX-Like Tools](https://www.infosecurity-magazine.com/news/fbi-countershift-combat-ai/)
+  - [FCA Chief Warns UK Financial Sector Not Ready for Cyber Crisis](https://www.infosecurity-magazine.com/news/fca-dont-wait-crisis-before/)
   - [Highest Paid US CISOs Earn Seven Times the Median Salary](https://www.infosecurity-magazine.com/news/us-ciso-salaries-drop/)
   - [UK Security Agencies Warn of Major Shift in AI’s Offensive Capabilities](https://www.infosecurity-magazine.com/news/uk-security-agencies-warn-shift/)
 - Kali Linux Tutorials
@@ -115,6 +119,8 @@
   - [NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines](https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/)
 - OpenAI Blog
   - [OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026)
+- pluralistic.net
+  - [Pluralistic: Every book I reviewed in 2026 (02 Dec 2026)](https://pluralistic.net/2026/12/02/too-busy-writing/)
 - Shubham Shah
   - [can we stop with the vulnerability fear, uncertainty and doubt, please](https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/)
 - simonwillison.net
@@ -149,7 +155,9 @@
   - [Bitcoin ETFs bleed record $6.2 billion in November, Fidelity confirms Hyperliquid Fund trust, and more](https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336)
   - [Coinbase, Bitget and more react to Anthropic’s quantum research, urge crypto industry to keep testing cryptographic defenses](https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317)
   - [Democrats Horsford and Gottheimer see a path to reviving the Clarity Act in 2027](https://www.theblock.co/news/regulation/2026-12-01-democrats-horsford-gottheimer-reviving-clarity-act-2027-448271)
+  - [FDIC chair says insurance fund should not cover uninsured stablecoin-issuing bank failures](https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003)
   - [Fidelity confirms Hyperliquid Fund trust filing, stays quiet on spot HYPE ETF plans](https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272)
+  - [New York court adopts Kalshi’s proposal limiting sports prediction markets to users 21 and older](https://www.theblock.co/news/regulation/2026-12-02-new-york-court-adopts-kalshi-age-limit-448999)
   - [Senate panel advances Trump’s SEC nominees Johnson and Levine to full Senate vote](https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324)
   - [US OCC will examine World Liberty Financial’s USD1 stablecoin following depegging and Dolomite concerns, Comptroller Gould says](https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986)
   - [World Liberty Financial clears remaining Dolomite loan debt as WLFI token rebounds 33%](https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257)
@@ -567,6 +575,7 @@
 - Wired
   - [193 Best Cyber Monday Deals (2026) to Shop Before They Disappear](https://www.wired.com/story/best-cyber-monday-deals-12-1-2026/)
   - [7 Best Android Phones of 2026, Tested and Reviewed](https://www.wired.com/gallery/best-android-phones/)
+  - [AI Has So Many Problems. Local AI Might Solve Them All](https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/)
   - [Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date](https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/)
   - [Before You Pack for the Holidays, Check These Travel Tuesday Luggage Deals (2026)](https://www.wired.com/story/travel-tuesday-deals-2026/)
   - [Death Valley Got More Rain Today Than It Normally Does in a Year](https://www.wired.com/story/death-valley-got-as-much-rain-today-as-it-normally-does-in-a-year/)
@@ -588,6 +597,7 @@
   - [沃伦·巴菲特去世，享年 96 岁](https://www.solidot.org/story?sid=86047)
 - 安全客
   - [Agent安全危机，瑞数信息击破“致命三要素”](https://www.anquanke.com/post/id/316601)
+  - [AI黑客11分钟打穿服务器，全程没人按过一次回车](https://www.anquanke.com/post/id/316609)
 - 爱范儿
   - [「股神」巴菲特去世，享年 96 岁：他用一生证明了长期主义](https://www.ifanr.com/1697143?utm_source=rss&utm_medium=rss&utm_campaign)
   - [保时捷纯电 718 即将发布，用上模拟换挡，就能留住老车迷吗？](https://www.ifanr.com/1697178?utm_source=rss&utm_medium=rss&utm_campaign)
