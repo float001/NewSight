@@ -2,11 +2,14 @@
 
 - 2Libra
   - [38 元/年！腾讯云 4 核 4G 特价活动，看到价格我愣了一下](https://2libra.com/post/servers/2yany6R)
+  - [docker 有什么好玩的容器吗？](https://2libra.com/post/tech-qa/uJn1iXf)
   - [【💰】大家都关注巴菲特，很少人关注迈克尔凯恩](https://2libra.com/post/hotspot-tracking/mvEOJK1)
   - [【💰】想买个二手笔记本，是闲鱼还是转转合适？](https://2libra.com/post/recommendations/UDsoera)
+  - [【💰】谁家的 codingplan 性价比高一些](https://2libra.com/post/ai-programming/PqVS3yE)
   - [之前给老人买手机都是 1500 左右的入门型手机，现在突然想买 1-2 年的二手旗舰手机](https://2libra.com/post/phone/XnrluHj)
   - [大量收谷歌 ai ultra 20x 的 100 刀赠金](https://2libra.com/post/ai-tools/ISPaQDz)
   - [巴菲特走了 看看他的战绩吧](https://2libra.com/post/stock-market/laYJrCd)
+  - [怎么让 AI 在编程时解决需求冲突的？](https://2libra.com/post/ai-programming/X5J0Py5)
   - [新手小白摄影入门----求推荐教程](https://2libra.com/post/photography/kWHMkCC)
   - [江西菜实在是太辣辣辣辣辣了](https://2libra.com/post/personal-life/Fc2EyGp)
   - [现在 AI 发展这么快，新出的互联网工种会不会更容易被淘汰？](https://2libra.com/post/job-hunting/qD11u-z)
@@ -52,6 +55,10 @@
   - [Warren Buffett, billionaire investor and Berkshire icon, dies at 96](https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CyberNews
   - [European Commission sets its sights on becoming a global leader in AI](https://cybernews.com/ai-news/european-commission-ai-global-leader/)
+  - [Hackers use AI to steal 125K sensitive files from Canadian government](https://cybernews.com/security/hackers-steal-125000-files-canadian-government/)
+  - [Meta agrees to easier reporting of illegal content following EU pressure](https://cybernews.com/tech/meta-illegal-content-reporting/)
+  - [Ofcom hits porn sites with $1.1M in fines over age verification failures](https://cybernews.com/news/ofcom-fines-porn-sites-age-checks/)
+  - [UK man jailed for 14 years for leading online network that blackmailed young girls](https://cybernews.com/cybercrime/com-network-leader-mensforth-sentenced/)
   - [Wolters Kluwer investigating security incident, impact on customer data still unknown](https://cybernews.com/security/wolters-kluwer-security-incident/)
 - daringfireball.net
   - [Can Apple TV 4K + 4 HomePods Replace a Real Soundbar?](https://www.youtube.com/watch?v=2TFjTjwoOdc)
@@ -59,8 +66,11 @@
   - [Michael Caine Dies at 93](https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html?unlocked_article_code=1.UlE.m8Ww.5zzFQOu4zsMl)
   - [Warren Buffett Dies at Age 96](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html?taid=6b0f5221c5a9b0000128f166)
 - darkreading
+  - [API Security Weaknesses Trigger Massive Welfare Fraud in South Africa](https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa)
   - [ArtexPot Looks to Turn Tables on AI Pen Testing Tool](https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool)
   - [Canada Spots AI Threats to Government Networks](https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks)
+- defend.network
+  - [CISA AI-attack alert, easyDNS breach, Docker Sandboxes key leak](https://defend.network/briefings/cisa-ai-attacks-easydns-breach-docker-sandboxes-2026-12-02.html)
 - Google DeepMind Blog
   - [Accurate scientific data curation and citation verification with Google Antigravity](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/)
   - [CellGemma: Predicting cell responses to help accelerate cancer research](https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/)
@@ -94,12 +104,14 @@
   - [Quoting Josh Dunsterville](https://simonwillison.net/2026/Dec/1/josh-dunsterville/)
   - [ty 1.0](https://simonwillison.net/2026/Dec/1/ty/)
 - Sploitus.com Exploits RSS Feed
+  - [Exploit for CVE-2026-124997](https://sploitus.com/exploit?id=305D0604-8594-5B68-800B-EE78F7EB1122&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-134019](https://sploitus.com/exploit?id=C6A239E2-B253-588A-B815-56435A9B0A4F&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [AI data startup Eon raises $250M at $7B valuation](https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/)
   - [Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/)
   - [Bolt moves in as Bird pulls scooters from dozens of cities](https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/)
   - [Disney+ and Hulu officially merge into one streaming app](https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/)
+  - [Europe’s Planet A looks beyond climate tech with new $215M fund](https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/)
   - [Google expands its tools for publishers as search traffic dries up](https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/)
   - [Google fixes Authenticator bug that locked iPhone users out of their accounts](https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/)
   - [Meta’s Muse Charm is officially on sale](https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/)
@@ -120,6 +132,7 @@
   - [Democrats Horsford and Gottheimer see a path to reviving the Clarity Act in 2027](https://www.theblock.co/news/regulation/2026-12-01-democrats-horsford-gottheimer-reviving-clarity-act-2027-448271)
   - [Fidelity confirms Hyperliquid Fund trust filing, stays quiet on spot HYPE ETF plans](https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272)
   - [Senate panel advances Trump’s SEC nominees Johnson and Levine to full Senate vote](https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324)
+  - [US OCC will examine World Liberty Financial’s USD1 stablecoin following depegging and Dolomite concerns, Comptroller Gould says](https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986)
   - [World Liberty Financial clears remaining Dolomite loan debt as WLFI token rebounds 33%](https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257)
 - The Decoder
   - [Amazon pitches open-weight model Ergo against China's top AI, but restricts resellers above $20 million](https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/)
@@ -442,11 +455,14 @@
   - [‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI](https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/)
 - 不安全
   - [reverse-engineering-assistant](https://buaq.net/go-458559.html)
+  - [satmux – 为飞机上的 Wi-Fi 加速，最高提速5.2倍](https://buaq.net/go-458589.html)
   - [贡水大拐弯](https://buaq.net/go-458583.html)
 - 代码审计星球
   - [原域名已变更且将在2024年彻底废弃，请访问 https://govuln.com/news/ 查看新的RSS订阅](https://govuln.com/news/url/x8dB)
 - 博客
   - [贡水大拐弯](https://dyrnq.com/%e8%b4%a1%e6%b0%b4%e5%a4%a7%e6%8b%90%e5%bc%af/)
+- 奇客Solidot–传递最新科技情报
+  - [沃伦·巴菲特去世，享年 96 岁](https://www.solidot.org/story?sid=86047)
 - 安全客
   - [Agent安全危机，瑞数信息击破“致命三要素”](https://www.anquanke.com/post/id/316601)
 - 爱范儿
