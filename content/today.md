@@ -2,10 +2,12 @@
 
 - 2Libra
   - [38 元/年！腾讯云 4 核 4G 特价活动，看到价格我愣了一下](https://2libra.com/post/servers/2yany6R)
+  - [【💰】大家都关注巴菲特，很少人关注迈克尔凯恩](https://2libra.com/post/hotspot-tracking/mvEOJK1)
   - [【💰】想买个二手笔记本，是闲鱼还是转转合适？](https://2libra.com/post/recommendations/UDsoera)
   - [之前给老人买手机都是 1500 左右的入门型手机，现在突然想买 1-2 年的二手旗舰手机](https://2libra.com/post/phone/XnrluHj)
   - [大量收谷歌 ai ultra 20x 的 100 刀赠金](https://2libra.com/post/ai-tools/ISPaQDz)
   - [巴菲特走了 看看他的战绩吧](https://2libra.com/post/stock-market/laYJrCd)
+  - [江西菜实在是太辣辣辣辣辣了](https://2libra.com/post/personal-life/Fc2EyGp)
   - [突然看到新闻说巴菲特去世了。呃，朋友们分享一条投资建议吧](https://2libra.com/post/financial-management/FqGNOsk)
   - [第一次大成功。](https://2libra.com/post/personal-life/fRPU_gm)
   - [编译 iOS 和 macOS 的应用只能用 macOS 的 XCODE 吗？](https://2libra.com/post/questions/whbsTfp)
@@ -42,6 +44,7 @@
   - [Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date](https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?](https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [New York judge bars Kalshi from offering sports contracts to under-21s](https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Nvidia CEO faces closed-door congressional panel over China security concerns](https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Warren Buffett, billionaire investor and Berkshire icon, dies at 96](https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CyberNews
@@ -139,6 +142,8 @@
   - [Threads will let you suggest and vote for new communities](https://www.theverge.com/tech/1048128/threads-vote-new-communities)
   - [Wrapped 2026: the annual app recaps are back again](https://www.theverge.com/tech/1048242/wrapped-2026-spotify-youtube-data-recaps)
   - [Xbox finds a way forward for its Blade game and Arkane](https://www.theverge.com/tech/1047869/xbox-arkane-lyon-blade-buyer-notepad)
+- Vulnerabilities and Threat Research – Qualys Security Blog
+  - [Blueprint Inheritance Abuse in Entra Agent ID: A Hidden Attack Surface](https://blog.qualys.com/category/qualys-insights)
 - Vulners.com RSS Feed
   - [CGA-28GQ-M9R4-WWRM](https://vulners.com/osv_cga/OSV:CGA-28GQ-M9R4-WWRM?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CGA-2GCQ-WGMV-P4VV](https://vulners.com/osv_cga/OSV:CGA-2GCQ-WGMV-P4VV?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -402,5 +407,6 @@
   - [「股神」巴菲特去世，享年 96 岁：他用一生证明了长期主义](https://www.ifanr.com/1697143?utm_source=rss&utm_medium=rss&utm_campaign)
   - [保时捷纯电 718 即将发布，用上模拟换挡，就能留住老车迷吗？](https://www.ifanr.com/1697178?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜巴菲特逝世，享年96岁/「词元」「手搓」领衔十大流行语/追觅否认业务停摆两个月](https://www.ifanr.com/1697104?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [骁龙与野生生物影像年赛合作的第 7 年，我看到了影像创作的自由边界被再一次拓宽了](https://www.ifanr.com/1697383?utm_source=rss&utm_medium=rss&utm_campaign)
 - 量子位 QbitAI
   - [蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿](https://www.qbitai.com/2026/12/514369.html)
