@@ -2,8 +2,10 @@
 
 - 2Libra
   - [2026-12-03 移动灵犀话费](https://2libra.com/post/deal-hunter/C5IAEBF)
+  - [codex 桌面 app 好像变得有点臃肿啊](https://2libra.com/post/ai-programming/ZmBfaJo)
   - [Ollama 的套餐如何](https://2libra.com/post/vibe-coding/0JTR1Zb)
   - [【2libra-dex】2Libra 第三方图鉴支持查看徽章达标进展。](https://2libra.com/post/forum-function/MQ9Nlgm)
+  - [【兑换码】分享个 Muse 邀请码，附注册方式](https://2libra.com/post/promotion/J6MHEmy)
   - [今天 codex 会重置吗？](https://2libra.com/post/ai-programming/48yrHHx)
   - [半夜跟豆包聊了一个小时](https://2libra.com/post/ai-tools/5u-aoHP)
   - [大量收谷歌 ai ultra 20x 的 100 刀赠金](https://2libra.com/post/ai-gateway/r4Wd4CV)
@@ -40,6 +42,9 @@
   - [NSA urges immediate shift to quantum-resistant security after AI breakthroughs](https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [South Korean parliament passes bill delaying crypto tax until 2029](https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Why Coinbase took its stablecoin rewards case to the Fed](https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+- Cyber Kendra
+  - [Perplexity Blocks Autonomous AI Attack Hunting Bedrock Keys](https://www.cyberkendra.com/2026/12/perplexity-autonomous-ai-agent-attack-cairn-bedrock.html)
+  - [vBulletin2Shell: Public Exploit for CVE-2026-137330 Lets Unauthenticated Attackers Take Over Forums](https://www.cyberkendra.com/2026/12/vbulletin2shell-cve-2026-137330-rce.html)
 - daringfireball.net
   - [Christopher Nolan on Michael Caine](https://deadline.com/2026/12/christopher-nolan-michael-caine-tribute-1237237204/)
   - [Jensen Huang’s Full Prepared Statement for Closed-Door Session With Lawmakers](https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-statement-for-closed-door-session-with-lawmakers)
@@ -64,14 +69,18 @@
   - [DevGating PyPI Malware Hides Until it Reaches Developers](https://www.infosecurity-magazine.com/news/devgating-pypi-malware-devs/)
 - johndcook.com
   - [Prepper Cryptography](https://www.johndcook.com/blog/2026/12/02/prepper-cryptography/)
+  - [Privacy horse trading](https://www.johndcook.com/blog/2026/12/02/privacy-horse-trading/)
+  - [The invariant subspace problem](https://www.johndcook.com/blog/2026/12/02/the-invariant-subspace-problem/)
 - Linux Foundation Blogs
   - [Navigating AI and Digital Sovereignty Through Open Governance: Perspectives on the 2026 State of Open Source in Europe Report](https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report)
 - NVIDIA AI Blog
   - [‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year](https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/)
 - rtl-sdr.com
+  - [AirBear: A Free Offline ADS-B and APRS Map for iPhone, iPad, Mac and Vision Pro That Uses Your Own Receiver](https://www.rtl-sdr.com/airbear-a-free-offline-ads-b-and-aprs-map-for-iphone-ipad-mac-and-vision-pro-that-uses-your-own-receiver/)
   - [BlueWatch 2.0: Passive Neighborhood Radio Monitor Adds RTL-SDR and HackRF Support](https://www.rtl-sdr.com/bluewatch-2-0-passive-neighborhood-radio-monitor-adds-rtl-sdr-and-hackrf-support/)
   - [GlobalScanRX: A Self-Hosted RTL-SDR Scanner that Automatically Detects, Records and Plays Back Transmissions](https://www.rtl-sdr.com/globalscanrx-a-self-hosted-rtl-sdr-scanner-that-automatically-detects-records-and-plays-back-transmissions/)
   - [New SDR# Plugins Add Native Support for the ELAD TM-2 and Contour Shuttle Controllers](https://www.rtl-sdr.com/new-sdr-plugins-add-native-support-for-the-elad-tm-2-and-contour-shuttle-controllers/)
+  - [Wavescribe: Transcribe, Translate and Search Radio Broadcasts with RTL-SDRs and Local AI on Apple Silicon Macs](https://www.rtl-sdr.com/wavescribe-transcribe-translate-and-search-radio-broadcasts-with-rtl-sdrs-and-local-ai-on-apple-silicon-macs/)
 - TechCrunch
   - [AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend](https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/)
   - [AI software factories still need human help, says Sonar CEO Tariq Shaukat](https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/)
@@ -84,6 +93,7 @@
   - [Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed](https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/)
   - [Mastodon redesigns its app, putting custom feeds in the spotlight](https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/)
   - [Nvidia CEO Jensen Huang’s hearing in a word: Yikes](https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/)
+  - [OpenAI reverses Cursor cutoff after new deal with SpaceX](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/)
   - [Perplexity caught an autonomous AI hacker trying to steal tokens](https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/)
   - [Someone made a website to help you find your Spotify Wrapped Audio Twin](https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/)
   - [Twitch CEO Dan Clancy is stepping down after nearly four years at the helm](https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/)
@@ -108,6 +118,7 @@
   - [Instagram bans ‘unlabeled realistic AI content’ from recommendations](https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked)
   - [Jensen Huang&#8217;s 11-hour crash course on how to lose friends and alienate Congress](https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress)
   - [Mastodon launches a big update with pop-out composer and a visual refresh](https://www.theverge.com/tech/1048839/mastodon-redesign-5-update)
+  - [Nvidia’s head lawyer just made Jensen Huang look even worse](https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview)
   - [This big and bold Bose Bluetooth speaker is $120 off right now](https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale)
   - [Twitch’s CEO is stepping down](https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down)
   - [Want to do your own peptide research? There’s a data problem](https://www.theverge.com/column/1048823/optimizer-gray-market-peptide-data-gap)
@@ -351,9 +362,12 @@
   - [The US Government Waged a ‘Campaign of Terror’ in Minnesota](https://www.wired.com/story/the-us-government-waged-a-campaign-of-terror-in-minnesota/)
   - [They Fatally Shot People. One Killed a Dog. DHS Hired Them Anyway](https://www.wired.com/story/they-fatally-shot-people-one-killed-a-dog-dhs-hired-them-anyway/)
 - 不安全
+  - [AirBear: A Free Offline ADS-B and APRS Map for iPhone, iPad, Mac and Vision Pro That Uses Your Own Receiver](https://buaq.net/go-458831.html)
+  - [axiom](https://buaq.net/go-458835.html)
   - [R星再次对GTA6非官方移植版出手 约有3400个仓库因版权投诉而被封禁](https://buaq.net/go-458819.html)
 - 博客
   - [diff Image mirror](https://dyrnq.com/diff-image-mirror/)
+  - [九寺](https://dyrnq.com/%e4%b9%9d%e5%af%ba/)
   - [李克用与曹操](https://dyrnq.com/%e6%9d%8e%e5%85%8b%e7%94%a8%e4%b8%8e%e6%9b%b9%e6%93%8d/)
 - 奇客Solidot–传递最新科技情报
   - [玩家在 Steam 上减少原价购买游戏](https://www.solidot.org/story?sid=86058)
