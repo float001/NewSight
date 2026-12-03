@@ -21,6 +21,7 @@
   - [墨雪飘影远程更新了，支持网页主控、安卓被控、现代化 UI](https://2libra.com/post/open-source-sharing/kLNwXm9)
   - [大家在生活中会试图用意念操控某件事吗？](https://2libra.com/post/idea/2drNXZL)
   - [大量收谷歌 ai ultra 20x 的 100 刀赠金](https://2libra.com/post/ai-gateway/r4Wd4CV)
+  - [密码学安全性不在，引起恐慌抛售](https://2libra.com/post/cryptocurrency/hkM4RSt)
   - [开发一个 Awesome 2Libra 如何？](https://2libra.com/post/forum-function/ttAYBVB)
   - [开源了一个 macOS 原生多窗口画中画的小工具-FloPiP](https://2libra.com/post/open-source-sharing/_xlxoMu)
   - [忽冷忽热徽章集合！已经 12 月了，广东这天气就像 6 月份。](https://2libra.com/post/slacking-off/YaWumXO)
@@ -39,6 +40,7 @@
   - [金币受到改动的方式：徽章与潘多拉](https://2libra.com/post/forum-function/SJWM5Su)
 - 404 Media
   - [Flock to Layoff More Than a Quarter of Staff After the Company’s ‘Most Challenging’ Year Yet](https://www.404media.co/flock-to-layoff-more-than-a-quarter-of-staff-after-the-companys-most-challenging-year-yet/)
+  - [Graphic Designer for ISIS Sentenced to 15 Years in Prison](https://www.404media.co/graphic-designer-for-isis-sentenced-to-15-years-in-prison/)
 - anildash.com
   - [How to install an app on your Commodore 64](https://anildash.com/2026/10/08/install-an-app-commodore-64/)
   - [NYC’s venture capitalists need to love themselves](https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/)
@@ -47,6 +49,8 @@
   - [Amazon just broke its own record for the largest launch contract in history](https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/)
   - [AMD gives Ryzen 8000 lineup a second run with 7 new variants](https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/)
   - [Court forces Kalshi to stop offering underage sports gambling in New York](https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/)
+  - [Flock cuts 28% of its workforce as surveillance backlash grows](https://arstechnica.com/tech-policy/2026/12/flock-cuts-28-of-its-workforce-as-surveillance-backlash-grows/)
+  - [Ford recalls 704,000 light trucks after two deaths from carbon monoxide](https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/)
   - [Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost](https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/)
   - [Independent test shows Army detonation didn’t spread lead through Iowa](https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/)
   - [Our 24 favorite Michael Caine performances](https://arstechnica.com/culture/2026/12/our-24-favorite-michael-caine-performances/)
@@ -70,6 +74,7 @@
   - [Metaplanet expands into US as Bitcoin treasury firms face growing pressure](https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [NSA urges immediate shift to quantum-resistant security after AI breakthroughs](https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Quantum fears flare as 650 BTC moves after nearly 17 years of dormancy](https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Sky co-founder resigns as foundation director after liquidity crunch](https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [South Korean parliament passes bill delaying crypto tax until 2029](https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Why Coinbase took its stablecoin rewards case to the Fed](https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
@@ -84,6 +89,7 @@
   - [Hackers can bypass Linux firewalls with crafted IPv6 packets: critical kernel flaw discovered](https://cybernews.com/security/linux-kernel-netfilter-ipv6-firewall-bypass/)
   - [Nvidia hit by hackers: INC Ransom claims massive theft of 650 GB, including proprietary blueprints](https://cybernews.com/security/nvidia-confidential-data-stolen-inc-ransom/)
   - [Security firm tracked guards every two minutes, now faces €2 million fine](https://cybernews.com/news/italy-sicuritalia-security-guard-tracking-fine/)
+  - [UK wants hospitals and schools to stop paying hackers](https://cybernews.com/security/uk-ransomware-payment-ban/)
   - [Your private chats, scanned? 629 experts warn against EU proposal](https://cybernews.com/privacy/eu-chat-control-encryption-privacy-experts/)
   - [“No longer a drill” – Cloudflare CEO urges action on NSA encryption warning](https://cybernews.com/security/encryption-warning-cloudflare/)
 - daringfireball.net
@@ -105,6 +111,7 @@
   - [Amber Eye: a Slay the Spire engine approaching top-level play](https://8e9f.github.io/amber_eye/)
   - [Anatomy of an AI Kill Chain](https://ai-killchain.airwars.org)
   - [B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP](https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396)
+  - [Bayer's 'Feed a Bee' campaign was used to fight bee protections](https://www.grilled.media/feed-a-bee/)
   - [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/)
   - [Ford Recalls over 700k Cars After Two Deaths from Carbon Monoxide Poisoning](https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8)
   - [Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)](https://data.yappman.com/shelf-price-index/)
@@ -155,10 +162,12 @@
 - Sploitus.com Exploits RSS Feed
   - [Exploit for CVE-2026-116591](https://sploitus.com/exploit?id=377469EC-F77F-5577-8ABD-01EB4511DAAE&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-137330](https://sploitus.com/exploit?id=F2E76E94-A815-5FFE-ACFC-E5DF22FA4A64&utm_source=rss&utm_medium=rss)
+  - [Exploit for Missing Authentication for Critical Function in Langflow](https://sploitus.com/exploit?id=82FDEF6D-E094-57B6-B8BF-655DF3DEEA6B&utm_source=rss&utm_medium=rss)
   - [hse-homework-poc exploit](https://sploitus.com/exploit?id=99AEE495-9B26-5CB2-B1DF-B03425EE0811&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend](https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/)
   - [AI software factories still need human help, says Sonar CEO Tariq Shaukat](https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/)
+  - [Amid reorganization, Automattic buys an AI design tool for WordPress](https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/)
   - [Android’s new voice broadcasting feature could make noisy places more accessible](https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/)
   - [Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores](https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/)
   - [Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/)
@@ -189,18 +198,23 @@
   - [GoMining buys first wholly owned US Bitcoin mine in Texas for $7 million](https://www.theblock.co/news/business/2026-12-02-gomining-buys-texas-bitcoin-mining-facility-reeves-county-449514)
   - [Lido expands into lending with checks for stolen crypto collateral](https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643)
   - [NSA urges faster post-quantum shift as crypto weighs Anthropic’s lattice research](https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534)
+  - [Strategy, Coinbase shares plunge as bitcoin hits realized price for first time since 2023](https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656)
   - [Telegram adds Gram staking and AI agent, backs TON prediction market in ‘new era’ overhaul](https://www.theblock.co/news/ecosystems/2026-12-02-telegram-adds-gram-staking-backs-ton-prediction-market-new-era-overhaul-449524)
   - [Trump Media borrowed $450 million from Coinbase and Blockchain.com to pay off $883.5 million in debt: filing](https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605)
   - [Upbit co-founder to resign over ‘excessive’ regulations blocking innovation in South Korea: report](https://www.theblock.co/news/regulation/2026-12-03-upbit-co-founder-to-resign-449619)
   - [Wintermute joins Alpaca network to mint and redeem tokenized US equities 24/7](https://www.theblock.co/news/business/2026-12-03-wintermute-joins-alpaca-network-to-mint-and-redeem-tokenized-us-equities-24-7-449634)
   - [‘Our focus right now is with the regulators,’ Ripple’s Alderoty says as crypto recalibrates its Washington strategy](https://www.theblock.co/news/regulation/2026-12-02-our-focus-now-with-regulators-ripples-alderoty-says-crypto-recalibrates-washington-strategy-449554)
 - The Decoder
+  - [Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning](https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/)
   - [Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake](https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/)
   - [Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate](https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/)
+  - [Leading AI models are becoming increasingly difficult to monitor](https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/)
   - [NSA, CISA, and ONCD warn of AI risks to current encryption systems](https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/)
   - [Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof](https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/)
 - The Verge
   - [Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption](https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement)
+  - [Backbone made a free PC game streaming app for phones and TVs, and it rules](https://www.theverge.com/tech/1048236/backbone-pc-remote-play-streaming-apple-tv-roku-hands-on)
+  - [Backbone’s PlayStation-friendly mobile controller now looks more like a DualShock](https://www.theverge.com/tech/1048953/backbone-neo-playstation-mobile-controller-ios-android-pc-streaming)
   - [Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects](https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale)
   - [GameStop is auctioning off the ‘Game Informer Vault’](https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction)
   - [Google Meet&#8217;s new &#8216;Capturing&#8217; badge shows a call is being recorded](https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed)
@@ -781,6 +795,7 @@
   - [NSA 建议立即转向后量子加密](https://www.solidot.org/story?sid=86060)
   - [中国游戏市场收入今年预计突破 3700 亿](https://www.solidot.org/story?sid=86067)
   - [小行星 Bennu 发现含磷化合物](https://www.solidot.org/story?sid=86059)
+  - [水熊虫如何在无水条件下存活 30 年](https://www.solidot.org/story?sid=86071)
   - [玩家在 Steam 上减少原价购买游戏](https://www.solidot.org/story?sid=86058)
   - [美国男性的睾酮水平过去十年略有上升](https://www.solidot.org/story?sid=86069)
 - 爱范儿
