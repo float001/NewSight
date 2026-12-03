@@ -20,6 +20,7 @@
   - [大量收谷歌 ai ultra 20x 的 100 刀赠金](https://2libra.com/post/ai-gateway/r4Wd4CV)
   - [开发一个 Awesome 2Libra 如何？](https://2libra.com/post/forum-function/ttAYBVB)
   - [开源了一个 macOS 原生多窗口画中画的小工具-FloPiP](https://2libra.com/post/open-source-sharing/_xlxoMu)
+  - [忽冷忽热徽章集合！已经 12 月了，广东这天气就像 6 月份。](https://2libra.com/post/slacking-off/YaWumXO)
   - [我已经连续 5 天签到大失败了](https://2libra.com/post/forum-function/AcrEk-4)
   - [本月 OpenCode 用了 8.072B 的 token，你们用了夺少](https://2libra.com/post/ai-programming/vTAT6i4)
   - [每天拉屎多长时间合适（带薪）](https://2libra.com/post/touch-fish/Rb8oBqe)
@@ -48,6 +49,7 @@
   - [How LLMs See a Picture](https://blog.bytebytego.com/p/how-llms-see-a-picture)
 - CoinTelegraph
   - [ApeCoin drops 18% after exploiter turns 1 APE into $9.9M](https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Bitcoin breaks below $56K after NSA urges quantum security upgrade](https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks](https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Brazil probes former economy minister over alleged crypto Ponzi scheme: Report](https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [California becomes 14th state to sue Kalshi over sports contracts](https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -61,9 +63,14 @@
 - Cyber Kendra
   - [Perplexity Blocks Autonomous AI Attack Hunting Bedrock Keys](https://www.cyberkendra.com/2026/12/perplexity-autonomous-ai-agent-attack-cairn-bedrock.html)
   - [vBulletin2Shell: Public Exploit for CVE-2026-137330 Lets Unauthenticated Attackers Take Over Forums](https://www.cyberkendra.com/2026/12/vbulletin2shell-cve-2026-137330-rce.html)
+- CyberNews
+  - [Nvidia hit by hackers: INC Ransom claims massive theft of 650 GB, including proprietary blueprints](https://cybernews.com/security/nvidia-confidential-data-stolen-inc-ransom/)
+  - [“No longer a drill” – Cloudflare CEO urges action on NSA encryption warning](https://cybernews.com/security/encryption-warning-cloudflare/)
 - daringfireball.net
   - [Christopher Nolan on Michael Caine](https://deadline.com/2026/12/christopher-nolan-michael-caine-tribute-1237237204/)
   - [Jensen Huang’s Full Prepared Statement for Closed-Door Session With Lawmakers](https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-statement-for-closed-door-session-with-lawmakers)
+- darkreading
+  - [Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'](https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms)
 - defend.network
   - [Canada NEXCOL breach, ARTEX AI attacks, Foxconn & Accenture hit](https://defend.network/briefings/canada-nexcol-artex-foxconn-accenture-breach-2026-12-03.html)
 - Der Flounder
@@ -75,6 +82,7 @@
 - Hacker News Frontpage
   - [After a year of tinkering, my factory is finally running smoothly](https://twitter.com/Steve_Yegge/status/2127977854944288923)
   - [Amber Eye: a Slay the Spire engine approaching top-level play](https://8e9f.github.io/amber_eye/)
+  - [Anatomy of an AI Kill Chain](https://ai-killchain.airwars.org)
   - [B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP](https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396)
   - [Ford Recalls over 700k Cars After Two Deaths from Carbon Monoxide Poisoning](https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8)
   - [Gemini 4 Live and Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)
@@ -541,6 +549,7 @@
   - [AirBear: A Free Offline ADS-B and APRS Map for iPhone, iPad, Mac and Vision Pro That Uses Your Own Receiver](https://buaq.net/go-458831.html)
   - [axiom](https://buaq.net/go-458835.html)
   - [Cloudflare为R2对象存储设置默认带宽上限 上传和下载最高限速100Gbps](https://buaq.net/go-458863.html)
+  - [js-xss](https://buaq.net/go-458881.html)
   - [R星再次对GTA6非官方移植版出手 约有3400个仓库因版权投诉而被封禁](https://buaq.net/go-458819.html)
 - 博客
   - [diff Image mirror](https://dyrnq.com/diff-image-mirror/)
