@@ -3,12 +3,15 @@
 - 2Libra
   - [2026-12-03 移动灵犀话费](https://2libra.com/post/deal-hunter/C5IAEBF)
   - [codex 桌面 app 好像变得有点臃肿啊](https://2libra.com/post/ai-programming/ZmBfaJo)
+  - [JetBrains 宣布启动自愿离职计划，缩减团队规模、适应 AI 时代变化](https://2libra.com/post/big-company-news/oQmyFcC)
   - [Ollama 的套餐如何](https://2libra.com/post/vibe-coding/0JTR1Zb)
   - [【2libra-dex】2Libra 第三方图鉴支持查看徽章达标进展。](https://2libra.com/post/forum-function/MQ9Nlgm)
   - [【LiteBBS】论坛系统最优化新版，占用资源极低。 访问速度快，负载压力小](https://2libra.com/post/promotion/9UjO873)
   - [【兑换码】分享个 Muse 邀请码，附注册方式](https://2libra.com/post/promotion/J6MHEmy)
+  - [【非小米雷军】我滴妈呀！ 雷布斯竟然被威胁，目前不知道真假！](https://2libra.com/post/tech-news/Z6CR8zR)
   - [一起租车练车是否可以！](https://2libra.com/post/interaction/PL40K0L)
   - [今天 codex 会重置吗？](https://2libra.com/post/ai-programming/48yrHHx)
+  - [兄弟们朋友、亲戚借钱慎重啊！](https://2libra.com/post/personal-life/8PFM56A)
   - [半夜跟豆包聊了一个小时](https://2libra.com/post/ai-tools/5u-aoHP)
   - [墨雪飘影远程更新了，支持网页主控、安卓被控、现代化 UI](https://2libra.com/post/open-source-sharing/kLNwXm9)
   - [大量收谷歌 ai ultra 20x 的 100 刀赠金](https://2libra.com/post/ai-gateway/r4Wd4CV)
@@ -17,6 +20,7 @@
   - [我已经连续 5 天签到大失败了](https://2libra.com/post/forum-function/AcrEk-4)
   - [本月 OpenCode 用了 8.072B 的 token，你们用了夺少](https://2libra.com/post/ai-programming/vTAT6i4)
   - [每天拉屎多长时间合适（带薪）](https://2libra.com/post/touch-fish/Rb8oBqe)
+  - [油车跑顺风车能回本么？](https://2libra.com/post/sharing/SWDEFDK)
   - [潘多拉事件：回归基本功 不能减补签费用？](https://2libra.com/post/forum-function/Xt7PdYn)
   - [疯狂星期四，抽 1 人，100 金币。](https://2libra.com/post/forum-function/4Mqw_MN)
   - [终于进入金币排行榜前 300。](https://2libra.com/post/forum-function/ih0pOj3)
@@ -56,6 +60,8 @@
 - daringfireball.net
   - [Christopher Nolan on Michael Caine](https://deadline.com/2026/12/christopher-nolan-michael-caine-tribute-1237237204/)
   - [Jensen Huang’s Full Prepared Statement for Closed-Door Session With Lawmakers](https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-statement-for-closed-door-session-with-lawmakers)
+- defend.network
+  - [Canada NEXCOL breach, ARTEX AI attacks, Foxconn & Accenture hit](https://defend.network/briefings/canada-nexcol-artex-foxconn-accenture-breach-2026-12-03.html)
 - Der Flounder
   - [Jamf Pro federated accounts versus local accounts](https://derflounder.wordpress.com/2026/12/02/jamf-pro-federated-accounts-versus-local-accounts/)
 - Dhole Moments
@@ -119,6 +125,7 @@
   - [GoMining buys first wholly owned US Bitcoin mine in Texas for $7 million](https://www.theblock.co/news/business/2026-12-02-gomining-buys-texas-bitcoin-mining-facility-reeves-county-449514)
   - [NSA urges faster post-quantum shift as crypto weighs Anthropic’s lattice research](https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534)
   - [Telegram adds Gram staking and AI agent, backs TON prediction market in ‘new era’ overhaul](https://www.theblock.co/news/ecosystems/2026-12-02-telegram-adds-gram-staking-backs-ton-prediction-market-new-era-overhaul-449524)
+  - [Trump Media borrowed $450 million from Coinbase and Blockchain.com to pay off $883.5 million in debt: filing](https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605)
   - [‘Our focus right now is with the regulators,’ Ripple’s Alderoty says as crypto recalibrates its Washington strategy](https://www.theblock.co/news/regulation/2026-12-02-our-focus-now-with-regulators-ripples-alderoty-says-crypto-recalibrates-washington-strategy-449554)
 - The Decoder
   - [Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake](https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/)
@@ -477,6 +484,7 @@
 - 不安全
   - [AirBear: A Free Offline ADS-B and APRS Map for iPhone, iPad, Mac and Vision Pro That Uses Your Own Receiver](https://buaq.net/go-458831.html)
   - [axiom](https://buaq.net/go-458835.html)
+  - [Cloudflare为R2对象存储设置默认带宽上限 上传和下载最高限速100Gbps](https://buaq.net/go-458863.html)
   - [R星再次对GTA6非官方移植版出手 约有3400个仓库因版权投诉而被封禁](https://buaq.net/go-458819.html)
 - 博客
   - [diff Image mirror](https://dyrnq.com/diff-image-mirror/)
