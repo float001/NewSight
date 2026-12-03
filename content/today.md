@@ -42,6 +42,7 @@
 - Ars Technica
   - [Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines](https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/)
   - [Amazon just broke its own record for the largest launch contract in history](https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/)
+  - [AMD gives Ryzen 8000 lineup a second run with 7 new variants](https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/)
   - [Court forces Kalshi to stop offering underage sports gambling in New York](https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/)
   - [Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost](https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/)
   - [Independent test shows Army detonation didn’t spread lead through Iowa](https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/)
@@ -71,6 +72,9 @@
   - [Perplexity Blocks Autonomous AI Attack Hunting Bedrock Keys](https://www.cyberkendra.com/2026/12/perplexity-autonomous-ai-agent-attack-cairn-bedrock.html)
   - [vBulletin2Shell: Public Exploit for CVE-2026-137330 Lets Unauthenticated Attackers Take Over Forums](https://www.cyberkendra.com/2026/12/vbulletin2shell-cve-2026-137330-rce.html)
 - CyberNews
+  - [A website promises to find your Spotify Audio Twin? Be careful what you share](https://cybernews.com/tech/find-spotify-audio-twin/)
+  - [About to rage quit? Sony patents a system that could step in](https://cybernews.com/tech/sony-patent-rage-quitting-games/)
+  - [Disgruntled Americans welcome threats to strike data centers: Are they threatening us with a good time?”](https://cybernews.com/ai-news/iran-threatens-ai-data-center-strikes/)
   - [EU officially restricts AI nudifier apps, but that doesn’t mean much yet](https://cybernews.com/ai-news/eu-ai-act-nudifier-apps-ban/)
   - [Nvidia hit by hackers: INC Ransom claims massive theft of 650 GB, including proprietary blueprints](https://cybernews.com/security/nvidia-confidential-data-stolen-inc-ransom/)
   - [Security firm tracked guards every two minutes, now faces €2 million fine](https://cybernews.com/news/italy-sicuritalia-security-guard-tracking-fine/)
@@ -94,6 +98,7 @@
   - [Amber Eye: a Slay the Spire engine approaching top-level play](https://8e9f.github.io/amber_eye/)
   - [Anatomy of an AI Kill Chain](https://ai-killchain.airwars.org)
   - [B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP](https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396)
+  - [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/)
   - [Ford Recalls over 700k Cars After Two Deaths from Carbon Monoxide Poisoning](https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8)
   - [Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)](https://data.yappman.com/shelf-price-index/)
   - [Gemini 4 Live and Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)
@@ -103,6 +108,7 @@
   - [Laravel Go](https://github.com/laravel/go)
   - [Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge](https://www.msn.com/en-us/news/other/ar-AA2ixkub)
   - [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
+  - [Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust](https://github.com/hyscaler/HyScribe)
 - HackerNews
   - [新型 Android 恶意软件 TZRat 可静默直播受害者屏幕](http://0.0.0.0:8080/post/64984)
 - infosecurity-magazine.com
@@ -115,6 +121,7 @@
   - [Privacy horse trading](https://www.johndcook.com/blog/2026/12/02/privacy-horse-trading/)
   - [Regular primes](https://www.johndcook.com/blog/2026/12/03/regular-primes/)
   - [The invariant subspace problem](https://www.johndcook.com/blog/2026/12/02/the-invariant-subspace-problem/)
+  - [The rehabilitation of a curve](https://www.johndcook.com/blog/2026/12/03/the-rehabilitation-of-a-curve/)
 - Linux Foundation Blogs
   - [Navigating AI and Digital Sovereignty Through Open Governance: Perspectives on the 2026 State of Open Source in Europe Report](https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report)
 - NVIDIA AI Blog
@@ -129,6 +136,8 @@
   - [New SDR# Plugins Add Native Support for the ELAD TM-2 and Contour Shuttle Controllers](https://www.rtl-sdr.com/new-sdr-plugins-add-native-support-for-the-elad-tm-2-and-contour-shuttle-controllers/)
   - [Receiving Live ATSC 1.0 TV on a Single RTL-SDR by Deliberately Aliasing the 6 MHz Channel](https://www.rtl-sdr.com/receiving-live-atsc-1-0-tv-on-a-single-rtl-sdr-by-deliberately-aliasing-the-6-mhz-channel/)
   - [Wavescribe: Transcribe, Translate and Search Radio Broadcasts with RTL-SDRs and Local AI on Apple Silicon Macs](https://www.rtl-sdr.com/wavescribe-transcribe-translate-and-search-radio-broadcasts-with-rtl-sdrs-and-local-ai-on-apple-silicon-macs/)
+- shkspr.mobi
+  - [The Internet of Letterboxes - ZG-102ZM review ★★★☆☆](https://shkspr.mobi/blog/2026/12/the-internet-of-letterboxes-zg-102zm-review/)
 - Sploitus.com Exploits RSS Feed
   - [Exploit for CVE-2026-137330](https://sploitus.com/exploit?id=F2E76E94-A815-5FFE-ACFC-E5DF22FA4A64&utm_source=rss&utm_medium=rss)
 - TechCrunch
@@ -139,6 +148,7 @@
   - [Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/)
   - [Flock to lay off 28% of its staff](https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/)
   - [Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients](https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/)
+  - [Inertia Enterprises needs 100M laser diodes for a single fusion power plant. Here’s how it will build one.](https://techcrunch.com/2026/12/03/inertia-enterprises-needs-100m-laser-diodes-for-a-single-fusion-power-plant-heres-how-it-will-build-one/)
   - [Instagram cracks down on undisclosed realistic AI-generated content](https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/)
   - [Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed](https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/)
   - [Mastodon redesigns its app, putting custom feeds in the spotlight](https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/)
@@ -154,6 +164,7 @@
   - [Alpaca wins FINRA approval to custody and clear tokenized stocks](https://www.theblock.co/news/regulation/2026-12-02-alpaca-finra-approval-custody-clear-tokenized-stocks-449510)
   - [B2C2 wins BitLicense for New York OTC crypto trading](https://www.theblock.co/news/regulation/2026-12-02-b2c2-wins-bitlicense-for-new-york-otc-crypto-trading-449011)
   - [Bitcoin OG miner addresses wake up from 17-year dormancy as analysts link activity to AI-quantum concerns](https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608)
+  - [Bitcoin plunges 15% amid renewed cryptography warnings as liquidations top $2 billion](https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627)
   - [California AG sues Kalshi, accusing the prediction market of putting ‘a casino inside consumers’ pockets’](https://www.theblock.co/news/regulation/2026-12-02-california-ag-sues-kalshi-accusing-prediction-market-putting-casino-inside-consumers-pockets-449540)
   - [CryptoQuant says bitcoin price could fall toward $50,000 if demand stays weak](https://www.theblock.co/news/markets/2026-12-02-cryptoquant-bitcoin-price-could-fall-50000-if-demand-stays-weak-449531)
   - [CryptoQuant warns of $50,000 bitcoin, OCC plans to examine World Liberty’s USD1, and more](https://www.theblock.co/newsletters/the-daily/2026-12-03-cryptoquant-50000-bitcoin-occ-world-liberty-usd1-more-crypto-news-449566)
@@ -666,6 +677,7 @@
   - [Congress Isn’t Going to be Done With Jensen Huang and Nvidia Anytime Soon](https://www.wired.com/story/congress-isnt-going-to-be-done-with-jensen-huang-and-nvidia-anytime-soon/)
   - [Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)](https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/)
   - [Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers](https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/)
+  - [Helix Mattress Cyber Monday Sale (2026): Save on Midnight Luxe](https://www.wired.com/story/helix-cyber-monday-sale-12-3-2026/)
   - [How the Trump Administration Turned USAID Over to a Far-Right Crank](https://www.wired.com/story/how-the-trump-administration-turned-usaid-over-to-a-far-right-crank/)
   - [Lots of Popular Deepfake Nude Apps Are Still Available in Europe Despite Ban](https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/)
   - [New Human Rights Complaint Targets OpenAI’s Emissions](https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/)
@@ -675,9 +687,12 @@
 - 不安全
   - [AirBear: A Free Offline ADS-B and APRS Map for iPhone, iPad, Mac and Vision Pro That Uses Your Own Receiver](https://buaq.net/go-458831.html)
   - [axiom](https://buaq.net/go-458835.html)
+  - [Character.AI has a buyer and your private chats could go with it](https://buaq.net/go-458942.html)
   - [Cloudflare为R2对象存储设置默认带宽上限 上传和下载最高限速100Gbps](https://buaq.net/go-458863.html)
   - [Glance SSH 终端管理器 - iPhone 连接服务器 (支持 SFTP / S3 文件传输)](https://buaq.net/go-458907.html)
   - [js-xss](https://buaq.net/go-458881.html)
+  - [Project Quantum Leap: Cloudflare will be fully post-quantum in 2027](https://buaq.net/go-458944.html)
+  - [promptfoo v0.127.0](https://buaq.net/go-458943.html)
   - [R星再次对GTA6非官方移植版出手 约有3400个仓库因版权投诉而被封禁](https://buaq.net/go-458819.html)
 - 博客
   - [diff Image mirror](https://dyrnq.com/diff-image-mirror/)
