@@ -11,6 +11,7 @@
   - [【非小米雷军】我滴妈呀！ 雷布斯竟然被威胁，目前不知道真假！](https://2libra.com/post/tech-news/Z6CR8zR)
   - [【💰】求一个 V 邀请码，再次](https://2libra.com/post/invite-code/1-Ob8hp)
   - [一起租车练车是否可以！](https://2libra.com/post/interaction/PL40K0L)
+  - [为了保护所有人的密码，全球最大的科技公司们联手了](https://2libra.com/post/tech-news/HVokFbm)
   - [今天 codex 会重置吗？](https://2libra.com/post/ai-programming/48yrHHx)
   - [从重庆跑来深圳找不到工作](https://2libra.com/post/job-hunting/w9-GIY1)
   - [兄弟们朋友、亲戚借钱慎重啊！](https://2libra.com/post/personal-life/8PFM56A)
@@ -38,6 +39,7 @@
   - [NYC’s venture capitalists need to love themselves](https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/)
 - Ars Technica
   - [Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines](https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/)
+  - [Amazon just broke its own record for the largest launch contract in history](https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/)
   - [Court forces Kalshi to stop offering underage sports gambling in New York](https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/)
   - [Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost](https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/)
   - [Independent test shows Army detonation didn’t spread lead through Iowa](https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/)
@@ -89,6 +91,7 @@
   - [Anatomy of an AI Kill Chain](https://ai-killchain.airwars.org)
   - [B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP](https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396)
   - [Ford Recalls over 700k Cars After Two Deaths from Carbon Monoxide Poisoning](https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8)
+  - [Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)](https://data.yappman.com/shelf-price-index/)
   - [Gemini 4 Live and Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)
   - [How we secure Figma's multiplayer agent platform](https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/)
   - [Huawei 5G Wins Connectivity Solution of the Year at Africa Tech Festival](https://www.huawei.com/en/news/2026/11/atf-connectivity-solution-award)
@@ -99,6 +102,7 @@
 - HackerNews
   - [新型 Android 恶意软件 TZRat 可静默直播受害者屏幕](http://0.0.0.0:8080/post/64984)
 - infosecurity-magazine.com
+  - [AI-Powered Attacker Bombards Perplexity with 48,000 Requests in Just 13 Minutes](https://www.infosecurity-magazine.com/news/attacker-bombards-perplexity-ai/)
   - [DevGating PyPI Malware Hides Until it Reaches Developers](https://www.infosecurity-magazine.com/news/devgating-pypi-malware-devs/)
   - [UK Government Backs Ofcom Crackdown on Social Media Fraud](https://www.infosecurity-magazine.com/news/government-ofcom-crackdown-social/)
 - johndcook.com
@@ -117,6 +121,8 @@
   - [New SDR# Plugins Add Native Support for the ELAD TM-2 and Contour Shuttle Controllers](https://www.rtl-sdr.com/new-sdr-plugins-add-native-support-for-the-elad-tm-2-and-contour-shuttle-controllers/)
   - [Receiving Live ATSC 1.0 TV on a Single RTL-SDR by Deliberately Aliasing the 6 MHz Channel](https://www.rtl-sdr.com/receiving-live-atsc-1-0-tv-on-a-single-rtl-sdr-by-deliberately-aliasing-the-6-mhz-channel/)
   - [Wavescribe: Transcribe, Translate and Search Radio Broadcasts with RTL-SDRs and Local AI on Apple Silicon Macs](https://www.rtl-sdr.com/wavescribe-transcribe-translate-and-search-radio-broadcasts-with-rtl-sdrs-and-local-ai-on-apple-silicon-macs/)
+- Sploitus.com Exploits RSS Feed
+  - [Exploit for CVE-2026-137330](https://sploitus.com/exploit?id=F2E76E94-A815-5FFE-ACFC-E5DF22FA4A64&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend](https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/)
   - [AI software factories still need human help, says Sonar CEO Tariq Shaukat](https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/)
@@ -132,6 +138,7 @@
   - [OpenAI reverses Cursor cutoff after new deal with SpaceX](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/)
   - [Perplexity caught an autonomous AI hacker trying to steal tokens](https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/)
   - [Someone made a website to help you find your Spotify Wrapped Audio Twin](https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/)
+  - [This geothermal startup is betting lasers can slash drilling costs 95%](https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/)
   - [Tiger Global in talks to back India’s BharatPe at a steep valuation cut](https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/)
   - [Twitch CEO Dan Clancy is stepping down after nearly four years at the helm](https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/)
   - [Waymo is opening its robotaxi services to teens in six more cities](https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/)
@@ -142,10 +149,12 @@
   - [California AG sues Kalshi, accusing the prediction market of putting ‘a casino inside consumers’ pockets’](https://www.theblock.co/news/regulation/2026-12-02-california-ag-sues-kalshi-accusing-prediction-market-putting-casino-inside-consumers-pockets-449540)
   - [CryptoQuant says bitcoin price could fall toward $50,000 if demand stays weak](https://www.theblock.co/news/markets/2026-12-02-cryptoquant-bitcoin-price-could-fall-50000-if-demand-stays-weak-449531)
   - [CryptoQuant warns of $50,000 bitcoin, OCC plans to examine World Liberty’s USD1, and more](https://www.theblock.co/newsletters/the-daily/2026-12-03-cryptoquant-50000-bitcoin-occ-world-liberty-usd1-more-crypto-news-449566)
+  - [Elon Musk says Bitcoin is safe ‘for now’ as cryptography concerns spread](https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614)
   - [GoMining buys first wholly owned US Bitcoin mine in Texas for $7 million](https://www.theblock.co/news/business/2026-12-02-gomining-buys-texas-bitcoin-mining-facility-reeves-county-449514)
   - [NSA urges faster post-quantum shift as crypto weighs Anthropic’s lattice research](https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534)
   - [Telegram adds Gram staking and AI agent, backs TON prediction market in ‘new era’ overhaul](https://www.theblock.co/news/ecosystems/2026-12-02-telegram-adds-gram-staking-backs-ton-prediction-market-new-era-overhaul-449524)
   - [Trump Media borrowed $450 million from Coinbase and Blockchain.com to pay off $883.5 million in debt: filing](https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605)
+  - [Upbit co-founder to resign over ‘excessive’ regulations blocking innovation in South Korea: report](https://www.theblock.co/news/regulation/2026-12-03-upbit-co-founder-to-resign-449619)
   - [‘Our focus right now is with the regulators,’ Ripple’s Alderoty says as crypto recalibrates its Washington strategy](https://www.theblock.co/news/regulation/2026-12-02-our-focus-now-with-regulators-ripples-alderoty-says-crypto-recalibrates-washington-strategy-449554)
 - The Decoder
   - [Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake](https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/)
@@ -153,6 +162,7 @@
   - [NSA, CISA, and ONCD warn of AI risks to current encryption systems](https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/)
   - [Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof](https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/)
 - The Verge
+  - [Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption](https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement)
   - [Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects](https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale)
   - [GameStop is auctioning off the ‘Game Informer Vault’](https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction)
   - [Google Meet&#8217;s new &#8216;Capturing&#8217; badge shows a call is being recorded](https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed)
@@ -598,6 +608,7 @@
   - [Congress Isn’t Going to be Done With Jensen Huang and Nvidia Anytime Soon](https://www.wired.com/story/congress-isnt-going-to-be-done-with-jensen-huang-and-nvidia-anytime-soon/)
   - [Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)](https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/)
   - [Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers](https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/)
+  - [How the Trump Administration Turned USAID Over to a Far-Right Crank](https://www.wired.com/story/how-the-trump-administration-turned-usaid-over-to-a-far-right-crank/)
   - [Lots of Popular Deepfake Nude Apps Are Still Available in Europe Despite Ban](https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/)
   - [New Human Rights Complaint Targets OpenAI’s Emissions](https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/)
   - [The Jensen Huang Scandal Has Only Gotten Worse](https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/)
@@ -607,6 +618,7 @@
   - [AirBear: A Free Offline ADS-B and APRS Map for iPhone, iPad, Mac and Vision Pro That Uses Your Own Receiver](https://buaq.net/go-458831.html)
   - [axiom](https://buaq.net/go-458835.html)
   - [Cloudflare为R2对象存储设置默认带宽上限 上传和下载最高限速100Gbps](https://buaq.net/go-458863.html)
+  - [Glance SSH 终端管理器 - iPhone 连接服务器 (支持 SFTP / S3 文件传输)](https://buaq.net/go-458907.html)
   - [js-xss](https://buaq.net/go-458881.html)
   - [R星再次对GTA6非官方移植版出手 约有3400个仓库因版权投诉而被封禁](https://buaq.net/go-458819.html)
 - 博客
@@ -617,6 +629,7 @@
   - [福建的建](https://dyrnq.com/%e7%a6%8f%e5%bb%ba%e7%9a%84%e5%bb%ba/)
 - 奇客Solidot–传递最新科技情报
   - [NSA 建议立即转向后量子加密](https://www.solidot.org/story?sid=86060)
+  - [中国游戏市场收入今年预计突破 3700 亿](https://www.solidot.org/story?sid=86067)
   - [小行星 Bennu 发现含磷化合物](https://www.solidot.org/story?sid=86059)
   - [玩家在 Steam 上减少原价购买游戏](https://www.solidot.org/story?sid=86058)
 - 爱范儿
