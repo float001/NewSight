@@ -4,10 +4,17 @@
   - [潘多拉事件：凑凑小丑，希望自己远离 1 金币。](https://2libra.com/post/forum-function/Oz3SWYP)
 - 404 Media
   - ['Challenging' might be an understatement](https://www.404media.co/challenging-might-be-an-understatement/)
+  - [Alien Life on Mars Could Be Hiding Underground, Scientists Say](https://www.404media.co/alien-life-on-mars-could-be-hiding-underground-scientists-say/)
+- Ars Technica
+  - [Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing](https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/)
 - ByteByteGo
   - [Workflows and Durable Execution: Beyond Request-Response](https://blog.bytebytego.com/p/workflows-and-durable-execution-beyond)
+- Chainalysis Blog
+  - [The Chainalysis 2026 Geography of Crypto Report (Part 1 of 2): Podcast Ep. 177](https://www.chainalysis.com/blog/2026-geography-of-crypto-report-part-1-ep-177/)
 - CoinTelegraph
   - [Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels](https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Crypto stocks plunge as cybersecurity shares rally on AI security fears](https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Trump Media reveals Bitcoin loan terms as sell-off pressures collateral](https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Who gets paid when stablecoins reach Jamaica?](https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Fidelis Security
   - [Container Security Scanning: Can You Detect Unauthorized Images in Production?](https://fidelissecurity.com/threatgeek/cloud-security/container-security-scanning/)
@@ -15,6 +22,7 @@
   - [Ask HN: What would happen if AI companys monetize their math research?](https://news.ycombinator.com/item?id=50749677)
   - [How Far Behind Are Open-Weight Models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html)
   - [Laravel for COBOL](https://github.com/pihedy/laravel-cobol)
+  - [Post-quantum key exchange in Tailscale v1.106](https://tailscale.com/blog/pqc-key-exchange)
   - [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement)
   - [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone)
 - HackerNoon
@@ -29,12 +37,14 @@
   - [NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline](https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/)
 - Sploitus.com Exploits RSS Feed
   - [Exploit for CVE-2026-118148](https://sploitus.com/exploit?id=7485A1FE-0A26-52B1-95B4-28033BF76B95&utm_source=rss&utm_medium=rss)
+  - [Exploit for CVE-2026-65840](https://sploitus.com/exploit?id=0E8135B4-B594-5ECA-B1FB-1D7625782A22&utm_source=rss&utm_medium=rss)
   - [Exploit for Integer Overflow or Wraparound in Qualcomm 315_5G_Iot_Modem_Firmware](https://sploitus.com/exploit?id=FABA651B-218E-5906-895C-CDEC9FB7A46F&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup](https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/)
   - [Backbone expands into PC gaming and debuts its new PlayStation-style controller](https://techcrunch.com/2026/12/03/backbone-expands-into-pc-gaming-and-debuts-its-new-playstation-style-controller/)
   - [Huang explains why Nvidia banned Megaspeed in June 2025](https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/)
   - [Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin](https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/)
+  - [Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain](https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/)
   - [‘The board did not ask me to leave,’ Jensen Huang says](https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/)
 - The Akamai Blog (https://blogs.akamai.com/feeds.html)
   - [Akamai Finds Bito Flaw That Exposes 950K Installs to Command Execution](https://www.akamai.com/blog/security-research/2026/dec/akamai-bito-flaw-950k-installs-command-execution)
@@ -44,6 +54,7 @@
   - [StarkWare pitches quantum-resistant ‘vault’ to replace Ethereum as Starknet’s settlement layer](https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655)
   - [‘No need to panic’: CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles](https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700)
 - The Verge
+  - [Amazon and Best Buy are running ‘buy two get one free’ video game sales](https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale)
   - [Amazon bans AI toys that taught kids about bondage and finding knives](https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns)
   - [Aura’s best digital photo frame is cheaper than ever ahead of the holidays](https://www.theverge.com/gadgets/1049415/aura-carver-digital-photo-frame-deal-sale)
   - [EA shows off first trailer for Iron Man, launching in 2027](https://www.theverge.com/games/1048807/ea-marvels-iron-man-reveal-trailer)
