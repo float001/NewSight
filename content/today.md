@@ -3,6 +3,8 @@
 - 2Libra
   - [大量收谷歌 ai ultra 20x 的 100 刀赠金](https://2libra.com/post/ai-gateway/r4Wd4CV)
   - [潘多拉事件：回归基本功 不能减补签费用？](https://2libra.com/post/forum-function/Xt7PdYn)
+  - [疯狂星期四，抽 1 人，100 金币。](https://2libra.com/post/forum-function/4Mqw_MN)
+  - [这下好了 laravel go 也出了，laravel 是世界是最好的语言](https://2libra.com/post/programming-languages/xPO5-vL)
 - 404 Media
   - [Flock to Layoff More Than a Quarter of Staff After the Company’s ‘Most Challenging’ Year Yet](https://www.404media.co/flock-to-layoff-more-than-a-quarter-of-staff-after-the-companys-most-challenging-year-yet/)
 - anildash.com
@@ -14,6 +16,7 @@
   - [Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost](https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/)
   - [Independent test shows Army detonation didn’t spread lead through Iowa](https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/)
   - [Our 24 favorite Michael Caine performances](https://arstechnica.com/culture/2026/12/our-24-favorite-michael-caine-performances/)
+  - [Pentagon official confirms report of Chinese space weapon demo](https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/)
 - blog.jim-nielsen.com
   - [A(I)rt-Directed Blog Posts](https://blog.jim-nielsen.com/2026/art-directed-blog-posts/)
 - ByteByteGo
@@ -30,6 +33,7 @@
   - [Why Coinbase took its stablecoin rewards case to the Fed](https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - daringfireball.net
   - [Christopher Nolan on Michael Caine](https://deadline.com/2026/12/christopher-nolan-michael-caine-tribute-1237237204/)
+  - [Jensen Huang’s Full Prepared Statement for Closed-Door Session With Lawmakers](https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-statement-for-closed-door-session-with-lawmakers)
 - Der Flounder
   - [Jamf Pro federated accounts versus local accounts](https://derflounder.wordpress.com/2026/12/02/jamf-pro-federated-accounts-versus-local-accounts/)
 - Dhole Moments
@@ -282,5 +286,11 @@
   - [New Human Rights Complaint Targets OpenAI’s Emissions](https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/)
   - [The US Government Waged a ‘Campaign of Terror’ in Minnesota](https://www.wired.com/story/the-us-government-waged-a-campaign-of-terror-in-minnesota/)
   - [They Fatally Shot People. One Killed a Dog. DHS Hired Them Anyway](https://www.wired.com/story/they-fatally-shot-people-one-killed-a-dog-dhs-hired-them-anyway/)
+- 博客
+  - [diff Image mirror](https://dyrnq.com/diff-image-mirror/)
+  - [李克用与曹操](https://dyrnq.com/%e6%9d%8e%e5%85%8b%e7%94%a8%e4%b8%8e%e6%9b%b9%e6%93%8d/)
 - 奇客Solidot–传递最新科技情报
   - [玩家在 Steam 上减少原价购买游戏](https://www.solidot.org/story?sid=86058)
+- 爱范儿
+  - [「豆包版 Vision Pro」发布，能超越苹果吗？](https://www.ifanr.com/1697756?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [早报｜华为给6.2万人升档涨薪/黄仁勋突然现身GTC大会，回应短暂离职/GTA6获评《时代》年度最佳游戏](https://www.ifanr.com/1697968?utm_source=rss&utm_medium=rss&utm_campaign)
