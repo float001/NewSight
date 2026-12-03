@@ -10,6 +10,8 @@
   - [Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing](https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/)
   - [NSA advises immediate transition to quantum-safe crypto. What you should know.](https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/)
   - [Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans](https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/)
+  - [The Apollo 11 memorabilia hiding in Rocky for 50 years](https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/)
+  - [Two intact royal tombs discovered in Guatemalan jungle](https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/)
   - [Ukraine’s robot missions and Russian war casualties both reach record highs](https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/)
 - ByteByteGo
   - [Workflows and Durable Execution: Beyond Request-Response](https://blog.bytebytego.com/p/workflows-and-durable-execution-beyond)
@@ -18,6 +20,7 @@
 - CoinTelegraph
   - [Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels](https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Crypto stocks plunge as cybersecurity shares rally on AI security fears](https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Nvidia CEO tells Senate he believes company’s chips are being smuggled to China](https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Trump Media reveals Bitcoin loan terms as sell-off pressures collateral](https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Who gets paid when stablecoins reach Jamaica?](https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Fidelis Security
@@ -30,6 +33,8 @@
   - [Post-quantum key exchange in Tailscale v1.106](https://tailscale.com/blog/pqc-key-exchange)
   - [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement)
   - [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone)
+  - [Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090)
+  - [Vitalik Buterin 2024: How to hard-fork to save most funds in a quantum emergency](https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901)
 - HackerNoon
   - [NSA Flags P-256 and X25519 After AI Labs Disclose Cryptography Discoveries](https://hackernoon.com/nsa-flags-p-256-and-x25519-after-ai-labs-disclose-cryptography-discoveries?source=rss)
   - [The Market Thinks Cloudflare, Stripe and Snowflake Are Safe, But AI Is Actually Making Them Stronger](https://hackernoon.com/the-market-thinks-cloudflare-stripe-and-snowflake-are-safe-but-ai-is-actually-making-them-stronger?source=rss)
@@ -57,11 +62,15 @@
 - The Akamai Blog (https://blogs.akamai.com/feeds.html)
   - [Akamai Finds Bito Flaw That Exposes 950K Installs to Command Execution](https://www.akamai.com/blog/security-research/2026/dec/akamai-bito-flaw-950k-installs-command-execution)
 - The Block
+  - [CFTC targets influencer marketing, gambling-like trading in proposed prediction market rules](https://www.theblock.co/news/regulation/2026-12-03-cftc-targets-influencer-marketing-gambling-like-trading-proposed-prediction-market-rules-449724)
+  - [JPMorgan says bitcoin short covering has begun after ‘extreme’ bearish positioning](https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739)
   - [SEC Chair Atkins signals broader tokenized securities rulemaking in coming months](https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709)
   - [Sky co-founder Rune Christensen resigns from foundation board, stays on as advisor](https://www.theblock.co/news/defi/2026-12-03-sky-co-founder-rune-christensen-resigns-from-foundation-board-stays-on-advisor-449690)
+  - [Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares](https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707)
   - [StarkWare pitches quantum-resistant ‘vault’ to replace Ethereum as Starknet’s settlement layer](https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655)
   - [‘No need to panic’: CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles](https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700)
 - The Decoder
+  - [Former employee accuses Anthropic of needing OpenAI as a boogeyman](https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/)
   - [Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers](https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/)
   - [OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators](https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/)
 - The Verge
@@ -73,6 +82,8 @@
   - [Google tapped the studio behind Monument Valley for its new AI game-making tool](https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming)
   - [LinkedIn still has a ton of AI posts](https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase)
   - [My AI shopping agent failed me on Black Friday](https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test)
+  - [OpenAI slapped with a human rights complaint over its climate pollution](https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate)
+  - [Sony is selling preorders for refurbished PS5s — this is where we’re at](https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders)
   - [YouTube TV’s base plan now costs $89.99 per month after a price hike](https://www.theverge.com/streaming/1049530/youtube-tv-price-increase)
 - Vulners.com RSS Feed
   - [8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware](https://vulners.com/thn/THN:D2BA7C15056120FE902C773A3628DDA5?utm_source=rss&utm_medium=rss&utm_campaign=rss)
