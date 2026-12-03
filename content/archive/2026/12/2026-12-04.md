@@ -8,10 +8,12 @@
   - [Podcast: Government Malware Was on Apple’s App Store for Months](https://www.404media.co/podcast-government-malware-was-on-apples-app-store-for-months/)
 - Ars Technica
   - [Amazon tightens safety rules after AI toys teach kids about knives and sex](https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/)
+  - [Man dies after eating cheesesteak, deepening mystery of tick-linked allergy](https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/)
   - [Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing](https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/)
   - [NSA advises immediate transition to quantum-safe crypto. What you should know.](https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/)
   - [Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans](https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/)
   - [The Apollo 11 memorabilia hiding in Rocky for 50 years](https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/)
+  - [The NSA's six steps to prepare for post-quantum cryptography](https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/)
   - [Two intact royal tombs discovered in Guatemalan jungle](https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/)
   - [Ukraine’s robot missions and Russian war casualties both reach record highs](https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/)
 - ByteByteGo
@@ -22,11 +24,15 @@
   - [Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels](https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing](https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Crypto stocks plunge as cybersecurity shares rally on AI security fears](https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express](https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Nvidia CEO tells Senate he believes company’s chips are being smuggled to China](https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier](https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Trump Media reveals Bitcoin loan terms as sell-off pressures collateral](https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Upbit parent co-founder tenders resignation over regulatory hurdles](https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Who gets paid when stablecoins reach Jamaica?](https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - darkreading
+  - [Game Consoles, Smartwatches Lurk on Critical Networks](https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks)
   - [UK to Ban Ransom Payments &amp; Mandate Incident Reporting](https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting)
 - Fidelis Security
   - [Container Security Scanning: Can You Detect Unauthorized Images in Production?](https://fidelissecurity.com/threatgeek/cloud-security/container-security-scanning/)
@@ -39,13 +45,18 @@
   - [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement)
   - [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone)
   - [Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090)
+  - [Video-rate wavefront capture and replay: toward holographic telepresence](https://www.oejournal.org/oea/article/doi/10.29026/oea.2026.260001)
   - [Vitalik Buterin 2024: How to hard-fork to save most funds in a quantum emergency](https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901)
 - HackerNoon
+  - [From a Telegram Bot to an MCP Connector: Five Years of the Same Two Questions](https://hackernoon.com/from-a-telegram-bot-to-an-mcp-connector-five-years-of-the-same-two-questions?source=rss)
+  - [Gartner Says $3.5 Trillion of AI Investment Is at Risk: The Math Checks Out](https://hackernoon.com/gartner-says-$35-trillion-of-ai-investment-is-at-risk-the-math-checks-out?source=rss)
   - [NSA Flags P-256 and X25519 After AI Labs Disclose Cryptography Discoveries](https://hackernoon.com/nsa-flags-p-256-and-x25519-after-ai-labs-disclose-cryptography-discoveries?source=rss)
+  - [The 2026 Firebase Leaks Weren’t Hacks: They Were Open Doors](https://hackernoon.com/the-2026-firebase-leaks-werent-hacks-they-were-open-doors?source=rss)
   - [The Market Thinks Cloudflare, Stripe and Snowflake Are Safe, But AI Is Actually Making Them Stronger](https://hackernoon.com/the-market-thinks-cloudflare-stripe-and-snowflake-are-safe-but-ai-is-actually-making-them-stronger?source=rss)
   - [The Market Thinks HubSpot, ServiceNow and Docusign Are in AI Trouble, but AI Is Making Them Stronger](https://hackernoon.com/the-market-thinks-hubspot-servicenow-and-docusign-are-in-ai-trouble-but-ai-is-making-them-stronger?source=rss)
   - [The Market Thinks Monday.com, Asana and Adobe Are in Trouble, and AI Is Actually Replacing Them](https://hackernoon.com/the-market-thinks-mondaycom-asana-and-adobe-are-in-trouble-and-ai-is-actually-replacing-them?source=rss)
   - [The Market Thinks Salesforce, Workday and Figma Are Safe, but AI Is Actually Replacing Them](https://hackernoon.com/the-market-thinks-salesforce-workday-and-figma-are-safe-but-ai-is-actually-replacing-them?source=rss)
+  - [We Replaced 85 Brittle RBAC UI Tests With One 60-Line Permission Matrix](https://hackernoon.com/we-replaced-85-brittle-rbac-ui-tests-with-one-60-line-permission-matrix?source=rss)
 - Horizon3.ai
   - [CVE-2026-21606](https://horizon3.ai/attack-research/vulnerabilities/cve-2026-21606/)
 - infosecurity-magazine.com
@@ -69,6 +80,9 @@
   - [Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’](https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/)
   - [Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain](https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/)
   - [The most important indicator in AI hasn’t turned red yet](https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/)
+  - [Trump backs congressional investigation into Nvidia CEO Jensen Huang](https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/)
+  - [US banks are sharing Social Security numbers with advertising giants Reddit and X](https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/)
+  - [Vibe-coding startups look to advertising for growth, but spam risks loom](https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/)
   - [YouTube TV’s base plan price is increasing by $7](https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/)
   - [‘The board did not ask me to leave,’ Jensen Huang says](https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/)
 - The Akamai Blog (https://blogs.akamai.com/feeds.html)
@@ -76,6 +90,7 @@
 - The Block
   - [CFTC targets influencer marketing, gambling-like trading in proposed prediction market rules](https://www.theblock.co/news/regulation/2026-12-03-cftc-targets-influencer-marketing-gambling-like-trading-proposed-prediction-market-rules-449724)
   - [JPMorgan says bitcoin short covering has begun after ‘extreme’ bearish positioning](https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739)
+  - [Mark Cuban says ‘BTC and most of crypto have lost their way,’ calls smart contracts a bust](https://www.theblock.co/news/markets/2026-12-03-mark-cuban-says-bitcoin-crypto-lost-their-way-449720)
   - [SEC Chair Atkins signals broader tokenized securities rulemaking in coming months](https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709)
   - [Sky co-founder Rune Christensen resigns from foundation board, stays on as advisor](https://www.theblock.co/news/defi/2026-12-03-sky-co-founder-rune-christensen-resigns-from-foundation-board-stays-on-advisor-449690)
   - [Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares](https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707)
@@ -244,6 +259,7 @@
   - [ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories](https://vulners.com/thn/THN:A0B156D0C223B74C7ADD7DC1545D763A?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
   - [How to Understand the NSA’s and Big Tech’s AI Encryption Warnings](https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/)
+  - [Jensen Huang’s Story Keeps Changing](https://www.wired.com/story/jensen-huangs-story-keeps-changing/)
   - [Jensen Huang’s ‘I Don’t Recall’ Testimony](https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/)
   - [The World Just Had Its Hottest Month on Record. That’s Not Even the Bad News](https://www.wired.com/story/november-2026-hottest-month-on-record-yikes/)
 - 爱范儿
