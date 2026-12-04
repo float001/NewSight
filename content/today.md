@@ -10,6 +10,7 @@
   - [【💰】幸运儿：金币池中奖次数达到 50 次，金币池中奖 +100 金币。](https://2libra.com/post/forum-function/9a3A2WI)
   - [【💰】有什么好的技术社区值得值得看一看吗？想了解了解 ai 知识](https://2libra.com/post/recommendations/l4JFhkC)
   - [为什么没有能让生活变轻松的技术？](https://2libra.com/post/tech-rumination/FNpGCCO)
+  - [京东会怎么处理？](https://2libra.com/post/interaction/CaVs0Ml)
   - [你觉得什么事是高雅，什么事是低俗呢](https://2libra.com/post/mental-health/7R40qt0)
   - [农行立减金 5*3=15 元，支付宝、微信、抖音](https://2libra.com/post/deal-hunter/OrPJDMh)
   - [周五了，周末吃啥](https://2libra.com/post/personal-life/nSu4kaO)
@@ -23,6 +24,7 @@
   - [维达手口湿巾，80 抽*两包，拼团价 10.39，还缺两人，有需要的欢迎来拼](https://2libra.com/post/sharing/8AjpWrk)
   - [老做梦](https://2libra.com/post/personal-life/rfMEGoA)
   - [这个是真好](https://2libra.com/post/forum-function/UbXmRiW)
+  - [通知浮窗没固定](https://2libra.com/post/forum-function/6moAC52)
 - 404 Media
   - ['Challenging' might be an understatement](https://www.404media.co/challenging-might-be-an-understatement/)
   - [Alien Life on Mars Could Be Hiding Underground, Scientists Say](https://www.404media.co/alien-life-on-mars-could-be-hiding-underground-scientists-say/)
@@ -57,6 +59,8 @@
 - darkreading
   - [Game Consoles, Smartwatches Lurk on Critical Networks](https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks)
   - [UK to Ban Ransom Payments &amp; Mandate Incident Reporting](https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting)
+- defend.network
+  - [NSA crypto warning, Acronis cPanel KEV, Linux Netfilter bypass](https://defend.network/briefings/nsa-crypto-warning-acronis-kev-linux-netfilter-2026-12-04.html)
 - Fidelis Security
   - [Container Security Scanning: Can You Detect Unauthorized Images in Production?](https://fidelissecurity.com/threatgeek/cloud-security/container-security-scanning/)
 - Hacker News Frontpage
