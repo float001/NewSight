@@ -22,6 +22,7 @@
   - [卸载预置的运营商遥测组件后，我的小米 13 每天电量消耗减少了 30%](https://2libra.com/post/android/EgPrTcS)
   - [周五了，周末吃啥](https://2libra.com/post/personal-life/nSu4kaO)
   - [周五快闪送金币，楼上提问，下一楼回答后继续提问，抽人送金币，18 点结束](https://2libra.com/post/slacking-off/bXadyNa)
+  - [大学三年的小结，虽然还有半年，但校园生活尾声啦~](https://2libra.com/post/personal-life/la2ssJ6)
   - [如何培养兴趣爱好？你的兴趣爱好是什么？](https://2libra.com/post/personal-life/C51mXx1)
   - [小赚 13 金币](https://2libra.com/post/forum-function/fBMCGYY)
   - [想问问大家有没有手环推荐](https://2libra.com/post/smart-wearable/e2gB1CI)
@@ -51,6 +52,7 @@
   - [Man dies after eating cheesesteak, deepening mystery of tick-linked allergy](https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/)
   - [Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing](https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/)
   - [NSA advises immediate transition to quantum-safe crypto. What you should know.](https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/)
+  - [Record-breaking El Niño could wreak havoc well into 2027](https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/)
   - [Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans](https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/)
   - [The Apollo 11 memorabilia hiding in Rocky for 50 years](https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/)
   - [The NSA's six steps to prepare for post-quantum cryptography](https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/)
@@ -86,6 +88,7 @@
   - [Hardware wallet implants may share a source, Mark Karpelès says](https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
   - [CVE-2026-136858: TeamCity Auth Bypass Now Under Attack](https://www.cyberkendra.com/2026/12/cve-2026-136858-teamcity-agent-auth-bypass.html)
+  - [Email Signature Security: Safer Contact Details for Business Teams](https://www.cyberkendra.com/2026/12/email-signature-security-safer-contact-details-for-business-teams.html)
 - CyberNews
   - [CES 2027: The race for humanoid robots begins](https://cybernews.com/events/ces-2027-the-race-for-humanoid-robots-begins/)
   - [DoorDash says AI-powered attack exposed user contact information](https://cybernews.com/security/doordash-breach-contact-information/)
@@ -102,6 +105,7 @@
 - darkreading
   - [Game Consoles, Smartwatches Lurk on Critical Networks](https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks)
   - [UK to Ban Ransom Payments &amp; Mandate Incident Reporting](https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting)
+  - [Who's Responsible for the AI Agents Running in Your Network?](https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network)
 - defend.network
   - [NSA crypto warning, Acronis cPanel KEV, Linux Netfilter bypass](https://defend.network/briefings/nsa-crypto-warning-acronis-kev-linux-netfilter-2026-12-04.html)
 - Didier Stevens
@@ -145,8 +149,10 @@
 - IEEE Spectrum
   - [Anthropic’s Claude Still Falls For Old Jailbreak Exploits](https://spectrum.ieee.org/anthropic-ipo-security)
 - infosecurity-magazine.com
+  - [DoorDash Hit by AI Attack, Customer Data Breached](https://www.infosecurity-magazine.com/news/doordash-ai-attack-data-breached/)
   - [ENISA Joins CISA and MITRE As Top-Level Root in the CVE Program](https://www.infosecurity-magazine.com/news/enisa-cve-program-top-level-root/)
   - [Lunex Stealer Targets European Hospitality With New Script Chain](https://www.infosecurity-magazine.com/news/lunex-stealer-hospitality-script/)
+  - [Three Zero-Click Vulnerabilities Discovered in Microsoft 365 Copilot](https://www.infosecurity-magazine.com/news/releak-vulnerabilities-microsoft/)
   - [Woolworths Cyber-Attack Exposes Personal Information of 14 Million Australians](https://www.infosecurity-magazine.com/news/woolworths-attack-personal/)
 - MIT Technology Review
   - [The Download: Air-breathing satellites and AI’s drug industry takeover](https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/)
@@ -191,9 +197,11 @@
   - [Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup](https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/)
   - [Backbone expands into PC gaming and debuts its new PlayStation-style controller](https://techcrunch.com/2026/12/03/backbone-expands-into-pc-gaming-and-debuts-its-new-playstation-style-controller/)
   - [Cognition reaches $78B valuation just 3 months after hitting $48B](https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/)
+  - [Data centers and startups face big changes with new permitting bill](https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/)
   - [Huang explains why Nvidia banned Megaspeed in June 2025](https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/)
   - [Inference startup Baseten raises $3B at $30B valuation](https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/)
   - [Jensen Huang lied to Congress and should be prosecuted, Warren says](https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/)
+  - [No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)](https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/)
   - [Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/)
   - [Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/)
   - [Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin](https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/)
@@ -243,6 +251,7 @@
   - [Flock is laying off 28 percent of its workers after ‘challenging’ year](https://www.theverge.com/tech/1049496/flock-is-laying-off-28-percent-of-its-workers-after-challenging-year)
   - [Google tapped the studio behind Monument Valley for its new AI game-making tool](https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming)
   - [Google’s easy-to-use mesh router is on sale for nearly a third of its usual price](https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026)
+  - [Jensen Huang’s testimony does not compute](https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute)
   - [LinkedIn still has a ton of AI posts](https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase)
   - [My AI shopping agent failed me on Black Friday](https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test)
   - [OpenAI slapped with a human rights complaint over its climate pollution](https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate)
@@ -250,6 +259,7 @@
   - [Silicon Valley, is this your king?](https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress)
   - [Sony is selling preorders for refurbished PS5s — this is where we’re at](https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders)
   - [Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks](https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence)
+  - [The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday](https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale)
   - [The Kindle is finally a great gadget](https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review)
   - [Twitch’s new CEO says gaming prepared him to become an executive](https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming)
   - [Valve’s canceled indie showcase has left some developers scrambling](https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled)
@@ -706,6 +716,7 @@
 - 奇客Solidot–传递最新科技情报
   - [世界最大野生动物通道在加州启用](https://www.solidot.org/story?sid=86078)
   - [亚马逊限制销售 AI 玩具](https://www.solidot.org/story?sid=86077)
+  - [英国 AI 大臣建议英国人开设两个银行账号](https://www.solidot.org/story?sid=86080)
 - 爱范儿
   - [2026 苹果年度 App 发布：AI 退居幕后，「古法手搓」获大奖](https://www.ifanr.com/1698237?utm_source=rss&utm_medium=rss&utm_campaign)
   - [AI 已经能「开盒」所有人](https://www.ifanr.com/1698594?utm_source=rss&utm_medium=rss&utm_campaign)
