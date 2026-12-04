@@ -3,14 +3,18 @@
 - 2Libra
   - [AI 破解量子加密，B 圈还能扛得住吗，友友们还有囤币的必要吗](https://2libra.com/post/cryptocurrency/4KN-nin)
   - [Rex 已向所有用户开放](https://2libra.com/post/software-tools/ABhUhVv)
+  - [【潘多拉】凑凑小丑，集齐 28 个可获得 2251–3000 金币。](https://2libra.com/post/forum-function/iPLZu5w)
   - [【💰】有什么好的技术社区值得值得看一看吗？想了解了解 ai 知识](https://2libra.com/post/recommendations/l4JFhkC)
+  - [为什么没有能让生活变轻松的技术？](https://2libra.com/post/tech-rumination/FNpGCCO)
   - [你觉得什么事是高雅，什么事是低俗呢](https://2libra.com/post/mental-health/7R40qt0)
   - [农行立减金 5*3=15 元，支付宝、微信、抖音](https://2libra.com/post/deal-hunter/OrPJDMh)
   - [周五了，周末吃啥](https://2libra.com/post/personal-life/nSu4kaO)
+  - [小赚 13 金币](https://2libra.com/post/forum-function/fBMCGYY)
   - [感觉小众单机类软件将转变为个人客制化软件。](https://2libra.com/post/tech-rumination/fetEETO)
   - [潘多拉事件：凑凑小丑，希望自己远离 1 金币。](https://2libra.com/post/forum-function/Oz3SWYP)
   - [结婚的矛盾](https://2libra.com/post/family/1uuJgPM)
   - [维达手口湿巾，80 抽*两包，拼团价 10.39，还缺两人，有需要的欢迎来拼](https://2libra.com/post/sharing/8AjpWrk)
+  - [老做梦](https://2libra.com/post/personal-life/rfMEGoA)
   - [这个是真好](https://2libra.com/post/forum-function/UbXmRiW)
 - 404 Media
   - ['Challenging' might be an understatement](https://www.404media.co/challenging-might-be-an-understatement/)
@@ -55,11 +59,14 @@
   - [Personal Finance in Claude](https://claude.com/resources/articles/introducing-personal-finance-in-claude)
   - [Post-quantum key exchange in Tailscale v1.106](https://tailscale.com/blog/pqc-key-exchange)
   - [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement)
+  - [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
   - [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone)
   - [The post-quantum right answers for December 2026](https://www.latacora.com/blog/post-quantum-right-answers-december-2026/)
   - [Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090)
   - [Video-rate wavefront capture and replay: toward holographic telepresence](https://www.oejournal.org/oea/article/doi/10.29026/oea.2026.260001)
   - [Vitalik Buterin 2024: How to hard-fork to save most funds in a quantum emergency](https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901)
+- HackerNews
+  - [存在 21 年之久的 Linux 严重漏洞可让黑客绕过 IPv6 防火墙规则](http://0.0.0.0:8080/post/64989)
 - HackerNoon
   - [From a Telegram Bot to an MCP Connector: Five Years of the Same Two Questions](https://hackernoon.com/from-a-telegram-bot-to-an-mcp-connector-five-years-of-the-same-two-questions?source=rss)
   - [Gartner Says $3.5 Trillion of AI Investment Is at Risk: The Math Checks Out](https://hackernoon.com/gartner-says-$35-trillion-of-ai-investment-is-at-risk-the-math-checks-out?source=rss)
@@ -377,12 +384,14 @@
   - [The World Just Had Its Hottest Month on Record. That’s Not Even the Bad News](https://www.wired.com/story/november-2026-hottest-month-on-record-yikes/)
 - 不安全
   - [curl上传参数核心对比：`-F`、`-d` 与 `-T`](https://buaq.net/go-459108.html)
+  - [IMSIcatcher](https://buaq.net/go-459127.html)
   - [加里宁格勒](https://buaq.net/go-459107.html)
   - [谷歌集中清退土耳其区AI订阅 按照使用剩余时间自动退款到苹果账户](https://buaq.net/go-459100.html)
 - 博客
   - [curl上传参数核心对比：`-F`、`-d` 与 `-T`](https://dyrnq.com/curl-%e4%b8%8a%e4%bc%a0%e5%8f%82%e6%95%b0%e6%a0%b8%e5%bf%83%e5%af%b9%e6%af%94%ef%bc%9a-f%e3%80%81-d-%e4%b8%8e-t/)
   - [二王八司马/庆历四谏/建文”书生内阁”/军机四卿](https://dyrnq.com/%e4%ba%8c%e7%8e%8b%e5%85%ab%e5%8f%b8%e9%a9%ac-%e5%ba%86%e5%8e%86%e5%9b%9b%e8%b0%8f-%e5%bb%ba%e6%96%87%e4%b9%a6%e7%94%9f%e5%86%85%e9%98%81-%e5%86%9b%e6%9c%ba%e5%9b%9b%e5%8d%bf/)
   - [加里宁格勒](https://dyrnq.com/%e5%8a%a0%e9%87%8c%e5%ae%81%e6%a0%bc%e5%8b%92/)
+  - [南宋光宁](https://dyrnq.com/%e5%8d%97%e5%ae%8b%e5%85%89%e5%ae%81/)
   - [詹佥](https://dyrnq.com/%e8%a9%b9%e4%bd%a5/)
 - 爱范儿
   - [2026 苹果年度 App 发布：AI 退居幕后，「古法手搓」获大奖](https://www.ifanr.com/1698237?utm_source=rss&utm_medium=rss&utm_campaign)
