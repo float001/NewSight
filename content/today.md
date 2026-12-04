@@ -1,6 +1,7 @@
 # 今日安全资讯（2026-12-04）
 
 - 2Libra
+  - [[开源技术复盘] ZZ Geo v0.2.0 架构重写：46 个本地 MCP 工具、浏览器并发租约与 UTF-16 原文防幻觉](https://2libra.com/post/open-source-sharing/dD-y31l)
   - [AI 破解量子加密，B 圈还能扛得住吗，友友们还有囤币的必要吗](https://2libra.com/post/cryptocurrency/4KN-nin)
   - [ikuuu 最近总是节点超时](https://2libra.com/post/questions/K90YLep)
   - [Rex 已向所有用户开放](https://2libra.com/post/software-tools/ABhUhVv)
@@ -11,6 +12,7 @@
   - [【💰】幸运儿：金币池中奖次数达到 50 次，金币池中奖 +100 金币。](https://2libra.com/post/forum-function/9a3A2WI)
   - [【💰】心情好，运气就好吗](https://2libra.com/post/personal-life/mP2ZJJQ)
   - [【💰】有什么好的技术社区值得值得看一看吗？想了解了解 ai 知识](https://2libra.com/post/recommendations/l4JFhkC)
+  - [【🔒·竞拍】500LDC 红包或等价 LD 士多物品。](https://2libra.com/post/slacking-off/3Et5ro9)
   - [为什么没有能让生活变轻松的技术？](https://2libra.com/post/tech-rumination/FNpGCCO)
   - [京东会怎么处理？](https://2libra.com/post/interaction/CaVs0Ml)
   - [今日游戏推荐——废品回收模拟器（SCRAPSCRAP）](https://2libra.com/post/game-share/1WC1fMi)
@@ -18,6 +20,7 @@
   - [农行立减金 5*3=15 元，支付宝、微信、抖音](https://2libra.com/post/deal-hunter/OrPJDMh)
   - [卸载预置的运营商遥测组件后，我的小米 13 每天电量消耗减少了 30%](https://2libra.com/post/android/EgPrTcS)
   - [周五了，周末吃啥](https://2libra.com/post/personal-life/nSu4kaO)
+  - [周五快闪送金币，楼上提问，下一楼回答后继续提问，抽人送金币，18 点结束](https://2libra.com/post/slacking-off/bXadyNa)
   - [如何培养兴趣爱好？你的兴趣爱好是什么？](https://2libra.com/post/personal-life/C51mXx1)
   - [小赚 13 金币](https://2libra.com/post/forum-function/fBMCGYY)
   - [想问问大家有没有手环推荐](https://2libra.com/post/smart-wearable/e2gB1CI)
@@ -31,6 +34,10 @@
   - [老做梦](https://2libra.com/post/personal-life/rfMEGoA)
   - [这个是真好](https://2libra.com/post/forum-function/UbXmRiW)
   - [通知浮窗没固定](https://2libra.com/post/forum-function/6moAC52)
+  - [降低文稿 AI 率：说明和路演不必先搬到空白稿再改](https://2libra.com/post/personal-works/kdrH_k0)
+  - [💻 分享一款宝藏 Mac 效率工具：Meso](https://2libra.com/post/tools-sharing/wR9M2IT)
+- 360 Netlab Blog - Network Security Research Lab at 360
+  - [AI安全专题周报（20261204）](https://blog.netlab.360.com/aian-quan-zhuan-ti-zhou-bao-20261204/)
 - 404 Media
   - ['Challenging' might be an understatement](https://www.404media.co/challenging-might-be-an-understatement/)
   - [Alien Life on Mars Could Be Hiding Underground, Scientists Say](https://www.404media.co/alien-life-on-mars-could-be-hiding-underground-scientists-say/)
@@ -64,6 +71,8 @@
   - [Trump signs law making data centers pay their own grid costs](https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Upbit parent co-founder tenders resignation over regulatory hurdles](https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Who gets paid when stablecoins reach Jamaica?](https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+- Cyber Kendra
+  - [CVE-2026-136858: TeamCity Auth Bypass Now Under Attack](https://www.cyberkendra.com/2026/12/cve-2026-136858-teamcity-agent-auth-bypass.html)
 - darkreading
   - [Game Consoles, Smartwatches Lurk on Critical Networks](https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks)
   - [UK to Ban Ransom Payments &amp; Mandate Incident Reporting](https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting)
@@ -115,12 +124,14 @@
 - Sploitus.com Exploits RSS Feed
   - [Exploit for CVE-2026-118148](https://sploitus.com/exploit?id=7485A1FE-0A26-52B1-95B4-28033BF76B95&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-136998](https://sploitus.com/exploit?id=CCD9CD6F-D9CA-51A6-B25D-B9C443541C40&utm_source=rss&utm_medium=rss)
+  - [Exploit for CVE-2026-139281](https://sploitus.com/exploit?id=9D88A847-F6FE-5EAF-B724-C82A2D311E2F&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-65840](https://sploitus.com/exploit?id=0E8135B4-B594-5ECA-B1FB-1D7625782A22&utm_source=rss&utm_medium=rss)
   - [Exploit for Integer Overflow or Wraparound in Qualcomm 315_5G_Iot_Modem_Firmware](https://sploitus.com/exploit?id=FABA651B-218E-5906-895C-CDEC9FB7A46F&utm_source=rss&utm_medium=rss)
   - [pocsuite-rust exploit](https://sploitus.com/exploit?id=B5A7D39A-86A3-5EE1-B309-170725D73130&utm_source=rss&utm_medium=rss)
   - [uz801-backdoor-research exploit](https://sploitus.com/exploit?id=20FD7EAD-B253-5ED9-93FB-10762B36F147&utm_source=rss&utm_medium=rss)
   - [Vulners Software Audit exploit](https://sploitus.com/exploit?id=KS:SCANNER-VULNERS-SOFTWARE_AUDIT&utm_source=rss&utm_medium=rss)
 - TechCrunch
+  - [A former textile factory in Lithuania aims to become Europe’s largest tech campus](https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/)
   - [Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup](https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/)
   - [Backbone expands into PC gaming and debuts its new PlayStation-style controller](https://techcrunch.com/2026/12/03/backbone-expands-into-pc-gaming-and-debuts-its-new-playstation-style-controller/)
   - [Cognition reaches $78B valuation just 3 months after hitting $48B](https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/)
@@ -471,4 +482,5 @@
   - [踩坑的君主](https://dyrnq.com/%e8%b8%a9%e5%9d%91%e7%9a%84%e5%90%9b%e4%b8%bb/)
 - 爱范儿
   - [2026 苹果年度 App 发布：AI 退居幕后，「古法手搓」获大奖](https://www.ifanr.com/1698237?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [AI 已经能「开盒」所有人](https://www.ifanr.com/1698594?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜防范量子计算破解密码，八家巨头呼吁升级标准/MiniMax M4发布，跑通国产算力训推/曝Meta考虑重新做手机](https://www.ifanr.com/1698418?utm_source=rss&utm_medium=rss&utm_campaign)
