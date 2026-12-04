@@ -61,6 +61,7 @@
   - [The Chainalysis 2026 Geography of Crypto Report (Part 1 of 2): Podcast Ep. 177](https://www.chainalysis.com/blog/2026-geography-of-crypto-report-part-1-ep-177/)
 - CoinTelegraph
   - [Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels](https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Bitcoin price tags $50K as developers pledge January quantum ‘proposals’](https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing](https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Crypto stocks plunge as cybersecurity shares rally on AI security fears](https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Ethereum’s next post-quantum test puts 65,536 validators on the clock](https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -122,7 +123,9 @@
 - Horizon3.ai
   - [CVE-2026-21606](https://horizon3.ai/attack-research/vulnerabilities/cve-2026-21606/)
 - infosecurity-magazine.com
+  - [ENISA Joins CISA and MITRE As Top-Level Root in the CVE Program](https://www.infosecurity-magazine.com/news/enisa-cve-program-top-level-root/)
   - [Lunex Stealer Targets European Hospitality With New Script Chain](https://www.infosecurity-magazine.com/news/lunex-stealer-hospitality-script/)
+  - [Woolworths Cyber-Attack Exposes Personal Information of 14 Million Australians](https://www.infosecurity-magazine.com/news/woolworths-attack-personal/)
 - NVIDIA AI Blog
   - [Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid](https://blogs.nvidia.com/blog/grid-data-centers/)
   - [NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline](https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/)
@@ -135,6 +138,7 @@
 - Seebug Paper
   - [行动中的“史密斯探员”：面向互联网规模的 MCP 工具自动化安全分析](https://paper.seebug.org/3542)
 - Sploitus.com Exploits RSS Feed
+  - [CVE-2022-21661 exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-GUESTZZ-CVE-2022-21661&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-116331](https://sploitus.com/exploit?id=99838E1D-84A6-58EA-8E34-F4763490C7DA&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-118148](https://sploitus.com/exploit?id=7485A1FE-0A26-52B1-95B4-28033BF76B95&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-136998](https://sploitus.com/exploit?id=CCD9CD6F-D9CA-51A6-B25D-B9C443541C40&utm_source=rss&utm_medium=rss)
@@ -142,7 +146,10 @@
   - [Exploit for CVE-2026-65840](https://sploitus.com/exploit?id=0E8135B4-B594-5ECA-B1FB-1D7625782A22&utm_source=rss&utm_medium=rss)
   - [Exploit for Improper Validation of Specified Type of Input in Xen-Orchestra Xen_Orchestra_Server](https://sploitus.com/exploit?id=8A73C6EA-812E-59EF-AAFA-82C45D62BF95&utm_source=rss&utm_medium=rss)
   - [Exploit for Integer Overflow or Wraparound in Qualcomm 315_5G_Iot_Modem_Firmware](https://sploitus.com/exploit?id=FABA651B-218E-5906-895C-CDEC9FB7A46F&utm_source=rss&utm_medium=rss)
+  - [Exploit for Use After Free in Linux Linux_Kernel](https://sploitus.com/exploit?id=295B1F40-D446-5CF7-A35D-491651EE3DCA&utm_source=rss&utm_medium=rss)
   - [pocsuite-rust exploit](https://sploitus.com/exploit?id=B5A7D39A-86A3-5EE1-B309-170725D73130&utm_source=rss&utm_medium=rss)
+  - [PyADRecon exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-L4RM4ND-PYADRECON&utm_source=rss&utm_medium=rss)
+  - [skillspector exploit](https://sploitus.com/exploit?id=EFE7E316-2520-5891-AF6D-A1E4E2A36871&utm_source=rss&utm_medium=rss)
   - [uz801-backdoor-research exploit](https://sploitus.com/exploit?id=20FD7EAD-B253-5ED9-93FB-10762B36F147&utm_source=rss&utm_medium=rss)
   - [Vulners Software Audit exploit](https://sploitus.com/exploit?id=KS:SCANNER-VULNERS-SOFTWARE_AUDIT&utm_source=rss&utm_medium=rss)
 - TechCrunch
@@ -168,6 +175,7 @@
 - The Akamai Blog (https://blogs.akamai.com/feeds.html)
   - [Akamai Finds Bito Flaw That Exposes 950K Installs to Command Execution](https://www.akamai.com/blog/security-research/2026/dec/akamai-bito-flaw-950k-installs-command-execution)
 - The Block
+  - [Ark sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle](https://www.theblock.co/news/markets/2026-12-04-ark-sells-21-7-million-in-cloudflare-shares-buys-13-million-each-in-coinbase-and-circle-450140)
   - [CFTC targets influencer marketing, gambling-like trading in proposed prediction market rules](https://www.theblock.co/news/regulation/2026-12-03-cftc-targets-influencer-marketing-gambling-like-trading-proposed-prediction-market-rules-449724)
   - [JPMorgan says bitcoin short covering has begun after ‘extreme’ bearish positioning](https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739)
   - [Mark Cuban says ‘BTC and most of crypto have lost their way,’ calls smart contracts a bust](https://www.theblock.co/news/markets/2026-12-03-mark-cuban-says-bitcoin-crypto-lost-their-way-449720)
@@ -178,6 +186,7 @@
   - [StarkWare pitches quantum-resistant ‘vault’ to replace Ethereum as Starknet’s settlement layer](https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655)
   - [‘No need to panic’: CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles](https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700)
 - The Decoder
+  - [Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor](https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/)
   - [Former employee accuses Anthropic of needing OpenAI as a boogeyman](https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/)
   - [Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers](https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/)
   - [OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators](https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/)
@@ -510,6 +519,7 @@
   - [postgresql-odbc: postgresql-odbc: Memory corruption via malformed SQL escape sequences](https://vulners.com/redhat/RHSA-2026:107915-CVE-2026-120061?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [postgresql-odbc: postgresql-odbc: SQL injection via unescaped column names in updatable cursors](https://vulners.com/redhat/RHSA-2026:107915-CVE-2026-120065?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [psqlodbc: psqlodbc: Arbitrary code execution via unvalidated column and row indexes](https://vulners.com/redhat/RHSA-2026:107915-CVE-2026-120064?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [skillspector](https://vulners.com/gitee/EFE7E316-2520-5891-AF6D-A1E4E2A36871?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories](https://vulners.com/thn/THN:A0B156D0C223B74C7ADD7DC1545D763A?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [uz801-backdoor-research](https://vulners.com/githubexploit/20FD7EAD-B253-5ED9-93FB-10762B36F147?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Vulners Software Audit](https://vulners.com/kittysploit/KS:SCANNER-VULNERS-SOFTWARE_AUDIT?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -518,7 +528,10 @@
   - [30% Off Canon Promo Codes | December 2026](https://www.wired.com/story/canon-promo-code/)
   - [30% VistaPrint Coupon & Promo Codes | December 2026](https://www.wired.com/story/vistaprint-coupon-code/)
   - [Adidas Promo Code | 60% Off | December 2026](https://www.wired.com/story/adidas-promo-code/)
+  - [AI Kids Toys Are Close to Extinction This Christmas](https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/)
+  - [AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI](https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/)
   - [Alo Discount Code: 20% Off December 2026](https://www.wired.com/story/alo-yoga-discount-code/)
+  - [CMF Speaker S and Speaker M Review: Pint-Sized Fun](https://www.wired.com/review/cmf-speaker-s-cmf-speaker-m/)
   - [Disney Plus Discount Codes: 52% Off December 2026](https://www.wired.com/story/disney-plus-discounts/)
   - [Hoka Coupon Codes: 30% Off in December 2026](https://www.wired.com/story/hoka-coupon-code/)
   - [How to Understand the NSA’s and Big Tech’s AI Encryption Warnings](https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/)
@@ -548,6 +561,7 @@
   - [詹佥](https://dyrnq.com/%e8%a9%b9%e4%bd%a5/)
   - [踩坑的君主](https://dyrnq.com/%e8%b8%a9%e5%9d%91%e7%9a%84%e5%90%9b%e4%b8%bb/)
 - 奇客Solidot–传递最新科技情报
+  - [世界最大野生动物通道在加州启用](https://www.solidot.org/story?sid=86078)
   - [亚马逊限制销售 AI 玩具](https://www.solidot.org/story?sid=86077)
 - 爱范儿
   - [2026 苹果年度 App 发布：AI 退居幕后，「古法手搓」获大奖](https://www.ifanr.com/1698237?utm_source=rss&utm_medium=rss&utm_campaign)
