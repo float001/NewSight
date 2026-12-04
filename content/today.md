@@ -1,11 +1,14 @@
 # 今日安全资讯（2026-12-05）
 
+- 2Libra
+  - [高价收谷歌 ai ultra20x 的 100 刀赠金](https://2libra.com/post/second-hand/msZQC4l)
 - 404 Media
   - [Behind the Blog: You Can Hear Everything](https://www.404media.co/behind-the-blog-you-can-hear-everything/)
 - Ars Technica
   - [Research roundup: 6 cool science stories we almost missed](https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/)
   - [Robot dogs and drones win DARPA's disaster triage challenge](https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/)
   - [Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity](https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/)
+  - [The European Space Agency is seeking its own human spaceflight program](https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/)
 - CoinTelegraph
   - [CFTC sets out public-interest test for prediction markets](https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Espresso clocks 17-second average in quantum-resistant Bitcoin test](https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -18,15 +21,24 @@
   - [Icewind Dale](https://www.filfre.net/2026/12/icewind-dale/)
 - gilesthomas.com
   - [The GradScaler implosion: how filtered-out NaN gradients became NaN weights](https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans)
+- GuidePoint Security
+  - [AI, Post-Quantum Cryptography, and Crypto Agility: Why Organizations Must Prepare Now](https://www.guidepointsecurity.com/blog/ai-post-quantum-cryptography-and-crypto-agility/)
 - Hacker News Frontpage
+  - [Darling: Steam, WebKit and the Road to Mac OS 9](https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/)
   - [I pen plotted secp256k1 (Bitcoin's elliptic curve)](https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve)
+  - [Our next chapter: Thunderbird Technologies Corporation](https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/)
 - Horizon3.ai
   - [CVE-2026-125812](https://horizon3.ai/attack-research/vulnerabilities/cve-2026-125812/)
   - [When Encryption Fails, What Still Holds?](https://horizon3.ai/intelligence/blogs/when-encryption-fails-what-still-holds/)
+- simonwillison.net
+  - [November sponsors-only newsletter](https://simonwillison.net/2026/Dec/4/november/)
+- TechCrunch
+  - [Jensen Huang’s testimony has made Nvidia’s mess a lot bigger](https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/)
 - The Block
   - [CFTC moves to cement sports betting oversight with public interest rule](https://www.theblock.co/news/regulation/2026-12-04-cftc-moves-to-cement-sports-betting-oversight-with-public-interest-rule-450651)
   - [Espresso reveals ‘quantum-safe’ Bitcoin method behind unusual mainnet transaction](https://www.theblock.co/news/ecosystems/2026-12-04-espresso-reveals-quantum-safe-bitcoin-method-behind-unusual-mainnet-transaction-450625)
   - [F2Pool cofounder backs post-quantum bitcoin upgrade as developers target January proposals](https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176)
+  - [Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks](https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663)
   - [‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum](https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629)
 - The Decoder
   - [Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model](https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/)
@@ -36,6 +48,7 @@
   - [Apple’s latest entry-level AirPods are on sale for just $99 today](https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale)
   - [Sonos adds iPhone home screen widgets to its iOS app](https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets)
   - [The director of The Incredibles made a slick sci-fi caper for Netflix](https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix)
+  - [Trump is flip-flopping on Jensen Huang — or is he?](https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth)
 - Vulners.com RSS Feed
   - [CVE-2026-130149](https://vulners.com/cve/CVE-2026-130149?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-144337 osTicket before 1.17.9 and 1.18.0 before 1.18.5 Unauthenticated Stored XSS via Email Collaborator Names](https://vulners.com/cve/CVE-2026-144337?utm_source=rss&utm_medium=rss&utm_campaign=rss)
