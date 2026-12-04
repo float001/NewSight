@@ -6,6 +6,8 @@
   - [Behind the Blog: You Can Hear Everything](https://www.404media.co/behind-the-blog-you-can-hear-everything/)
 - Ars Technica
   - [Ars Live: How to make sure AI benefits society](https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/)
+  - [California to chatbot-weary customers: Starting in 2027, you can demand a human agent](https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/)
+  - [Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt](https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/)
   - [Chrome will stop trusting popular HTTPS certificates in March](https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/)
   - [Research roundup: 6 cool science stories we almost missed](https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/)
   - [Robo-soldier startup imploding after co-founder firing, missed payrolls](https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/)
@@ -20,8 +22,10 @@
   - [CFTC sets out public-interest test for prediction markets](https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Espresso clocks 17-second average in quantum-resistant Bitcoin test](https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution](https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Token Terminal to acquire Artemis’ crypto data business](https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [US economy loses 6,000 jobs in November ahead of Fed rate decision](https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Why Metaplanet might sell Bitcoin to buy back its stock](https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec](https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
   - [Chrome Will Distrust P-256 CA Keys From March 15, 2027 — Sites Face Full-Page Warnings](https://www.cyberkendra.com/2026/12/chrome-distrust-p256-ca-keys-march-2027.html)
@@ -51,6 +55,8 @@
   - [India gives global startup investors a clearer tax playbook after Tiger Global setback](https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/)
   - [Jensen Huang’s testimony has made Nvidia’s mess a lot bigger](https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/)
   - [OpenAI is restricting its independent evaluators, Apollo Research exec says](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/)
+  - [TSMC adds $100B to Arizona factory because everyone is thirsty for chips](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/)
+  - [Yo is back to remind us of a time when the internet was fun](https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/)
 - The Block
   - [AI threat is ‘equally, if not more worrisome’ than quantum threat, Aptos CEO says](https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668)
   - [Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion](https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679)
@@ -59,6 +65,8 @@
   - [Espresso reveals ‘quantum-safe’ Bitcoin method behind unusual mainnet transaction](https://www.theblock.co/news/ecosystems/2026-12-04-espresso-reveals-quantum-safe-bitcoin-method-behind-unusual-mainnet-transaction-450625)
   - [F2Pool cofounder backs post-quantum bitcoin upgrade as developers target January proposals](https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176)
   - [Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks](https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663)
+  - [Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion](https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739)
+  - [Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000](https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750)
   - [Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs](https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740)
   - [‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum](https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629)
 - The Decoder
@@ -68,11 +76,13 @@
   - [World's wealthiest investors are putting AI at the center of their riskiest future bets](https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/)
 - The Verge
   - [Apple’s latest entry-level AirPods are on sale for just $99 today](https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale)
+  - [Drugs aren’t good for everyone](https://www.theverge.com/tldr/1050779/dare-for-adults)
   - [Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook](https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook)
   - [Sonos adds iPhone home screen widgets to its iOS app](https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets)
   - [The director of The Incredibles made a slick sci-fi caper for Netflix](https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix)
   - [The Verge’s 2026 holiday gift guide](https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026)
   - [Trump is flip-flopping on Jensen Huang — or is he?](https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth)
+  - [TSMC breaks ground on fifth Arizona chipmaking plant](https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm)
 - Vulners.com RSS Feed
   - [Claude-BugHunter](https://vulners.com/gitee/1CB737E5-9993-5D04-AA8C-2865F7BD2EBC?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-115989 Stored XSS in workflow scheme name and description](https://vulners.com/cve/CVE-2026-115989?utm_source=rss&utm_medium=rss&utm_campaign=rss)
