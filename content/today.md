@@ -33,6 +33,7 @@
   - [Why Metaplanet might sell Bitcoin to buy back its stock](https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec](https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
+  - [Android 18 Beta 1: Features, Pixel List and How to Install](https://www.cyberkendra.com/2026/12/android-18-beta-1-pixel-features-install.html)
   - [Chrome Will Distrust P-256 CA Keys From March 15, 2027 — Sites Face Full-Page Warnings](https://www.cyberkendra.com/2026/12/chrome-distrust-p256-ca-keys-march-2027.html)
 - daringfireball.net
   - [Jensen Huang’s Week Before Congress Went Terribly](https://x.com/Acyn/status/2128521225047790006)
@@ -86,6 +87,7 @@
   - [Democrats push to block World Liberty Financial bank charter after crypto turmoil](https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714)
   - [Espresso reveals ‘quantum-safe’ Bitcoin method behind unusual mainnet transaction](https://www.theblock.co/news/ecosystems/2026-12-04-espresso-reveals-quantum-safe-bitcoin-method-behind-unusual-mainnet-transaction-450625)
   - [F2Pool cofounder backs post-quantum bitcoin upgrade as developers target January proposals](https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176)
+  - [StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more](https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718)
   - [Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks](https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663)
   - [Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion](https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739)
   - [Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000](https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750)
@@ -414,3 +416,5 @@
 - 爱范儿
   - [早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排](https://www.ifanr.com/1698837?utm_source=rss&utm_medium=rss&utm_campaign)
   - [每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了](https://www.ifanr.com/1698821?utm_source=rss&utm_medium=rss&utm_campaign)
+- 黑海洋
+  - [3GB 显存跑满血 MiniMax H3？h3-ncnn-vulkan 本地生成有声视频教程](https://blog.upx8.com/3GB-MiniMax-H3-h3-ncnn-vulkan)
