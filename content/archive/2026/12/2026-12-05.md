@@ -2,6 +2,8 @@
 
 - 2Libra
   - [发现个好东西](https://2libra.com/post/forum-function/M9autM6)
+  - [有大佬买过 openkodo 吗，想咨询一下](https://2libra.com/post/ai-gateway/wM7p_vC)
+  - [有没有高颜值的 nas 小机箱推荐](https://2libra.com/post/ask-recommendation/nJ4040J)
   - [高价收谷歌 ai ultra20x 的 100 刀赠金](https://2libra.com/post/second-hand/msZQC4l)
 - 404 Media
   - [Behind the Blog: You Can Hear Everything](https://www.404media.co/behind-the-blog-you-can-hear-everything/)
