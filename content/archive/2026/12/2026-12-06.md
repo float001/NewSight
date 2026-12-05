@@ -27,6 +27,7 @@
 - The Block
   - [$414 million of the earliest bitcoin ever mined started moving for the first time this week](https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781)
   - [Kraken parent Payward wins conditional OCC approval for national trust bank](https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777)
+  - [OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins](https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786)
 - The Decoder
   - [The "Bitter Lesson" lesson now applies to the software that runs AI agents](https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/)
 - The Verge
@@ -67,6 +68,7 @@
   - [CVE-2026-144405 vulnerabilities](https://vulners.com/cgr/CHAINGUARD:CVE-2026-144405?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-144994 TOTOLINK CA1200-PoE downloadFlile.cgi os command injection](https://vulners.com/cve/CVE-2026-144994?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-144994 TOTOLINK CA1200-PoE downloadFlile.cgi os command injection](https://vulners.com/cvelist/CVELIST:CVE-2026-144994?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Exploit for Heap-based Buffer Overflow in Netapp Bootstrap_Os](https://vulners.com/githubexploit/2B0EF6C8-6D07-5084-95C8-2D76AD749766?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for Improper Preservation of Permissions in Mobyproject Moby](https://vulners.com/githubexploit/440BEB93-FC45-5B01-8E26-2D54587AF619?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [GHSA-F37P-FQRX-F498 vulnerabilities](https://vulners.com/cgr/CHAINGUARD:GHSA-F37P-FQRX-F498?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [GHSA-R6W3-5725-62R3 vulnerabilities](https://vulners.com/cgr/CHAINGUARD:GHSA-R6W3-5725-62R3?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -85,3 +87,4 @@
   - [kernel: serial: 8250_dw: unregister 8250 port if clk_notifier_register() fails](https://vulners.com/redhat/RHSA-2026:109165-CVE-2026-53384?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [kernel: vdpa_sim_blk: reject out-of-range sector starts](https://vulners.com/redhat/RHSA-2026:109165-CVE-2026-97991?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [kernel: x86/mm/pat: Acquire init_mm read lock on attribute changes to avoid UAF](https://vulners.com/redhat/RHSA-2026:109165-CVE-2026-97533?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [npm: Sync server logs bank credentials and OAuth callback values](https://vulners.com/patchstack/PATCHSTACK:834F64B59D9ABDE89DADA0626CEAF2BF?utm_source=rss&utm_medium=rss&utm_campaign=rss)
