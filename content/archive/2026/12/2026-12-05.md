@@ -31,6 +31,8 @@
   - [‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec](https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
   - [Chrome Will Distrust P-256 CA Keys From March 15, 2027 — Sites Face Full-Page Warnings](https://www.cyberkendra.com/2026/12/chrome-distrust-p256-ca-keys-march-2027.html)
+- daringfireball.net
+  - [Jensen Huang’s Week Before Congress Went Terribly](https://x.com/Acyn/status/2128521225047790006)
 - darkreading
   - [Millions of PLCs At Risk From 40 New CODESYS Bugs](https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs)
   - [November's Outages Are a Resilience Wake-Up Call](https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call)
@@ -48,6 +50,8 @@
   - [Darling: Steam, WebKit and the Road to Mac OS 9](https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/)
   - [I pen plotted secp256k1 (Bitcoin's elliptic curve)](https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve)
   - [Our next chapter: Thunderbird Technologies Corporation](https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/)
+- Hexacorn
+  - [Anti-AI tricks, Part 4](https://www.hexacorn.com/blog/2026/12/05/anti-ai-tricks-part-4/)
 - Horizon3.ai
   - [CVE-2026-125812](https://horizon3.ai/attack-research/vulnerabilities/cve-2026-125812/)
   - [When Encryption Fails, What Still Holds?](https://horizon3.ai/intelligence/blogs/when-encryption-fails-what-still-holds/)
@@ -61,6 +65,7 @@
   - [India gives global startup investors a clearer tax playbook after Tiger Global setback](https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/)
   - [Jensen Huang’s testimony has made Nvidia’s mess a lot bigger](https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/)
   - [OpenAI is restricting its independent evaluators, Apollo Research exec says](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/)
+  - [OpenAI’s annualized revenue reportedly hovers at $50B](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)
   - [TSMC adds $100B to Arizona factory because everyone is thirsty for chips](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/)
   - [Yo is back to remind us of a time when the internet was fun](https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/)
 - The Block
@@ -291,3 +296,8 @@
   - [WordPress The GDPR Framework By Data443 plugin <= 2.5.3 - Authenticated (Subscriber+) Insufficient Verification of Data Authenticity to Arbitrary Comment Deletion vulnerability](https://vulners.com/patchstack/PATCHSTACK:B320C74FCBF49FA0266B3F058B473457?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
   - [Jensen Huang’s Testimony Was an Embarrassment](https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/)
+- 不安全
+  - [Anti-AI tricks, Part 4](https://buaq.net/go-459409.html)
+  - [nuclei — Updated!](https://buaq.net/go-459412.html)
+- 爱范儿
+  - [早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排](https://www.ifanr.com/1698837?utm_source=rss&utm_medium=rss&utm_campaign)
