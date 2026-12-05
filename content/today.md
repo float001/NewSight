@@ -5,6 +5,7 @@
   - [发现个好东西](https://2libra.com/post/forum-function/M9autM6)
   - [有大佬买过 openkodo 吗，想咨询一下](https://2libra.com/post/ai-gateway/wM7p_vC)
   - [有没有高颜值的 nas 小机箱推荐](https://2libra.com/post/ask-recommendation/nJ4040J)
+  - [谷歌反重力订阅与验证全攻略：港服开放、iOS 内购与必改设置](https://2libra.com/post/ai-tools/lPZLyN4)
   - [骗子太嚣张了，玩起诅咒 谁支个招](https://2libra.com/post/help-requests/HzZ6k_Y)
   - [高价收谷歌 ai ultra20x 的 100 刀赠金](https://2libra.com/post/second-hand/msZQC4l)
 - 404 Media
@@ -24,6 +25,7 @@
 - Christophe Tafani-Dereeper
   - [Cryptopocalypse (or lack thereof?)](https://blog.christophetd.fr/cryptopocalypse-or-lack-thereof/)
 - CoinTelegraph
+  - [Binance announces post-quantum upgrade for blockchain security](https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Binance warns Chrome flaw could expose Android users’ saved passwords](https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin exchange inflows reach highest level since FTX collapse](https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bronx man charged with $6M crypto theft in Coinbase impersonation fraud](https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -82,6 +84,8 @@
   - [The Ultimate Guide to OTP Bypass: Techniques, Testing Methods](https://infosecwriteups.com/the-ultimate-guide-to-otp-bypass-techniques-testing-methods-8d9dc19d06f9?source=rss----7b722bfd1b8d---4)
 - johndcook.com
   - [Cryptography rumors are getting more specific](https://www.johndcook.com/blog/2026/12/05/dlp-attack/)
+- pluralistic.net
+  - [Pluralistic: Californians have the legal right to bypass customer service chatbots (05 Dec 2026)](https://pluralistic.net/2026/12/05/thank-you-come-again/)
 - shkspr.mobi
   - [Book Review: Be Funny or Die - How Comedy Works and Why It Matters by Joel Morris ★★★★☆](https://shkspr.mobi/blog/2026/12/book-review-be-funny-or-die-how-comedy-works-and-why-it-matters-by-joel-morris/)
 - simonwillison.net
@@ -135,6 +139,8 @@
   - [The Verge’s 2026 holiday gift guide](https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026)
   - [Trump is flip-flopping on Jensen Huang — or is he?](https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth)
   - [TSMC breaks ground on fifth Arizona chipmaking plant](https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm)
+- Threatninja.net
+  - [Hack The Box: Bedside Machine Walkthrough – Medium Difficulity](https://threatninja.net/hack-the-box-bedside-machine-walkthrough-medium-difficulity/)
 - Vulners.com RSS Feed
   - [-CVE-2022-48150](https://vulners.com/kitploit/KITPLOIT:TOOLS-GITHUB-SAHILH4CK4YOU--CVE-2022-48150?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [ApacheTomcatScanner](https://vulners.com/kitploit/KITPLOIT:TOOLS-GITHUB-P0DALIRIUS-APACHETOMCATSCANNER?utm_source=rss&utm_medium=rss&utm_campaign=rss)
