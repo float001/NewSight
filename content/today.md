@@ -1,16 +1,24 @@
 # 今日安全资讯（2026-12-06）
 
+- 2Libra
+  - [【💰】墨雪飘影远程新官网+文档上线](https://2libra.com/post/open-source-sharing/065-Sin)
+  - [有没有线下日结的路子？](https://2libra.com/post/side-business/FnVLXmz)
 - ByteByteGo
   - [EP235: Classic RAG, GraphRAG & Agentic RAG](https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic)
+- daringfireball.net
+  - [OpenAI Is Retiring the ChatGPT Classic App at the End of January, and I Haven’t Found an Even Vaguely Satisfying Replacement](https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app/)
 - Hacker News Frontpage
   - [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
   - [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography/)
+- simonwillison.net
+  - [Quoting Joint statement from OpenAI and Anthropic](https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/)
 - Sploitus.com Exploits RSS Feed
   - [Exploit for Server-Side Request Forgery in Zitadel](https://sploitus.com/exploit?id=1E2C0DDE-C40F-5856-90B7-DFA2BC5D90B6&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [Jensen Huang does not recall](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/)
   - [Pebble’s $75 ring puts AI agents at your fingertips](https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/)
   - [XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package](https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/)
+  - [YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/)
 - The Block
   - [Kraken parent Payward wins conditional OCC approval for national trust bank](https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777)
 - Vulners.com RSS Feed
