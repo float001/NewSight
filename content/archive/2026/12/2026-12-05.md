@@ -24,6 +24,7 @@
 - CoinTelegraph
   - [Binance warns Chrome flaw could expose Android users’ saved passwords](https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin exchange inflows reach highest level since FTX collapse](https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Bronx man charged with $6M crypto theft in Coinbase impersonation fraud](https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [CFTC sets out public-interest test for prediction markets](https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Espresso clocks 17-second average in quantum-resistant Bitcoin test](https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution](https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -100,8 +101,11 @@
   - [‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum](https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629)
 - The Decoder
   - [Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model](https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/)
+  - [Anthropic refuses to give the UK Parliament an unredacted METR safety report](https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/)
   - [Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015](https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/)
   - [EU and eight major corporations launch chip and industrial AI push to catch up with the US and China](https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/)
+  - [OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption](https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/)
+  - [OpenAI's latest AI models can now break into a complex simulated network without any human help](https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/)
   - [World's wealthiest investors are putting AI at the center of their riskiest future bets](https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/)
 - The Verge
   - [Apple’s latest entry-level AirPods are on sale for just $99 today](https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale)
@@ -525,13 +529,16 @@
   - [WordPress-HT-Contact-CVE-2025-7340-RCE](https://vulners.com/kitploit/KITPLOIT:TOOLS-GITHUB-KAI-ONE001-WORDPRESS-HT-CONTACT-CVE-2025-7340-RCE?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [zi](https://vulners.com/kitploit/KITPLOIT:6573946063375850768?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
+  - [Installing Your Own Fonts Is the Ultimate Kindle Customization Hack](https://www.wired.com/story/installing-your-own-fonts-is-the-ultimate-kindle-customization-hack/)
   - [Jensen Huang’s Testimony Was an Embarrassment](https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/)
+  - [Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades](https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/)
 - 不安全
   - [[重大事件] 谷歌宣布从明年3月15日起不再信任P-256证书 大量网站需要更换证书](https://buaq.net/go-459414.html)
   - [Anti-AI tricks, Part 4](https://buaq.net/go-459409.html)
   - [nuclei — Updated!](https://buaq.net/go-459412.html)
   - [带口和带门的地名](https://buaq.net/go-459433.html)
 - 博客
+  - [《三国志》全部篇末”评曰”全录](https://dyrnq.com/%e4%b8%89%e5%9b%bd%e5%bf%97%e7%af%87%e6%9c%ab%e8%af%84%e6%9b%b0/)
   - [带口和带门的地名](https://dyrnq.com/%e5%8f%a3%e5%92%8c%e9%97%a8/)
   - [桐木韩家](https://dyrnq.com/%e6%a1%90%e6%9c%a8%e9%9f%a9%e5%ae%b6/)
   - [特色地名](https://dyrnq.com/%e7%89%b9%e8%89%b2%e5%9c%b0%e5%90%8d/)
