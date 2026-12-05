@@ -40,6 +40,8 @@
 - darkreading
   - [Millions of PLCs At Risk From 40 New CODESYS Bugs](https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs)
   - [November's Outages Are a Resilience Wake-Up Call](https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call)
+- defend.network
+  - [Chrome P-256 CA distrust, Azure APIM KEV, Veeam VSPC exploited](https://defend.network/briefings/chrome-p256-azure-apim-veeam-exploited-kev-2026-12-05.html)
 - Didier Stevens
   - [Trinitite](https://blog.didierstevens.com/2026/12/05/trinitite/)
 - Fidelis Security
@@ -69,6 +71,7 @@
 - simonwillison.net
   - [Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)](https://simonwillison.net/2026/Dec/4/datasette-lite/)
   - [November sponsors-only newsletter](https://simonwillison.net/2026/Dec/4/november/)
+  - [Quoting Lawrence Lessig](https://simonwillison.net/2026/Dec/5/lawrence-lessig/)
   - [Talk Python: Hello Python 3.15, now we can use 3.11](https://simonwillison.net/2026/Dec/4/talk-python/)
 - Sploitus.com Exploits RSS Feed
   - [Claude-BugHunter exploit](https://sploitus.com/exploit?id=1CB737E5-9993-5D04-AA8C-2865F7BD2EBC&utm_source=rss&utm_medium=rss)
@@ -464,6 +467,9 @@
   - [[重大事件] 谷歌宣布从明年3月15日起不再信任P-256证书 大量网站需要更换证书](https://buaq.net/go-459414.html)
   - [Anti-AI tricks, Part 4](https://buaq.net/go-459409.html)
   - [nuclei — Updated!](https://buaq.net/go-459412.html)
+  - [带口和带门的地名](https://buaq.net/go-459433.html)
+- 博客
+  - [带口和带门的地名](https://dyrnq.com/%e5%8f%a3%e5%92%8c%e9%97%a8/)
 - 爱范儿
   - [早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排](https://www.ifanr.com/1698837?utm_source=rss&utm_medium=rss&utm_campaign)
   - [每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了](https://www.ifanr.com/1698821?utm_source=rss&utm_medium=rss&utm_campaign)
