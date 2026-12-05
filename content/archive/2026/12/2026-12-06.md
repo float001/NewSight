@@ -8,6 +8,7 @@
 - daringfireball.net
   - [OpenAI Is Retiring the ChatGPT Classic App at the End of January, and I Haven’t Found an Even Vaguely Satisfying Replacement](https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app/)
 - Hacker News Frontpage
+  - [DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166](https://dreamstation.systems/personal/dkimdebian.html)
   - [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
   - [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography/)
 - simonwillison.net
@@ -20,7 +21,12 @@
   - [XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package](https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/)
   - [YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/)
 - The Block
+  - [$414 million of the earliest bitcoin ever mined started moving for the first time this week](https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781)
   - [Kraken parent Payward wins conditional OCC approval for national trust bank](https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777)
+- The Decoder
+  - [The "Bitter Lesson" lesson now applies to the software that runs AI agents](https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/)
+- The Verge
+  - [OpenAI and Anthropic found ‘weaknesses’ in internet cryptography](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography)
 - Vulners.com RSS Feed
   - [CVE-2026-139746 vulnerabilities](https://vulners.com/cgr/CHAINGUARD:CVE-2026-139746?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-144333 vulnerabilities](https://vulners.com/cgr/CHAINGUARD:CVE-2026-144333?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -55,6 +61,7 @@
   - [CVE-2026-144405 vulnerabilities](https://vulners.com/cgr/CHAINGUARD:CVE-2026-144405?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-144994 TOTOLINK CA1200-PoE downloadFlile.cgi os command injection](https://vulners.com/cve/CVE-2026-144994?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-144994 TOTOLINK CA1200-PoE downloadFlile.cgi os command injection](https://vulners.com/cvelist/CVELIST:CVE-2026-144994?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Exploit for Improper Preservation of Permissions in Mobyproject Moby](https://vulners.com/githubexploit/440BEB93-FC45-5B01-8E26-2D54587AF619?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [GHSA-F37P-FQRX-F498 vulnerabilities](https://vulners.com/cgr/CHAINGUARD:GHSA-F37P-FQRX-F498?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [GHSA-R6W3-5725-62R3 vulnerabilities](https://vulners.com/cgr/CHAINGUARD:GHSA-R6W3-5725-62R3?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [kernel: Bluetooth: L2CAP: fix chan mode for LE_CONN_REQ + EXT_FLOWCTL pchan](https://vulners.com/redhat/RHSA-2026:109165-CVE-2026-98108?utm_source=rss&utm_medium=rss&utm_campaign=rss)
