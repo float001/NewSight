@@ -75,6 +75,8 @@
   - [Exploiting a File Upload Race Condition to Execute a Web Shell](https://infosecwriteups.com/exploiting-a-file-upload-race-condition-to-execute-a-web-shell-7390ed49c10d?source=rss----7b722bfd1b8d---4)
   - [How a forged JWT turned an admin API into a root SQL console.](https://infosecwriteups.com/how-a-forged-jwt-turned-an-admin-api-into-a-root-sql-console-19ea53e1f115?source=rss----7b722bfd1b8d---4)
   - [The Ultimate Guide to OTP Bypass: Techniques, Testing Methods](https://infosecwriteups.com/the-ultimate-guide-to-otp-bypass-techniques-testing-methods-8d9dc19d06f9?source=rss----7b722bfd1b8d---4)
+- shkspr.mobi
+  - [Book Review: Be Funny or Die - How Comedy Works and Why It Matters by Joel Morris ★★★★☆](https://shkspr.mobi/blog/2026/12/book-review-be-funny-or-die-how-comedy-works-and-why-it-matters-by-joel-morris/)
 - simonwillison.net
   - [Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)](https://simonwillison.net/2026/Dec/4/datasette-lite/)
   - [November sponsors-only newsletter](https://simonwillison.net/2026/Dec/4/november/)
@@ -550,6 +552,7 @@
   - [Jensen Huang’s Testimony Was an Embarrassment](https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/)
   - [Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades](https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/)
   - [Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is](https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/)
+  - [Vagueposting Is Fueling AI-Related Encryption Panic](https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/)
 - 不安全
   - [[重大事件] 谷歌宣布从明年3月15日起不再信任P-256证书 大量网站需要更换证书](https://buaq.net/go-459414.html)
   - [Anti-AI tricks, Part 4](https://buaq.net/go-459409.html)
@@ -562,6 +565,7 @@
   - [特色地名](https://dyrnq.com/%e7%89%b9%e8%89%b2%e5%9c%b0%e5%90%8d/)
 - 奇客Solidot–传递最新科技情报
   - [Meta 允许美国青少年退出 Instagram 算法推荐信息流](https://www.solidot.org/story?sid=86084)
+  - [椭圆曲线加密标准 ECC P-256 确认存在弱点](https://www.solidot.org/story?sid=86085)
 - 爱范儿
   - [早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排](https://www.ifanr.com/1698837?utm_source=rss&utm_medium=rss&utm_campaign)
   - [每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了](https://www.ifanr.com/1698821?utm_source=rss&utm_medium=rss&utm_campaign)
