@@ -2,6 +2,7 @@
 
 - 2Libra
   - [2026 年 12 月实测：8 个免费 AI 接口与算力额度整理](https://2libra.com/post/ai-tools/f_w2nfx)
+  - [deepseek 是不是变慢了。](https://2libra.com/post/large-models/Lq6q4LT)
   - [Gemini 会员隐藏福利：在 Antigravity 反重力里直接调度云端显卡实战（生图、10 秒视频、私有小模型）](https://2libra.com/post/ai-tools/UJa3Uca)
   - [【💰】墨雪飘影远程新官网+文档上线](https://2libra.com/post/open-source-sharing/065-Sin)
   - [下雪了 ❄️，今年初雪？看看雪景。](https://2libra.com/post/personal-life/K7P-wjn)
@@ -35,6 +36,7 @@
 - rtl-sdr.com
   - [airframes-mcp: Query Airframes.io ACARS, VDL2 and HFDL Data with Claude, ChatGPT or Grok in Plain English](https://www.rtl-sdr.com/airframes-mcp-query-airframes-io-acars-vdl2-and-hfdl-data-with-claude-chatgpt-or-grok-in-plain-english/)
   - [CiArpeConnect 2.2: A Windows Decoder Suite for the SDRplay RSPdx Adds VHF/UHF Decoders and Experimental RTL-SDR Support](https://www.rtl-sdr.com/ciarpeconnect-2-2-a-windows-decoder-suite-for-the-sdrplay-rspdx-adds-vhf-uhf-decoders-and-experimental-rtl-sdr-support/)
+  - [libmirisdr-6: An Open-Source libusb Driver for All SDRplay RSPs Without the Proprietary API Service](https://www.rtl-sdr.com/libmirisdr-6-an-open-source-libusb-driver-for-all-sdrplay-rsps-without-the-proprietary-api-service/)
 - simonwillison.net
   - [Quoting Joint statement from OpenAI and Anthropic](https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/)
 - Sploitus.com Exploits RSS Feed
@@ -51,7 +53,9 @@
   - [OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins](https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786)
 - The Decoder
   - [A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web](https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/)
+  - [AI models may be building Plato's vision of one shared factual world](https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/)
   - [An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up](https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/)
+  - [Pangram's own CEO says people trust the AI detector more than they should](https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/)
   - [The "Bitter Lesson" lesson now applies to the software that runs AI agents](https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/)
 - The Verge
   - [Fortnite launches its ‘next era’ with a new way to play](https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person)
@@ -228,6 +232,7 @@
   - [PublicSafe](https://vulners.com/kitploit/KITPLOIT:TOOLS-GITLAB-ROXANNE_ARDARY-PUBLICSAFE?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [QuickAsm](https://vulners.com/kitploit/KITPLOIT:TOOLS-GITHUB-ZODIACON-QUICKASM?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [ret-sync](https://vulners.com/kitploit/KITPLOIT:TOOLS-GITHUB-QUARKSLAB-REWIND?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [RHSA-2026:109177 Red Hat Security Advisory: kernel security update](https://vulners.com/osv_rhsa/OSV:RHSA-2026:109177?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [ritm](https://vulners.com/kitploit/KITPLOIT:1908473787798278958?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [snuffleupagus](https://vulners.com/kitploit/KITPLOIT:TOOLS-GITLAB-JVOISIN-SNUFFLEUPAGUS?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [SocialFish](https://vulners.com/kitploit/KITPLOIT:TOOLS-GITHUB-UNDEADSEC-SOCIALFISH?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -241,8 +246,10 @@
   - [WebShells](https://vulners.com/kitploit/KITPLOIT:TOOLS-GITHUB-AL1EX-WEBSHELLS?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [WinPmem](https://vulners.com/kitploit/KITPLOIT:TOOLS-GITHUB-VELOCIDEX-WINPMEM?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
+  - [8 Best Space Heaters (2026): Tested, Measured, and Mistreated](https://www.wired.com/gallery/the-best-space-heaters/)
   - [A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond](https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/)
   - [A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed](https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/)
+  - [Tidal Is Building a Safe Haven From AI Music Slop](https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/)
 - 不安全
   - [CiArpeConnect 2.2: A Windows Decoder Suite for the SDRplay RSPdx Adds VHF/UHF Decoders and Experimental RTL-SDR Support](https://buaq.net/go-459538.html)
 - 爱范儿
