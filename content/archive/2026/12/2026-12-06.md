@@ -3,6 +3,7 @@
 - 2Libra
   - [2026 年 12 月实测：8 个免费 AI 接口与算力额度整理](https://2libra.com/post/ai-tools/f_w2nfx)
   - [【💰】墨雪飘影远程新官网+文档上线](https://2libra.com/post/open-source-sharing/065-Sin)
+  - [下雪了 🌨️](https://2libra.com/post/personal-life/ra5sCln)
   - [有没有线下日结的路子？](https://2libra.com/post/side-business/FnVLXmz)
 - Ars Technica
   - [US official: China tested a new kind of space weapon nobody else has](https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/)
