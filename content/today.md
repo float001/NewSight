@@ -4,9 +4,12 @@
   - [2026 年 12 月实测：8 个免费 AI 接口与算力额度整理](https://2libra.com/post/ai-tools/f_w2nfx)
   - [Gemini 会员隐藏福利：在 Antigravity 反重力里直接调度云端显卡实战（生图、10 秒视频、私有小模型）](https://2libra.com/post/ai-tools/UJa3Uca)
   - [【💰】墨雪飘影远程新官网+文档上线](https://2libra.com/post/open-source-sharing/065-Sin)
+  - [下雪了 ❄️，今年初雪？看看雪景。](https://2libra.com/post/personal-life/K7P-wjn)
   - [下雪了 🌨️](https://2libra.com/post/personal-life/ra5sCln)
   - [有没有线下日结的路子？](https://2libra.com/post/side-business/FnVLXmz)
   - [自己搭了个「来源全标明、0 虚标模型」的中转站云舟 API，放 10 张 $2 体验码给站友实测](https://2libra.com/post/ai-gateway/qat5gGu)
+- 404 Media
+  - [This Animal Can Live Longer Than 1,000 Years, Scientists Discover](https://www.404media.co/this-animal-can-live-longer-than-1-000-years-scientists-discover/)
 - Ars Technica
   - [US official: China tested a new kind of space weapon nobody else has](https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/)
 - ByteByteGo
@@ -18,6 +21,7 @@
   - [DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166](https://dreamstation.systems/personal/dkimdebian.html)
   - [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
   - [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography/)
+  - [New York court bars Kalshi from offering sports bets to users under 21](https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/)
   - [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)
 - simonwillison.net
   - [Quoting Joint statement from OpenAI and Anthropic](https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/)
