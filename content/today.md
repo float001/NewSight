@@ -2,9 +2,11 @@
 
 - 2Libra
   - [2026 年 12 月实测：8 个免费 AI 接口与算力额度整理](https://2libra.com/post/ai-tools/f_w2nfx)
+  - [Gemini 会员隐藏福利：在 Antigravity 反重力里直接调度云端显卡实战（生图、10 秒视频、私有小模型）](https://2libra.com/post/ai-tools/UJa3Uca)
   - [【💰】墨雪飘影远程新官网+文档上线](https://2libra.com/post/open-source-sharing/065-Sin)
   - [下雪了 🌨️](https://2libra.com/post/personal-life/ra5sCln)
   - [有没有线下日结的路子？](https://2libra.com/post/side-business/FnVLXmz)
+  - [自己搭了个「来源全标明、0 虚标模型」的中转站云舟 API，放 10 张 $2 体验码给站友实测](https://2libra.com/post/ai-gateway/qat5gGu)
 - Ars Technica
   - [US official: China tested a new kind of space weapon nobody else has](https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/)
 - ByteByteGo
@@ -38,6 +40,10 @@
   - [OpenAI and Anthropic found ‘weaknesses’ in internet cryptography](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography)
   - [Yo, one of the most pointless apps ever, is back](https://www.theverge.com/tech/1050940/yo-social-app-back)
 - Vulners.com RSS Feed
+  - [Critical: Red Hat Security Advisory: kernel security update](https://vulners.com/redhat/RHSA-2026:109179?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2024-58407](https://vulners.com/debiancve/DEBIANCVE:CVE-2024-58407?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2024-58408](https://vulners.com/debiancve/DEBIANCVE:CVE-2024-58408?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2025-71471](https://vulners.com/debiancve/DEBIANCVE:CVE-2025-71471?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-107442](https://vulners.com/nvd/NVD:CVE-2026-107442?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-125429](https://vulners.com/nvd/NVD:CVE-2026-125429?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-134622](https://vulners.com/cve/CVE-2026-134622?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -54,6 +60,8 @@
   - [CVE-2026-134869 Crypt::OpenPGP versions before 1.22 for Perl exit pgplet --decrypt with status 0 and no warning when the signature on a signed and encrypted message cannot be verified](https://vulners.com/cvelist/CVELIST:CVE-2026-134869?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-137701 Crypt::OpenPGP versions before 1.22 for Perl report a user ID as the signer without checking its self-certification, so a rewritten user ID names the signer of a genuine signature](https://vulners.com/cvelist/CVELIST:CVE-2026-137701?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-139746 vulnerabilities](https://vulners.com/cgr/CHAINGUARD:CVE-2026-139746?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-142694](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-142694?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-142781](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-142781?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-144333 vulnerabilities](https://vulners.com/cgr/CHAINGUARD:CVE-2026-144333?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-144334 vulnerabilities](https://vulners.com/cgr/CHAINGUARD:CVE-2026-144334?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-144335 vulnerabilities](https://vulners.com/cgr/CHAINGUARD:CVE-2026-144335?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -143,6 +151,7 @@
   - [kernel: Bluetooth: L2CAP: fix chan mode for LE_CONN_REQ + EXT_FLOWCTL pchan](https://vulners.com/redhat/RHSA-2026:109165-CVE-2026-98108?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [kernel: ip6_tunnel: clear skb2->cb[] in ip6ip6_err()](https://vulners.com/redhat/RHSA-2026:109165-CVE-2026-74597?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [kernel: kernel: Denial of Service via race condition in TCP socket lookup](https://vulners.com/redhat/RHSA-2026:109165-CVE-2026-99288?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [kernel: kernel: Firewall bypass via IPv6 fragment header offset truncation](https://vulners.com/redhat/RHSA-2026:109179-CVE-2026-139281?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [kernel: kernel: privilege escalation via incomplete event filter expressions](https://vulners.com/redhat/RHSA-2026:109165-CVE-2026-99236?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [kernel: kernel: Use-after-free in SMB client via malformed compound encrypted frames](https://vulners.com/redhat/RHSA-2026:109165-CVE-2026-98171?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [kernel: lib: test_hmm: evict device pages on file close to avoid use-after-free](https://vulners.com/redhat/RHSA-2026:109165-CVE-2026-46280?utm_source=rss&utm_medium=rss&utm_campaign=rss)
