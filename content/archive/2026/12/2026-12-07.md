@@ -4,20 +4,28 @@
   - [Prime Video drops Vought Rising trailer at CCXP Brazil](https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/)
 - Cyber Kendra
   - [Five Free OSINT Tools Every Security Team Should Know](https://www.cyberkendra.com/2026/12/five-free-osint-tools-every-security-team-should-know.html)
+- daringfireball.net
+  - [Winners of the 2026 App Store Awards — Including Not Boring Camera as iPhone App of the Year](https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/)
+  - [WorkOS: Internal Apps, Protected From Day One](http://www.workos.com/atlas?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026)
 - Hacker News Frontpage
   - [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/)
   - [How fast can *you* break an elliptic curve?](https://ecdlp.live/)
   - [Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI](https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi)
   - [Mid-conversation system instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/)
+  - [Show HN: German Enigma Machine Walkthrough](https://raemond.com/enigma/)
 - Recent Commits to cve:main
   - [Update Sun Dec  6 16:27:32 UTC 2026](https://github.com/trickest/cve/commit/5298f17a213d1717a6956ef76a5c74e27942f036)
+- simonwillison.net
+  - [Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)](https://simonwillison.net/2026/Dec/6/datasette-apps/)
 - TechCrunch
   - [Attorney General Todd Blanche doesn’t think Nvidia committed any crimes](https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/)
   - [Done obsessing over Spotify Wrapped? Meet the copycats](https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/)
   - [Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’](https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/)
   - [SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing](https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/)
+  - [Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/)
 - The Block
   - [Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds](https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811)
+  - [NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters](https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823)
   - [Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’](https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816)
 - The Decoder
   - [Why you shouldn't blindly trust AI predictions from Silicon Valley](https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/)
@@ -56,6 +64,10 @@
   - [CVE-2026-145832](https://vulners.com/nvd/NVD:CVE-2026-145832?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [DHI-2U2V-QWHP-T3HL-F3XS - libtirpc <unfixed>](https://vulners.com/osv_dhi/OSV:DHI-2U2V-QWHP-T3HL-F3XS?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [DHI-DI4N-NVPM-ZL4S-5SCK libde265 commit 4d45a6b contains a NULL pointer dereference vulnerability in the NAL parsing path. When…](https://vulners.com/osv_dhi/OSV:DHI-DI4N-NVPM-ZL4S-5SCK?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Exploit for CVE-2026-103085](https://vulners.com/githubexploit/9A5AC245-CB2D-5B60-81E1-8B8BEBD71574?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [HSEC-2026-0019 Signed-byte malleability and deferred exception in decodeSignedObject](https://vulners.com/osv_hsec/OSV:HSEC-2026-0019?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [MAL-2026-21169 Malicious code in boevtracker-backend (npm)](https://vulners.com/osv_mal/OSV:MAL-2026-21169?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [MAL-2026-21170 Malicious code in boevtracker-frontend (npm)](https://vulners.com/osv_mal/OSV:MAL-2026-21170?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [SOCKET_POC](https://vulners.com/githubexploit/07ABFB36-DDAF-5B57-A550-C79C004EE751?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Vulners Software Audit](https://vulners.com/kittysploit/KS:SCANNER-VULNERS-SOFTWARE_AUDIT?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - 奇客Solidot–传递最新科技情报
