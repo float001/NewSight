@@ -18,6 +18,7 @@
 - The Decoder
   - [Why you shouldn't blindly trust AI predictions from Silicon Valley](https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/)
 - The Verge
+  - [The uncredited father of the CD has died](https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died)
   - [YouTube is demonetizing AI music](https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music)
 - Vulners.com RSS Feed
   - [DHI-2U2V-QWHP-T3HL-F3XS - libtirpc <unfixed>](https://vulners.com/osv_dhi/OSV:DHI-2U2V-QWHP-T3HL-F3XS?utm_source=rss&utm_medium=rss&utm_campaign=rss)
