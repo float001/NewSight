@@ -44,6 +44,8 @@
   - [Kraken parent Payward wins conditional OCC approval for national trust bank](https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777)
   - [OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins](https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786)
 - The Decoder
+  - [A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web](https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/)
+  - [An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up](https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/)
   - [The "Bitter Lesson" lesson now applies to the software that runs AI agents](https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/)
 - The Verge
   - [Fortnite launches its ‘next era’ with a new way to play](https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person)
@@ -88,6 +90,7 @@
   - [CVE-2026-134760 Crypt::OpenPGP versions before 1.22 for Perl report a valid signature for data the signer did not sign when the input to verify carries a signed message of its own](https://vulners.com/cve/CVE-2026-134760?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-134760 Crypt::OpenPGP versions before 1.22 for Perl report a valid signature for data the signer did not sign when the input to verify carries a signed message of its own](https://vulners.com/cvelist/CVELIST:CVE-2026-134760?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-134869 Crypt::OpenPGP versions before 1.22 for Perl exit pgplet --decrypt with status 0 and no warning when the signature on a signed and encrypted message cannot be verified](https://vulners.com/cvelist/CVELIST:CVE-2026-134869?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-136104](https://vulners.com/nvd/NVD:CVE-2026-136104?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-137701 Crypt::OpenPGP versions before 1.22 for Perl report a user ID as the signer without checking its self-certification, so a rewritten user ID names the signer of a genuine signature](https://vulners.com/cvelist/CVELIST:CVE-2026-137701?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-139746 vulnerabilities](https://vulners.com/cgr/CHAINGUARD:CVE-2026-139746?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-142694](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-142694?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -174,7 +177,10 @@
   - [CVE-2026-145674](https://vulners.com/nvd/NVD:CVE-2026-145674?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-145675](https://vulners.com/nvd/NVD:CVE-2026-145675?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-145676](https://vulners.com/nvd/NVD:CVE-2026-145676?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-145738](https://vulners.com/nvd/NVD:CVE-2026-145738?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-145754](https://vulners.com/cvelist/CVELIST:CVE-2026-145754?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-145754](https://vulners.com/nvd/NVD:CVE-2026-145754?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-145755](https://vulners.com/nvd/NVD:CVE-2026-145755?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-34621](https://vulners.com/kitploit/KITPLOIT:TOOLS-GITHUB-AZEFZAFYOUSSEF-CVE-2026-34621?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Detection-CheatEngine](https://vulners.com/kitploit/KITPLOIT:TOOLS-GITHUB-GMH5225-DETECTION-CHEATENGINE?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [django-xss-example](https://vulners.com/kitploit/KITPLOIT:TOOLS-GITHUB-PRIKALEL-DJANGO-XSS-EXAMPLE?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -228,6 +234,8 @@
   - [Vulners Software Audit](https://vulners.com/kittysploit/KS:SCANNER-VULNERS-SOFTWARE_AUDIT?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [WebShells](https://vulners.com/kitploit/KITPLOIT:TOOLS-GITHUB-AL1EX-WEBSHELLS?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [WinPmem](https://vulners.com/kitploit/KITPLOIT:TOOLS-GITHUB-VELOCIDEX-WINPMEM?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+- Wired
+  - [A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond](https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/)
 - 爱范儿
   - [你的音乐年度报告，怎么越来越有 AI 味了？](https://www.ifanr.com/1698533?utm_source=rss&utm_medium=rss&utm_campaign)
   - [刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁](https://www.ifanr.com/1698991?utm_source=rss&utm_medium=rss&utm_campaign)
