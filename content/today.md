@@ -26,6 +26,7 @@
 - The Block
   - [Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds](https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811)
   - [NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters](https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823)
+  - [Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase](https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824)
   - [Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’](https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816)
 - The Decoder
   - [Why you shouldn't blindly trust AI predictions from Silicon Valley](https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/)
