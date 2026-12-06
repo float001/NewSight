@@ -15,6 +15,8 @@
   - [US official: China tested a new kind of space weapon nobody else has](https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/)
 - ByteByteGo
   - [EP235: Classic RAG, GraphRAG & Agentic RAG](https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic)
+- CoinTelegraph
+  - [OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat](https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - daringfireball.net
   - [OpenAI Is Retiring the ChatGPT Classic App at the End of January, and I Haven’t Found an Even Vaguely Satisfying Replacement](https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app/)
 - defend.network
@@ -48,6 +50,7 @@
   - [OpenAI and Anthropic found ‘weaknesses’ in internet cryptography](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography)
   - [Yo, one of the most pointless apps ever, is back](https://www.theverge.com/tech/1050940/yo-social-app-back)
 - Vulners.com RSS Feed
+  - [ai-ctf-exploiter](https://vulners.com/githubexploit/84105F26-F9E7-5C7B-8527-B02ADBE3EE43?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [argus-wp-watcher](https://vulners.com/kitploit/KITPLOIT:TOOLS-GITHUB-RODHNIN-ARGUS-WP-WATCHER?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [autovpn](https://vulners.com/kitploit/KITPLOIT:7815719938260085412?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CopyFail-Scanner-CVE-2026-31431](https://vulners.com/kitploit/KITPLOIT:TOOLS-GITHUB-RAPTORATACK-COPYFAIL-SCANNER-CVE-2026-31431?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -171,10 +174,12 @@
   - [CVE-2026-145674](https://vulners.com/nvd/NVD:CVE-2026-145674?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-145675](https://vulners.com/nvd/NVD:CVE-2026-145675?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-145676](https://vulners.com/nvd/NVD:CVE-2026-145676?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-145754](https://vulners.com/cvelist/CVELIST:CVE-2026-145754?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-34621](https://vulners.com/kitploit/KITPLOIT:TOOLS-GITHUB-AZEFZAFYOUSSEF-CVE-2026-34621?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Detection-CheatEngine](https://vulners.com/kitploit/KITPLOIT:TOOLS-GITHUB-GMH5225-DETECTION-CHEATENGINE?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [django-xss-example](https://vulners.com/kitploit/KITPLOIT:TOOLS-GITHUB-PRIKALEL-DJANGO-XSS-EXAMPLE?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [epagneul](https://vulners.com/kitploit/KITPLOIT:TOOLS-GITHUB-JURELOU-EPAGNEUL?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Exploit for CVE-2026-64883](https://vulners.com/githubexploit/79A985B8-6BAB-5C41-ABF3-C7A0FDE8CF2F?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for Heap-based Buffer Overflow in Netapp Bootstrap_Os](https://vulners.com/githubexploit/2B0EF6C8-6D07-5084-95C8-2D76AD749766?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for Improper Preservation of Permissions in Mobyproject Moby](https://vulners.com/githubexploit/440BEB93-FC45-5B01-8E26-2D54587AF619?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [fortress](https://vulners.com/kitploit/KITPLOIT:POSTS-GITHUB-TILIONDEV-FORTRESS-V15007871114?utm_source=rss&utm_medium=rss&utm_campaign=rss)
