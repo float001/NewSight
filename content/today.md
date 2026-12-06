@@ -1,6 +1,7 @@
 # 今日安全资讯（2026-12-06）
 
 - 2Libra
+  - [2026 年 12 月实测：8 个免费 AI 接口与算力额度整理](https://2libra.com/post/ai-tools/f_w2nfx)
   - [【💰】墨雪飘影远程新官网+文档上线](https://2libra.com/post/open-source-sharing/065-Sin)
   - [有没有线下日结的路子？](https://2libra.com/post/side-business/FnVLXmz)
 - Ars Technica
@@ -14,6 +15,7 @@
   - [DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166](https://dreamstation.systems/personal/dkimdebian.html)
   - [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
   - [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography/)
+  - [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)
 - simonwillison.net
   - [Quoting Joint statement from OpenAI and Anthropic](https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/)
 - Sploitus.com Exploits RSS Feed
