@@ -10,9 +10,12 @@
   - [有没有线下日结的路子？](https://2libra.com/post/side-business/FnVLXmz)
   - [自己搭了个「来源全标明、0 虚标模型」的中转站云舟 API，放 10 张 $2 体验码给站友实测](https://2libra.com/post/ai-gateway/qat5gGu)
   - [讲道理不通就讲法律，讲法律不行讲什么？](https://2libra.com/post/social-observation/Iwt73Hz)
+  - [闻自己的屁会不会得病？](https://2libra.com/post/health-consultation/R1QTOvQ)
+  - [🏆 2Libra 龙虎榜 2026-11-29 ~ 2026-12-06（11 月连续霸榜的 Jimmy 竟跌出前十）](https://2libra.com/post/forum-function/387ZhU3)
 - 404 Media
   - [This Animal Can Live Longer Than 1,000 Years, Scientists Discover](https://www.404media.co/this-animal-can-live-longer-than-1-000-years-scientists-discover/)
 - Ars Technica
+  - [Steam's canceled Next Fest leaves indie developers scrambling to survive](https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/)
   - [US official: China tested a new kind of space weapon nobody else has](https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/)
 - berthub.eu
   - [If Europe does not support the ICC, then what good is Europe?](https://berthub.eu/articles/posts/if-europe-does-not-support-the-icc-then-what-good-is-europe/)
@@ -37,6 +40,8 @@
   - [airframes-mcp: Query Airframes.io ACARS, VDL2 and HFDL Data with Claude, ChatGPT or Grok in Plain English](https://www.rtl-sdr.com/airframes-mcp-query-airframes-io-acars-vdl2-and-hfdl-data-with-claude-chatgpt-or-grok-in-plain-english/)
   - [CiArpeConnect 2.2: A Windows Decoder Suite for the SDRplay RSPdx Adds VHF/UHF Decoders and Experimental RTL-SDR Support](https://www.rtl-sdr.com/ciarpeconnect-2-2-a-windows-decoder-suite-for-the-sdrplay-rspdx-adds-vhf-uhf-decoders-and-experimental-rtl-sdr-support/)
   - [libmirisdr-6: An Open-Source libusb Driver for All SDRplay RSPs Without the Proprietary API Service](https://www.rtl-sdr.com/libmirisdr-6-an-open-source-libusb-driver-for-all-sdrplay-rsps-without-the-proprietary-api-service/)
+- shkspr.mobi
+  - [Every Book I Read in the Last Year](https://shkspr.mobi/blog/2026/12/every-book-i-read-in-the-last-year/)
 - simonwillison.net
   - [Quoting Joint statement from OpenAI and Anthropic](https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/)
 - Sploitus.com Exploits RSS Feed
@@ -55,11 +60,13 @@
   - [A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web](https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/)
   - [AI models may be building Plato's vision of one shared factual world](https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/)
   - [An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up](https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/)
+  - [Clay Mathematics Institute calls the Riemann proof "a moment of enormous historic significance" but won't pay until humans understand it](https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/)
   - [Pangram's own CEO says people trust the AI detector more than they should](https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/)
   - [The "Bitter Lesson" lesson now applies to the software that runs AI agents](https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/)
 - The Verge
   - [Fortnite launches its ‘next era’ with a new way to play](https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person)
   - [OpenAI and Anthropic found ‘weaknesses’ in internet cryptography](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography)
+  - [There are too many yearly app recaps](https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many)
   - [Yo, one of the most pointless apps ever, is back](https://www.theverge.com/tech/1050940/yo-social-app-back)
 - Vulners.com RSS Feed
   - [ai-ctf-exploiter](https://vulners.com/githubexploit/84105F26-F9E7-5C7B-8527-B02ADBE3EE43?utm_source=rss&utm_medium=rss&utm_campaign=rss)
