@@ -13,9 +13,12 @@
   - [This Animal Can Live Longer Than 1,000 Years, Scientists Discover](https://www.404media.co/this-animal-can-live-longer-than-1-000-years-scientists-discover/)
 - Ars Technica
   - [US official: China tested a new kind of space weapon nobody else has](https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/)
+- berthub.eu
+  - [If Europe does not support the ICC, then what good is Europe?](https://berthub.eu/articles/posts/if-europe-does-not-support-the-icc-then-what-good-is-europe/)
 - ByteByteGo
   - [EP235: Classic RAG, GraphRAG & Agentic RAG](https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic)
 - CoinTelegraph
+  - [Meta has cut 1.5M teen accounts following Australia social media ban: Reuters](https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat](https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - daringfireball.net
   - [OpenAI Is Retiring the ChatGPT Classic App at the End of January, and I Haven’t Found an Even Vaguely Satisfying Replacement](https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app/)
@@ -29,6 +32,9 @@
   - [New York court bars Kalshi from offering sports bets to users under 21](https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/)
   - [Pioneer Head Unit Animations](https://github.com/youxufkhan/carozerra)
   - [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)
+- rtl-sdr.com
+  - [airframes-mcp: Query Airframes.io ACARS, VDL2 and HFDL Data with Claude, ChatGPT or Grok in Plain English](https://www.rtl-sdr.com/airframes-mcp-query-airframes-io-acars-vdl2-and-hfdl-data-with-claude-chatgpt-or-grok-in-plain-english/)
+  - [CiArpeConnect 2.2: A Windows Decoder Suite for the SDRplay RSPdx Adds VHF/UHF Decoders and Experimental RTL-SDR Support](https://www.rtl-sdr.com/ciarpeconnect-2-2-a-windows-decoder-suite-for-the-sdrplay-rspdx-adds-vhf-uhf-decoders-and-experimental-rtl-sdr-support/)
 - simonwillison.net
   - [Quoting Joint statement from OpenAI and Anthropic](https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/)
 - Sploitus.com Exploits RSS Feed
@@ -236,6 +242,9 @@
   - [WinPmem](https://vulners.com/kitploit/KITPLOIT:TOOLS-GITHUB-VELOCIDEX-WINPMEM?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
   - [A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond](https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/)
+  - [A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed](https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/)
+- 不安全
+  - [CiArpeConnect 2.2: A Windows Decoder Suite for the SDRplay RSPdx Adds VHF/UHF Decoders and Experimental RTL-SDR Support](https://buaq.net/go-459538.html)
 - 爱范儿
   - [你的音乐年度报告，怎么越来越有 AI 味了？](https://www.ifanr.com/1698533?utm_source=rss&utm_medium=rss&utm_campaign)
   - [刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁](https://www.ifanr.com/1698991?utm_source=rss&utm_medium=rss&utm_campaign)
