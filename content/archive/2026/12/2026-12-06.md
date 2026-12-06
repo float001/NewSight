@@ -17,6 +17,8 @@
   - [EP235: Classic RAG, GraphRAG & Agentic RAG](https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic)
 - daringfireball.net
   - [OpenAI Is Retiring the ChatGPT Classic App at the End of January, and I Haven’t Found an Even Vaguely Satisfying Replacement](https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app/)
+- defend.network
+  - [Acquia breach, OpenAI crypto flaws confirmed, ABA AI outage](https://defend.network/briefings/acquia-breach-openai-crypto-flaws-aba-ai-outage-2026-12-06.html)
 - Hacker News Frontpage
   - [Anthropic is not living up to its ideals](https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals)
   - [DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166](https://dreamstation.systems/personal/dkimdebian.html)
@@ -222,4 +224,5 @@
   - [WebShells](https://vulners.com/kitploit/KITPLOIT:TOOLS-GITHUB-AL1EX-WEBSHELLS?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [WinPmem](https://vulners.com/kitploit/KITPLOIT:TOOLS-GITHUB-VELOCIDEX-WINPMEM?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - 爱范儿
+  - [你的音乐年度报告，怎么越来越有 AI 味了？](https://www.ifanr.com/1698533?utm_source=rss&utm_medium=rss&utm_campaign)
   - [刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁](https://www.ifanr.com/1698991?utm_source=rss&utm_medium=rss&utm_campaign)
