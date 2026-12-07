@@ -10,41 +10,66 @@
   - [What Is Machine Unlearning And How It Works](https://blog.bytebytego.com/p/what-is-machine-unlearning-and-how)
 - CoinTelegraph
   - [Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse](https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [CZ urges clear quantum security deadlines, warns of short-term disruption](https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [NYSE parent ICE to allow USDC as collateral for crypto futures](https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
+  - [Linux Kernel Fixes 9.8 CVSS Tunnel Flaw CVE-2026-143522 in New Batch of Critical CVEs](https://www.cyberkendra.com/2026/12/linux-kernel-cve-2026-143522-critical-flaws.html)
   - [TeamViewer Patches CVSS 10.0 RCE Chain CVE-2026-125690, Blocks New Connections to Unpatched Clients](https://www.cyberkendra.com/2026/12/cve-2026-125690-teamviewer-rce.html)
+  - [Telegram Voice Message RCE Lets Attackers Hijack Devices With One Tap on Play](https://www.cyberkendra.com/2026/12/telegram-voice-message-rce-ffmpeg.html)
+- daringfireball.net
+  - [Tesla and SpaceX End Merger Talks, for Now](https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html?unlocked_article_code=1.WFE.xZ8W.z58h1e38kT60)
 - Darknet – Hacking Tools, Hacker News & Cyber Security
   - [RustScan – Fast Port Scanner That Hands Open Ports to Nmap](https://www.darknet.org.uk/2026/12/rustscan-fast-port-scanner-nmap/)
+- darkreading
+  - [Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk](https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk)
 - Hacker News Frontpage
   - [Ask HN: Is Learning a Waste of Time?](https://news.ycombinator.com/item?id=50797973)
   - [Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies](https://arxiv.org/abs/2612.07426)
   - [Jensen Huang Says Quiet Part Out Loud: In Silicon Valley, Laws Are Optional](https://www.techpolicy.press/jensen-huang-says-quiet-part-out-loud-in-silicon-valley-laws-are-optional/)
   - [Little Snitch 7 is available](https://www.obdev.at/products/littlesnitch/index.html)
   - [This Month in Ladybird – November 2026](https://ladybird.org/newsletter/2026-11-30/)
+- IEEE Spectrum
+  - [Meet the Winners of the IEEE GenAI for Good Challenge](https://spectrum.ieee.org/2026-ieee-genai-for-good)
+- MIT Technology Review
+  - [AI’s cryptography scare exposed a communication problem that isn’t going away](https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/)
 - Sec-News 安全文摘
   - [ChaosDB explained: Azure's Cosmos DB vulnerability walkthrough](https://govuln.com/news/url/XL18)
   - [fastjson 1.2.83 JSONType RCE后续](https://govuln.com/news/url/K4gb)
   - [php2shell在nginx+fpm下如何实现RCE (CVE-2026-109619)](https://govuln.com/news/url/p7Yr)
   - [What to Make of the NSA Advisory](https://govuln.com/news/url/QZWj)
 - Sploitus.com Exploits RSS Feed
+  - [BlueMoon-Windows-Exploit-Chain-Research](https://sploitus.com/exploit?id=09A8C0D3-F7BF-5223-9074-8A6A9F2958B4&utm_source=rss&utm_medium=rss)
+  - [Exploit for CVE-2026-133336](https://sploitus.com/exploit?id=255950E8-FB02-5820-8DAC-79BB8588F522&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-45051](https://sploitus.com/exploit?id=DC5FF2F9-A489-5856-BC14-2CCC327DDC75&utm_source=rss&utm_medium=rss)
+  - [Exploit for CVE-2026-58123](https://sploitus.com/exploit?id=1C02B6B1-19EE-5518-8F0B-73956C2E8888&utm_source=rss&utm_medium=rss)
+  - [Exploit for CVE-2026-58138](https://sploitus.com/exploit?id=4241813A-E97F-534E-AB03-5686DA49AD86&utm_source=rss&utm_medium=rss)
+  - [Exploit for CVE-2026-58400](https://sploitus.com/exploit?id=E78A0704-412D-50FD-85FE-19C55ADA1929&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-59509](https://sploitus.com/exploit?id=468C1526-1CE8-53C6-A20E-115878983A6F&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-59774](https://sploitus.com/exploit?id=A7E9BCDA-8A4F-5A16-AF30-77C907B18D85&utm_source=rss&utm_medium=rss)
   - [Exploit for Deserialization of Untrusted Data in Microsoft](https://sploitus.com/exploit?id=EF275B65-9F1F-5FB7-9648-0608C5BB7085&utm_source=rss&utm_medium=rss)
   - [Exploit for Path Traversal in Vmware Vcenter_Server](https://sploitus.com/exploit?id=2AB98B56-DB9D-59EE-98B1-AE24B8BB8E71&utm_source=rss&utm_medium=rss)
+  - [Exploit for Unrestricted Upload of File with Dangerous Type in Rsjoomla Rsfiles\!](https://sploitus.com/exploit?id=A4D85C8F-111A-5178-B8CF-80AB05911878&utm_source=rss&utm_medium=rss)
 - TechCrunch
+  - [Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street](https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/)
   - [Kindle books are getting their own version of a director’s commentary with ‘Author Notes’](https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/)
   - [Reddit tightens teens’ access to chat, mature content, and more](https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/)
   - [The plummeting price of bitcoin has put Trump Media in a difficult spot](https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/)
+  - [Wing and DoorDash ramp up as drone delivery goes mainstream](https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/)
 - The Block
   - [BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push](https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113)
+  - [DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall](https://www.theblock.co/news/business/2026-12-07-defi-development-extends-solana-buying-streak-13-weeks-dfdv-shares-fall-451134)
   - [DTCC, Broadridge to bring onchain proxy voting to tokenized stocks in 2027](https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118)
   - [Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder after Strategy](https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115)
 - The Decoder
   - [Anthropic CEO Amodei says an investor used "mafia-style threats" to fight state safety rules](https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/)
+  - [Cohere's Transcribe 2 tops open-weight speech recognition benchmarks](https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/)
+  - [More US companies are blaming AI for layoffs, though economic conditions remain the top driver](https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/)
 - The Verge
+  - [Analogue’s gorgeous DAC finally puts Game Boy on your CRT](https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video)
+  - [Nvidia, Microsoft, and OpenAI team up to connect AI agents](https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect)
   - [Reddit is now using age prediction globally](https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions)
   - [Reddit is now using its age prediction tech globally](https://www.theverge.com/tech/1050910/reddit-age-prediction-teen-safeguards)
+  - [The PlayStation 5 is back in stock](https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy)
   - [Xbox now lets you sign-in with a Google or Apple account](https://www.theverge.com/news/1051349/xbox-account-google-apple-support-sign-in)
 - Vulners.com RSS Feed
   - [CVE-2026-104193 Terragrunt: CAS Git source `ref` values can execute local commands through `git fetch`](https://vulners.com/cvelist/CVELIST:CVE-2026-104193?utm_source=rss&utm_medium=rss&utm_campaign=rss)
