@@ -2,13 +2,21 @@
 
 - Ars Technica
   - [Prime Video drops Vought Rising trailer at CCXP Brazil](https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/)
+- CoinTelegraph
+  - [Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest](https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says](https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+- CoinTelegraph Security
+  - [Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says](https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
   - [Five Free OSINT Tools Every Security Team Should Know](https://www.cyberkendra.com/2026/12/five-free-osint-tools-every-security-team-should-know.html)
 - daringfireball.net
   - [Winners of the 2026 App Store Awards — Including Not Boring Camera as iPhone App of the Year](https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/)
   - [WorkOS: Internal Apps, Protected From Day One](http://www.workos.com/atlas?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026)
+- downtowndougbrown.com
+  - [Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?](https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/)
 - Hacker News Frontpage
   - [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/)
+  - [French chateau owner takes Google to court over fake reviews](https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140)
   - [How fast can *you* break an elliptic curve?](https://ecdlp.live/)
   - [Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI](https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi)
   - [Mid-conversation system instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/)
@@ -35,6 +43,16 @@
   - [The uncredited father of the CD has died](https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died)
   - [YouTube is demonetizing AI music](https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music)
 - Vulners.com RSS Feed
+  - [CVE-2026-144700](https://vulners.com/cve/CVE-2026-144700?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-144700](https://vulners.com/cvelist/CVELIST:CVE-2026-144700?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-145762](https://vulners.com/circl/CIRCL:CVE-2026-145762?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-145762](https://vulners.com/nvd/NVD:CVE-2026-145762?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-145763 osTicket CSV Export class.export.php escape csv injection](https://vulners.com/cve/CVE-2026-145763?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-145763 osTicket CSV Export class.export.php escape csv injection](https://vulners.com/cvelist/CVELIST:CVE-2026-145763?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-145766 jobic10 student-management-using-django Result Management EditResultView.py EditResultView.post improper authorization](https://vulners.com/cve/CVE-2026-145766?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-145766 jobic10 student-management-using-django Result Management EditResultView.py EditResultView.post improper authorization](https://vulners.com/cvelist/CVELIST:CVE-2026-145766?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-145767 Edimax BR-6288ACL formAccept command injection](https://vulners.com/cve/CVE-2026-145767?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-145767 Edimax BR-6288ACL formAccept command injection](https://vulners.com/cvelist/CVELIST:CVE-2026-145767?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-145805](https://vulners.com/nvd/NVD:CVE-2026-145805?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-145806](https://vulners.com/nvd/NVD:CVE-2026-145806?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-145807](https://vulners.com/nvd/NVD:CVE-2026-145807?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -73,3 +91,5 @@
   - [Vulners Software Audit](https://vulners.com/kittysploit/KS:SCANNER-VULNERS-SOFTWARE_AUDIT?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - 奇客Solidot–传递最新科技情报
   - [ESA 寻求启动自己的载人航天计划](https://www.solidot.org/story?sid=86091)
+- 爱范儿
+  - [早报｜曝苹果拟推AI版App Store/SK海力士24GB手机内存明年或停产/法拉第未来收到退市认定](https://www.ifanr.com/1699040?utm_source=rss&utm_medium=rss&utm_campaign)
