@@ -3,6 +3,7 @@
 - 404 Media
   - [Do you hear what I hear?](https://www.404media.co/do-you-hear-what-i-hear/)
   - [Podcast: Meta Grants More Freedom to Chatbots Than Sex Workers (with Vanniall)](https://www.404media.co/podcast-meta-muse-vanniall/)
+  - [‘War Thunder’ Forum, Famous for Leaking Government Secrets, Is Shutting Down](https://www.404media.co/war-thunder-shutting-down/)
 - Ars Technica
   - [Crusader Kings 3 director admits undisclosed AI use led to low-quality writing](https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/)
   - [F1 in Abu Dhabi: Now no one has to drive these cars again](https://arstechnica.com/cars/2026/12/f1-in-abu-dhabi-an-unexpectedly-good-race-even-if-the-stakes-were-low/)
@@ -11,6 +12,7 @@
 - CoinTelegraph
   - [Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse](https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [CZ urges clear quantum security deadlines, warns of short-term disruption](https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Kalshi asks Supreme Court to hold off on sports betting case](https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [NYSE parent ICE to allow USDC as collateral for crypto futures](https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
   - [Linux Kernel Fixes 9.8 CVSS Tunnel Flaw CVE-2026-143522 in New Batch of Critical CVEs](https://www.cyberkendra.com/2026/12/linux-kernel-cve-2026-143522-critical-flaws.html)
@@ -35,6 +37,8 @@
   - [This Month in Ladybird – November 2026](https://ladybird.org/newsletter/2026-11-30/)
 - IEEE Spectrum
   - [Meet the Winners of the IEEE GenAI for Good Challenge](https://spectrum.ieee.org/2026-ieee-genai-for-good)
+- jeffgeerling.com
+  - [The Raspberry Pi 5 can FINALLY go to sleep](https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/)
 - MIT Technology Review
   - [AI’s cryptography scare exposed a communication problem that isn’t going away](https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/)
 - Sec-News 安全文摘
@@ -67,12 +71,16 @@
   - [BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push](https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113)
   - [DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall](https://www.theblock.co/news/business/2026-12-07-defi-development-extends-solana-buying-streak-13-weeks-dfdv-shares-fall-451134)
   - [DTCC, Broadridge to bring onchain proxy voting to tokenized stocks in 2027](https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118)
+  - [Kalshi urges Supreme Court to pump the brakes on New Jersey’s prediction market challenge](https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152)
   - [Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder after Strategy](https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115)
+  - [TD Cowen says crypto slump, unlike 2008 financial crisis, puts no pressure on Congress to pass Clarity Act](https://www.theblock.co/news/regulation/2026-12-07-td-cowen-crypto-slump-2008-financial-crisis-clarity-act-451159)
 - The Decoder
   - [Anthropic CEO Amodei says an investor used "mafia-style threats" to fight state safety rules](https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/)
   - [Cohere's Transcribe 2 tops open-weight speech recognition benchmarks](https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/)
   - [More US companies are blaming AI for layoffs, though economic conditions remain the top driver](https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/)
+  - [Sans AI font turns scraped web text into gibberish for AI bots](https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/)
 - The Verge
+  - [Amazon’s Echo Time is back down to its Black Friday price](https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale)
   - [Analogue’s gorgeous DAC finally puts Game Boy on your CRT](https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video)
   - [Kindle books are getting author commentaries](https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries)
   - [Nvidia, Microsoft, and OpenAI team up to connect AI agents](https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect)
@@ -80,6 +88,8 @@
   - [Reddit is now using its age prediction tech globally](https://www.theverge.com/tech/1050910/reddit-age-prediction-teen-safeguards)
   - [The PlayStation 5 is back in stock](https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy)
   - [Xbox now lets you sign-in with a Google or Apple account](https://www.theverge.com/news/1051349/xbox-account-google-apple-support-sign-in)
+- Vulnerabilities and Threat Research – Qualys Security Blog
+  - [The Pre-Quantum Review: Seven Questions to Answer Before You Migrate](https://blog.qualys.com/category/qualys-insights)
 - Vulners.com RSS Feed
   - [CVE-2026-104193 Terragrunt: CAS Git source `ref` values can execute local commands through `git fetch`](https://vulners.com/cvelist/CVELIST:CVE-2026-104193?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-107923 Race in EC host command STM32 SPI backend lets the SPI host overwrite a request after validation](https://vulners.com/cve/CVE-2026-107923?utm_source=rss&utm_medium=rss&utm_campaign=rss)
