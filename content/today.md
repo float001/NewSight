@@ -1,10 +1,14 @@
 # 今日安全资讯（2026-12-07）
 
 - 2Libra
+  - [2026 年非正式年终总结](https://2libra.com/post/slacking-off/M2TpuiV)
+  - [Google Flow 实测：36 点出 15 秒苹果大片，附全功能操作图解与 MCP 自动调用](https://2libra.com/post/ai-tools/hK1OahV)
   - [【周末家常菜】蚂蚁上树 vs 鱼炖豆腐 😋😋😋](https://2libra.com/post/personal-life/Q2Gpa5e)
+  - [【💰】我手里有基于 Lineage OS 源码修改的 ROM，完全自主可控，用途讨论](https://2libra.com/post/side-business/Wl1EtpF)
   - [【🔒 竞拍】竞拍一个 glm 的 apikey 一天，max 套餐，今天 12 点到明天 12 点，别乱搞就行](https://2libra.com/post/ai-gateway/RjLFTlz)
   - [你们的显示器是调到最亮了吗？](https://2libra.com/post/computers-accessories/PTJzB7i)
   - [大家都到工位了吗？](https://2libra.com/post/office-life/SaH-C81)
+  - [日常、拾贰月零柒](https://2libra.com/post/local-life/CiKE1VM)
 - Ars Technica
   - [Prime Video drops Vought Rising trailer at CCXP Brazil](https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/)
 - CoinTelegraph
@@ -152,10 +156,12 @@
   - [隆兴北伐对比开禧北伐](https://buaq.net/go-459610.html)
 - 博客
   - [东晋门阀执政](https://dyrnq.com/%e4%b8%9c%e6%99%8b%e9%97%a8%e9%98%80%e6%89%a7%e6%94%bf/)
+  - [两姨外戚](https://dyrnq.com/%e4%b8%a4%e5%a7%a8%e5%a4%96%e6%88%9a/)
   - [张俊的中兴四将和岳庙四奸](https://dyrnq.com/%e5%bc%a0%e4%bf%8a%e7%9a%84%e4%b8%ad%e5%85%b4%e5%9b%9b%e5%b0%86%e5%92%8c%e5%b2%b3%e5%ba%99%e5%9b%9b%e5%a5%b8/)
   - [隆兴北伐对比开禧北伐](https://dyrnq.com/%e9%9a%86%e5%85%b4%e5%8c%97%e4%bc%90%e5%af%b9%e6%af%94%e5%bc%80%e7%a6%a7%e5%8c%97%e4%bc%90/)
 - 奇客Solidot–传递最新科技情报
   - [ESA 寻求启动自己的载人航天计划](https://www.solidot.org/story?sid=86091)
 - 爱范儿
   - [iPhone 输入法的「恐怖谷」，其实一点不恐怖](https://www.ifanr.com/1699083?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [体量直逼 ET7！全新 ET5T 越级归来，旅行车正在成为主流](https://www.ifanr.com/1699139?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜曝苹果拟推AI版App Store/SK海力士24GB手机内存明年或停产/法拉第未来收到退市认定](https://www.ifanr.com/1699040?utm_source=rss&utm_medium=rss&utm_campaign)
