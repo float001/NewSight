@@ -30,9 +30,11 @@
 - CoinTelegraph
   - [Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare](https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [BN254 explained: What Ethereum’s warning means for crypto](https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week](https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest](https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says](https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [NSA mulls restrictions on AI-powered cryptography research: Reuters](https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [UK targets near-final tokenized securities framework by mid-2028](https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says](https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
@@ -63,6 +65,8 @@
   - [We Are Still Trying to Hire Software Engineers](https://idiallo.com/blog/we-are-still-hiring-software-engineers)
 - infosecurity-magazine.com
   - [MI6 Boss Warns of “Complex Cyber Disruption Ahead”](https://www.infosecurity-magazine.com/news/mi6-boss-warns-complex-cyber/)
+  - [Microsoft Urges Exchange Server Vulnerability Mitigation Amid Exploitation Evidence](https://www.infosecurity-magazine.com/news/microsoft-exchange-server/)
+  - [Reddit Withdraws Appeal Over £14.5m Data Privacy Fine](https://www.infosecurity-magazine.com/news/reddit-withdraws-appeal-145m-data/)
 - Recent Commits to cve:main
   - [Update Sun Dec  6 16:27:32 UTC 2026](https://github.com/trickest/cve/commit/5298f17a213d1717a6956ef76a5c74e27942f036)
 - rtl-sdr.com
@@ -84,8 +88,11 @@
   - [Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/)
 - The Block
   - [Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds](https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811)
+  - [Japan’s SBI joins Nasdaq Ventures-led funding round for European tokenized settlement platform Seturion](https://www.theblock.co/news/business/2026-12-07-japans-sbi-seturion-450877)
+  - [Lloyds launches blockchain wallet for tokenized deposits and money market funds](https://www.theblock.co/news/business/2026-12-07-lloyds-launches-blockchain-wallet-for-tokenized-deposits-and-money-market-funds-450872)
   - [NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters](https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823)
   - [Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase](https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824)
+  - [Smarter Web sells 805 BTC, cutting bitcoin treasury by 28% to clear Coinbase debt](https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886)
   - [Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’](https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816)
 - The Decoder
   - [US intelligence wants new limits on AI research that could one day help crack the internet's encryption](https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/)
@@ -373,6 +380,11 @@
   - [xorg: X.Org Server XvShmPutImage Shared-Memory Bounds Overflow](https://vulners.com/redhat/RHSA-2026:109211-CVE-2026-109092?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [xorg: X.Org Server XvShmPutImage Shared-Memory Bounds Overflow](https://vulners.com/redhat/RHSA-2026:109212-CVE-2026-109092?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [ynu-asm-netsec-labs](https://vulners.com/githubexploit/70C3A9E7-6A35-5A54-927D-4C62A37AF44E?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+- Wired
+  - [Best Organic Mattresses (2026): Certified Nontoxic, Natural Sleep](https://www.wired.com/story/the-best-organic-mattresses/)
+  - [ICE Admits It Paused Training That Top Officials Swore Under Oath Was Happening](https://www.wired.com/story/ice-admits-it-paused-training-that-top-officials-swore-under-oath-was-happening/)
+  - [The Best Portable CD Players (2026)](https://www.wired.com/story/best-portable-cd-player/)
+  - [The Potential Case—Sorry, Cases—Against Jensen Huang](https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/)
 - 不安全
   - [B站空降助手收到律师函后宣布关停项目 该项目主要是帮助用户跳过广告](https://buaq.net/go-459647.html)
   - [隆兴北伐对比开禧北伐](https://buaq.net/go-459610.html)
@@ -389,5 +401,6 @@
   - [64000 元的 FSD V14 入华实况：车技封神，但「科目一」挂科](https://www.ifanr.com/1699290?utm_source=rss&utm_medium=rss&utm_campaign)
   - [iPhone 输入法的「恐怖谷」，其实一点不恐怖](https://www.ifanr.com/1699083?utm_source=rss&utm_medium=rss&utm_campaign)
   - [体量直逼 ET7！全新 ET5T 越级归来，旅行车正在成为主流](https://www.ifanr.com/1699139?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [国产大模型的天花板，不该由英伟达决定](https://www.ifanr.com/1699315?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜曝苹果拟推AI版App Store/SK海力士24GB手机内存明年或停产/法拉第未来收到退市认定](https://www.ifanr.com/1699040?utm_source=rss&utm_medium=rss&utm_campaign)
   - [苹果可能没有下一个 iPhone 了，但 AI 时代可以有下一个 iOS](https://www.ifanr.com/1699109?utm_source=rss&utm_medium=rss&utm_campaign)
