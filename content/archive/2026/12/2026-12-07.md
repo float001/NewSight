@@ -31,6 +31,7 @@
   - [闲置笔记本定价求助帖](https://2libra.com/post/second-hand/RwNHM78)
   - [集结号超值优惠专区上线！超低价账号限时抢购](https://2libra.com/post/vibe-coding/EonSseW)
 - Ars Technica
+  - [It's been a long wait, but here's the Beyond the Spider-Verse trailer](https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/)
   - [Prime Video drops Vought Rising trailer at CCXP Brazil](https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/)
 - CoinTelegraph
   - [Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare](https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -81,6 +82,8 @@
   - [Update Sun Dec  6 16:27:32 UTC 2026](https://github.com/trickest/cve/commit/5298f17a213d1717a6956ef76a5c74e27942f036)
 - rtl-sdr.com
   - [StyXmtr: A Free QO-100 Transceiver Program for the ADALM-Pluto and Pluto Plus](https://www.rtl-sdr.com/styxmtr-a-free-qo-100-transceiver-program-for-the-adalm-pluto-and-pluto-plus/)
+- shkspr.mobi
+  - [Gadget Review: Smart Clock Pro Ultra - Mini WiFi Display ★★★★⯪](https://shkspr.mobi/blog/2026/12/gadget-review-smart-clock-pro-ultra-mini-wifi-display/)
 - simonwillison.net
   - [Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)](https://simonwillison.net/2026/Dec/6/datasette-apps/)
   - [LLM UI Smells & How to Avoid Them](https://simonwillison.net/2026/Dec/7/llm-ui-smells/)
@@ -94,6 +97,7 @@
   - [Attorney General Todd Blanche doesn’t think Nvidia committed any crimes](https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/)
   - [Done obsessing over Spotify Wrapped? Meet the copycats](https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/)
   - [Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’](https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/)
+  - [QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety](https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/)
   - [SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing](https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/)
   - [Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/)
 - The Block
@@ -109,10 +113,13 @@
   - [US intelligence wants new limits on AI research that could one day help crack the internet's encryption](https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/)
   - [Why you shouldn't blindly trust AI predictions from Silicon Valley](https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/)
 - The Verge
+  - [2026 was the make-or-break year for foldable phones](https://www.theverge.com/tech/1043295/foldable-phones-changed-iphone-duo-passport-2026)
   - [Apple could build an App Store for AI agents](https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store)
   - [Beyond the Spider-Verse’s first trailer asks what makes Miles a hero](https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero)
+  - [Tesla and SpaceX give up on their mega merger](https://www.theverge.com/transportation/1051133/tesla-and-spacex-give-up-on-their-mega-merger)
   - [The biggest game of the year is made up of the tiniest details](https://www.theverge.com/entertainment/1037525/gta-6-details-hand-holding-coffee)
   - [The uncredited father of the CD has died](https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died)
+  - [Welcome to the age of AI paranoia](https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia)
   - [YouTube is demonetizing AI music](https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music)
 - Vulners.com RSS Feed
   - [3stars-scootmobiel.nl Cross Site Scripting vulnerability OBB-4680403](https://vulners.com/openbugbounty/OBB:4680403?utm_source=rss&utm_medium=rss&utm_campaign=rss)
