@@ -31,9 +31,11 @@
   - [闲置笔记本定价求助帖](https://2libra.com/post/second-hand/RwNHM78)
   - [集结号超值优惠专区上线！超低价账号限时抢购](https://2libra.com/post/vibe-coding/EonSseW)
 - Ars Technica
+  - [A love letter to arcades: How I helped make Arcade Dreams](https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/)
   - [It's been a long wait, but here's the Beyond the Spider-Verse trailer](https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/)
   - [Prime Video drops Vought Rising trailer at CCXP Brazil](https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/)
   - [SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth](https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/)
+  - [Tidal is getting rid of 29 million AI songs nobody asked for](https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/)
 - Chainalysis Blog
   - [Earning Trust in the New Era of Cyberthreats](https://www.chainalysis.com/blog/earning-trust-in-the-new-era-of-cyberthreats/)
 - CoinTelegraph
@@ -42,6 +44,7 @@
   - [BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week](https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest](https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says](https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [NSA mulls restrictions on AI-powered cryptography research: Reuters](https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M](https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Strategy buys 500 Bitcoin despite $24B in unrealized losses](https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -57,6 +60,9 @@
   - [Meta under fire as EU finds Facebook and Instagram failed to tackle scam ads](https://cybernews.com/news/meta-eu-scam-ads-digital-services-act/)
   - [Microsoft Exchange Servers under attack as critical zero-day exploitation spreads](https://cybernews.com/security/microsoft-exchange-servers-under-attack-critical-zero-day/)
   - [Mixpanel investigates security breach affecting a subset of customers](https://cybernews.com/security/mixpanel-security-incident-media-upload-vulnerability/)
+  - [Read the room? Microsoft pushes Windows 10 users to upgrade to Copilot+PC](https://cybernews.com/tech/microsoft-windows11-copilot-pc-upgrade/)
+  - [Russia ranks #1 globally for video game cheat searches](https://cybernews.com/security/russia-gaming-cheats-heat-map/)
+  - [TeamViewer hit by worst-case vulnerability: hackers can remotely take control of computers](https://cybernews.com/security/teamviewer-remote-code-execution-vulnerability/)
   - [US companies warned to strengthen safeguards against AI-related misconduct](https://cybernews.com/ai-news/doj-guidance-corporate-ai-compliance-programs/)
 - daringfireball.net
   - [Winners of the 2026 App Store Awards — Including Not Boring Camera as iPhone App of the Year](https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/)
@@ -70,6 +76,7 @@
   - [French chateau owner takes Google to court over fake reviews](https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140)
   - [How fast can *you* break an elliptic curve?](https://ecdlp.live/)
   - [Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI](https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi)
+  - [Materia-UI: A Final Fantasy VII UI component library](https://www.materia-ui.com/)
   - [Mid-conversation system instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/)
   - [RCE Exploit in TeamViewer](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/)
   - [Show HN: German Enigma Machine Walkthrough](https://raemond.com/enigma/)
@@ -80,6 +87,7 @@
 - infosecurity-magazine.com
   - [MI6 Boss Warns of “Complex Cyber Disruption Ahead”](https://www.infosecurity-magazine.com/news/mi6-boss-warns-complex-cyber/)
   - [Microsoft Urges Exchange Server Vulnerability Mitigation Amid Exploitation Evidence](https://www.infosecurity-magazine.com/news/microsoft-exchange-server/)
+  - [OpenAI and Anthropic Find Weaknesses in Internet Cryptography](https://www.infosecurity-magazine.com/news/openai-anthropic-crypto-weaknesses/)
   - [Reddit Withdraws Appeal Over £14.5m Data Privacy Fine](https://www.infosecurity-magazine.com/news/reddit-withdraws-appeal-145m-data/)
 - MIT Technology Review
   - [OpenAI’s chief scientist: “We must establish a stopping point”](https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/)
@@ -94,8 +102,10 @@
   - [Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)](https://simonwillison.net/2026/Dec/6/datasette-apps/)
   - [LLM UI Smells & How to Avoid Them](https://simonwillison.net/2026/Dec/7/llm-ui-smells/)
 - Sploitus.com Exploits RSS Feed
+  - [Exploit for CVE-2026-116512](https://sploitus.com/exploit?id=23774F51-D636-5178-B22E-7FECD3C7A1CE&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-140348](https://sploitus.com/exploit?id=C21D5377-5B05-5731-9B95-8B5034DF193B&utm_source=rss&utm_medium=rss)
   - [Exploit for Heap-based Buffer Overflow in Linux Linux_Kernel](https://sploitus.com/exploit?id=3C2E9896-3AD9-5D30-823A-E00B7DD8F1F1&utm_source=rss&utm_medium=rss)
+  - [Exploit for Improper Input Validation in Citrix Netscaler_Application_Delivery_Controller](https://sploitus.com/exploit?id=6E264EBC-4277-58CC-B8B7-283032F28932&utm_source=rss&utm_medium=rss)
   - [Exploit for Use After Free in Linux Linux_Kernel](https://sploitus.com/exploit?id=0631A210-1A93-5115-84F7-8C11715650F3&utm_source=rss&utm_medium=rss)
   - [gzgz-sqli-recon exploit](https://sploitus.com/exploit?id=3B80A939-2CE6-5E39-AC1E-0B31BA929B55&utm_source=rss&utm_medium=rss)
   - [lg-bh9520tw-rop exploit](https://sploitus.com/exploit?id=B802E3C4-3F1F-5CE1-9A5C-64387C8D6634&utm_source=rss&utm_medium=rss)
@@ -104,9 +114,13 @@
 - TechCrunch
   - [Attorney General Todd Blanche doesn’t think Nvidia committed any crimes](https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/)
   - [Done obsessing over Spotify Wrapped? Meet the copycats](https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/)
+  - [DoorDash data breach leaks over 273M users’ addresses](https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/)
+  - [LG’s battery business resumes partial production after cyberattack](https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/)
   - [Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’](https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/)
   - [QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety](https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/)
   - [SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing](https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/)
+  - [Tesla, SpaceX call off merger over disagreements on valuation](https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/)
+  - [The New York Times is acquiring Letterboxd for $330M](https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/)
   - [Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/)
 - The Block
   - [Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds](https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811)
@@ -116,6 +130,7 @@
   - [NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters](https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823)
   - [Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase](https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824)
   - [Smarter Web sells 805 BTC, cutting bitcoin treasury by 28% to clear Coinbase debt](https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886)
+  - [Tom Lee calls crypto selloff over AI and quantum fears a ‘fire, ready, aim’ reaction as Bitmine adds 8,623 ETH](https://www.theblock.co/news/business/2026-12-07-tom-lee-calls-crypto-selloff-over-ai-and-quantum-fears-a-fire-ready-aim-reaction-as-bitmine-adds-8623-eth-450927)
   - [Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’](https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816)
 - The Decoder
   - [Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out](https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/)
@@ -496,6 +511,7 @@
   - [ESA 寻求启动自己的载人航天计划](https://www.solidot.org/story?sid=86091)
   - [FreeCAD 26.3 发布，将每年发布 3 个版本](https://www.solidot.org/story?sid=86096)
   - [Windows XP 默认墙纸摄影师去世，享年 84 岁](https://www.solidot.org/story?sid=86094)
+  - [Wireshark 5.0 发布](https://www.solidot.org/story?sid=86102)
 - 爱范儿
   - [64000 元的 FSD V14 入华实况：车技封神，但「科目一」挂科](https://www.ifanr.com/1699290?utm_source=rss&utm_medium=rss&utm_campaign)
   - [iPhone 输入法的「恐怖谷」，其实一点不恐怖](https://www.ifanr.com/1699083?utm_source=rss&utm_medium=rss&utm_campaign)
