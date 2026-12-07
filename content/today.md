@@ -1,3 +1,37 @@
 # 今日安全资讯（2026-12-08）
 
-- （今日暂无安全相关资讯）
+- 404 Media
+  - [Do you hear what I hear?](https://www.404media.co/do-you-hear-what-i-hear/)
+  - [Podcast: Meta Grants More Freedom to Chatbots Than Sex Workers (with Vanniall)](https://www.404media.co/podcast-meta-muse-vanniall/)
+- ByteByteGo
+  - [What Is Machine Unlearning And How It Works](https://blog.bytebytego.com/p/what-is-machine-unlearning-and-how)
+- CoinTelegraph
+  - [NYSE parent ICE to allow USDC as collateral for crypto futures](https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+- Cyber Kendra
+  - [TeamViewer Patches CVSS 10.0 RCE Chain CVE-2026-125690, Blocks New Connections to Unpatched Clients](https://www.cyberkendra.com/2026/12/cve-2026-125690-teamviewer-rce.html)
+- Darknet – Hacking Tools, Hacker News & Cyber Security
+  - [RustScan – Fast Port Scanner That Hands Open Ports to Nmap](https://www.darknet.org.uk/2026/12/rustscan-fast-port-scanner-nmap/)
+- Hacker News Frontpage
+  - [Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies](https://arxiv.org/abs/2612.07426)
+  - [Little Snitch 7 is available](https://www.obdev.at/products/littlesnitch/index.html)
+- Sec-News 安全文摘
+  - [ChaosDB explained: Azure's Cosmos DB vulnerability walkthrough](https://govuln.com/news/url/XL18)
+  - [fastjson 1.2.83 JSONType RCE后续](https://govuln.com/news/url/K4gb)
+  - [php2shell在nginx+fpm下如何实现RCE (CVE-2026-109619)](https://govuln.com/news/url/p7Yr)
+  - [What to Make of the NSA Advisory](https://govuln.com/news/url/QZWj)
+- Sploitus.com Exploits RSS Feed
+  - [Exploit for CVE-2026-45051](https://sploitus.com/exploit?id=DC5FF2F9-A489-5856-BC14-2CCC327DDC75&utm_source=rss&utm_medium=rss)
+  - [Exploit for CVE-2026-59774](https://sploitus.com/exploit?id=A7E9BCDA-8A4F-5A16-AF30-77C907B18D85&utm_source=rss&utm_medium=rss)
+- TechCrunch
+  - [Kindle books are getting their own version of a director’s commentary with ‘Author Notes’](https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/)
+  - [Reddit tightens teens’ access to chat, mature content, and more](https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/)
+  - [The plummeting price of bitcoin has put Trump Media in a difficult spot](https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/)
+- The Block
+  - [BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push](https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113)
+  - [DTCC, Broadridge to bring onchain proxy voting to tokenized stocks in 2027](https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118)
+  - [Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder after Strategy](https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115)
+- The Decoder
+  - [Anthropic CEO Amodei says an investor used "mafia-style threats" to fight state safety rules](https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/)
+- The Verge
+  - [Reddit is now using age prediction globally](https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions)
+  - [Reddit is now using its age prediction tech globally](https://www.theverge.com/tech/1050910/reddit-age-prediction-teen-safeguards)
