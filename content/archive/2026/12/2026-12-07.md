@@ -6,10 +6,12 @@
   - [eDiary 支持 MCP 调用了](https://2libra.com/post/tools-sharing/c0eiIPp)
   - [Google Flow 实测：36 点出 15 秒苹果大片，附全功能操作图解与 MCP 自动调用](https://2libra.com/post/ai-tools/hK1OahV)
   - [IP 检测](https://2libra.com/post/tech-qa/ugDp-XL)
+  - [【2libra-dex】首富是我的金主！支持互动统计，查看自己的金主。](https://2libra.com/post/forum-function/yto1hK5)
   - [【CS】游戏沟通经典术语](https://2libra.com/post/game-discussion/cMoymDV)
   - [【周一】你们都在干嘛呢！](https://2libra.com/post/slacking-off/IyOc8Rd)
   - [【周末家常菜】蚂蚁上树 vs 鱼炖豆腐 😋😋😋](https://2libra.com/post/personal-life/Q2Gpa5e)
   - [【💰】我手里有基于 Lineage OS 源码修改的 ROM，完全自主可控，用途讨论](https://2libra.com/post/side-business/Wl1EtpF)
+  - [【💰】星际穿越要重映了？](https://2libra.com/post/movie-sharing/kxiFIZn)
   - [【🔒 竞拍】竞拍一个 glm 的 apikey 一天，max 套餐，今天 12 点到明天 12 点，别乱搞就行](https://2libra.com/post/ai-gateway/RjLFTlz)
   - [京东总是以赠品的名义在“我的订单”页面打广告，怎么解决？](https://2libra.com/post/help-requests/CgKhkSK)
   - [今天没有人能捕捉到我的头像](https://2libra.com/post/community/wQLBJPM)
@@ -21,10 +23,12 @@
   - [日常、拾贰月零柒](https://2libra.com/post/local-life/CiKE1VM)
   - [早餐你们都习惯吃点啥？都来晒晒吧。？](https://2libra.com/post/personal-life/UIQbdYd)
   - [求推荐一套台式机配置，欢迎各位大佬给点建议！](https://2libra.com/post/ask-recommendation/m4mM8hi)
+  - [谁知道？给推荐一下](https://2libra.com/post/prompts/kaPRaAX)
   - [闲置笔记本定价求助帖](https://2libra.com/post/second-hand/RwNHM78)
 - Ars Technica
   - [Prime Video drops Vought Rising trailer at CCXP Brazil](https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/)
 - CoinTelegraph
+  - [Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare](https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [BN254 explained: What Ethereum’s warning means for crypto](https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest](https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says](https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -52,6 +56,8 @@
   - [Mid-conversation system instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/)
   - [Show HN: German Enigma Machine Walkthrough](https://raemond.com/enigma/)
   - [Sovereign Agents: The Pathway to Irreversible Loss of Control](https://www.cnas.org/publications/reports/sovereign-agents)
+- idiallo.com
+  - [We Are Still Trying to Hire Software Engineers](https://idiallo.com/blog/we-are-still-hiring-software-engineers)
 - Recent Commits to cve:main
   - [Update Sun Dec  6 16:27:32 UTC 2026](https://github.com/trickest/cve/commit/5298f17a213d1717a6956ef76a5c74e27942f036)
 - rtl-sdr.com
@@ -62,6 +68,7 @@
 - Sploitus.com Exploits RSS Feed
   - [Exploit for Heap-based Buffer Overflow in Linux Linux_Kernel](https://sploitus.com/exploit?id=3C2E9896-3AD9-5D30-823A-E00B7DD8F1F1&utm_source=rss&utm_medium=rss)
   - [Exploit for Use After Free in Linux Linux_Kernel](https://sploitus.com/exploit?id=0631A210-1A93-5115-84F7-8C11715650F3&utm_source=rss&utm_medium=rss)
+  - [lg-bh9520tw-rop exploit](https://sploitus.com/exploit?id=B802E3C4-3F1F-5CE1-9A5C-64387C8D6634&utm_source=rss&utm_medium=rss)
   - [pwnkit exploit](https://sploitus.com/exploit?id=80EB9D45-9992-500E-8EC9-DBA4A21E1594&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [Attorney General Todd Blanche doesn’t think Nvidia committed any crimes](https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/)
@@ -78,6 +85,7 @@
   - [Why you shouldn't blindly trust AI predictions from Silicon Valley](https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/)
 - The Verge
   - [Apple could build an App Store for AI agents](https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store)
+  - [Beyond the Spider-Verse’s first trailer asks what makes Miles a hero](https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero)
   - [The uncredited father of the CD has died](https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died)
   - [YouTube is demonetizing AI music](https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music)
 - Vulners.com RSS Feed
