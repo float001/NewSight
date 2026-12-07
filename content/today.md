@@ -3,7 +3,9 @@
 - 2Libra
   - [2026 年非正式年终总结](https://2libra.com/post/slacking-off/M2TpuiV)
   - [CODEWEB 在线编程平台限量免费使用](https://2libra.com/post/promotion/mdFRv3Z)
+  - [eDiary 支持 MCP 调用了](https://2libra.com/post/tools-sharing/c0eiIPp)
   - [Google Flow 实测：36 点出 15 秒苹果大片，附全功能操作图解与 MCP 自动调用](https://2libra.com/post/ai-tools/hK1OahV)
+  - [IP 检测](https://2libra.com/post/tech-qa/ugDp-XL)
   - [【CS】游戏沟通经典术语](https://2libra.com/post/game-discussion/cMoymDV)
   - [【周末家常菜】蚂蚁上树 vs 鱼炖豆腐 😋😋😋](https://2libra.com/post/personal-life/Q2Gpa5e)
   - [【💰】我手里有基于 Lineage OS 源码修改的 ROM，完全自主可控，用途讨论](https://2libra.com/post/side-business/Wl1EtpF)
@@ -12,6 +14,7 @@
   - [你们的显示器是调到最亮了吗？](https://2libra.com/post/computers-accessories/PTJzB7i)
   - [大家都到工位了吗？](https://2libra.com/post/office-life/SaH-C81)
   - [我们这也开始下雪了](https://2libra.com/post/small-things/9WuByhP)
+  - [斯人若彩虹，遇上方知有 🌈🌈](https://2libra.com/post/personal-life/x68yeXI)
   - [日常、拾贰月零柒](https://2libra.com/post/local-life/CiKE1VM)
   - [早餐你们都习惯吃点啥？都来晒晒吧。？](https://2libra.com/post/personal-life/UIQbdYd)
   - [闲置笔记本定价求助帖](https://2libra.com/post/second-hand/RwNHM78)
@@ -30,6 +33,8 @@
 - daringfireball.net
   - [Winners of the 2026 App Store Awards — Including Not Boring Camera as iPhone App of the Year](https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/)
   - [WorkOS: Internal Apps, Protected From Day One](http://www.workos.com/atlas?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026)
+- defend.network
+  - [ARTEX AI attacks, TeamCity exploited, Liberty Mutual breach](https://defend.network/briefings/artex-ai-teamcity-exploited-liberty-mutual-breach-2026-12-07.html)
 - downtowndougbrown.com
   - [Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?](https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/)
 - Hacker News Frontpage
@@ -48,6 +53,7 @@
   - [Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)](https://simonwillison.net/2026/Dec/6/datasette-apps/)
   - [LLM UI Smells & How to Avoid Them](https://simonwillison.net/2026/Dec/7/llm-ui-smells/)
 - Sploitus.com Exploits RSS Feed
+  - [Exploit for Heap-based Buffer Overflow in Linux Linux_Kernel](https://sploitus.com/exploit?id=3C2E9896-3AD9-5D30-823A-E00B7DD8F1F1&utm_source=rss&utm_medium=rss)
   - [Exploit for Use After Free in Linux Linux_Kernel](https://sploitus.com/exploit?id=0631A210-1A93-5115-84F7-8C11715650F3&utm_source=rss&utm_medium=rss)
   - [pwnkit exploit](https://sploitus.com/exploit?id=80EB9D45-9992-500E-8EC9-DBA4A21E1594&utm_source=rss&utm_medium=rss)
 - TechCrunch
@@ -255,6 +261,7 @@
   - [隆兴北伐对比开禧北伐](https://dyrnq.com/%e9%9a%86%e5%85%b4%e5%8c%97%e4%bc%90%e5%af%b9%e6%af%94%e5%bc%80%e7%a6%a7%e5%8c%97%e4%bc%90/)
 - 奇客Solidot–传递最新科技情报
   - [ESA 寻求启动自己的载人航天计划](https://www.solidot.org/story?sid=86091)
+  - [Windows XP 默认墙纸摄影师去世，享年 84 岁](https://www.solidot.org/story?sid=86094)
 - 爱范儿
   - [iPhone 输入法的「恐怖谷」，其实一点不恐怖](https://www.ifanr.com/1699083?utm_source=rss&utm_medium=rss&utm_campaign)
   - [体量直逼 ET7！全新 ET5T 越级归来，旅行车正在成为主流](https://www.ifanr.com/1699139?utm_source=rss&utm_medium=rss&utm_campaign)
