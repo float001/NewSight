@@ -16,9 +16,16 @@
 - CERT Recently Published Vulnerability Notes
   - [VU#691395: Heap-based buffer overflow in orjson can lead to out-of-bounds write](https://kb.cert.org/vuls/id/691395)
 - CoinTelegraph
+  - [Crypto in 401(k)s gets new ground rules from US Labor Department](https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [SEC proposes broker-dealer overhaul to bring crypto, securities under one roof](https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [SEC proposes broker-dealer overhaul to bring crypto, securities under one roof](https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
+- daniel.haxx.se
+  - [A fellow of the royal engineering academy](https://daniel.haxx.se/blog/2026/12/08/a-fellow-of-the-royal-engineering-academy/)
+- daringfireball.net
+  - [★ MacOS 27.3’s Live Activity Indicator for ‘System & App Protection Override’](https://daringfireball.net/2026/12/macos_27-3_live_activity_protection_override)
+- darkreading
+  - [Ready, Set, Remediate! Lessons From the Outlook Outage &amp; Beyond](https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast)
 - Data Breach
   - [DoorDash data breach exposes information on over 273 million customers](https://securityaffairs.com/204968/data-breach/doordash-data-breach-exposes-information-on-over-273-million-customers.html)
 - experimental-history.com
@@ -27,6 +34,7 @@
   - [Create and edit images in Search with Nano Banana 3, our best image model yet.](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/)
 - Hacker News Frontpage
   - [Frank Miller, Comic Book Titan, Dies at 69](https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/)
+  - [Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations](https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations)
 - HackerNoon
   - [A $0.01 Graphics-Card Test of Post-Quantum Cryptography on Nosana](https://hackernoon.com/a-$001-graphics-card-test-of-post-quantum-cryptography-on-nosana?source=rss)
   - [Meet the Hackathon Winner: How theCloaq Is Building AI Customer Support That Knows When Not to Answer](https://hackernoon.com/meet-the-hackathon-winner-how-thecloaq-is-building-ai-customer-support-that-knows-when-not-to-answer?source=rss)
@@ -45,13 +53,18 @@
 - The Block
   - [SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds](https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566)
   - [SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut](https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551)
+  - [Solana on track to ‘smash’ its post-quantum security deadlines, Anza CEO says](https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564)
+  - [Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage](https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576)
   - [Zcash holders back post-quantum upgrades and shielded pool safeguards in near-unanimous vote](https://www.theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502)
 - The Verge
+  - [A data center trade group set new standards for companies](https://www.theverge.com/news/1052007/data-center-coalition-standards)
   - [Canva’s new AI agent can design across its entire platform](https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch)
   - [Google’s Nano Banana 3 AI image generator can match your custom style](https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator)
   - [Kai Cenat signs Amazon deal that spans Twitch and Prime Video](https://www.theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal)
+  - [Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it](https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety)
   - [Nothing’s Ear Note is a meeting recorder in a nice pair of headphones](https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones)
   - [The Apple Watch Series 12 has returned to its lowest price to date](https://www.theverge.com/gadgets/1051670/apple-watch-series-12-magic-mouse-usb-c-deal-sale)
+  - [Xbox brings GTA VI to Samsung’s smart TVs, no console required](https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs)
 - Vulners.com RSS Feed
   - [Azure Center for SAP Solutions Remote Code Execution Vulnerability](https://vulners.com/mscve/MS:CVE-2026-133300?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-129191 Microsoft Office Word Remote Code Execution Vulnerability](https://vulners.com/cvelist/CVELIST:CVE-2026-129191?utm_source=rss&utm_medium=rss&utm_campaign=rss)
