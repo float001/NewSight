@@ -23,18 +23,23 @@
   - [VU#691395: Heap-based buffer overflow in orjson can lead to out-of-bounds write](https://kb.cert.org/vuls/id/691395)
 - CoinTelegraph
   - [Crypto in 401(k)s gets new ground rules from US Labor Department](https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Nexo eyes two crypto exchange deals before year-end as funding tightens](https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [SEC proposes broker-dealer overhaul to bring crypto, securities under one roof](https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Tether plans stake in Ethena Labs to widen its DeFi reach](https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [SEC proposes broker-dealer overhaul to bring crypto, securities under one roof](https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
+- CyberNews
+  - [Parentaler coupon code: get 10% OFF in 2026](https://cybernews.com/best-parental-control-apps/parentaler-coupon-code/)
 - daniel.haxx.se
   - [A fellow of the royal engineering academy](https://daniel.haxx.se/blog/2026/12/08/a-fellow-of-the-royal-engineering-academy/)
 - daringfireball.net
+  - [More on the New MacOS 27.3 Warnings: ‘Two Steps Forward and an Awkward Shuffle Back?’](https://sixcolors.com/link/2026/12/macos-27-3-warnings-two-steps-forward-and-an-awkward-shuffle-back/)
   - [★ MacOS 27.3’s Live Activity Indicator for ‘System & App Protection Override’](https://daringfireball.net/2026/12/macos_27-3_live_activity_protection_override)
 - darkreading
   - [Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem](https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem)
   - [Massive GitHub Infostealer Campaign Faked Legitimacy for Months](https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months)
+  - [Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes](https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes)
   - [Ready, Set, Remediate! Lessons From the Outlook Outage &amp; Beyond](https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast)
 - Data Breach
   - [DoorDash data breach exposes information on over 273 million customers](https://securityaffairs.com/204968/data-breach/doordash-data-breach-exposes-information-on-over-273-million-customers.html)
@@ -60,6 +65,7 @@
 - righto.com
   - [Inside the Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html)
 - simonwillison.net
+  - [Earshot: speech to text that stays on your device](https://simonwillison.net/2026/Dec/8/earshot/)
   - [Quoting Anthropic](https://simonwillison.net/2026/Dec/8/anthropic/)
 - TechCrunch
   - [A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem](https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/)
@@ -71,6 +77,7 @@
   - [Making sense of Silicon Valley’s fears of broken web encryption](https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/)
   - [Nori launches an AI agent to help families manage their everyday lives](https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/)
   - [Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity](https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/)
+  - [Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round](https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/)
   - [Uber backs Brazil’s newest unicorn Mottu in $125M deal](https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/)
   - [US charges three men with diverting Nvidia GPUs to sell to Megaspeed](https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/)
   - [Vevo is shutting down in 2027](https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/)
@@ -82,6 +89,7 @@
   - [SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut](https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551)
   - [Solana on track to ‘smash’ its post-quantum security deadlines, Anza CEO says](https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564)
   - [Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage](https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576)
+  - [Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho](https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618)
   - [Zcash holders back post-quantum upgrades and shielded pool safeguards in near-unanimous vote](https://www.theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502)
 - The Decoder
   - [Google takes aim at Photoshop with its new Nano Banana 3 image model](https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/)
@@ -95,6 +103,7 @@
   - [Kai Cenat signs Amazon deal that spans Twitch and Prime Video](https://www.theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal)
   - [Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it](https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety)
   - [Nothing’s Ear Note is a meeting recorder in a nice pair of headphones](https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones)
+  - [Skydance&#8217;s co-CEO thinks it could be as big as YouTube](https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube)
   - [The Apple Watch Series 12 has returned to its lowest price to date](https://www.theverge.com/gadgets/1051670/apple-watch-series-12-magic-mouse-usb-c-deal-sale)
   - [Vampire Survivors is joining Netflix’s TV games lineup](https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game)
   - [Xbox brings GTA VI to Samsung’s smart TVs, no console required](https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs)
