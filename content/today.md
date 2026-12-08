@@ -62,6 +62,7 @@
   - [Ionic Digital sells remaining Bitcoin for $175M to fund data center push](https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Kalshi asks Supreme Court to hold off on sports betting case](https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [NYSE parent ICE to allow USDC as collateral for crypto futures](https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Singapore’s largest bank opens its gold vault to retail with 1-gram tokens](https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap](https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
   - [Linux Kernel Fixes 9.8 CVSS Tunnel Flaw CVE-2026-143522 in New Batch of Critical CVEs](https://www.cyberkendra.com/2026/12/linux-kernel-cve-2026-143522-critical-flaws.html)
@@ -101,6 +102,7 @@
 - IEEE Spectrum
   - [Meet the Winners of the IEEE GenAI for Good Challenge](https://spectrum.ieee.org/2026-ieee-genai-for-good)
 - infosecurity-magazine.com
+  - [LG Energy Recovers After Cyber-Attack Forced Global Shutdown](https://www.infosecurity-magazine.com/news/lg-energy-recovers-cyberattack/)
   - [South African Port Giant Transnet Reboots After Malware Incident](https://www.infosecurity-magazine.com/news/south-african-port-transnet-force/)
 - it-notes.dragas.net
   - [The Links We Leave Behind](https://it-notes.dragas.net/2026/12/08/the-links-we-leave-behind/)
@@ -151,9 +153,11 @@
 - TechCrunch
   - [Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)
   - [Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street](https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/)
+  - [Inco AI wants to speed up AI inference using, you guessed it, AI agents](https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/)
   - [Instinct and DoorDash team up for agent-led deliveries](https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/)
   - [Kindle books are getting their own version of a director’s commentary with ‘Author Notes’](https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/)
   - [Meet the quantum diamond microscope. It could soon peer inside your brain.](https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/)
+  - [Move other lithium-ion. Thermal batteries are heating up.](https://techcrunch.com/2026/12/08/move-other-lithium-ion-thermal-batteries-are-heating-up/)
   - [Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/)
   - [Reddit tightens teens’ access to chat, mature content, and more](https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/)
   - [Suno wants to redefine what counts as AI-generated music with new label](https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/)
@@ -168,6 +172,7 @@
   - [DBS launches tokenized physical gold from as little as 1 gram](https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224)
   - [DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall](https://www.theblock.co/news/business/2026-12-07-defi-development-extends-solana-buying-streak-13-weeks-dfdv-shares-fall-451134)
   - [DTCC, Broadridge to bring onchain proxy voting to tokenized stocks in 2027](https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118)
+  - [Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion](https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236)
   - [Kalshi urges Supreme Court to pump the brakes on New Jersey’s prediction market challenge](https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152)
   - [Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder after Strategy](https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115)
   - [TD Cowen says crypto slump, unlike 2008 financial crisis, puts no pressure on Congress to pass Clarity Act](https://www.theblock.co/news/regulation/2026-12-07-td-cowen-crypto-slump-2008-financial-crisis-clarity-act-451159)
@@ -549,10 +554,13 @@
   - [w1: w1_therm: lock the list of slaves for the bulk read](https://vulners.com/mscve/MS:CVE-2026-145908?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved](https://vulners.com/thn/THN:38FAAECC3EF2A521D2400185735E8BB2?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
+  - [A Soldier Made $400,000 Betting on the Maduro Raid. Now He’s Going on Trial](https://www.wired.com/story/the-first-prediction-market-insider-trading-trial-starts-today/)
   - [An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing](https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/)
   - [Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight](https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/)
   - [NASA’s First Roman Space Telescope Images Usher in New Era of Astronomy](https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/)
+  - [The Data Center Industry Promises It’s Going to Do Better](https://www.wired.com/story/data-center-industry-promises-water-energy/)
   - [Trump’s DOJ Has Been Cagey About Its Controversial TikTok Deal for Months](https://www.wired.com/story/trumps-doj-has-been-cagey-about-its-controversial-tiktok-deal-for-months/)
+  - [Yoto Player and Yoto Mini 4th Gen Review (2026): More Convenient Than Ever](https://www.wired.com/review/yoto-player-mini-4th-gen/)
 - 不安全
   - [[开源虚拟机] OSMates for Mac：可运行多种系统 支持MCP和CLI方便智能体操作](https://buaq.net/go-459873.html)
   - [AI智能体数据难以互通和迁移？OpenAI/微软/英伟达等联合推动跨平台数据互通](https://buaq.net/go-459892.html)
@@ -579,4 +587,5 @@
   - [早报｜特斯拉与SpaceX终止合并谈判/卢伟冰：手机还会继续涨价/高德为iPhone Duo推出分屏导航](https://www.ifanr.com/1699340?utm_source=rss&utm_medium=rss&utm_campaign)
   - [苹果准备开一家没有人味的苹果店，以及开更多有人味的 Apple Store](https://www.ifanr.com/1699414?utm_source=rss&utm_medium=rss&utm_campaign)
 - 量子位 QbitAI
+  - [倒计时1天！明天一起MEET2027！](https://www.qbitai.com/2026/12/515992.html)
   - [芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件](https://www.qbitai.com/2026/12/515980.html)
