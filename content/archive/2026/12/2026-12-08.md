@@ -31,6 +31,7 @@
 - ByteByteGo
   - [What Is Machine Unlearning And How It Works](https://blog.bytebytego.com/p/what-is-machine-unlearning-and-how)
 - CoinTelegraph
+  - [Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography](https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse](https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin regains ground as investors weigh quantum risks, Fed decision](https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin treasury firms split on strategy amid market downturn](https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
