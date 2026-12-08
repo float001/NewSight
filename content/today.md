@@ -43,17 +43,21 @@
   - [阿里云对话有彩蛋（眼罩，便签，挂件）](https://2libra.com/post/promotion/M5dewg7)
   - [领导想用一个开源 BI 的企业版，但是又不想花钱，让我用 AI 把功能搓出来](https://2libra.com/post/workplace-stories/Y1-n5gD)
 - 404 Media
+  - ['We Fought to Be There:' SlutWalk Miami Canceled After Police Hostility](https://www.404media.co/slutwalk-miami-canceled/)
   - [Americans Don’t Think Sentient AI Should Have Rights, Increasingly Hate It](https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/)
   - [Do you hear what I hear?](https://www.404media.co/do-you-hear-what-i-hear/)
   - [Podcast: Meta Grants More Freedom to Chatbots Than Sex Workers (with Vanniall)](https://www.404media.co/podcast-meta-muse-vanniall/)
   - [‘War Thunder’ Forum, Famous for Leaking Government Secrets, Is Shutting Down](https://www.404media.co/war-thunder-shutting-down/)
 - Ars Technica
+  - [Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern](https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/)
+  - [Automakers say EV demand is weak. But are they making enough to find out?](https://arstechnica.com/cars/2026/12/automakers-say-ev-demand-is-weak-but-are-they-making-enough-to-find-out/)
   - [California orders wireless carriers to publish accurate signal strength maps](https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/)
   - [Crusader Kings 3 director admits undisclosed AI use led to low-quality writing](https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/)
   - [F1 in Abu Dhabi: Now no one has to drive these cars again](https://arstechnica.com/cars/2026/12/f1-in-abu-dhabi-an-unexpectedly-good-race-even-if-the-stakes-were-low/)
   - [NASA's Roman telescope opens its eyes to an infinitude of galactic wonders](https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/)
   - [New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head](https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/)
   - [Recovered files expose years of bar exam tampering in Arkansas](https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/)
+  - [Unistellar Envision review: Smart binoculars at a stupid price](https://arstechnica.com/gadgets/2026/12/unistellar-envision-review-smart-binoculars-at-a-stupid-price/)
 - ByteByteGo
   - [What Is Machine Unlearning And How It Works](https://blog.bytebytego.com/p/what-is-machine-unlearning-and-how)
 - CoinTelegraph
@@ -63,6 +67,7 @@
   - [Bitcoin treasury firms split on strategy amid market downturn](https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Can Bitcoin ETFs meet redemptions during a quantum upgrade?](https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [CZ urges clear quantum security deadlines, warns of short-term disruption](https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [ECB sets May 2027 test for Pontes DLT platform as adoption reaches 34 firms](https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [EU weighs KuCoin transaction ban in new Russia sanctions package](https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Fidelity’s $340M haul drags Bitcoin ETFs out of slump](https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -118,6 +123,7 @@
   - [Meet the Winners of the IEEE GenAI for Good Challenge](https://spectrum.ieee.org/2026-ieee-genai-for-good)
 - infosecurity-magazine.com
   - [Attacker Uses AI to Target Three Companies via Open-Source Single Sign-On Tool](https://www.infosecurity-magazine.com/news/attacker-ai-target-companies-via/)
+  - [Australia Post Breach Hits Five Million Customers and Staff](https://www.infosecurity-magazine.com/news/australia-post-breach/)
   - [LG Energy Recovers After Cyber-Attack Forced Global Shutdown](https://www.infosecurity-magazine.com/news/lg-energy-recovers-cyberattack/)
   - [South African Port Giant Transnet Reboots After Malware Incident](https://www.infosecurity-magazine.com/news/south-african-port-transnet-force/)
   - [Woolworths Australia Website Offline Following Suspected Cyber Incident](https://www.infosecurity-magazine.com/news/woolworths-australia-website/)
@@ -135,6 +141,8 @@
   - [Why nostalgia and retro tech went mainstream this year](https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/)
 - NVIDIA AI Blog
   - [NVIDIA Open Models Invite Researchers to Break Ground Across Fields](https://blogs.nvidia.com/blog/neurips-open-models-research/)
+- PortSwigger Research
+  - [Racing past HTTPS-First](https://portswigger.net/research/racing-past-https-first)
 - rtl-sdr.com
   - [ClassD-VHF-Transmitter-Web: Turning Phone and PC Speaker Amplifiers into VHF Morse Transmitters from a Web Browser](https://www.rtl-sdr.com/classd-vhf-transmitter-web-turning-phone-and-pc-speaker-amplifiers-into-vhf-morse-transmitters-from-a-web-browser/)
   - [DART: Low-Cost RTL-SDR TDOA Direction Finding Synced via GPS PPS Injection](https://www.rtl-sdr.com/dart-low-cost-rtl-sdr-tdoa-direction-finding-synced-via-gps-pps-injection/)
@@ -185,7 +193,9 @@
   - [Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/)
   - [Reddit tightens teens’ access to chat, mature content, and more](https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/)
   - [Suno wants to redefine what counts as AI-generated music with new label](https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/)
+  - [TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices](https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/)
   - [The Commodore Callback is the coolest and most functional flip phone](https://techcrunch.com/2026/12/08/the-commodore-callback-is-the-coolest-and-most-functional-flip-phone/)
+  - [The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work](https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/)
   - [The plummeting price of bitcoin has put Trump Media in a difficult spot](https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/)
   - [Wing and DoorDash ramp up as drone delivery goes mainstream](https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/)
 - The Block
@@ -200,11 +210,13 @@
   - [DBS launches tokenized physical gold from as little as 1 gram](https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224)
   - [DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall](https://www.theblock.co/news/business/2026-12-07-defi-development-extends-solana-buying-streak-13-weeks-dfdv-shares-fall-451134)
   - [DTCC, Broadridge to bring onchain proxy voting to tokenized stocks in 2027](https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118)
+  - [Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment](https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491)
   - [Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion](https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236)
   - [Kalshi urges Supreme Court to pump the brakes on New Jersey’s prediction market challenge](https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152)
   - [Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder after Strategy](https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115)
   - [TD Cowen says crypto slump, unlike 2008 financial crisis, puts no pressure on Congress to pass Clarity Act](https://www.theblock.co/news/regulation/2026-12-07-td-cowen-crypto-slump-2008-financial-crisis-clarity-act-451159)
   - [Tempo launches post-quantum security group with Coinbase, Stripe and others](https://www.theblock.co/news/business/2026-12-08-tempo-post-quantum-group-451229)
+  - [UBS taps Galaxy to help US wealth clients move crypto into spot ETPs](https://www.theblock.co/news/business/2026-12-08-ubs-taps-galaxy-to-help-us-wealth-clients-move-crypto-into-spot-etps-451266)
 - The Decoder
   - [A Chinese policy voice wants Europe to see American AI dominance, not Chinese overcapacity, as the real threat](https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/)
   - [AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive](https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/)
@@ -216,6 +228,7 @@
   - [Suno wants to label AI music by human effort but won't explain how it measures creativity](https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/)
 - The Verge
   - [Amazon’s Echo Time is back down to its Black Friday price](https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale)
+  - [Amazon’s testing delivery robots that will carry packages to your door](https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr)
   - [Analogue’s gorgeous DAC finally puts Game Boy on your CRT](https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video)
   - [Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true](https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike)
   - [Here are the first photos from NASA’s new Roman Space Telescope](https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos)
@@ -691,6 +704,7 @@
   - [A Creator Tracked How Often MrBeast Holds People in Captivity—It’s a Lot](https://www.wired.com/story/a-creator-tracked-how-often-mrbeast-holds-people-in-captivity-its-a-lot/)
   - [A Soldier Made $400,000 Betting on the Maduro Raid. Now He’s Going on Trial](https://www.wired.com/story/the-first-prediction-market-insider-trading-trial-starts-today/)
   - [An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing](https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/)
+  - [Best Laptops for College Students (2026): MacBooks and Beyond](https://www.wired.com/story/best-college-laptops/)
   - [Commodore Callback 8020 Review: Nostalgic Charm, Real Friction](https://www.wired.com/review/commodore-callback-8020/)
   - [Hinge’s CEO Wants You to Get Offline](https://www.wired.com/story/the-big-interview-podcast-jackie-jantos-hinge/)
   - [Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight](https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/)
@@ -704,10 +718,12 @@
   - [[开源虚拟机] OSMates for Mac：可运行多种系统 支持MCP和CLI方便智能体操作](https://buaq.net/go-459873.html)
   - [AI智能体数据难以互通和迁移？OpenAI/微软/英伟达等联合推动跨平台数据互通](https://buaq.net/go-459892.html)
   - [ClassD-VHF-Transmitter-Web: Turning Phone and PC Speaker Amplifiers into VHF Morse Transmitters from a Web Browser](https://buaq.net/go-459865.html)
+  - [Daily OT Security News: December 08, 2026](https://buaq.net/go-460012.html)
   - [DoorDash 遭黑客攻击，据称泄露 2.74 亿个电子邮件地址](https://buaq.net/go-459871.html)
   - [flowsint](https://buaq.net/go-459964.html)
   - [HashiCorp GitHub 泄露事件暴露用于发布软件的密钥](https://buaq.net/go-459870.html)
   - [Layer400: A Free Community Drone Detection Network with Remote ID, DroneID and RF Fingerprinting](https://buaq.net/go-459864.html)
+  - [Report: Spending on Cybersecurity to Double by 2031](https://buaq.net/go-460011.html)
   - [韩国NHN云数据中心遭到黑客攻击 攻击者利用英伟达GPU驱动漏洞实施入侵](https://buaq.net/go-459833.html)
 - 博客
   - [RK3588S-D vs Amlogic S928X-K](https://dyrnq.com/rk3588s-d-vs-amlogic-s928x-k/)
