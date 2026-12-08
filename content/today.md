@@ -3,6 +3,8 @@
 - 2Libra
   - [20261208 移动 APP 灵犀口令：一起堆雪人](https://2libra.com/post/deal-hunter/G9XwwGr)
   - [bilibili 的小电视空降助手下架了](https://2libra.com/post/browser-extensions/-3psd3y)
+  - [GPT 是不是偷偷换模型](https://2libra.com/post/large-models/VOHC5Ro)
+  - [【terminal】codex-cli](https://2libra.com/post/ai-programming/yJKcspr)
   - [【投票】大家喜欢喝红茶还是绿茶](https://2libra.com/post/personal-life/E4gP8pM)
   - [【投票】最喜欢的徽章](https://2libra.com/post/forum-function/Pi1KjRY)
   - [【投票】调查一下大家在游戏中花了多少了](https://2libra.com/post/game-discussion/JPLkPBU)
@@ -13,13 +15,16 @@
   - [发现有一个很有意思的帖子，哈哈。](https://2libra.com/post/hotspot-tracking/EebhoSB)
   - [发现现在的灯都是集成一体灯，后续只能整个换，为何？](https://2libra.com/post/smart-home/w7IR2Ep)
   - [咱社区有负责豆包工作的小伙伴么？急~急！急~](https://2libra.com/post/help-requests/Hbu49Ii)
+  - [小红书值得创作者来分享创作吗，分享一点我的看法](https://2libra.com/post/sharing-discoveries/Qz-7XSb)
   - [我把密钥、apikey、token 甚至环境变量等都放到苹果官方的密码 APP 了](https://2libra.com/post/tools-sharing/oemwqRn)
   - [有没有考虑一下给徽章设定升级属性？](https://2libra.com/post/forum-function/2UtxJpr)
+  - [有没有风扇灯推荐？不超 20 平的餐厅。](https://2libra.com/post/recommendations/kENjuOd)
   - [未赶上火车，只能改签了](https://2libra.com/post/personal-life/A2-T6Up)
   - [温暖的人：每次给人点 ❤️，可以返还 20% 金币。](https://2libra.com/post/forum-function/qELNjAP)
   - [装个冰箱，师傅推荐的十年换新到底有用么？](https://2libra.com/post/worth-buying/t_eY7gC)
   - [近八成科技从业者称 AI 增加工作压力，多数反映工作量加重](https://2libra.com/post/ai-trends/Fscj-j1)
   - [还是广东有钱啊，室外都开始供暖了，冬天 30 多度。](https://2libra.com/post/social-observation/G2N136S)
+  - [阿里云对话有彩蛋（眼罩，便签，挂件）](https://2libra.com/post/promotion/M5dewg7)
 - 404 Media
   - [Do you hear what I hear?](https://www.404media.co/do-you-hear-what-i-hear/)
   - [Podcast: Meta Grants More Freedom to Chatbots Than Sex Workers (with Vanniall)](https://www.404media.co/podcast-meta-muse-vanniall/)
@@ -59,6 +64,8 @@
 - darkreading
   - [Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk](https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk)
   - [FBI: Artex Won't Wait for Human-Speed Containment Measures](https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures)
+- defend.network
+  - [Exchange OWA vulnerability exploited; TeamViewer, LG Energy attack](https://defend.network/briefings/exchange-owa-zero-day-teamviewer-lg-energy-attack-2026-12-08.html)
 - Hacker News Frontpage
   - [21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/)
   - [Ask HN: Is Learning a Waste of Time?](https://news.ycombinator.com/item?id=50797973)
@@ -450,8 +457,11 @@
 - 博客
   - [RK3588S-D vs Amlogic S928X-K](https://dyrnq.com/rk3588s-d-vs-amlogic-s928x-k/)
   - [历史上的三位“曾祖母级”太皇太后](https://dyrnq.com/%e5%8e%86%e5%8f%b2%e4%b8%8a%e7%9a%84%e4%b8%89%e4%bd%8d%e6%9b%be%e7%a5%96%e6%af%8d%e7%ba%a7%e5%a4%aa%e7%9a%87%e5%a4%aa%e5%90%8e/)
+  - [大江急转弯冲刷出的代表性深潭](https://dyrnq.com/%e5%a4%a7%e6%b1%9f%e6%80%a5%e8%bd%ac%e5%bc%af%e5%86%b2%e5%88%b7%e5%87%ba%e7%9a%84%e4%bb%a3%e8%a1%a8%e6%80%a7%e6%b7%b1%e6%bd%ad/)
   - [山南水北](https://dyrnq.com/%e5%b1%b1%e5%8d%97%e6%b0%b4%e5%8c%97/)
   - [高平陵](https://dyrnq.com/%e9%ab%98%e5%b9%b3%e9%99%b5/)
+- 奇客Solidot–传递最新科技情报
+  - [纽约时报收购 Letterboxd，承诺保持免费](https://www.solidot.org/story?sid=86107)
 - 爱范儿
   - [14.77 万元起！吉利星越 L PLUS 上市，这次轮到蓝牌车卷配置了](https://www.ifanr.com/1699431?utm_source=rss&utm_medium=rss&utm_campaign)
   - [LibTV 再度首发视频模型：HappyWan 45 秒一镜到底，杀入 AI 视频新顶流](https://www.ifanr.com/1699511?utm_source=rss&utm_medium=rss&utm_campaign)
