@@ -16,6 +16,7 @@
   - [New York Times sues SpaceX to stop Grok from stealing news in real time](https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/)
   - [Reminder: Donate to win swag in our annual Charity Drive sweepstakes](https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-19/)
   - [Toba supervolcano has fuel for eruptions, but not as big as its past ones](https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/)
+  - [US government loosens block on wind power approvals](https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/)
 - ByteByteGo
   - [How Can a Small LLM Outsmart a Bigger Model](https://blog.bytebytego.com/p/how-can-a-small-llm-outsmart-a-bigger)
 - CERT Recently Published Vulnerability Notes
@@ -40,8 +41,11 @@
   - [Create and edit images in Search with Nano Banana 3, our best image model yet.](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/)
 - Hacker News Frontpage
   - [Frank Miller, Comic Book Titan, Dies at 69](https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/)
+  - [iis2bleed (CVE-2026-145705): HTTP/2 over-read in http.sys leaks IIS machineKey](https://iis2bleed.com/)
+  - [NemesIIS: Pre-Authentication Remote Code Execution in Microsoft IIS and ASP.NET](https://www.slcyber.io/research/nemesiis)
   - [Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations](https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations)
   - [Vega](https://www.nianticspatial.com/blog/vega)
+  - [What are OnlyFans creators really selling?](https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling)
   - [Why I worry about superhuman AI persuasion](https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion)
 - HackerNoon
   - [A $0.01 Graphics-Card Test of Post-Quantum Cryptography on Nosana](https://hackernoon.com/a-$001-graphics-card-test-of-post-quantum-cryptography-on-nosana?source=rss)
@@ -56,7 +60,9 @@
   - [A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem](https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/)
   - [Anthropic bans use of Claude to research vulnerabilities in widely used encryption](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/)
   - [Canva launches Cora, a new AI assistant, after layoffs and slowing growth](https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/)
+  - [Concept raises $18M to teach AI agents how to be good coworkers](https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/)
   - [Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers](https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/)
+  - [Interesting fact: Nvidia took Enron’s place on the S&P 500](https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/)
   - [Nori launches an AI agent to help families manage their everyday lives](https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/)
   - [Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity](https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/)
   - [Uber backs Brazil’s newest unicorn Mottu in $125M deal](https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/)
@@ -82,6 +88,8 @@
   - [The Apple Watch Series 12 has returned to its lowest price to date](https://www.theverge.com/gadgets/1051670/apple-watch-series-12-magic-mouse-usb-c-deal-sale)
   - [Vampire Survivors is joining Netflix’s TV games lineup](https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game)
   - [Xbox brings GTA VI to Samsung’s smart TVs, no console required](https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs)
+- Vulnerabilities and Threat Research – Qualys Security Blog
+  - [Microsoft Patch Tuesday, December 2026 Security Update Review](https://blog.qualys.com/category/vulnerabilities-threat-research)
 - Vulners.com RSS Feed
   - [Azure Center for SAP Solutions Remote Code Execution Vulnerability](https://vulners.com/mscve/MS:CVE-2026-133300?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-110790 DataEase: Remote Code Execution via H2 JDBC‑URL Injection (Blacklist Bypass)](https://vulners.com/cve/CVE-2026-110790?utm_source=rss&utm_medium=rss&utm_campaign=rss)
