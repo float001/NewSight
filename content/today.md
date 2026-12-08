@@ -14,6 +14,7 @@
   - [【💰】大家有没有思考过现在做什么可以投资未来，或者说可以给自己的孩子积累资本](https://2libra.com/post/angel-investment/dMo-uRV)
   - [【💰】小丑是什么效果？](https://2libra.com/post/forum-function/dTvloiK)
   - [【💰】有啥泡面推荐吗 🤔](https://2libra.com/post/recommendations/6FohVTt)
+  - [京东客服这么说](https://2libra.com/post/excessive-things/fcrVHRa)
   - [冬天大伙是否会开空调](https://2libra.com/post/personal-life/TgVn1W2)
   - [冬季用电安全提醒 尤其是电热毯](https://2libra.com/post/small-things/RiHFHXT)
   - [分享一下自己断断续续做了 10 个月的开源项目：IwaraTool](https://2libra.com/post/open-source-sharing/MO7iIUu)
@@ -23,6 +24,7 @@
   - [咱社区有负责豆包工作的小伙伴么？急~急！急~](https://2libra.com/post/help-requests/Hbu49Ii)
   - [小红书值得创作者来分享创作吗，分享一点我的看法](https://2libra.com/post/sharing-discoveries/Qz-7XSb)
   - [广州东圃这边 12 月 16 日免费送张漫威毁灭博士的电影票](https://2libra.com/post/second-hand/V6dWFvD)
+  - [微软：不是不行，是故意稍稍落后](https://2libra.com/post/tech-news/NN_gzXK)
   - [感觉拥有不负责任父母的站友还是极少数](https://2libra.com/post/family/QNgelw1)
   - [我把密钥、apikey、token 甚至环境变量等都放到苹果官方的密码 APP 了](https://2libra.com/post/tools-sharing/oemwqRn)
   - [有没有考虑一下给徽章设定升级属性？](https://2libra.com/post/forum-function/2UtxJpr)
@@ -59,11 +61,13 @@
   - [Bitcoin treasury firms split on strategy amid market downturn](https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Can Bitcoin ETFs meet redemptions during a quantum upgrade?](https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [CZ urges clear quantum security deadlines, warns of short-term disruption](https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [EU weighs KuCoin transaction ban in new Russia sanctions package](https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Fidelity’s $340M haul drags Bitcoin ETFs out of slump](https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Ionic Digital sells remaining Bitcoin for $175M to fund data center push](https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Kalshi asks Supreme Court to hold off on sports betting case](https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [NYSE parent ICE to allow USDC as collateral for crypto futures](https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Qivalis begins euro stablecoin rollout on Ethereum with select partners](https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Singapore’s largest bank opens its gold vault to retail with 1-gram tokens](https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap](https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
@@ -72,6 +76,7 @@
   - [Telegram Voice Message RCE Lets Attackers Hijack Devices With One Tap on Play](https://www.cyberkendra.com/2026/12/telegram-voice-message-rce-ffmpeg.html)
   - [Unpatched Windows PCs to Lose Windows Update Access in 2027](https://www.cyberkendra.com/2026/12/windows-update-certificate-rotation-2027.html)
 - CyberNews
+  - [Apple’s new iPhone financing option may leave you with locked apps](https://cybernews.com/tech/apple-iphone-financing-option-locked-apps/)
   - [DoorDash hackers reveal how many millions affected by cyberattack](https://cybernews.com/security/doordash-breach-247m-emails/)
   - [Meta deletes 1.5 million underage accounts off Facebook and Instagram](https://cybernews.com/news/meta-australia-under-16-social-media-account-removals/)
   - [Most apps detecting hidden cameras don’t work, creating a false sense of security](https://cybernews.com/tech/hidden-camera-detectors/)
@@ -89,6 +94,7 @@
 - defend.network
   - [Exchange OWA vulnerability exploited; TeamViewer, LG Energy attack](https://defend.network/briefings/exchange-owa-zero-day-teamviewer-lg-energy-attack-2026-12-08.html)
 - Hacker News Frontpage
+  - ['War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down](https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en)
   - [21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/)
   - [Ask HN: Is Learning a Waste of Time?](https://news.ycombinator.com/item?id=50797973)
   - [Beyond the Theorem Economy](https://davidbessis.substack.com/p/beyond-the-theorem-economy)
@@ -106,6 +112,7 @@
 - IEEE Spectrum
   - [Meet the Winners of the IEEE GenAI for Good Challenge](https://spectrum.ieee.org/2026-ieee-genai-for-good)
 - infosecurity-magazine.com
+  - [Attacker Uses AI to Target Three Companies via Open-Source Single Sign-On Tool](https://www.infosecurity-magazine.com/news/attacker-ai-target-companies-via/)
   - [LG Energy Recovers After Cyber-Attack Forced Global Shutdown](https://www.infosecurity-magazine.com/news/lg-energy-recovers-cyberattack/)
   - [South African Port Giant Transnet Reboots After Malware Incident](https://www.infosecurity-magazine.com/news/south-african-port-transnet-force/)
   - [Woolworths Australia Website Offline Following Suspected Cyber Incident](https://www.infosecurity-magazine.com/news/woolworths-australia-website/)
@@ -133,9 +140,12 @@
   - [SkyDial: A Web Front End for Public KiwiSDRs That Automatically Finds Someone Talking](https://www.rtl-sdr.com/skydial-a-web-front-end-for-public-kiwisdrs-that-automatically-finds-someone-talking/)
 - Sec-News 安全文摘
   - [ChaosDB explained: Azure's Cosmos DB vulnerability walkthrough](https://govuln.com/news/url/XL18)
+  - [CVE-2026-118148：Active Directory 域服务权限提升漏洞分析](https://govuln.com/news/url/Vdv2)
   - [fastjson 1.2.83 JSONType RCE后续](https://govuln.com/news/url/K4gb)
   - [php2shell在nginx+fpm下如何实现RCE (CVE-2026-109619)](https://govuln.com/news/url/p7Yr)
   - [What to Make of the NSA Advisory](https://govuln.com/news/url/QZWj)
+- shkspr.mobi
+  - [Gig Review: BareNaked Ladies - Yuletide Ride London ★★★★⯪](https://shkspr.mobi/blog/2026/12/gig-review-barenaked-ladies-yuletide-ride-london/)
 - simonwillison.net
   - [A web app for running live transcription through Cohere Transcribe 2](https://simonwillison.net/2026/Dec/7/transcribe-2/)
 - Sploitus.com Exploits RSS Feed
@@ -166,6 +176,7 @@
   - [Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/)
   - [Reddit tightens teens’ access to chat, mature content, and more](https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/)
   - [Suno wants to redefine what counts as AI-generated music with new label](https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/)
+  - [The Commodore Callback is the coolest and most functional flip phone](https://techcrunch.com/2026/12/08/the-commodore-callback-is-the-coolest-and-most-functional-flip-phone/)
   - [The plummeting price of bitcoin has put Trump Media in a difficult spot](https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/)
   - [Wing and DoorDash ramp up as drone delivery goes mainstream](https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/)
 - The Block
@@ -184,6 +195,7 @@
   - [Tempo launches post-quantum security group with Coinbase, Stripe and others](https://www.theblock.co/news/business/2026-12-08-tempo-post-quantum-group-451229)
 - The Decoder
   - [A Chinese policy voice wants Europe to see American AI dominance, not Chinese overcapacity, as the real threat](https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/)
+  - [AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive](https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/)
   - [Anthropic CEO Amodei says an investor used "mafia-style threats" to fight state safety rules](https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/)
   - [Cohere's Transcribe 2 tops open-weight speech recognition benchmarks](https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/)
   - [More US companies are blaming AI for layoffs, though economic conditions remain the top driver](https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/)
@@ -205,6 +217,7 @@
   - [The Fitbit Edge will now automatically turn off its screen when you’re asleep](https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update)
   - [The PlayStation 5 is back in stock](https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy)
   - [The Verge’s favorite holiday gifts that cost $50 or less](https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026)
+  - [The year the techlash came to city council](https://www.theverge.com/policy/1051418/techlash-2026-data-centers-flock-city-council)
   - [Xbox now lets you sign-in with a Google or Apple account](https://www.theverge.com/news/1051349/xbox-account-google-apple-support-sign-in)
 - troyhunt.com
   - [Weekly Update 533: The LifeStance Breach](https://www.troyhunt.com/weekly-update-533/)
@@ -614,6 +627,7 @@
   - [A Creator Tracked How Often MrBeast Holds People in Captivity—It’s a Lot](https://www.wired.com/story/a-creator-tracked-how-often-mrbeast-holds-people-in-captivity-its-a-lot/)
   - [A Soldier Made $400,000 Betting on the Maduro Raid. Now He’s Going on Trial](https://www.wired.com/story/the-first-prediction-market-insider-trading-trial-starts-today/)
   - [An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing](https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/)
+  - [Commodore Callback 8020 Review: Nostalgic Charm, Real Friction](https://www.wired.com/review/commodore-callback-8020/)
   - [Hinge’s CEO Wants You to Get Offline](https://www.wired.com/story/the-big-interview-podcast-jackie-jantos-hinge/)
   - [Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight](https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/)
   - [NASA’s First Roman Space Telescope Images Usher in New Era of Astronomy](https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/)
@@ -646,6 +660,7 @@
   - [14.77 万元起！吉利星越 L PLUS 上市，这次轮到蓝牌车卷配置了](https://www.ifanr.com/1699431?utm_source=rss&utm_medium=rss&utm_campaign)
   - [LibTV 再度首发视频模型：HappyWan 45 秒一镜到底，杀入 AI 视频新顶流](https://www.ifanr.com/1699511?utm_source=rss&utm_medium=rss&utm_campaign)
   - [实测阿里 HappyWan，我终于体会到了 AI 拍大片的快乐](https://www.ifanr.com/1699339?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [影石终于想明白了，自拍屏该怎么做](https://www.ifanr.com/1699662?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜特斯拉与SpaceX终止合并谈判/卢伟冰：手机还会继续涨价/高德为iPhone Duo推出分屏导航](https://www.ifanr.com/1699340?utm_source=rss&utm_medium=rss&utm_campaign)
   - [苹果准备开一家没有人味的苹果店，以及开更多有人味的 Apple Store](https://www.ifanr.com/1699414?utm_source=rss&utm_medium=rss&utm_campaign)
   - [首发实测：最有「活人感」的数字人来了，复联 5 上映前，我跟「雷神索尔」聊了聊育儿经](https://www.ifanr.com/1699618?utm_source=rss&utm_medium=rss&utm_campaign)
