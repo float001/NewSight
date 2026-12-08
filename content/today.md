@@ -1,5 +1,8 @@
 # 今日安全资讯（2026-12-08）
 
+- 2Libra
+  - [【潘多拉】第一次遇到](https://2libra.com/post/game-discussion/BSs332t)
+  - [温暖的人：每次给人点 ❤️，可以返还 20% 金币。](https://2libra.com/post/forum-function/qELNjAP)
 - 404 Media
   - [Do you hear what I hear?](https://www.404media.co/do-you-hear-what-i-hear/)
   - [Podcast: Meta Grants More Freedom to Chatbots Than Sex Workers (with Vanniall)](https://www.404media.co/podcast-meta-muse-vanniall/)
@@ -25,6 +28,7 @@
   - [Telegram Voice Message RCE Lets Attackers Hijack Devices With One Tap on Play](https://www.cyberkendra.com/2026/12/telegram-voice-message-rce-ffmpeg.html)
   - [Unpatched Windows PCs to Lose Windows Update Access in 2027](https://www.cyberkendra.com/2026/12/windows-update-certificate-rotation-2027.html)
 - daringfireball.net
+  - [Lisa Jackson Is Taking the Helm of Laurene Powell Jobs’s Foundation to Combat Climate Change](https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html?unlocked_article_code=1.WVE.cjYM.5_kUAAeDc8pO)
   - [Tesla and SpaceX End Merger Talks, for Now](https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html?unlocked_article_code=1.WFE.xZ8W.z58h1e38kT60)
   - [The New York Times Acquires Letterboxd for $330 Million](https://www.nytco.com/press/letterboxd/)
   - [‘Down the Drain’](https://leancrew.com/all-this/2026/12/down-the-drain/)
@@ -37,6 +41,7 @@
   - [21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/)
   - [Ask HN: Is Learning a Waste of Time?](https://news.ycombinator.com/item?id=50797973)
   - [Beyond the Theorem Economy](https://davidbessis.substack.com/p/beyond-the-theorem-economy)
+  - [Building a theorem prover in pure TypeScript Types and proving Riemann with it](https://github.com/FrickHazard/typescript-riemann-hypothesis)
   - [Cohere Transcribe 2: Open-Weight Speech Recognition – Cohere](https://cohere.com/blog/transcribe-2)
   - [Disruption with GitHub Actions](https://www.githubstatus.com/incidents/53t083fsgv4t)
   - [Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies](https://arxiv.org/abs/2612.07426)
@@ -63,6 +68,7 @@
   - [A web app for running live transcription through Cohere Transcribe 2](https://simonwillison.net/2026/Dec/7/transcribe-2/)
 - Sploitus.com Exploits RSS Feed
   - [BlueMoon-Windows-Exploit-Chain-Research](https://sploitus.com/exploit?id=09A8C0D3-F7BF-5223-9074-8A6A9F2958B4&utm_source=rss&utm_medium=rss)
+  - [Exploit for Authentication Bypass Using an Alternate Path or Channel in Kestra](https://sploitus.com/exploit?id=A47257D6-30F8-516B-9FEC-45392EC17D3B&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-133336](https://sploitus.com/exploit?id=255950E8-FB02-5820-8DAC-79BB8588F522&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-45051](https://sploitus.com/exploit?id=DC5FF2F9-A489-5856-BC14-2CCC327DDC75&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-53998](https://sploitus.com/exploit?id=1A4EDE31-866D-578A-82F1-9621A900350A&utm_source=rss&utm_medium=rss)
@@ -74,6 +80,7 @@
   - [Exploit for CVE-2026-59509](https://sploitus.com/exploit?id=468C1526-1CE8-53C6-A20E-115878983A6F&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-59774](https://sploitus.com/exploit?id=A7E9BCDA-8A4F-5A16-AF30-77C907B18D85&utm_source=rss&utm_medium=rss)
   - [Exploit for Deserialization of Untrusted Data in Microsoft](https://sploitus.com/exploit?id=EF275B65-9F1F-5FB7-9648-0608C5BB7085&utm_source=rss&utm_medium=rss)
+  - [Exploit for Improper Control of Dynamically-Managed Code Resources in Kidocode Crawl4Ai](https://sploitus.com/exploit?id=C5EE6FC6-B811-56BE-9F95-AD078E12DEF4&utm_source=rss&utm_medium=rss)
   - [Exploit for Path Traversal in Vmware Vcenter_Server](https://sploitus.com/exploit?id=2AB98B56-DB9D-59EE-98B1-AE24B8BB8E71&utm_source=rss&utm_medium=rss)
   - [Exploit for Unrestricted Upload of File with Dangerous Type in Rsjoomla Rsfiles\!](https://sploitus.com/exploit?id=A4D85C8F-111A-5178-B8CF-80AB05911878&utm_source=rss&utm_medium=rss)
 - TechCrunch
@@ -106,6 +113,7 @@
   - [Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true](https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike)
   - [Here are the first photos from NASA’s new Roman Space Telescope](https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos)
   - [Kindle books are getting author commentaries](https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries)
+  - [Lego is beginning to ship 3D-printed parts, like this working clock gearbox](https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox)
   - [Nvidia, Microsoft, and OpenAI team up to connect AI agents](https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect)
   - [Reddit is now using age prediction globally](https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions)
   - [Reddit is now using its age prediction tech globally](https://www.theverge.com/tech/1050910/reddit-age-prediction-teen-safeguards)
@@ -285,5 +293,11 @@
   - [vuln-prioritizer](https://vulners.com/githubexploit/0144B9B8-5956-5125-B490-7600A07DF551?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Vulners Software Audit](https://vulners.com/kittysploit/KS:SCANNER-VULNERS-SOFTWARE_AUDIT?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
+  - [Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight](https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/)
   - [NASA’s First Roman Space Telescope Images Usher in New Era of Astronomy](https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/)
   - [Trump’s DOJ Has Been Cagey About Its Controversial TikTok Deal for Months](https://www.wired.com/story/trumps-doj-has-been-cagey-about-its-controversial-tiktok-deal-for-months/)
+- 博客
+  - [RK3588S-D vs Amlogic S928X-K](https://dyrnq.com/rk3588s-d-vs-amlogic-s928x-k/)
+  - [历史上的三位“曾祖母级”太皇太后](https://dyrnq.com/%e5%8e%86%e5%8f%b2%e4%b8%8a%e7%9a%84%e4%b8%89%e4%bd%8d%e6%9b%be%e7%a5%96%e6%af%8d%e7%ba%a7%e5%a4%aa%e7%9a%87%e5%a4%aa%e5%90%8e/)
+- 爱范儿
+  - [早报｜特斯拉与SpaceX终止合并谈判/卢伟冰：手机还会继续涨价/高德为iPhone Duo推出分屏导航](https://www.ifanr.com/1699340?utm_source=rss&utm_medium=rss&utm_campaign)
