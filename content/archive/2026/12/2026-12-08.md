@@ -12,8 +12,10 @@
   - [【潘多拉】第一次遇到](https://2libra.com/post/game-discussion/BSs332t)
   - [【💰】大家有没有思考过现在做什么可以投资未来，或者说可以给自己的孩子积累资本](https://2libra.com/post/angel-investment/dMo-uRV)
   - [【💰】小丑是什么效果？](https://2libra.com/post/forum-function/dTvloiK)
+  - [【💰】有啥泡面推荐吗 🤔](https://2libra.com/post/recommendations/6FohVTt)
   - [冬天大伙是否会开空调](https://2libra.com/post/personal-life/TgVn1W2)
   - [冬季用电安全提醒 尤其是电热毯](https://2libra.com/post/small-things/RiHFHXT)
+  - [发帖时可以增加根据标题和内容识别之前类似帖子的能力。](https://2libra.com/post/forum-function/0p_0kMC)
   - [发现有一个很有意思的帖子，哈哈。](https://2libra.com/post/hotspot-tracking/EebhoSB)
   - [发现现在的灯都是集成一体灯，后续只能整个换，为何？](https://2libra.com/post/smart-home/w7IR2Ep)
   - [咱社区有负责豆包工作的小伙伴么？急~急！急~](https://2libra.com/post/help-requests/Hbu49Ii)
@@ -25,6 +27,7 @@
   - [未赶上火车，只能改签了](https://2libra.com/post/personal-life/A2-T6Up)
   - [淘宝闪购的饮品 5 折券 39-20，三张](https://2libra.com/post/deal-hunter/t0oihYv)
   - [温暖的人：每次给人点 ❤️，可以返还 20% 金币。](https://2libra.com/post/forum-function/qELNjAP)
+  - [父母是我人生路上最大的阻力。](https://2libra.com/post/family/p0yarSh)
   - [终于要熬满 90 天，还没有用过 V2EX 邀请码功能，哈哈哈。](https://2libra.com/post/invite-code/Z6bhQEV)
   - [装个冰箱，师傅推荐的十年换新到底有用么？](https://2libra.com/post/worth-buying/t_eY7gC)
   - [话说在哪看抽到过的潘多拉？](https://2libra.com/post/forum-function/cFlyEdU)
@@ -51,6 +54,7 @@
   - [Bitcoin treasury firms split on strategy amid market downturn](https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Can Bitcoin ETFs meet redemptions during a quantum upgrade?](https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [CZ urges clear quantum security deadlines, warns of short-term disruption](https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Fidelity’s $340M haul drags Bitcoin ETFs out of slump](https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Ionic Digital sells remaining Bitcoin for $175M to fund data center push](https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Kalshi asks Supreme Court to hold off on sports betting case](https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -61,6 +65,8 @@
   - [TeamViewer Patches CVSS 10.0 RCE Chain CVE-2026-125690, Blocks New Connections to Unpatched Clients](https://www.cyberkendra.com/2026/12/cve-2026-125690-teamviewer-rce.html)
   - [Telegram Voice Message RCE Lets Attackers Hijack Devices With One Tap on Play](https://www.cyberkendra.com/2026/12/telegram-voice-message-rce-ffmpeg.html)
   - [Unpatched Windows PCs to Lose Windows Update Access in 2027](https://www.cyberkendra.com/2026/12/windows-update-certificate-rotation-2027.html)
+- CyberNews
+  - [US NSA weighing restrictions on AI-powered cryptography work](https://cybernews.com/ai-news/cryptography-research-restrictions/)
 - daringfireball.net
   - [Lisa Jackson Is Taking the Helm of Laurene Powell Jobs’s Foundation to Combat Climate Change](https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html?unlocked_article_code=1.WVE.cjYM.5_kUAAeDc8pO)
   - [Tesla and SpaceX End Merger Talks, for Now](https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html?unlocked_article_code=1.WFE.xZ8W.z58h1e38kT60)
@@ -90,6 +96,8 @@
   - [HashiCorp GitHub 泄露事件暴露用于发布软件的密钥](http://0.0.0.0:8080/post/65002)
 - IEEE Spectrum
   - [Meet the Winners of the IEEE GenAI for Good Challenge](https://spectrum.ieee.org/2026-ieee-genai-for-good)
+- it-notes.dragas.net
+  - [The Links We Leave Behind](https://it-notes.dragas.net/2026/12/08/the-links-we-leave-behind/)
 - jeffgeerling.com
   - [The Raspberry Pi 5 can FINALLY go to sleep](https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/)
 - johndcook.com
@@ -148,6 +156,7 @@
   - [Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts](https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216)
   - [Bitcoin treasury firm Empery Digital sells remaining BTC to prioritize AI investments](https://www.theblock.co/news/business/2026-12-07-bitcoin-treasury-firm-empery-digital-sells-remaining-btc-451139)
   - [BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push](https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113)
+  - [DBS launches tokenized physical gold from as little as 1 gram](https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224)
   - [DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall](https://www.theblock.co/news/business/2026-12-07-defi-development-extends-solana-buying-streak-13-weeks-dfdv-shares-fall-451134)
   - [DTCC, Broadridge to bring onchain proxy voting to tokenized stocks in 2027](https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118)
   - [Kalshi urges Supreme Court to pump the brakes on New Jersey’s prediction market challenge](https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152)
@@ -158,6 +167,7 @@
   - [Cohere's Transcribe 2 tops open-weight speech recognition benchmarks](https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/)
   - [More US companies are blaming AI for layoffs, though economic conditions remain the top driver](https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/)
   - [Sans AI font turns scraped web text into gibberish for AI bots](https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/)
+  - [Suno wants to label AI music by human effort but won't explain how it measures creativity](https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/)
 - The Verge
   - [Amazon’s Echo Time is back down to its Black Friday price](https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale)
   - [Analogue’s gorgeous DAC finally puts Game Boy on your CRT](https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video)
@@ -481,6 +491,7 @@
   - [Vulners Software Audit](https://vulners.com/kittysploit/KS:SCANNER-VULNERS-SOFTWARE_AUDIT?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved](https://vulners.com/thn/THN:38FAAECC3EF2A521D2400185735E8BB2?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
+  - [An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing](https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/)
   - [Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight](https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/)
   - [NASA’s First Roman Space Telescope Images Usher in New Era of Astronomy](https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/)
   - [Trump’s DOJ Has Been Cagey About Its Controversial TikTok Deal for Months](https://www.wired.com/story/trumps-doj-has-been-cagey-about-its-controversial-tiktok-deal-for-months/)
@@ -501,9 +512,12 @@
 - 奇客Solidot–传递最新科技情报
   - [纽约时报收购 Letterboxd，承诺保持免费](https://www.solidot.org/story?sid=86107)
   - [美国可再生能源新增发电量十倍于化石燃料和核能](https://www.solidot.org/story?sid=86108)
+  - [韩国支付服务 PAYCO 570 万用户信息泄露](https://www.solidot.org/story?sid=86110)
 - 爱范儿
   - [14.77 万元起！吉利星越 L PLUS 上市，这次轮到蓝牌车卷配置了](https://www.ifanr.com/1699431?utm_source=rss&utm_medium=rss&utm_campaign)
   - [LibTV 再度首发视频模型：HappyWan 45 秒一镜到底，杀入 AI 视频新顶流](https://www.ifanr.com/1699511?utm_source=rss&utm_medium=rss&utm_campaign)
   - [实测阿里 HappyWan，我终于体会到了 AI 拍大片的快乐](https://www.ifanr.com/1699339?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜特斯拉与SpaceX终止合并谈判/卢伟冰：手机还会继续涨价/高德为iPhone Duo推出分屏导航](https://www.ifanr.com/1699340?utm_source=rss&utm_medium=rss&utm_campaign)
   - [苹果准备开一家没有人味的苹果店，以及开更多有人味的 Apple Store](https://www.ifanr.com/1699414?utm_source=rss&utm_medium=rss&utm_campaign)
+- 量子位 QbitAI
+  - [芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件](https://www.qbitai.com/2026/12/515980.html)
