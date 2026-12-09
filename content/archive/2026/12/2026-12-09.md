@@ -2,6 +2,9 @@
 
 - 2Libra
   - [今天成功“路过”啦](https://2libra.com/post/forum-function/ofAGOFb)
+  - [帮助中心内容更新：按使用场景重新整理文档](https://2libra.com/post/product-updates/NeHWWfo)
+  - [新 muse 刷邀请机器人汇总（含免费领 muse 账号）](https://2libra.com/post/ai-companies/wo54wOv)
+  - [昨晚生吃了几瓣生蒜，有点意思。](https://2libra.com/post/small-things/nhfv0e5)
 - 404 Media
   - [Nuclear Disarmament Nobel Laureate Says AI Companies Are Repeating the Mistakes of the Manhattan Project](https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project/)
 - anildash.com
@@ -54,6 +57,7 @@
   - [Create and edit images in Search with Nano Banana 3, our best image model yet.](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/)
 - Hacker News Frontpage
   - [Frank Miller, Comic Book Titan, Dies at 69](https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/)
+  - [GameStop sells Bitcoin stake for over $300M loss](https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx)
   - [iis2bleed (CVE-2026-145705): HTTP/2 over-read in http.sys leaks IIS machineKey](https://iis2bleed.com/)
   - [NemesIIS: Pre-Authentication Remote Code Execution in Microsoft IIS and ASP.NET](https://www.slcyber.io/research/nemesiis)
   - [Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations](https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations)
@@ -65,6 +69,8 @@
   - [Meet the Hackathon Winner: How theCloaq Is Building AI Customer Support That Knows When Not to Answer](https://hackernoon.com/meet-the-hackathon-winner-how-thecloaq-is-building-ai-customer-support-that-knows-when-not-to-answer?source=rss)
 - idiallo.com
   - [Self-hosting email is easier than ever](https://idiallo.com/blog/self-hosting-email-is-easier-than-ever)
+- krebsonsecurity.com
+  - [Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
 - NVIDIA AI Blog
   - [Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA](https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/)
 - righto.com
@@ -323,3 +329,7 @@
   - [The Great SiliConspiracy](https://www.wheresyoured.at/the-great-siliconspiracy/)
 - Wired
   - [Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort](https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/)
+- 不安全
+  - [新用户注册的延迟](https://buaq.net/go-460111.html)
+- 爱范儿
+  - [早报｜曝苹果明年推机械臂版HomeView/卢伟冰回应小米18定价：做不到4999起/Nano Banana 3发布，生图进入「图层时代」](https://www.ifanr.com/1699752?utm_source=rss&utm_medium=rss&utm_campaign)
