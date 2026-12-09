@@ -118,6 +118,7 @@
   - [CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers](https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540)
   - [Circle defeats medtech company’s bid to recover $1 million in USDC lost to a typo](https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619)
   - [Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns](https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607)
+  - [GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin](https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545)
   - [SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds](https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566)
   - [SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut](https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551)
   - [Solana on track to ‘smash’ its post-quantum security deadlines, Anza CEO says](https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564)
