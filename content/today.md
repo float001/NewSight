@@ -6,7 +6,9 @@
 - Ars Technica
   - [Ancient DNA shows no sign of modern dog breeds until the Middle Ages](https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/)
   - [Backblaze customer found a tracking pixel that sent user file names to LinkedIn](https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/)
+  - [Google will spin up quantum computer at MIT in 2028](https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/)
   - [Kodak revives microfilm production as analog backup with 500-year shelf life](https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/)
+  - [Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations](https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/)
   - [The catastrophic New Glenn failure appears to have transformed Blue Origin](https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/)
 - ByteByteGo
   - [How Spotify Used Portal to Reduce Claude Code Tokens by 90%](https://blog.bytebytego.com/p/how-spotify-used-portal-to-reduce)
@@ -16,11 +18,16 @@
   - [Bitcoin reclaims $50K as markets await Fed rate decision](https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Fed raises rates by 25 basis points, projects further hikes in 2027](https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance](https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint](https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Prediction markets, digital dollar face new curbs in Senate defense bill](https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Wall Street already has the customers crypto wants](https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+- Fidelis Security
+  - [Container Isolation Security: Is Segmentation Alone Enough?](https://fidelissecurity.com/threatgeek/cloud-security/container-isolation-security/)
 - Hacker News Frontpage
   - [AI's water use is colossal – scientists are now revealing just how big](https://www.nature.com/articles/d41586-026-04017-8)
   - [Anthropic tries to block Claude from being used to crack security systems](https://www.bbc.com/news/articles/cmg46px4gee7o)
+  - [Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
+  - [Plants That Live Off Fungi](https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html)
   - [Proofs for Free](https://elm-lang.org/news/proofs-for-free)
   - [Solitaire shows ads on Windows 11, charges $19.99 a year to remove them](https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/)
   - [The Internet Needs New Locks. Don't Let NSA Pick Them (Christopher Soghoian)](https://soghoian.net/blog/internet-needs-new-locks/)
@@ -49,9 +56,12 @@
   - [Claude’s new explore page will let you find artifacts created by your colleagues](https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/)
   - [Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses](https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/)
   - [Karta raises $50M Series B to help rich foreigners use American credit cards](https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/)
+  - [Senator Hawley introduces a data center moratorium bill, the first from a Republican](https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/)
   - [Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals](https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/)
+  - [You might be able to get an iPhone Duo for the holidays after all](https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/)
 - The Block
   - [Binance patches security flaw that let outsiders see users’ trades and positions in real time](https://www.theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665)
+  - [Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts](https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807)
   - [Cboe and Ondo Finance sign MOU to explore tokenized equities and ETFs](https://www.theblock.co/news/business/2026-12-09-cboe-ondo-finance-tokenized-equities-etfs-mou-452638)
   - [Coinbase now offers stock rewards on credit card purchases, expanding beyond bitcoin](https://www.theblock.co/news/business/2026-12-09-coinbase-stock-rewards-one-credit-card-bitcoin-452656)
   - [Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter](https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800)
@@ -64,6 +74,7 @@
   - [Gemini 4 Carbon nears human practice gains on Earthborne Rangers](https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/)
   - [Google brings rival AI models into its Gemini business agent while launching "Minis" as AI teammates](https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/)
   - [OpenAI says its internal model's compute-driven jump unlocks "exciting frontier capabilities"](https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/)
+  - [OpenAI's ChatGPT text watermark is too unreliable for everyday use](https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/)
   - [The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time](https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/)
 - The Verge
   - [Anker’s 140W charger can power four gadgets at once, and it’s down to $60](https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale)
@@ -75,6 +86,7 @@
   - [SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time](https://www.theverge.com/gadgets/1052959/steelseries-arctis-nova-3-headset-macbook-neo-deal-sale)
   - [The 6G hype cycle has just begun](https://www.theverge.com/tech/1052944/fcc-6g-now-hype-cycle)
   - [The transition to post-quantum cryptography is urgent but confusing](https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing)
+  - [The Verge’s 2026 gift guide for dads](https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026)
   - [The Verge’s guide to the best gifts under $100](https://www.theverge.com/gadgets/1028004/best-gifts-under-100-2026)
 - Vulners.com RSS Feed
   - [Apollo Router Demand Control Vulnerable to Cost-Limit Bypass via Negative and Oversized List Sizes](https://vulners.com/github/GHSA-M5Q4-Q9RR-M3VR?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -176,5 +188,6 @@
   - [WordPress wpForo Forum plugin <= 3.2.5 - Authenticated (Subscriber+) Stored DOM-Based Cross-Site Scripting vulnerability](https://vulners.com/patchstack/PATCHSTACK:579FD904F9E88638736F2AD7FBD643DD?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [WordPress WPGlobus plugin <= 3.0.8 - Unauthenticated Stored Cross-Site Scripting vulnerability](https://vulners.com/patchstack/PATCHSTACK:9A58B3F1126190E64BA9EC665A491DAE?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
+  - [OpenAI Power Users Are Driving a Massive Amount of Water and Energy Use](https://www.wired.com/story/openai-power-users-water-and-energy-use/)
   - [Polymarket Claims Free Speech Protections in ‘Hail Mary’ Effort to Avoid Ban](https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/)
   - [The Guy Behind Siri Wants to Make Online Shopping Less Scammy](https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/)
