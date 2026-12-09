@@ -9,6 +9,7 @@
   - [【💰】最近又书荒了，有什么好书推荐的吗？](https://2libra.com/post/good-books/l5Qux2o)
   - [不知道是不是坑，入职公司 2 个月老板要拿我的名字注册公司来开展业务，我只是个开发啊](https://2libra.com/post/workplace-stories/s_VmVom)
   - [今天成功“路过”啦](https://2libra.com/post/forum-function/ofAGOFb)
+  - [今天终于 6w 金币，追上历史第 200 名。感谢各位！](https://2libra.com/post/forum-function/r21IroB)
   - [今日份心里不得劲](https://2libra.com/post/workplace-stories/GPQLiYO)
   - [关于潘多拉功能的一些想法](https://2libra.com/post/forum-function/1tuXEUf)
   - [卡皮巴拉徽章](https://2libra.com/post/forum-function/1bqEkNV)
@@ -66,6 +67,7 @@
   - [Ethereum’s post-quantum testnet hums along for 18 hours and counting](https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [GameStop empties Bitcoin holdings less than 18 months after first buy](https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Hyperliquid weekly fees hit record $39M as HYPE price falls](https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Megaport confirms 5 Latitude.sh servers compromised amid reports of crypto thefts](https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Nexo eyes two crypto exchange deals before year-end as funding tightens](https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [SEC proposes broker-dealer overhaul to bring crypto, securities under one roof](https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -77,6 +79,7 @@
   - [iis2bleed: http.sys Flaw CVE-2026-145705 Can Leak IIS machineKey and Lead to RCE](https://www.cyberkendra.com/2026/12/iis2bleed-cve-2026-145705-http-sys-machinekey-leak.html)
   - [NemesIIS: Critical CVE-2026-142748 Lets Attackers Hijack Default IIS Servers With One HTTP Request](https://www.cyberkendra.com/2026/12/cve-2026-142748-nemesiis-iis-aspnet-rce.html)
 - CyberNews
+  - [Cloudflare AI hack rumors spread, but no breach confirmed](https://cybernews.com/security/cloudflare-breach-outage-rumors/)
   - [Cyberattack on UNHCR system exposes sensitive refugee health data](https://cybernews.com/security/unhcr-refugee-health-data-breach-cyberattack/)
   - [Hackers poison websites with a pixel that sends AI agents haywire](https://cybernews.com/security/hackers-poison-websites-hidden-pixels-trick-ai-agents/)
   - [Parentaler coupon code: get 10% OFF in 2026](https://cybernews.com/best-parental-control-apps/parentaler-coupon-code/)
@@ -129,6 +132,8 @@
   - [Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
 - NVIDIA AI Blog
   - [Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA](https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/)
+- pluralistic.net
+  - [Pluralistic: 2027's public domain is a MONSTER (09 Dec 2026)](https://pluralistic.net/2026/12/09/drac-frank-jek/)
 - righto.com
   - [Inside the Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html)
 - Sec-News 安全文摘
@@ -156,12 +161,14 @@
   - [Vevo is shutting down in 2027](https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/)
 - The Block
   - [Anthropic bans use of Claude to develop new ways to break cryptography](https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592)
+  - [Broadridge tokenizes its own shares, claiming S&P 500 first](https://www.theblock.co/news/business/2026-12-09-broadridge-tokenizes-its-own-shares-claiming-sp-500-first-452597)
   - [CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers](https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540)
   - [Circle defeats medtech company’s bid to recover $1 million in USDC lost to a typo](https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619)
   - [Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns](https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607)
   - [GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin](https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545)
   - [SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds](https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566)
   - [SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut](https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551)
+  - [Senate defense bill seeks to bar military, intelligence personnel from insider trading on prediction markets](https://www.theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589)
   - [Solana on track to ‘smash’ its post-quantum security deadlines, Anza CEO says](https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564)
   - [Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage](https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576)
   - [Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month](https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566)
@@ -556,8 +563,11 @@
   - [The Great SiliConspiracy](https://www.wheresyoured.at/the-great-siliconspiracy/)
 - Wired
   - [Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort](https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/)
+  - [Lectric Xpedition 2.0 Electric Cargo Bike Review: Unmatched Value](https://www.wired.com/review/lectric-xpedition2/)
+  - [Meet the Alleged Left-Wing ‘Terror Group’ No One Has Heard of](https://www.wired.com/story/turtle-island-liberation-front-antifa-terrorism-bomb-plot/)
 - 不安全
   - [ChatGPT Dots智能体获得专属独立邮箱：可接收任务、处理附件并回复邮件](https://buaq.net/go-460172.html)
+  - [cloak](https://buaq.net/go-460202.html)
   - [DayAfter](https://buaq.net/go-460191.html)
   - [Microsoft December Patch Tuesday fixes 1,329 vulnerabilities, including two zero-days](https://buaq.net/go-460181.html)
   - [NemesIIS: The Path to RCE in Microsoft IIS](https://buaq.net/go-460182.html)
@@ -572,3 +582,5 @@
   - [早报｜曝苹果明年推机械臂版HomeView/卢伟冰回应小米18定价：做不到4999起/Nano Banana 3发布，生图进入「图层时代」](https://www.ifanr.com/1699752?utm_source=rss&utm_medium=rss&utm_campaign)
   - [英伟达和 OpenAI 联手，想让你的 AI 也能「携号转网」](https://www.ifanr.com/1699637?utm_source=rss&utm_medium=rss&utm_campaign)
   - [苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话](https://www.ifanr.com/1699948?utm_source=rss&utm_medium=rss&utm_campaign)
+- 量子位 QbitAI
+  - [AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027](https://www.qbitai.com/2026/12/516191.html)
