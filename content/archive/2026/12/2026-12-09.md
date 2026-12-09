@@ -3,11 +3,14 @@
 - 2Libra
   - [【💰】为何社区工作日帖子远超休息日？](https://2libra.com/post/social-observation/gcjdKDC)
   - [今天成功“路过”啦](https://2libra.com/post/forum-function/ofAGOFb)
+  - [今日份心里不得劲](https://2libra.com/post/workplace-stories/GPQLiYO)
+  - [卡皮巴拉徽章](https://2libra.com/post/forum-function/1bqEkNV)
   - [原计划回国探亲、在纽约地铁遇袭后去世的华人厨师梁杰财](https://2libra.com/post/social-observation/vxk4xlF)
   - [帮助中心内容更新：按使用场景重新整理文档](https://2libra.com/post/product-updates/NeHWWfo)
   - [我也抽到小丑了~🤡](https://2libra.com/post/forum-function/zOJ8mO0)
   - [新 muse 刷邀请机器人汇总（含免费领 muse 账号）](https://2libra.com/post/ai-companies/wo54wOv)
   - [昨晚生吃了几瓣生蒜，有点意思。](https://2libra.com/post/small-things/nhfv0e5)
+  - [桌面图标坤坤舞蹈应用](https://2libra.com/post/open-source-sharing/BKItbPn)
 - 404 Media
   - [Nuclear Disarmament Nobel Laureate Says AI Companies Are Repeating the Mistakes of the Manhattan Project](https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project/)
 - anildash.com
@@ -39,12 +42,16 @@
   - [Tether plans stake in Ethena Labs to widen its DeFi reach](https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [SEC proposes broker-dealer overhaul to bring crypto, securities under one roof](https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
+- Cyber Kendra
+  - [iis2bleed: http.sys Flaw CVE-2026-145705 Can Leak IIS machineKey and Lead to RCE](https://www.cyberkendra.com/2026/12/iis2bleed-cve-2026-145705-http-sys-machinekey-leak.html)
+  - [NemesIIS: Critical CVE-2026-142748 Lets Attackers Hijack Default IIS Servers With One HTTP Request](https://www.cyberkendra.com/2026/12/cve-2026-142748-nemesiis-iis-aspnet-rce.html)
 - CyberNews
   - [Parentaler coupon code: get 10% OFF in 2026](https://cybernews.com/best-parental-control-apps/parentaler-coupon-code/)
 - daniel.haxx.se
   - [A fellow of the royal engineering academy](https://daniel.haxx.se/blog/2026/12/08/a-fellow-of-the-royal-engineering-academy/)
 - daringfireball.net
   - [More on the New MacOS 27.3 Warnings: ‘Two Steps Forward and an Awkward Shuffle Back?’](https://sixcolors.com/link/2026/12/macos-27-3-warnings-two-steps-forward-and-an-awkward-shuffle-back/)
+  - [★ Britches Resizing](https://daringfireball.net/2026/12/britches_resizing)
   - [★ MacOS 27.3’s Live Activity Indicator for ‘System & App Protection Override’](https://daringfireball.net/2026/12/macos_27-3_live_activity_protection_override)
 - darkreading
   - [Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem](https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem)
