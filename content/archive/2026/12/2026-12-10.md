@@ -10,6 +10,7 @@
   - [Backblaze customer found a tracking pixel that sent user file names to LinkedIn](https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/)
   - [Google will spin up quantum computer at MIT in 2028](https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/)
   - [Kodak revives microfilm production as analog backup with 500-year shelf life](https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/)
+  - [Microsoft finally addresses years of complaints about Windows Search](https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/)
   - [Pediatricians say more babies should get extra measles shot as outbreaks rage](https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/)
   - [Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar](https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/)
   - [Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations](https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/)
@@ -23,6 +24,8 @@
   - [Bitcoin reclaims $50K as markets await Fed rate decision](https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Cypherpunk moves to shore up share price with reverse stock split](https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Fed raises rates by 25 basis points, projects further hikes in 2027](https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief](https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance](https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint](https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Prediction markets, digital dollar face new curbs in Senate defense bill](https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -63,11 +66,13 @@
 - Sploitus.com Exploits RSS Feed
   - [DVWA exploit](https://sploitus.com/exploit?id=E334AFDC-F936-56D1-B504-8C828DC19B20&utm_source=rss&utm_medium=rss)
 - TechCrunch
+  - [AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z](https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/)
   - [AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months](https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/)
   - [As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger](https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/)
   - [Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot](https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/)
   - [ChatGPT is once again Apple’s most downloaded free iPhone app in the US](https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/)
   - [Claude’s new explore page will let you find artifacts created by your colleagues](https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/)
+  - [Former product chief at X launches trust infrastructure startup called Foil](https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/)
   - [Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses](https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/)
   - [Karta raises $50M Series B to help rich foreigners use American credit cards](https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/)
   - [Nvidia has reduced CEO Jensen Huang’s salary to $1](https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/)
@@ -86,6 +91,7 @@
   - [Crypto’s Quantum Selloff](https://www.theblock.co/newsletters/data-and-insights/2026-12-09-cryptos-quantum-selloff-452615)
   - [OCC’s Gould says agency is ‘restoring’ credibility as Democratic oversight looms](https://www.theblock.co/news/regulation/2026-12-09-occs-gould-says-agency-is-restoring-credibility-as-democratic-oversight-looms-452669)
   - [SEC staff gives Fiat Chain Foundation no-action relief for ‘use it or lose it’ token](https://www.theblock.co/news/regulation/2026-12-09-sec-staff-gives-fiat-chain-foundation-no-action-relief-for-use-it-or-lose-it-token-452681)
+  - [Sen. Lummis pushes crypto ETF protections amid warnings over future quantum threats](https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120)
   - [Starknet open-sources post-quantum Layer 1 code with plans for early 2027 launch](https://www.theblock.co/news/ecosystems/2026-12-09-starknet-open-sources-post-quantum-layer-1-code-plans-early-2027-launch-452637)
 - The Decoder
   - [Gemini 4 Carbon nears human practice gains on Earthborne Rangers](https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/)
@@ -257,6 +263,7 @@
   - [WordPress wpForo Forum plugin <= 3.2.5 - Authenticated (Subscriber+) Stored DOM-Based Cross-Site Scripting vulnerability](https://vulners.com/patchstack/PATCHSTACK:579FD904F9E88638736F2AD7FBD643DD?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [WordPress WPGlobus plugin <= 3.0.8 - Unauthenticated Stored Cross-Site Scripting vulnerability](https://vulners.com/patchstack/PATCHSTACK:9A58B3F1126190E64BA9EC665A491DAE?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
+  - [Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal](https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/)
   - [OpenAI Power Users Are Driving a Massive Amount of Water and Energy Use](https://www.wired.com/story/openai-power-users-water-and-energy-use/)
   - [Polymarket Claims Free Speech Protections in ‘Hail Mary’ Effort to Avoid Ban](https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/)
   - [The Guy Behind Siri Wants to Make Online Shopping Less Scammy](https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/)
