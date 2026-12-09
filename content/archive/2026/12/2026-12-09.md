@@ -15,17 +15,22 @@
   - [发完这个帖子我就 7 级了，哈哈](https://2libra.com/post/forum-function/ldCxNgX)
   - [吃完蒜如何处理蒜味？](https://2libra.com/post/questions/5XTaM4p)
   - [在线天气预报](https://2libra.com/post/personal-works/vFVEeWt)
+  - [多消耗金币，才能赚到更多金币。](https://2libra.com/post/forum-function/RaEam9d)
+  - [帮助中心全面改版、本帖未读通知、编辑器表情快捷栏](https://2libra.com/post/product-updates/k__Vakb)
   - [帮助中心内容更新：按使用场景重新整理文档](https://2libra.com/post/product-updates/NeHWWfo)
   - [我也抽到小丑了~🤡](https://2libra.com/post/forum-function/zOJ8mO0)
   - [新 muse 刷邀请机器人汇总（含免费领 muse 账号）](https://2libra.com/post/ai-companies/wo54wOv)
   - [新人报道，用户名不能用中文吗？为什么](https://2libra.com/post/newcomer/SZ6OsPG)
   - [昨晚生吃了几瓣生蒜，有点意思。](https://2libra.com/post/small-things/nhfv0e5)
+  - [有人试图拿豆包搜索结果教你干活，是不是脑瓜子嗡嗡嗡的](https://2libra.com/post/ai-tools/f69TBwe)
   - [桌面图标坤坤舞蹈应用](https://2libra.com/post/open-source-sharing/BKItbPn)
   - [登录后的“签到检定”这个掷色子功能是浪费时间，当天签到数据登录时就是已确定的数据，完全没必要花里胡。](https://2libra.com/post/forum-function/6oSg-mZ)
   - [目前最难获取的徽章出现了](https://2libra.com/post/forum-function/xJ7lLLo)
   - [等级上面的条条是活跃度吗](https://2libra.com/post/forum-function/86Xr6TB)
   - [签到检定大失败。。。 🤡🤡🤡](https://2libra.com/post/forum-function/YpiNpOL)
+  - [这两天把 GPT 周额度用光了，变成“废人”](https://2libra.com/post/slacking-off/CDdvW0b)
   - [这个小丑是啥](https://2libra.com/post/forum-function/BwDcCmi)
+  - [这小表情快捷选择器，设计的妙啊！](https://2libra.com/post/tools-sharing/gGSUt3C)
 - 404 Media
   - [Nuclear Disarmament Nobel Laureate Says AI Companies Are Repeating the Mistakes of the Manhattan Project](https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project/)
 - anildash.com
@@ -51,7 +56,9 @@
   - [VU#691395: Heap-based buffer overflow in orjson can lead to out-of-bounds write](https://kb.cert.org/vuls/id/691395)
 - CoinTelegraph
   - [Anthropic restricts frontier AI models from code-breaking research](https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows](https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Crypto in 401(k)s gets new ground rules from US Labor Department](https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Ethereum Foundation declares ‘war mode’ to fast-track quantum security](https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Ethereum’s post-quantum testnet hums along for 18 hours and counting](https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [GameStop empties Bitcoin holdings less than 18 months after first buy](https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -110,12 +117,16 @@
   - [Meet the Hackathon Winner: How theCloaq Is Building AI Customer Support That Knows When Not to Answer](https://hackernoon.com/meet-the-hackathon-winner-how-thecloaq-is-building-ai-customer-support-that-knows-when-not-to-answer?source=rss)
 - idiallo.com
   - [Self-hosting email is easier than ever](https://idiallo.com/blog/self-hosting-email-is-easier-than-ever)
+- infosecurity-magazine.com
+  - [Microsoft Ends Year with Patches for 1541 CVEs Including Four Zero Days](https://www.infosecurity-magazine.com/news/microsoft-ends-year-patches-1541/)
 - krebsonsecurity.com
   - [Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
 - NVIDIA AI Blog
   - [Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA](https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/)
 - righto.com
   - [Inside the Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html)
+- Sec-News 安全文摘
+  - [NemesIIS: The Path to RCE in Microsoft IIS](https://govuln.com/news/url/R0gK)
 - simonwillison.net
   - [dbshare.town publishes SQLite databases via AT Protocol and Bluesky](https://simonwillison.net/2026/Dec/9/dbshare-town/)
   - [Earshot: speech to text that stays on your device](https://simonwillison.net/2026/Dec/8/earshot/)
@@ -146,6 +157,7 @@
   - [SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut](https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551)
   - [Solana on track to ‘smash’ its post-quantum security deadlines, Anza CEO says](https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564)
   - [Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage](https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576)
+  - [Stanford’s David Tse says new encryption scheme could let Bitcoin enforce complex rules without soft forks](https://www.theblock.co/news/ecosystems/2026-12-09-david-tse-bitcoin-encryption-scheme-praxis-452558)
   - [Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho](https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618)
   - [Zcash holders back post-quantum upgrades and shielded pool safeguards in near-unanimous vote](https://www.theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502)
 - The Decoder
@@ -486,11 +498,15 @@
 - Wired
   - [Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort](https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/)
 - 不安全
+  - [ChatGPT Dots智能体获得专属独立邮箱：可接收任务、处理附件并回复邮件](https://buaq.net/go-460172.html)
+  - [Microsoft December Patch Tuesday fixes 1,329 vulnerabilities, including two zero-days](https://buaq.net/go-460181.html)
+  - [NemesIIS: The Path to RCE in Microsoft IIS](https://buaq.net/go-460182.html)
   - [撑起互联网的人](https://buaq.net/go-460164.html)
   - [新用户注册的延迟](https://buaq.net/go-460111.html)
   - [火狐浏览器v162.0正式版已开放下载 支持从Arc浏览器里导入数据帮助用户迁移](https://buaq.net/go-460112.html)
 - 奇客Solidot–传递最新科技情报
   - [Firefox 162.0 释出](https://www.solidot.org/story?sid=86119)
+  - [亚马逊、微软和 Google 拥有的 IPv4 地址数超过五角大楼](https://www.solidot.org/story?sid=86120)
   - [用户与 Claude 聊天时威胁 Anthropic，被 Anthropic 举报到警方](https://www.solidot.org/story?sid=86118)
 - 爱范儿
   - [早报｜曝苹果明年推机械臂版HomeView/卢伟冰回应小米18定价：做不到4999起/Nano Banana 3发布，生图进入「图层时代」](https://www.ifanr.com/1699752?utm_source=rss&utm_medium=rss&utm_campaign)
