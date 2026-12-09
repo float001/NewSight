@@ -1,11 +1,15 @@
 # 今日安全资讯（2026-12-09）
 
 - 2Libra
+  - [[以我为戒]有一个基本无收入无实地经营的零申报上海公司。前段时间漏接税务电话，被认定认定为走逃（失联）户。各位有经验的老板给点建议？](https://2libra.com/post/help-requests/Ys6pUx5)
   - [【💰】为何社区工作日帖子远超休息日？](https://2libra.com/post/social-observation/gcjdKDC)
+  - [【💰】最近又书荒了，有什么好书推荐的吗？](https://2libra.com/post/good-books/l5Qux2o)
+  - [不知道是不是坑，入职公司 2 个月老板要拿我的名字注册公司来开展业务，我只是个开发啊](https://2libra.com/post/workplace-stories/s_VmVom)
   - [今天成功“路过”啦](https://2libra.com/post/forum-function/ofAGOFb)
   - [今日份心里不得劲](https://2libra.com/post/workplace-stories/GPQLiYO)
   - [卡皮巴拉徽章](https://2libra.com/post/forum-function/1bqEkNV)
   - [原计划回国探亲、在纽约地铁遇袭后去世的华人厨师梁杰财](https://2libra.com/post/social-observation/vxk4xlF)
+  - [吃完蒜如何处理蒜味？](https://2libra.com/post/questions/5XTaM4p)
   - [帮助中心内容更新：按使用场景重新整理文档](https://2libra.com/post/product-updates/NeHWWfo)
   - [我也抽到小丑了~🤡](https://2libra.com/post/forum-function/zOJ8mO0)
   - [新 muse 刷邀请机器人汇总（含免费领 muse 账号）](https://2libra.com/post/ai-companies/wo54wOv)
@@ -37,12 +41,14 @@
   - [Crypto in 401(k)s gets new ground rules from US Labor Department](https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [GameStop empties Bitcoin holdings less than 18 months after first buy](https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Megaport confirms 5 Latitude.sh servers compromised amid reports of crypto thefts](https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Nexo eyes two crypto exchange deals before year-end as funding tightens](https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [SEC proposes broker-dealer overhaul to bring crypto, securities under one roof](https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Tether plans stake in Ethena Labs to widen its DeFi reach](https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [SEC proposes broker-dealer overhaul to bring crypto, securities under one roof](https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
+  - [How to Check If Chrome’s P-256 Cutoff Will Break Your Site](https://www.cyberkendra.com/2026/12/check-chrome-p256-certificate-chain.html)
   - [iis2bleed: http.sys Flaw CVE-2026-145705 Can Leak IIS machineKey and Lead to RCE](https://www.cyberkendra.com/2026/12/iis2bleed-cve-2026-145705-http-sys-machinekey-leak.html)
   - [NemesIIS: Critical CVE-2026-142748 Lets Attackers Hijack Default IIS Servers With One HTTP Request](https://www.cyberkendra.com/2026/12/cve-2026-142748-nemesiis-iis-aspnet-rce.html)
 - CyberNews
@@ -67,6 +73,7 @@
 - Google AI Blog
   - [Create and edit images in Search with Nano Banana 3, our best image model yet.](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/)
 - Hacker News Frontpage
+  - [Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal)
   - [Frank Miller, Comic Book Titan, Dies at 69](https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/)
   - [GameStop sells Bitcoin stake for over $300M loss](https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx)
   - [iis2bleed (CVE-2026-145705): HTTP/2 over-read in http.sys leaks IIS machineKey](https://iis2bleed.com/)
@@ -87,6 +94,7 @@
 - righto.com
   - [Inside the Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html)
 - simonwillison.net
+  - [dbshare.town publishes SQLite databases via AT Protocol and Bluesky](https://simonwillison.net/2026/Dec/9/dbshare-town/)
   - [Earshot: speech to text that stays on your device](https://simonwillison.net/2026/Dec/8/earshot/)
   - [Quoting Anthropic](https://simonwillison.net/2026/Dec/8/anthropic/)
 - TechCrunch
@@ -107,6 +115,7 @@
   - [Vevo is shutting down in 2027](https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/)
 - The Block
   - [Anthropic bans use of Claude to develop new ways to break cryptography](https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592)
+  - [CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers](https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540)
   - [Circle defeats medtech company’s bid to recover $1 million in USDC lost to a typo](https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619)
   - [Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns](https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607)
   - [SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds](https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566)
@@ -366,10 +375,12 @@
   - [CVE-2026-93837](https://vulners.com/cve/CVE-2026-93837?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-95801 Flaw in authentication handler leads to DOS condition in Atmos Security Client and Agent for Windows](https://vulners.com/cvelist/CVELIST:CVE-2026-95801?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [easy-paypal-donation-cwe862-poc](https://vulners.com/githubexploit/F8C00DAF-7847-53AC-8629-4AFC8E41E38E?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Exploit for Authentication Bypass by Spoofing in Sonarr](https://vulners.com/githubexploit/A828EC95-AD88-56E6-8D25-B8F0BAE5D03E?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for Code Injection in Mesop-Dev Mesop](https://vulners.com/githubexploit/D329AF85-39E4-5701-86A2-B72EBF925037?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for CVE-2026-125690](https://vulners.com/githubexploit/1C3C8AA2-2282-59B5-8522-5A5C62E9BB9A?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for CVE-2026-40887](https://vulners.com/githubexploit/ED8110BD-4E60-51C8-BFE3-7D2158317BFE?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for CVE-2026-99491](https://vulners.com/githubexploit/7C1D29A7-3CED-5FE5-BC53-1176B6B22668?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Exploit for Injection in Budibase](https://vulners.com/githubexploit/D994362B-844E-55B7-B07F-A4EFCA8704AB?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for Missing Authentication for Critical Function in Nginxui Nginx_Ui](https://vulners.com/githubexploit/C553BC4A-3520-5850-B19E-9A6F6FAF65D4?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for Missing Authentication for Critical Function in Oracle Peoplesoft_Enterprise_Peopletools](https://vulners.com/githubexploit/582ECB14-D97B-54DE-AC5F-6B7540D89034?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for Weak Password Recovery Mechanism for Forgotten Password in Gitlab](https://vulners.com/githubexploit/133CA6C2-1A33-5F87-8574-69668F68DB74?utm_source=rss&utm_medium=rss&utm_campaign=rss)
