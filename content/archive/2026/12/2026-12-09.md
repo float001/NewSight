@@ -60,6 +60,7 @@
   - [New York Times sues SpaceX to stop Grok from stealing news in real time](https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/)
   - [Outlook classic users will dodge a 2027 forced migration bullet](https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/)
   - [Reminder: Donate to win swag in our annual Charity Drive sweepstakes](https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-19/)
+  - [Soldier who made $400K betting on the Maduro raid is going on Trial.](https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/)
   - [Toba supervolcano has fuel for eruptions, but not as big as its past ones](https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/)
   - [US government loosens block on wind power approvals](https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/)
 - Articles | InfoStealers
@@ -78,10 +79,12 @@
   - [Ethereum Foundation declares ‘war mode’ to fast-track quantum security](https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Ethereum’s post-quantum testnet hums along for 18 hours and counting](https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [GameStop empties Bitcoin holdings less than 18 months after first buy](https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines](https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Hyperliquid weekly fees hit record $39M as HYPE price falls](https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Megaport confirms 5 Latitude.sh servers compromised amid reports of crypto thefts](https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Nexo eyes two crypto exchange deals before year-end as funding tightens](https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Polymarket says funding commitments exceed target amid delay report](https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [SEC proposes broker-dealer overhaul to bring crypto, securities under one roof](https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Tether plans stake in Ethena Labs to widen its DeFi reach](https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
@@ -143,6 +146,7 @@
 - idiallo.com
   - [Self-hosting email is easier than ever](https://idiallo.com/blog/self-hosting-email-is-easier-than-ever)
 - infosecurity-magazine.com
+  - [Cobalt Strike Returns Online After AI-Driven Cyber Incident](https://www.infosecurity-magazine.com/news/cobalt-strike-returns-online-ai/)
   - [Microsoft Ends Year with Patches for 1541 CVEs Including Four Zero Days](https://www.infosecurity-magazine.com/news/microsoft-ends-year-patches-1541/)
   - [StormStealer Infostealer Hides Payload Inside Playable MP4 Video](https://www.infosecurity-magazine.com/news/stormstealer-malware-mp4/)
   - [UK Government Unveils National Cyber Action Plan with Urgent Call to Action](https://www.infosecurity-magazine.com/news/government-unveils-national-cyber/)
@@ -151,6 +155,8 @@
 - krebsonsecurity.com
   - [Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
 - MIT Technology Review
+  - [A landmark report forecast AI doom by 2030. We checked if it’s on track](https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/)
+  - [Fraud prevention as a catalyst for growth](https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/)
   - [The Download: AI maps the world, and reverse game theory](https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/)
 - NowSecure
   - [Mobile App Risk by Industry: How Finance, Healthcare, High Tech and Retail Compare](https://www.nowsecure.com/blog/2026/12/09/mobile-app-risk-by-industry-how-finance-healthcare-high-tech-and-retail-compare/)
@@ -177,6 +183,7 @@
   - [Concept raises $18M to teach AI agents how to be good coworkers](https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/)
   - [Elon Musk’s Tesla-SpaceX mega-merger was never going to add up](https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/)
   - [Fusion startup Realta clears a key heat threshold on the road to a power plant](https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/)
+  - [Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work](https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/)
   - [Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers](https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/)
   - [Interesting fact: Nvidia took Enron’s place on the S&P 500](https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/)
   - [Making sense of Silicon Valley’s fears of broken web encryption](https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/)
@@ -218,6 +225,8 @@
   - [Apple’s robot HomeView may launch next year](https://www.theverge.com/tech/1052352/apple-robot-homeview)
   - [Canva’s new AI agent can design across its entire platform](https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch)
   - [DOJ links Megaspeed to alleged Nvidia chip smuggling](https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj)
+  - [Ferrari’s CEO blames the Luce’s paint job for design backlash](https://www.theverge.com/transportation/1052817/ferrari-ceo-luce-blue)
+  - [Google is rolling out its Gemini AI agent for work](https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis)
   - [Google’s Nano Banana 3 AI image generator can match your custom style](https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator)
   - [Kai Cenat signs Amazon deal that spans Twitch and Prime Video](https://www.theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal)
   - [Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it](https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety)
@@ -227,8 +236,11 @@
   - [Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network](https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv)
   - [Rivian’s new point-to-point driving assistant surprised me with its confidence](https://www.theverge.com/transportation/1052410/rivian-point-to-point-hands-free-driving-test-drive)
   - [Skydance&#8217;s co-CEO thinks it could be as big as YouTube](https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube)
+  - [Spotify added a new catalog of unlimited audiobooks](https://www.theverge.com/tech/1052759/spotify-unlimited-listening-catalog-audiobooks-plus-subscribers)
   - [The Apple Watch Series 12 has returned to its lowest price to date](https://www.theverge.com/gadgets/1051670/apple-watch-series-12-magic-mouse-usb-c-deal-sale)
   - [Vampire Survivors is joining Netflix’s TV games lineup](https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game)
+  - [Vevo is shutting down](https://www.theverge.com/entertainment/1052757/vevo-shutting-down-2027)
+  - [What we predict will happen in 2027](https://www.theverge.com/video/1052441/2027-predictions-tech-car-buttons-ai-home-robots-auracast)
   - [Xbox brings GTA VI to Samsung’s smart TVs, no console required](https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs)
 - Vulnerabilities and Threat Research – Qualys Security Blog
   - [Microsoft Patch Tuesday, December 2026 Security Update Review](https://blog.qualys.com/category/vulnerabilities-threat-research)
