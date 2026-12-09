@@ -9,11 +9,15 @@
   - [How Spotify Used Portal to Reduce Claude Code Tokens by 90%](https://blog.bytebytego.com/p/how-spotify-used-portal-to-reduce)
 - CoinTelegraph
   - [Bitcoin reclaims $50K as markets await Fed rate decision](https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance](https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Prediction markets, digital dollar face new curbs in Senate defense bill](https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Wall Street already has the customers crypto wants](https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Hacker News Frontpage
   - [AI's water use is colossal – scientists are now revealing just how big](https://www.nature.com/articles/d41586-026-04017-8)
   - [Anthropic tries to block Claude from being used to crack security systems](https://www.bbc.com/news/articles/cmg46px4gee7o)
+  - [Proofs for Free](https://elm-lang.org/news/proofs-for-free)
   - [Solitaire shows ads on Windows 11, charges $19.99 a year to remove them](https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/)
+  - [The Internet Needs New Locks. Don't Let NSA Pick Them (Christopher Soghoian)](https://soghoian.net/blog/internet-needs-new-locks/)
 - HackerNoon
   - [AI Writes the App, You Install It - I Attacked My Own Runtime the Day After Launch](https://hackernoon.com/ai-writes-the-app-you-install-it-i-attacked-my-own-runtime-the-day-after-launch?source=rss)
   - [Building Investigative Intelligence at Scale: How MasterIA Uses Nosana to Search 97,000 Messages](https://hackernoon.com/building-investigative-intelligence-at-scale-how-masteria-uses-nosana-to-search-97000-messages?source=rss)
@@ -28,10 +32,14 @@
   - [How Does a Manufacturing Nation Embrace Open Source in the Age of AI? A View from Japan](https://www.linuxfoundation.org/blog/how-does-a-manufacturing-nation-embrace-open-source-in-the-age-of-ai-a-view-from-japan)
 - Recent Commits to cve:main
   - [Update Wed Dec  9 16:30:40 UTC 2026](https://github.com/trickest/cve/commit/ee5e08075212ecea835fbd2df028140a17158920)
+- Sec-News 安全文摘
+  - [Danger of Stealing Auto Generated .NET Machine Keys](https://govuln.com/news/url/2181)
+  - [NemesIIS：Microsoft IIS 中的远程代码执行之路](https://govuln.com/news/url/DoNA)
 - TechCrunch
   - [As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger](https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/)
   - [Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot](https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/)
   - [ChatGPT is once again Apple’s most downloaded free iPhone app in the US](https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/)
+  - [Claude’s new explore page will let you find artifacts created by your colleagues](https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/)
   - [Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses](https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/)
   - [Karta raises $50M Series B to help rich foreigners use American credit cards](https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/)
   - [Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals](https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/)
@@ -41,12 +49,19 @@
   - [Coinbase now offers stock rewards on credit card purchases, expanding beyond bitcoin](https://www.theblock.co/news/business/2026-12-09-coinbase-stock-rewards-one-credit-card-bitcoin-452656)
   - [Crypto’s Quantum Selloff](https://www.theblock.co/newsletters/data-and-insights/2026-12-09-cryptos-quantum-selloff-452615)
   - [OCC’s Gould says agency is ‘restoring’ credibility as Democratic oversight looms](https://www.theblock.co/news/regulation/2026-12-09-occs-gould-says-agency-is-restoring-credibility-as-democratic-oversight-looms-452669)
+  - [SEC staff gives Fiat Chain Foundation no-action relief for ‘use it or lose it’ token](https://www.theblock.co/news/regulation/2026-12-09-sec-staff-gives-fiat-chain-foundation-no-action-relief-for-use-it-or-lose-it-token-452681)
   - [Starknet open-sources post-quantum Layer 1 code with plans for early 2027 launch](https://www.theblock.co/news/ecosystems/2026-12-09-starknet-open-sources-post-quantum-layer-1-code-plans-early-2027-launch-452637)
 - The Decoder
   - [Gemini 4 Carbon nears human practice gains on Earthborne Rangers](https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/)
   - [Google brings rival AI models into its Gemini business agent while launching "Minis" as AI teammates](https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/)
+  - [OpenAI says its internal model's compute-driven jump unlocks "exciting frontier capabilities"](https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/)
 - The Verge
+  - [Kodak brings back microfilm as a backup against digital data loss](https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss)
+  - [Matthew Prince’s security warning has turned X into crypto vs. Cloudflare](https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare)
   - [Microsoft is on a mission to improve PC gaming with Windows](https://www.theverge.com/tech/1052717/microsoft-windows-pc-gaming-improvements-2027)
+  - [Polymarket says gambling on anything is a First Amendment right](https://www.theverge.com/policy/1053032/polymarket-utah-ban-first-amendment-lawsuit)
+  - [Rivian is bringing Claude, OpenAI Voice, and route-timed Starbucks orders to its EVs](https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production)
+  - [SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time](https://www.theverge.com/gadgets/1052959/steelseries-arctis-nova-3-headset-macbook-neo-deal-sale)
   - [The 6G hype cycle has just begun](https://www.theverge.com/tech/1052944/fcc-6g-now-hype-cycle)
   - [The transition to post-quantum cryptography is urgent but confusing](https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing)
   - [The Verge’s guide to the best gifts under $100](https://www.theverge.com/gadgets/1028004/best-gifts-under-100-2026)
