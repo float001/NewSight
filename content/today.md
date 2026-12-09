@@ -2,22 +2,29 @@
 
 - 2Libra
   - [[以我为戒]有一个基本无收入无实地经营的零申报上海公司。前段时间漏接税务电话，被认定认定为走逃（失联）户。各位有经验的老板给点建议？](https://2libra.com/post/help-requests/Ys6pUx5)
+  - [OpenCode 的免费测试模型 subq-savant-1.4-free 有 4M 的 Context](https://2libra.com/post/large-models/PttNV7h)
   - [【💰】为何社区工作日帖子远超休息日？](https://2libra.com/post/social-observation/gcjdKDC)
+  - [【💰】想问下大家中午一般吃啥](https://2libra.com/post/recommendations/9oN9Y-d)
   - [【💰】最近又书荒了，有什么好书推荐的吗？](https://2libra.com/post/good-books/l5Qux2o)
   - [不知道是不是坑，入职公司 2 个月老板要拿我的名字注册公司来开展业务，我只是个开发啊](https://2libra.com/post/workplace-stories/s_VmVom)
   - [今天成功“路过”啦](https://2libra.com/post/forum-function/ofAGOFb)
   - [今日份心里不得劲](https://2libra.com/post/workplace-stories/GPQLiYO)
   - [卡皮巴拉徽章](https://2libra.com/post/forum-function/1bqEkNV)
   - [原计划回国探亲、在纽约地铁遇袭后去世的华人厨师梁杰财](https://2libra.com/post/social-observation/vxk4xlF)
+  - [反诈中心的电话能直接挂吗？](https://2libra.com/post/questions/Bnofp-t)
   - [发完这个帖子我就 7 级了，哈哈](https://2libra.com/post/forum-function/ldCxNgX)
   - [吃完蒜如何处理蒜味？](https://2libra.com/post/questions/5XTaM4p)
+  - [在线天气预报](https://2libra.com/post/personal-works/vFVEeWt)
   - [帮助中心内容更新：按使用场景重新整理文档](https://2libra.com/post/product-updates/NeHWWfo)
   - [我也抽到小丑了~🤡](https://2libra.com/post/forum-function/zOJ8mO0)
   - [新 muse 刷邀请机器人汇总（含免费领 muse 账号）](https://2libra.com/post/ai-companies/wo54wOv)
+  - [新人报道，用户名不能用中文吗？为什么](https://2libra.com/post/newcomer/SZ6OsPG)
   - [昨晚生吃了几瓣生蒜，有点意思。](https://2libra.com/post/small-things/nhfv0e5)
   - [桌面图标坤坤舞蹈应用](https://2libra.com/post/open-source-sharing/BKItbPn)
   - [登录后的“签到检定”这个掷色子功能是浪费时间，当天签到数据登录时就是已确定的数据，完全没必要花里胡。](https://2libra.com/post/forum-function/6oSg-mZ)
+  - [目前最难获取的徽章出现了](https://2libra.com/post/forum-function/xJ7lLLo)
   - [签到检定大失败。。。 🤡🤡🤡](https://2libra.com/post/forum-function/YpiNpOL)
+  - [这个小丑是啥](https://2libra.com/post/forum-function/BwDcCmi)
 - 404 Media
   - [Nuclear Disarmament Nobel Laureate Says AI Companies Are Repeating the Mistakes of the Manhattan Project](https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project/)
 - anildash.com
@@ -35,6 +42,8 @@
   - [Reminder: Donate to win swag in our annual Charity Drive sweepstakes](https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-19/)
   - [Toba supervolcano has fuel for eruptions, but not as big as its past ones](https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/)
   - [US government loosens block on wind power approvals](https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/)
+- Articles | InfoStealers
+  - [Inside the NVIDIA Leak Claims: Exposed AI Hardware Designs & the Infostealer Log Behind](https://www.infostealers.com/article/inside-the-nvidia-leak-claims-exposed-ai-hardware-designs-and-the-infostealer-log-behind/)
 - ByteByteGo
   - [How Can a Small LLM Outsmart a Bigger Model](https://blog.bytebytego.com/p/how-can-a-small-llm-outsmart-a-bigger)
 - CERT Recently Published Vulnerability Notes
@@ -59,6 +68,7 @@
   - [Parentaler coupon code: get 10% OFF in 2026](https://cybernews.com/best-parental-control-apps/parentaler-coupon-code/)
 - daniel.haxx.se
   - [A fellow of the royal engineering academy](https://daniel.haxx.se/blog/2026/12/08/a-fellow-of-the-royal-engineering-academy/)
+  - [curl 8.24.0](https://daniel.haxx.se/blog/2026/12/09/curl-8-24-0/)
 - daringfireball.net
   - [More on the New MacOS 27.3 Warnings: ‘Two Steps Forward and an Awkward Shuffle Back?’](https://sixcolors.com/link/2026/12/macos-27-3-warnings-two-steps-forward-and-an-awkward-shuffle-back/)
   - [★ Britches Resizing](https://daringfireball.net/2026/12/britches_resizing)
@@ -70,6 +80,8 @@
   - [Ready, Set, Remediate! Lessons From the Outlook Outage &amp; Beyond](https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast)
 - Data Breach
   - [DoorDash data breach exposes information on over 273 million customers](https://securityaffairs.com/204968/data-breach/doordash-data-breach-exposes-information-on-over-273-million-customers.html)
+- defend.network
+  - [Microsoft Exchange zero-day unpatched in Patch Tuesday; SAP](https://defend.network/briefings/microsoft-exchange-zero-day-unpatched-sap-patches-2026-12-09.html)
 - Der Flounder
   - [Enabling post-quantum key exchange for SSH on macOS Golden Gate](https://derflounder.wordpress.com/2026/12/08/enabling-post-quantum-key-exchange-for-ssh-on-macos-golden-gate/)
 - experimental-history.com
@@ -421,3 +433,4 @@
   - [火狐浏览器v162.0正式版已开放下载 支持从Arc浏览器里导入数据帮助用户迁移](https://buaq.net/go-460112.html)
 - 爱范儿
   - [早报｜曝苹果明年推机械臂版HomeView/卢伟冰回应小米18定价：做不到4999起/Nano Banana 3发布，生图进入「图层时代」](https://www.ifanr.com/1699752?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [英伟达和 OpenAI 联手，想让你的 AI 也能「携号转网」](https://www.ifanr.com/1699637?utm_source=rss&utm_medium=rss&utm_campaign)
