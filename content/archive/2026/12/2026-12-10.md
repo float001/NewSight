@@ -5,6 +5,7 @@
   - [2Libra 有没有年度报告？](https://2libra.com/post/forum-function/9dEH_qm)
   - [【2libra-dex】支持生成自己的专属赞助墙图片。](https://2libra.com/post/personal-works/H0FqyRc)
   - [【已复现】微软 IIS 严重漏洞——NemesIIS-CVE-2026-142748](https://2libra.com/post/network-security/Q-vac2f)
+  - [【💰】昨晚抖音一个富哥 roll 了个 gpw3 给我](https://2libra.com/post/small-things/cZZvlBD)
   - [【💰】有什么推荐的健身视频](https://2libra.com/post/sports/1njkaJ4)
   - [【💰】能让身价暴涨的潘多拉：金币池命中时获得的金币增加 4 倍。](https://2libra.com/post/forum-function/O2PqrlA)
   - [今天的潘多拉有意思](https://2libra.com/post/forum-function/54YoBve)
@@ -14,6 +15,7 @@
   - [疯狂星期四，抽 1 人，100 金币。](https://2libra.com/post/forum-function/skN94gE)
   - [第一道划痕效应](https://2libra.com/post/apple/7ulW2tm)
   - [网站终于改版完成了，看看效果美观不](https://2libra.com/post/personal-works/zhsZBG1)
+  - [让 Windows 用上 airdrop!](https://2libra.com/post/open-source-tools/SinhMoK)
   - [谁能分享一些 gif 头像的站点呢](https://2libra.com/post/recommendations/L1txyvm)
 - 404 Media
   - [Cloudflare Says Its ‘Operating Normally’, Despite What a Wave of Crypto Boosters Want You to Think](https://www.404media.co/cloudflare-hacked-crypto-bitcoin/)
@@ -64,6 +66,7 @@
   - [Proofs for Free](https://elm-lang.org/news/proofs-for-free)
   - [Solitaire shows ads on Windows 11, charges $19.99 a year to remove them](https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/)
   - [The Internet Needs New Locks. Don't Let NSA Pick Them (Christopher Soghoian)](https://soghoian.net/blog/internet-needs-new-locks/)
+  - [US draft law that could restrict publication of open weights AI models [pdf]](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf)
 - HackerNews
   - [存在 26 年的 glibc 漏洞可让本地攻击者在 Ubuntu 和 Debian 上提升权限](http://0.0.0.0:8080/post/65013)
 - HackerNoon
@@ -84,7 +87,9 @@
   - [Update Wed Dec  9 16:30:40 UTC 2026](https://github.com/trickest/cve/commit/ee5e08075212ecea835fbd2df028140a17158920)
 - rtl-sdr.com
   - [LakeShark Update: On-Chip LR2021 Processing, Dual Radios and a URH-Style Burst Analyzer](https://www.rtl-sdr.com/lakeshark-update-on-chip-lr2021-processing-dual-radios-and-a-urh-style-burst-analyzer/)
+  - [ShipWatch: Testers Wanted for a Multi-SDR AIS and ADS-B Monitoring Station on Raspberry Pi](https://www.rtl-sdr.com/shipwatch-testers-wanted-for-a-multi-sdr-ais-and-ads-b-monitoring-station-on-raspberry-pi/)
 - Sec-News 安全文摘
+  - [CVE-2026-142748: Microsoft .NET Framework RCE Analysis](https://govuln.com/news/url/7RbW)
   - [Danger of Stealing Auto Generated .NET Machine Keys](https://govuln.com/news/url/2181)
   - [NemesIIS：Microsoft IIS 中的远程代码执行之路](https://govuln.com/news/url/DoNA)
 - Sploitus.com Exploits RSS Feed
@@ -129,6 +134,7 @@
   - [The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time](https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/)
 - The Verge
   - [Anker’s 140W charger can power four gadgets at once, and it’s down to $60](https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale)
+  - [Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out](https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered)
   - [House House confirms it pulled Untitled Goose Game from Xbox](https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott)
   - [Kodak brings back microfilm as a backup against digital data loss](https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss)
   - [Matthew Prince’s security warning has turned X into crypto vs. Cloudflare](https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare)
