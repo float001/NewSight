@@ -8,14 +8,19 @@
   - [【💰】昨晚抖音一个富哥 roll 了个 gpw3 给我](https://2libra.com/post/small-things/cZZvlBD)
   - [【💰】有什么推荐的健身视频](https://2libra.com/post/sports/1njkaJ4)
   - [【💰】能让身价暴涨的潘多拉：金币池命中时获得的金币增加 4 倍。](https://2libra.com/post/forum-function/O2PqrlA)
+  - [【🔒】喜马拉雅 7 天会员*4](https://2libra.com/post/deal-hunter/wwhvkZH)
   - [今天的潘多拉有意思](https://2libra.com/post/forum-function/54YoBve)
+  - [原来打赏也会加勤勉值，10 勤勉达成！](https://2libra.com/post/forum-function/a8uVOYs)
   - [发现个没人的社区，这 AI 社区是不是凉了](https://2libra.com/post/ai-applications/jZWmD4X)
+  - [慷慨解囊：原来打赏别人也这么爽！](https://2libra.com/post/forum-function/ypjIKHP)
   - [我觉得 chrome 很不要脸](https://2libra.com/post/software-tools/z57YoNE)
   - [求教，怎样才可以流畅的使用汇丰 app？](https://2libra.com/post/android/9JLtlSr)
   - [现在图片上传功能全用户开放了，支持点击/拖拽/粘贴上传图片](https://2libra.com/post/product-updates/EQ_cfB1)
   - [疯狂星期四，抽 1 人，100 金币。](https://2libra.com/post/forum-function/skN94gE)
   - [第一道划痕效应](https://2libra.com/post/apple/7ulW2tm)
   - [网站终于改版完成了，看看效果美观不](https://2libra.com/post/personal-works/zhsZBG1)
+  - [网页端通知似乎有问题。](https://2libra.com/post/community/Aid_vHg)
+  - [苹果手机求助贴，小火箭](https://2libra.com/post/apple/7XyvaXX)
   - [让 Windows 用上 airdrop!](https://2libra.com/post/open-source-tools/SinhMoK)
   - [谁能分享一些 gif 头像的站点呢](https://2libra.com/post/recommendations/L1txyvm)
 - 404 Media
@@ -52,6 +57,8 @@
   - [NASA Releases First Photos From Nancy Grace Roman Space Telescope](https://science.nasa.gov/mission/roman-space-telescope/first-images/)
 - darkreading
   - [Fortra Confirms Cobalt Strike Disruption Was a Cyberattack](https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack)
+- defend.network
+  - [NemesIIS: Microsoft IIS exploited; F5 BIG-IP, Terraform breach](https://defend.network/briefings/nemesiis-microsoft-iis-f5-big-ip-terraform-breach-2026-12-10.html)
 - Fidelis Security
   - [Container Isolation Security: Is Segmentation Alone Enough?](https://fidelissecurity.com/threatgeek/cloud-security/container-isolation-security/)
 - Hacker News Frontpage
@@ -485,6 +492,9 @@
   - [OpenAI Power Users Are Driving a Massive Amount of Water and Energy Use](https://www.wired.com/story/openai-power-users-water-and-energy-use/)
   - [Polymarket Claims Free Speech Protections in ‘Hail Mary’ Effort to Avoid Ban](https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/)
   - [The Guy Behind Siri Wants to Make Online Shopping Less Scammy](https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/)
+- 奇客Solidot–传递最新科技情报
+  - [上海公司称其超导托卡马克装置等离子体稳态运行三小时](https://www.solidot.org/story?sid=86130)
 - 爱范儿
+  - [以前买 Mac 交「苹果税」，现在买 Mac 避「AI 税」](https://www.ifanr.com/1699994?utm_source=rss&utm_medium=rss&utm_campaign)
   - [国产之光！全世界都在抢显存，MiniMax 却找到了便宜 99% 的「平替」](https://www.ifanr.com/1700060?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜黄仁勋年薪降至1美元，英伟达补交财报/三星官宣史上最大收购/甄子丹将担任TGA颁奖嘉宾](https://www.ifanr.com/1700019?utm_source=rss&utm_medium=rss&utm_campaign)
