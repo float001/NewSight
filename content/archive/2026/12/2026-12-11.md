@@ -20,6 +20,7 @@
 - CoinTelegraph
   - [Aptos Labs names new CTO to lead post-quantum push](https://cointelegraph.com/news/aptos-labs-taps-founding-engineer-as-cto-to-lead-post-quantum-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets](https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Ethereum considers consensus overhaul in race against quantum threats](https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Nasdaq steps up tokenization push with plans for 2027 stock trading venue](https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [US inflation holds at 3.7%, offers little relief for battered crypto markets](https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
@@ -38,13 +39,17 @@
 - Fidelis Security
   - [After-Hours Threat Detection: How Enterprises Can Detect Threats When SOC is Short-Staffed](https://fidelissecurity.com/threatgeek/xdr-security/continuous-threat-detection-when-soc-is-short-staffed/)
 - Hacker News Frontpage
+  - [Bring Back Netbooks Please](https://jetgirl.art/bring-back-netbooks-please/)
   - [CSS Wrapped 2026](https://developer.chrome.com/blog/css-wrapped-2026)
   - [DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO](https://maccus.fr/en/deepseek-ipo-250-billion/)
   - [Does YC still accepts NON AI startups since most of the hype is all about AI?](https://news.ycombinator.com/item?id=50840177)
   - [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
   - [GitHub Issues, Again](https://news.ycombinator.com/item?id=50840975)
+  - [GitLab Pushes a Prompt Injection to Every Instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
+  - [MyTcl Is a Tcl/Tk IDE](https://wiki.tcl-lang.org/page/MyTcl+2)
   - [Private equity is making pet care worse, vets and owners say](https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care)
   - [The Vulnerability Flood Is 40 Years of Technical Debt by Gene Spafford [pdf]](https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf)
+  - [Visualizing Code Helps a Lot](https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot)
 - HackerNoon
   - [Meet the Hackathon Winner: Taking AI Agents Beyond the Cloud With Visual MCP Gateway](https://hackernoon.com/meet-the-hackathon-winner-taking-ai-agents-beyond-the-cloud-with-visual-mcp-gateway?source=rss)
 - infosecurity-magazine.com
@@ -68,8 +73,10 @@
   - [Maxine Waters retakes House Financial Services lead as Democrats eye crypto scrutiny: reports](https://www.theblock.co/news/regulation/2026-12-10-maxine-waters-retakes-house-financial-services-lead-democrats-eye-crypto-scrutiny-reports-454256)
   - [Strategy and Strive executives say Bitcoin’s quantum threat is overblown: StoneX](https://www.theblock.co/news/markets/2026-12-10-strategy-strive-executives-bitcoin-quantum-threat-overblown-stonex-454239)
 - The Decoder
+  - [Anthropic officially launches Claude Duet in more than 150 countries without a waitlist](https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/)
   - [Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique](https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/)
   - [Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data](https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/)
+  - [Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors](https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/)
   - [UK court rules AI model weights aren't an infringing copy](https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/)
 - The Verge
   - [Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time](https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps)
@@ -183,3 +190,4 @@
 - Wired
   - [Is Nvidia Too Big to Fail?](https://www.wired.com/story/uncanny-valley-podcast-is-nvidia-too-big-to-fail/)
   - [Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans](https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/)
+  - [The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model](https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/)
