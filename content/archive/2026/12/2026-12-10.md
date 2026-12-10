@@ -78,6 +78,7 @@
   - [Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses](https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/)
   - [Karta raises $50M Series B to help rich foreigners use American credit cards](https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/)
   - [Nvidia has reduced CEO Jensen Huang’s salary to $1](https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/)
+  - [Nvidia just issued a slew of new warnings about problems with its business](https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/)
   - [Oura faces U.S. patent setback in smart ring battle with Ultrahuman](https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/)
   - [Senator Hawley introduces a data center moratorium bill, the first from a Republican](https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/)
   - [Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals](https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/)
@@ -103,6 +104,7 @@
   - [The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time](https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/)
 - The Verge
   - [Anker’s 140W charger can power four gadgets at once, and it’s down to $60](https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale)
+  - [House House confirms it pulled Untitled Goose Game from Xbox](https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott)
   - [Kodak brings back microfilm as a backup against digital data loss](https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss)
   - [Matthew Prince’s security warning has turned X into crypto vs. Cloudflare](https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare)
   - [Microsoft is on a mission to improve PC gaming with Windows](https://www.theverge.com/tech/1052717/microsoft-windows-pc-gaming-improvements-2027)
@@ -320,3 +322,5 @@
   - [OpenAI Power Users Are Driving a Massive Amount of Water and Energy Use](https://www.wired.com/story/openai-power-users-water-and-energy-use/)
   - [Polymarket Claims Free Speech Protections in ‘Hail Mary’ Effort to Avoid Ban](https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/)
   - [The Guy Behind Siri Wants to Make Online Shopping Less Scammy](https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/)
+- 爱范儿
+  - [早报｜黄仁勋年薪降至1美元，英伟达补交财报/三星官宣史上最大收购/甄子丹将担任TGA颁奖嘉宾](https://www.ifanr.com/1700019?utm_source=rss&utm_medium=rss&utm_campaign)
