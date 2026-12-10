@@ -36,6 +36,7 @@
 - 404 Media
   - [Cloudflare Says Its ‘Operating Normally’, Despite What a Wave of Crypto Boosters Want You to Think](https://www.404media.co/cloudflare-hacked-crypto-bitcoin/)
   - [Is anyone ok this week?](https://www.404media.co/air-force-ai-presentation/)
+  - [West Virginia Is Building America's Data-Center Dystopia](https://www.404media.co/west-virginia-is-building-americas-data-center-dystopia/)
 - Ars Technica
   - [Ancient DNA shows no sign of modern dog breeds until the Middle Ages](https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/)
   - [Backblaze customer found a tracking pixel that sent user file names to LinkedIn](https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/)
@@ -95,6 +96,7 @@
   - [Always the one reaching out? Good. Stay that way.](https://soonly.com/always-the-one-reaching-out/)
   - [Anthropic tries to block Claude from being used to crack security systems](https://www.bbc.com/news/articles/cmg46px4gee7o)
   - [Danish nonprofit Facebook alternative passed its two-year user goal in two days](https://maccus.fr/en/theta-danish-social-network/)
+  - [FBI hack hit more than 100k people, including judges, White House staff](https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/)
   - [Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)](https://www.fortiguard.com/psirt/FG-IR-26-290)
   - [GitHub Sponsors took a $1k fee on a $1k donation](https://hyperknot.com/blog/github-sponsors-fee-bug/)
   - [Meta's Universal Brain Model: one encoder for five brain devices, 113k hours](https://github.com/facebookresearch/universal-brain)
@@ -169,6 +171,7 @@
   - [Government immigration systems around the world exposed millions of people’s passports and travel data](https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/)
   - [Karta raises $50M Series B to help rich foreigners use American credit cards](https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/)
   - [Nothing plans to be more than a challenger in AI wearables, says Carl Pei](https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/)
+  - [Nscale’s Anthropic data center on hold as Nvidia’s austerity bites](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/)
   - [Nvidia has reduced CEO Jensen Huang’s salary to $1](https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/)
   - [Nvidia just issued a slew of new warnings about problems with its business](https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/)
   - [Oura faces U.S. patent setback in smart ring battle with Ultrahuman](https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/)
@@ -183,6 +186,7 @@
   - [Binance patches security flaw that let outsiders see users’ trades and positions in real time](https://www.theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665)
   - [Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts](https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807)
   - [BitGo launches AI-assisted security service for businesses in and beyond crypto](https://www.theblock.co/news/business/2026-12-10-bitgo-launches-ai-assisted-security-service-for-businesses-in-and-beyond-crypto-453222)
+  - [Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets fall](https://www.theblock.co/news/markets/2026-12-10-bitwise-sees-path-new-crypto-highs-bitcoin-christmas-crash-bets-ease-453364)
   - [Cboe and Ondo Finance sign MOU to explore tokenized equities and ETFs](https://www.theblock.co/news/business/2026-12-09-cboe-ondo-finance-tokenized-equities-etfs-mou-452638)
   - [Coinbase now offers stock rewards on credit card purchases, expanding beyond bitcoin](https://www.theblock.co/news/business/2026-12-09-coinbase-stock-rewards-one-credit-card-bitcoin-452656)
   - [Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter](https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800)
