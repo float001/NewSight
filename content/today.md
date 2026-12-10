@@ -1,14 +1,19 @@
 # 今日安全资讯（2026-12-11）
 
+- 2Libra
+  - [【💰】半夜深思](https://2libra.com/post/personal-life/zxokaex)
 - 404 Media
   - [PSA: 404 Media Hoodies & DOOM Code Shirts Back in Stock](https://www.404media.co/psa-404-media-hoodies-doom-code-shirts-back-in-stock/)
 - Ars Technica
+  - [Gemini Notebook upgrade promises 93% fewer hallucinations](https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/)
   - [The 2027 Rivian R2 more than lives up to the hype](https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year/)
 - ByteByteGo
   - [The Full Spectrum Of Data Consistency Models](https://blog.bytebytego.com/p/the-full-spectrum-of-data-consistency)
 - CoinTelegraph
   - [Aptos Labs names new CTO to lead post-quantum push](https://cointelegraph.com/news/aptos-labs-taps-founding-engineer-as-cto-to-lead-post-quantum-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets](https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Nasdaq steps up tokenization push with plans for 2027 stock trading venue](https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [US inflation holds at 3.7%, offers little relief for battered crypto markets](https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
   - [83 Crypto Firms Sign Post-Quantum Pledge, Set No Deadline](https://www.cyberkendra.com/2026/12/crypto-firms-post-quantum-letter-blockchain-association.html)
   - [Citrix Patches 12 NetScaler Flaws, Including Critical Bugs That Could Enable RCE](https://www.cyberkendra.com/2026/12/citrix-netscaler-cve-2026-141110-patched.html)
@@ -16,21 +21,88 @@
   - [You Can ‘Swipe Up’ to Dismiss ChatGPT Classic’s Daily Dickover](https://daringfireball.net/linked/2026/12/05/chatgpt-classic-looking-for-replacement)
 - darkreading
   - [Emperador Ransomware Attack Spills From One Company to Another](https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another)
+- Emergent Minds | paddo.dev
+  - [AI Found the Door. It Didn't Leave It Open: Woolworths, Australia Post and the AI Scapegoat](https://paddo.dev/blog/ai-found-the-door/)
+- Fidelis Security
+  - [After-Hours Threat Detection: How Enterprises Can Detect Threats When SOC is Short-Staffed](https://fidelissecurity.com/threatgeek/xdr-security/continuous-threat-detection-when-soc-is-short-staffed/)
 - Hacker News Frontpage
   - [Does YC still accepts NON AI startups since most of the hype is all about AI?](https://news.ycombinator.com/item?id=50840177)
+  - [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
+  - [GitHub Issues, Again](https://news.ycombinator.com/item?id=50840975)
 - HackerNoon
   - [Meet the Hackathon Winner: Taking AI Agents Beyond the Cloud With Visual MCP Gateway](https://hackernoon.com/meet-the-hackathon-winner-taking-ai-agents-beyond-the-cloud-with-visual-mcp-gateway?source=rss)
 - infosecurity-magazine.com
   - [Phishing Campaign Uses New Nvalt Tool to Drop PureHVNC Malware](https://www.infosecurity-magazine.com/news/nvalt-rmm-tool-purehvnc-phishing/)
+- Kali Linux Tutorials
+  - [Best Security Platforms for SOC Analyst Productivity and Response](https://kalilinuxtutorials.com/best-security-platforms-for-soc-analyst-productivity-and-response/)
+- Sec-News 安全文摘
+  - [h2oodwink: RCE in Apache httpd](https://govuln.com/news/url/rmdd)
 - TechCrunch
   - [Google updates its shopping protocol to let users buy directly from YouTube ads](https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/)
   - [Instinct brings its AI agent to Google Messages with RCS support](https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/)
   - [Meta adds paid plan to Edits with more storage and higher AI limits](https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/)
   - [Muse now integrates with Adobe, HubSpot, and more business platforms](https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/)
 - The Block
+  - [Bitcoin Core developer may sell bitcoin held since 2011 unless security migration advances by March](https://www.theblock.co/news/ecosystems/2026-12-10-bitcoin-core-developer-may-sell-bitcoin-held-since-2011-unless-security-migration-advances-by-march-454244)
+  - [Cagney’s Navra says investors bought and financed AAA-rated onchain bonds in Figure’s $261M HELOC deal](https://www.theblock.co/news/defi/2026-12-10-navra-figure-aaa-onchain-heloc-bonds-custody-financing-454237)
+  - [Maxine Waters retakes House Financial Services lead as Democrats eye crypto scrutiny: reports](https://www.theblock.co/news/regulation/2026-12-10-maxine-waters-retakes-house-financial-services-lead-democrats-eye-crypto-scrutiny-reports-454256)
   - [Strategy and Strive executives say Bitcoin’s quantum threat is overblown: StoneX](https://www.theblock.co/news/markets/2026-12-10-strategy-strive-executives-bitcoin-quantum-threat-overblown-stonex-454239)
 - The Decoder
   - [Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data](https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/)
 - The Verge
   - [Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time](https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps)
+  - [Cryptography for normies](https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai)
+  - [Microsoft’s 25th anniversary Xbox Series X is available by invite again](https://www.theverge.com/gadgets/1053737/xbox-series-x-x25-25th-anniversary-translucent-console-invite-restock-availability)
+  - [Sony’s XM4C headphones are cheaper now than they were on Black Friday](https://www.theverge.com/gadgets/1053471/sony-wh-1000xm4c-noise-canceling-headphones-deal-sale)
   - [YouTube is launching a new hub that’s all about books](https://www.theverge.com/streaming/1053585/youtube-books-section-launch)
+- Vulners.com RSS Feed
+  - [CVE-2026-103945 Unbounded retention of out-of-order TCP segments in GRUB2 leads to pre-OS denial of service](https://vulners.com/cve/CVE-2026-103945?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-103945 Unbounded retention of out-of-order TCP segments in GRUB2 leads to pre-OS denial of service](https://vulners.com/cvelist/CVELIST:CVE-2026-103945?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-133966 Elessi - WooCommerce AJAX WordPress Theme - RTL support <= 6.6.4.2 - Unauthenticated Arbitrary File Upload via 'ns_image_upload' File Upload](https://vulners.com/cve/CVE-2026-133966?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-133966 Elessi - WooCommerce AJAX WordPress Theme - RTL support <= 6.6.4.2 - Unauthenticated Arbitrary File Upload via 'ns_image_upload' File Upload](https://vulners.com/cvelist/CVELIST:CVE-2026-133966?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-145785 pgAdmin 4: Second authentication factor not enforced on Socket.IO handlers and many HTTP routes](https://vulners.com/cve/CVE-2026-145785?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-145785 pgAdmin 4: Second authentication factor not enforced on Socket.IO handlers and many HTTP routes](https://vulners.com/cvelist/CVELIST:CVE-2026-145785?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-145786 pgAdmin 4: One user's storage directory can be moved into another user's account](https://vulners.com/cve/CVE-2026-145786?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-145786 pgAdmin 4: One user's storage directory can be moved into another user's account](https://vulners.com/cvelist/CVELIST:CVE-2026-145786?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-145787 pgAdmin 4: An LLM API key file can be read from another user's storage directory](https://vulners.com/cve/CVE-2026-145787?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-145787 pgAdmin 4: An LLM API key file can be read from another user's storage directory](https://vulners.com/cvelist/CVELIST:CVE-2026-145787?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-145788 pgAdmin 4: Open redirect in the multi-factor authentication pages through a crafted next parameter](https://vulners.com/cve/CVE-2026-145788?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-145788 pgAdmin 4: Open redirect in the multi-factor authentication pages through a crafted next parameter](https://vulners.com/cvelist/CVELIST:CVE-2026-145788?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-145789 pgAdmin 4: Autocomplete of SQL text with unterminated dollar quotes can stall the server](https://vulners.com/cve/CVE-2026-145789?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-145789 pgAdmin 4: Autocomplete of SQL text with unterminated dollar quotes can stall the server](https://vulners.com/cvelist/CVELIST:CVE-2026-145789?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-145790 pgAdmin 4: A shared server's password command can be run through another user's SSH tunnel](https://vulners.com/cve/CVE-2026-145790?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-145790 pgAdmin 4: A shared server's password command can be run through another user's SSH tunnel](https://vulners.com/cvelist/CVELIST:CVE-2026-145790?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-145791 pgAdmin 4: A plain-format restore can run shell commands with an older psql](https://vulners.com/cve/CVE-2026-145791?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-145791 pgAdmin 4: A plain-format restore can run shell commands with an older psql](https://vulners.com/cvelist/CVELIST:CVE-2026-145791?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-145792 pgAdmin 4: No limit on failed multi-factor authentication code attempts](https://vulners.com/cve/CVE-2026-145792?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-145792 pgAdmin 4: No limit on failed multi-factor authentication code attempts](https://vulners.com/cvelist/CVELIST:CVE-2026-145792?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-145793 pgAdmin 4: Multi-factor authentication methods can be changed with only the first factor](https://vulners.com/cve/CVE-2026-145793?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-145793 pgAdmin 4: Multi-factor authentication methods can be changed with only the first factor](https://vulners.com/cvelist/CVELIST:CVE-2026-145793?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-145794 pgAdmin 4: A user of a shared server can read the owner's connection secrets](https://vulners.com/cve/CVE-2026-145794?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-145794 pgAdmin 4: A user of a shared server can read the owner's connection secrets](https://vulners.com/cvelist/CVELIST:CVE-2026-145794?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-145795 pgAdmin 4: Import/Export runs a command from the pgAdmin host when the server sets a multibyte client encoding](https://vulners.com/cve/CVE-2026-145795?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-145795 pgAdmin 4: Import/Export runs a command from the pgAdmin host when the server sets a multibyte client encoding](https://vulners.com/cvelist/CVELIST:CVE-2026-145795?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-55868 Secure Reliable Transport: Encryption Downgrade via Spoofed KMREQ](https://vulners.com/cvelist/CVELIST:CVE-2026-55868?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-85741 Gardens v2: Permissionless distribute closes active streaming proposals](https://vulners.com/cve/CVE-2026-85741?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-85741 Gardens v2: Permissionless distribute closes active streaming proposals](https://vulners.com/cvelist/CVELIST:CVE-2026-85741?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-85996 Gardens v2: Residual conviction allows zero-support proposal amount increase and execution](https://vulners.com/cve/CVE-2026-85996?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-85996 Gardens v2: Residual conviction allows zero-support proposal amount increase and execution](https://vulners.com/cvelist/CVELIST:CVE-2026-85996?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-86053 Gardens v2: Threshold Snapshot Griefing via Monotonic totalPointsActivated Capture](https://vulners.com/cvelist/CVELIST:CVE-2026-86053?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-86998 PasteGuard proxy routes allowed cross-origin browser requests to use configured provider API keys](https://vulners.com/cve/CVE-2026-86998?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-86998 PasteGuard proxy routes allowed cross-origin browser requests to use configured provider API keys](https://vulners.com/cvelist/CVELIST:CVE-2026-86998?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-87001 OpenLore: Path Traversal in OpenLore Spec-Generation Writer via Unsanitized LLM-Derived domain Field](https://vulners.com/cve/CVE-2026-87001?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-87001 OpenLore: Path Traversal in OpenLore Spec-Generation Writer via Unsanitized LLM-Derived domain Field](https://vulners.com/cvelist/CVELIST:CVE-2026-87001?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-87002 Frontmatter-driven arbitrary JavaScript execution via VariableResolver prop-to-js promotion in Note Toolbar](https://vulners.com/cve/CVE-2026-87002?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-87002 Frontmatter-driven arbitrary JavaScript execution via VariableResolver prop-to-js promotion in Note Toolbar](https://vulners.com/cvelist/CVELIST:CVE-2026-87002?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-87005 linux-entra-sso: Origin Validation Error in linux-entra-sso Firefox SSO URL filter allows attacker to exfiltrate Entra ID PRT SSO cookie via look-alike domain](https://vulners.com/cve/CVE-2026-87005?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-87005 linux-entra-sso: Origin Validation Error in linux-entra-sso Firefox SSO URL filter allows attacker to exfiltrate Entra ID PRT SSO cookie via look-alike domain](https://vulners.com/cvelist/CVELIST:CVE-2026-87005?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-87006 Terrapod: missing authorization on GPG trust-anchor management allows authenticated key-store tampering](https://vulners.com/cve/CVE-2026-87006?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-87006 Terrapod: missing authorization on GPG trust-anchor management allows authenticated key-store tampering](https://vulners.com/cvelist/CVELIST:CVE-2026-87006?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-87007 fastCRW: SSRF via JS-Rendering (CDP) Tiers Bypasses URL Safety Filter in crw Allows Attacker to Read Internal Network Responses via Open Redirect](https://vulners.com/cve/CVE-2026-87007?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-87007 fastCRW: SSRF via JS-Rendering (CDP) Tiers Bypasses URL Safety Filter in crw Allows Attacker to Read Internal Network Responses via Open Redirect](https://vulners.com/cvelist/CVELIST:CVE-2026-87007?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Exploit for Code Injection in Microsoft](https://vulners.com/githubexploit/2BC53D74-BFA4-5666-8B58-3082A104F758?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Exploit for Code Injection in Microsoft](https://vulners.com/githubexploit/3B442C9D-7107-582C-8E33-8156D44FE5CE?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Exploit for CVE-2026-137827](https://vulners.com/githubexploit/841F0AE0-5C72-5022-B0EC-7BD806FDDA5D?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [gdm: gdm: Local privilege escalation via crafted environment variable during session reauthentication](https://vulners.com/redhat/RHSA-2026:112866-CVE-2026-133445?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Important: Red Hat Security Advisory: gdm security, bug fix, and enhancement update](https://vulners.com/redhat/RHSA-2026:112866?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws](https://vulners.com/thn/THN:DA090DA786C3CDE8E925DF63133536CE?utm_source=rss&utm_medium=rss&utm_campaign=rss)
