@@ -4,7 +4,13 @@
   - [【💰】半夜深思](https://2libra.com/post/personal-life/zxokaex)
 - 404 Media
   - [PSA: 404 Media Hoodies & DOOM Code Shirts Back in Stock](https://www.404media.co/psa-404-media-hoodies-doom-code-shirts-back-in-stock/)
+  - [The Horsemen of the Attention Economy Apocalypse Want You Hooked on an Endless AI Slop Scroll](https://www.404media.co/perfect-intelligent-media/)
+  - [TIME's Person of the Year Is a Piracy Kingpin](https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/)
+- anildash.com
+  - [How to install an app on your Commodore 64](https://www.anildash.com/2026/10/08/install-an-app-commodore-64/)
+  - [NYC’s venture capitalists need to love themselves](https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/)
 - Ars Technica
+  - [Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser](https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/)
   - [Gemini Notebook upgrade promises 93% fewer hallucinations](https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/)
   - [The 2027 Rivian R2 more than lives up to the hype](https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year/)
 - ByteByteGo
@@ -17,7 +23,9 @@
 - Cyber Kendra
   - [83 Crypto Firms Sign Post-Quantum Pledge, Set No Deadline](https://www.cyberkendra.com/2026/12/crypto-firms-post-quantum-letter-blockchain-association.html)
   - [Citrix Patches 12 NetScaler Flaws, Including Critical Bugs That Could Enable RCE](https://www.cyberkendra.com/2026/12/citrix-netscaler-cve-2026-141110-patched.html)
+  - [Microsoft Releases Exchange Server SE CU1 — New Product Key Required, TLS 1.3 On by Default](https://www.cyberkendra.com/2026/12/exchange-server-se-cu1-released.html)
 - daringfireball.net
+  - [NASA’s Climate Spiral Visualization](https://svs.gsfc.nasa.gov/5190/)
   - [You Can ‘Swipe Up’ to Dismiss ChatGPT Classic’s Daily Dickover](https://daringfireball.net/linked/2026/12/05/chatgpt-classic-looking-for-replacement)
 - darkreading
   - [Emperador Ransomware Attack Spills From One Company to Another](https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another)
@@ -26,9 +34,11 @@
 - Fidelis Security
   - [After-Hours Threat Detection: How Enterprises Can Detect Threats When SOC is Short-Staffed](https://fidelissecurity.com/threatgeek/xdr-security/continuous-threat-detection-when-soc-is-short-staffed/)
 - Hacker News Frontpage
+  - [CSS Wrapped 2026](https://developer.chrome.com/blog/css-wrapped-2026)
   - [Does YC still accepts NON AI startups since most of the hype is all about AI?](https://news.ycombinator.com/item?id=50840177)
   - [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
   - [GitHub Issues, Again](https://news.ycombinator.com/item?id=50840975)
+  - [Private equity is making pet care worse, vets and owners say](https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care)
 - HackerNoon
   - [Meet the Hackathon Winner: Taking AI Agents Beyond the Cloud With Visual MCP Gateway](https://hackernoon.com/meet-the-hackathon-winner-taking-ai-agents-beyond-the-cloud-with-visual-mcp-gateway?source=rss)
 - infosecurity-magazine.com
@@ -38,17 +48,21 @@
 - Sec-News 安全文摘
   - [h2oodwink: RCE in Apache httpd](https://govuln.com/news/url/rmdd)
 - TechCrunch
+  - [Gemini in Chrome can now automatically apply saved AI skills](https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/)
   - [Google updates its shopping protocol to let users buy directly from YouTube ads](https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/)
   - [Instinct brings its AI agent to Google Messages with RCS support](https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/)
   - [Meta adds paid plan to Edits with more storage and higher AI limits](https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/)
   - [Muse now integrates with Adobe, HubSpot, and more business platforms](https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/)
 - The Block
   - [Bitcoin Core developer may sell bitcoin held since 2011 unless security migration advances by March](https://www.theblock.co/news/ecosystems/2026-12-10-bitcoin-core-developer-may-sell-bitcoin-held-since-2011-unless-security-migration-advances-by-march-454244)
+  - [Bitcoin long liquidations near $10 billion in Q4, second-highest on record](https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274)
   - [Cagney’s Navra says investors bought and financed AAA-rated onchain bonds in Figure’s $261M HELOC deal](https://www.theblock.co/news/defi/2026-12-10-navra-figure-aaa-onchain-heloc-bonds-custody-financing-454237)
+  - [Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says](https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252)
   - [Maxine Waters retakes House Financial Services lead as Democrats eye crypto scrutiny: reports](https://www.theblock.co/news/regulation/2026-12-10-maxine-waters-retakes-house-financial-services-lead-democrats-eye-crypto-scrutiny-reports-454256)
   - [Strategy and Strive executives say Bitcoin’s quantum threat is overblown: StoneX](https://www.theblock.co/news/markets/2026-12-10-strategy-strive-executives-bitcoin-quantum-threat-overblown-stonex-454239)
 - The Decoder
   - [Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data](https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/)
+  - [UK court rules AI model weights aren't an infringing copy](https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/)
 - The Verge
   - [Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time](https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps)
   - [Cryptography for normies](https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai)
@@ -106,3 +120,5 @@
   - [gdm: gdm: Local privilege escalation via crafted environment variable during session reauthentication](https://vulners.com/redhat/RHSA-2026:112866-CVE-2026-133445?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Important: Red Hat Security Advisory: gdm security, bug fix, and enhancement update](https://vulners.com/redhat/RHSA-2026:112866?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws](https://vulners.com/thn/THN:DA090DA786C3CDE8E925DF63133536CE?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+- Wired
+  - [Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans](https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/)
