@@ -1,6 +1,8 @@
 # 今日安全资讯（2026-12-10）
 
 - 2Libra
+  - [20261210 移动 APP 灵犀口令：雪场踏雪行](https://2libra.com/post/deal-hunter/RIOIzdO)
+  - [2Libra 有没有年度报告？](https://2libra.com/post/forum-function/9dEH_qm)
   - [【2libra-dex】支持生成自己的专属赞助墙图片。](https://2libra.com/post/personal-works/H0FqyRc)
   - [【已复现】微软 IIS 严重漏洞——NemesIIS-CVE-2026-142748](https://2libra.com/post/network-security/Q-vac2f)
   - [【💰】有什么推荐的健身视频](https://2libra.com/post/sports/1njkaJ4)
@@ -50,14 +52,18 @@
 - Hacker News Frontpage
   - [After Oakland installed classroom air purifiers, kids missed less school](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/)
   - [AI's water use is colossal – scientists are now revealing just how big](https://www.nature.com/articles/d41586-026-04017-8)
+  - [Always the one reaching out? Good. Stay that way.](https://soonly.com/always-the-one-reaching-out/)
   - [Anthropic tries to block Claude from being used to crack security systems](https://www.bbc.com/news/articles/cmg46px4gee7o)
   - [Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)](https://www.fortiguard.com/psirt/FG-IR-26-290)
+  - [Meta's Universal Brain Model: one encoder for five brain devices, 113k hours](https://github.com/facebookresearch/universal-brain)
   - [Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
   - [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/)
   - [Plants That Live Off Fungi](https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html)
   - [Proofs for Free](https://elm-lang.org/news/proofs-for-free)
   - [Solitaire shows ads on Windows 11, charges $19.99 a year to remove them](https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/)
   - [The Internet Needs New Locks. Don't Let NSA Pick Them (Christopher Soghoian)](https://soghoian.net/blog/internet-needs-new-locks/)
+- HackerNews
+  - [存在 26 年的 glibc 漏洞可让本地攻击者在 Ubuntu 和 Debian 上提升权限](http://0.0.0.0:8080/post/65013)
 - HackerNoon
   - [AI Writes the App, You Install It - I Attacked My Own Runtime the Day After Launch](https://hackernoon.com/ai-writes-the-app-you-install-it-i-attacked-my-own-runtime-the-day-after-launch?source=rss)
   - [Building Investigative Intelligence at Scale: How MasterIA Uses Nosana to Search 97,000 Messages](https://hackernoon.com/building-investigative-intelligence-at-scale-how-masteria-uses-nosana-to-search-97000-messages?source=rss)
@@ -66,6 +72,8 @@
   - [Proof of Inference: Verifiable AI Receipts, Stored Permanently on Arweave](https://hackernoon.com/proof-of-inference-verifiable-ai-receipts-stored-permanently-on-arweave?source=rss)
 - infosecurity-magazine.com
   - [Kong MCP Flaw Let Attackers Steal Secrets via AI Coding Tools](https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/)
+- jeffgeerling.com
+  - [Can we improve macOS System Settings?](https://www.jeffgeerling.com/blog/2026/can-we-improve-macos-system-settings/)
 - johndcook.com
   - [Completing a partial finite projective plane](https://www.johndcook.com/blog/2026/12/09/finite-partial-plane/)
 - Linux Foundation Blogs
@@ -376,4 +384,5 @@
   - [Polymarket Claims Free Speech Protections in ‘Hail Mary’ Effort to Avoid Ban](https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/)
   - [The Guy Behind Siri Wants to Make Online Shopping Less Scammy](https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/)
 - 爱范儿
+  - [国产之光！全世界都在抢显存，MiniMax 却找到了便宜 99% 的「平替」](https://www.ifanr.com/1700060?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜黄仁勋年薪降至1美元，英伟达补交财报/三星官宣史上最大收购/甄子丹将担任TGA颁奖嘉宾](https://www.ifanr.com/1700019?utm_source=rss&utm_medium=rss&utm_campaign)
