@@ -1,11 +1,36 @@
 # 今日安全资讯（2026-12-11）
 
+- 404 Media
+  - [PSA: 404 Media Hoodies & DOOM Code Shirts Back in Stock](https://www.404media.co/psa-404-media-hoodies-doom-code-shirts-back-in-stock/)
+- Ars Technica
+  - [The 2027 Rivian R2 more than lives up to the hype](https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year/)
+- ByteByteGo
+  - [The Full Spectrum Of Data Consistency Models](https://blog.bytebytego.com/p/the-full-spectrum-of-data-consistency)
+- CoinTelegraph
+  - [Aptos Labs names new CTO to lead post-quantum push](https://cointelegraph.com/news/aptos-labs-taps-founding-engineer-as-cto-to-lead-post-quantum-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets](https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
   - [83 Crypto Firms Sign Post-Quantum Pledge, Set No Deadline](https://www.cyberkendra.com/2026/12/crypto-firms-post-quantum-letter-blockchain-association.html)
+  - [Citrix Patches 12 NetScaler Flaws, Including Critical Bugs That Could Enable RCE](https://www.cyberkendra.com/2026/12/citrix-netscaler-cve-2026-141110-patched.html)
+- daringfireball.net
+  - [You Can ‘Swipe Up’ to Dismiss ChatGPT Classic’s Daily Dickover](https://daringfireball.net/linked/2026/12/05/chatgpt-classic-looking-for-replacement)
+- darkreading
+  - [Emperador Ransomware Attack Spills From One Company to Another](https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another)
+- Hacker News Frontpage
+  - [Does YC still accepts NON AI startups since most of the hype is all about AI?](https://news.ycombinator.com/item?id=50840177)
+- HackerNoon
+  - [Meet the Hackathon Winner: Taking AI Agents Beyond the Cloud With Visual MCP Gateway](https://hackernoon.com/meet-the-hackathon-winner-taking-ai-agents-beyond-the-cloud-with-visual-mcp-gateway?source=rss)
 - infosecurity-magazine.com
   - [Phishing Campaign Uses New Nvalt Tool to Drop PureHVNC Malware](https://www.infosecurity-magazine.com/news/nvalt-rmm-tool-purehvnc-phishing/)
 - TechCrunch
+  - [Google updates its shopping protocol to let users buy directly from YouTube ads](https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/)
+  - [Instinct brings its AI agent to Google Messages with RCS support](https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/)
   - [Meta adds paid plan to Edits with more storage and higher AI limits](https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/)
   - [Muse now integrates with Adobe, HubSpot, and more business platforms](https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/)
+- The Block
+  - [Strategy and Strive executives say Bitcoin’s quantum threat is overblown: StoneX](https://www.theblock.co/news/markets/2026-12-10-strategy-strive-executives-bitcoin-quantum-threat-overblown-stonex-454239)
+- The Decoder
+  - [Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data](https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/)
 - The Verge
+  - [Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time](https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps)
   - [YouTube is launching a new hub that’s all about books](https://www.theverge.com/streaming/1053585/youtube-books-section-launch)
