@@ -13,6 +13,7 @@
   - [Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.](https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/)
   - [Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser](https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/)
   - [Gemini Notebook upgrade promises 93% fewer hallucinations](https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/)
+  - [NIH director says "Havana syndrome" research was manipulated, unethical](https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/)
   - [Polymarket sues Utah, says gambling ban violates First Amendment speech rights](https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/)
   - [The 2027 Rivian R2 more than lives up to the hype](https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year/)
 - Black Hills Information Security
@@ -33,9 +34,12 @@
   - [Citrix Patches 12 NetScaler Flaws, Including Critical Bugs That Could Enable RCE](https://www.cyberkendra.com/2026/12/citrix-netscaler-cve-2026-141110-patched.html)
   - [Microsoft Releases Exchange Server SE CU1 — New Product Key Required, TLS 1.3 On by Default](https://www.cyberkendra.com/2026/12/exchange-server-se-cu1-released.html)
 - daringfireball.net
+  - [Flyrail — New (Pre-Release) Font by Dan Cederholm](https://simplebits.com/n/flyrail-pre-release/)
+  - [iPhone Duo Is Widely Available](https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/)
   - [NASA’s Climate Spiral Visualization](https://svs.gsfc.nasa.gov/5190/)
   - [The Talk Show: ‘Make Oscar Sing’](https://daringfireball.net/thetalkshow/2026/12/04/ep-459)
   - [You Can ‘Swipe Up’ to Dismiss ChatGPT Classic’s Daily Dickover](https://daringfireball.net/linked/2026/12/05/chatgpt-classic-looking-for-replacement)
+  - [‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’](https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/)
 - darkreading
   - [Emperador Ransomware Attack Spills From One Company to Another](https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another)
   - [Researchers Trick Offensive AI Agents Into Playing Video Games](https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games)
@@ -51,6 +55,7 @@
   - [CSS Wrapped 2026](https://developer.chrome.com/blog/css-wrapped-2026)
   - [DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO](https://maccus.fr/en/deepseek-ipo-250-billion/)
   - [Does YC still accepts NON AI startups since most of the hype is all about AI?](https://news.ycombinator.com/item?id=50840177)
+  - [Foreign Hackers Reportedly Breached U.S. Cyber Command](https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/)
   - [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
   - [GitHub Issues, Again](https://news.ycombinator.com/item?id=50840975)
   - [GitLab Pushes a Prompt Injection to Every Instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
@@ -60,7 +65,11 @@
   - [The Vulnerability Flood Is 40 Years of Technical Debt by Gene Spafford [pdf]](https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf)
   - [Visualizing Code Helps a Lot](https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot)
 - HackerNoon
+  - [Beyond Data Pipelines: What You Need to Know](https://hackernoon.com/beyond-data-pipelines-what-you-need-to-know?source=rss)
+  - [How a Bank Connection Powers Everything VANSi Does](https://hackernoon.com/how-a-bank-connection-powers-everything-vansi-does?source=rss)
   - [Meet the Hackathon Winner: Taking AI Agents Beyond the Cloud With Visual MCP Gateway](https://hackernoon.com/meet-the-hackathon-winner-taking-ai-agents-beyond-the-cloud-with-visual-mcp-gateway?source=rss)
+- idiallo.com
+  - [Are we ever gonna have open source AI?](https://idiallo.com/byte-size/where-is-open-source-ai)
 - infosecurity-magazine.com
   - [Phishing Campaign Uses New Nvalt Tool to Drop PureHVNC Malware](https://www.infosecurity-magazine.com/news/nvalt-rmm-tool-purehvnc-phishing/)
 - Kali Linux Tutorials
@@ -71,6 +80,7 @@
   - [CVE-2026-142748-CVE-2026-105519-IIS-audit exploit](https://sploitus.com/exploit?id=227F4632-D631-576A-B74A-6CF93E2F3D88&utm_source=rss&utm_medium=rss)
   - [Exploit for Code Injection in Microsoft](https://sploitus.com/exploit?id=65B549BE-68C4-53A7-A35E-33BB8AA48472&utm_source=rss&utm_medium=rss)
   - [Exploit for Code Injection in Microsoft](https://sploitus.com/exploit?id=DEB9218C-DC04-5D8E-A957-E19D35320C94&utm_source=rss&utm_medium=rss)
+  - [Exploit for CVE-2026-105519](https://sploitus.com/exploit?id=C27005AC-AEDE-533B-A17A-F69D5D4E8EF9&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise](https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/)
   - [Allstate’s website is down again, while agents complain of continued outages](https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/)
@@ -83,6 +93,8 @@
   - [Meta adds paid plan to Edits with more storage and higher AI limits](https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/)
   - [Muse now integrates with Adobe, HubSpot, and more business platforms](https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/)
   - [Rocket Money promised subscription savings. Now it’s paying $27.5M to settle FTC claims](https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/)
+  - [Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman](https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/)
+  - [StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4](https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/)
 - The Block
   - [Bitcoin Core developer may sell bitcoin held since 2011 unless security migration advances by March](https://www.theblock.co/news/ecosystems/2026-12-10-bitcoin-core-developer-may-sell-bitcoin-held-since-2011-unless-security-migration-advances-by-march-454244)
   - [Bitcoin long liquidations near $10 billion in Q4, second-highest on record](https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274)
