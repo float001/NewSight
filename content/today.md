@@ -4,6 +4,7 @@
   - [20261210 移动 APP 灵犀口令：雪场踏雪行](https://2libra.com/post/deal-hunter/RIOIzdO)
   - [2Libra 有没有年度报告？](https://2libra.com/post/forum-function/9dEH_qm)
   - [codex 快到期了，求教怎么买美区礼品卡](https://2libra.com/post/help-requests/NLiAou8)
+  - [nano banana 3 太帅了，一次生成，完全不用改。。。](https://2libra.com/post/ai-tools/Nv1uw4T)
   - [【2libra-dex】支持生成自己的专属赞助墙图片。](https://2libra.com/post/personal-works/H0FqyRc)
   - [【复现录屏】微软 IIS +.NET 严重漏洞——NemesIIS-CVE-2026-142748](https://2libra.com/post/network-security/yFOpCPU)
   - [【已复现】微软 IIS 严重漏洞——NemesIIS-CVE-2026-142748](https://2libra.com/post/network-security/Q-vac2f)
@@ -53,6 +54,7 @@
   - [Bitcoin reclaims $50K as markets await Fed rate decision](https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Broadridge pilots stock tokenization for employee shareholders](https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Cypherpunk moves to shore up share price with reverse stock split](https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [DeepSeek eyes $250B IPO valuation with February filing target: Report](https://cointelegraph.com/news/deepseek-ipo-250-billion-february-filing?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [EU Council and Parliament reach agreement on digital euro rules](https://cointelegraph.com/news/eu-council-parliament-reach-deal-digital-euro-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Fed raises rates by 25 basis points, projects further hikes in 2027](https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief](https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -102,6 +104,7 @@
   - [Proof of Inference: Verifiable AI Receipts, Stored Permanently on Arweave](https://hackernoon.com/proof-of-inference-verifiable-ai-receipts-stored-permanently-on-arweave?source=rss)
 - infosecurity-magazine.com
   - [Kong MCP Flaw Let Attackers Steal Secrets via AI Coding Tools](https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/)
+  - [Nestlé Confirms Cyber Incident Affecting Employee and Consumer Information](https://www.infosecurity-magazine.com/news/nestl-confirms-cyber-incident/)
 - jeffgeerling.com
   - [Can we improve macOS System Settings?](https://www.jeffgeerling.com/blog/2026/can-we-improve-macos-system-settings/)
 - johndcook.com
@@ -115,11 +118,13 @@
 - rtl-sdr.com
   - [LakeShark Update: On-Chip LR2021 Processing, Dual Radios and a URH-Style Burst Analyzer](https://www.rtl-sdr.com/lakeshark-update-on-chip-lr2021-processing-dual-radios-and-a-urh-style-burst-analyzer/)
   - [OpenDial: An Open-Source HD Radio Receiver for Android and Windows with Over-the-Air Traffic and Weather Maps](https://www.rtl-sdr.com/opendial-an-open-source-hd-radio-receiver-for-android-and-windows-with-over-the-air-traffic-and-weather-maps/)
+  - [RAQIA: An Airband Scanner, ADS-B Map and ACARS/VDL2 Decoder in One Program](https://www.rtl-sdr.com/raqia-an-airband-scanner-ads-b-map-and-acars-vdl2-decoder-in-one-program/)
   - [ShipWatch: Testers Wanted for a Multi-SDR AIS and ADS-B Monitoring Station on Raspberry Pi](https://www.rtl-sdr.com/shipwatch-testers-wanted-for-a-multi-sdr-ais-and-ads-b-monitoring-station-on-raspberry-pi/)
 - Sec-News 安全文摘
   - [CVE-2026-142748: Microsoft .NET Framework RCE Analysis](https://govuln.com/news/url/7RbW)
   - [Danger of Stealing Auto Generated .NET Machine Keys](https://govuln.com/news/url/2181)
   - [NemesIIS：Microsoft IIS 中的远程代码执行之路](https://govuln.com/news/url/DoNA)
+  - [Use-After-Rebirth: A Past-Life LPE Bug Class in TCP/IP](https://govuln.com/news/url/6yvW)
 - simonwillison.net
   - [Quoting Claude Model 4](https://simonwillison.net/2026/Dec/10/claude-model-4/)
 - Sploitus.com Exploits RSS Feed
@@ -157,9 +162,11 @@
   - [Hong Kong passes crypto tax break bill for private funds and family offices](https://www.theblock.co/news/regulation/2026-12-10-hong-kong-crypto-tax-break-bill-453183)
   - [OCC’s Gould says agency is ‘restoring’ credibility as Democratic oversight looms](https://www.theblock.co/news/regulation/2026-12-09-occs-gould-says-agency-is-restoring-credibility-as-democratic-oversight-looms-452669)
   - [SEC staff gives Fiat Chain Foundation no-action relief for ‘use it or lose it’ token](https://www.theblock.co/news/regulation/2026-12-09-sec-staff-gives-fiat-chain-foundation-no-action-relief-for-use-it-or-lose-it-token-452681)
+  - [Securitize partners with Finstreet, Hanwha to expand tokenization across Middle East and Asia](https://www.theblock.co/news/business/2026-12-10-securitize-finstreet-hanwha-tokenization-453201)
   - [SEC’s Trading and Markets Division to prioritize framework for self-custodial wallets](https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156)
   - [Sen. Lummis pushes crypto ETF protections amid warnings over future quantum threats](https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120)
   - [Starknet open-sources post-quantum Layer 1 code with plans for early 2027 launch](https://www.theblock.co/news/ecosystems/2026-12-09-starknet-open-sources-post-quantum-layer-1-code-plans-early-2027-launch-452637)
+  - [Upbit moves bitcoin holdings to new cold wallets in preemptive security measure against cryptographic threats](https://www.theblock.co/news/business/2026-12-10-upbit-moves-bitcoin-holdings-to-new-wallets-453197)
 - The Decoder
   - [Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started](https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/)
   - [Gemini 4 Carbon nears human practice gains on Earthborne Rangers](https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/)
@@ -618,17 +625,22 @@
   - [Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal](https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/)
   - [OpenAI Power Users Are Driving a Massive Amount of Water and Energy Use](https://www.wired.com/story/openai-power-users-water-and-energy-use/)
   - [Polymarket Claims Free Speech Protections in ‘Hail Mary’ Effort to Avoid Ban](https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/)
+  - [The 12 Best Gifts for Music Lovers](https://www.wired.com/story/the-12-best-gifts-for-music-lovers/)
   - [The Guy Behind Siri Wants to Make Online Shopping Less Scammy](https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/)
 - 不安全
+  - [ISC Stormcast For Thursday, December 10th, 2026 https://isc.sans.edu/podcastdetail/10212, (Thu, Dec 10th)](https://buaq.net/go-460451.html)
   - [U.S. CISA adds WhatsApp, Linux Kernel, Microsoft .NET Framework, F5, and Cisco Secure Email Gateway flaws to its Known Exploited Vulnerabilities catalog](https://buaq.net/go-460423.html)
+  - [Use-After-Rebirth: A Past-Life LPE Bug Class in TCP/IP](https://buaq.net/go-460450.html)
 - 博客
   - [广州至西安](https://dyrnq.com/%e5%b9%bf%e5%b7%9e%e8%87%b3%e8%a5%bf%e5%ae%89/)
 - 奇客Solidot–传递最新科技情报
+  - [Anthropic CEO Dario Amodei 亲自批准从影子图书馆 BT 下载盗版电子书](https://www.solidot.org/story?sid=86134)
   - [Google 称 13 台量子计算机能在 21 秒内破解一个比特币私钥](https://www.solidot.org/story?sid=86133)
   - [Toba 超级火山部分区域有再次爆发潜力](https://www.solidot.org/story?sid=86131)
   - [《Spaceballs：The New One》将于 2027 年 4 月上映](https://www.solidot.org/story?sid=86132)
   - [上海公司称其超导托卡马克装置等离子体稳态运行三小时](https://www.solidot.org/story?sid=86130)
 - 爱范儿
+  - [3.2 秒破百！奔驰推出纯电 AMG C 53，起售价 8 万欧元](https://www.ifanr.com/1700223?utm_source=rss&utm_medium=rss&utm_campaign)
   - [以前买 Mac 交「苹果税」，现在买 Mac 避「AI 税」](https://www.ifanr.com/1699994?utm_source=rss&utm_medium=rss&utm_campaign)
   - [前 iOS 灵魂设计师，正在为 AI 重新发明手机](https://www.ifanr.com/1700177?utm_source=rss&utm_medium=rss&utm_campaign)
   - [国产之光！全世界都在抢显存，MiniMax 却找到了便宜 99% 的「平替」](https://www.ifanr.com/1700060?utm_source=rss&utm_medium=rss&utm_campaign)
