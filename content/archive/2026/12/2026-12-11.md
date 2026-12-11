@@ -51,6 +51,7 @@
   - [Ethereum considers consensus overhaul in race against quantum threats](https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express](https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Ledger says Bitcoin Taproot flaw was patched in November](https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Ledger users warned of potential Bitcoin Taproot security flaw](https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Nasdaq steps up tokenization push with plans for 2027 stock trading venue](https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade](https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -58,14 +59,18 @@
   - [US inflation holds at 3.7%, offers little relief for battered crypto markets](https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [US regulators push ahead with crypto rules before Democrats take control](https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Washington state judge rules Coinbase staking is not a security](https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+- CoinTelegraph Security
+  - [Ledger says Bitcoin Taproot flaw was patched in November](https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
   - [83 Crypto Firms Sign Post-Quantum Pledge, Set No Deadline](https://www.cyberkendra.com/2026/12/crypto-firms-post-quantum-letter-blockchain-association.html)
   - [Citrix Patches 12 NetScaler Flaws, Including Critical Bugs That Could Enable RCE](https://www.cyberkendra.com/2026/12/citrix-netscaler-cve-2026-141110-patched.html)
   - [Microsoft Releases Exchange Server SE CU1 — New Product Key Required, TLS 1.3 On by Default](https://www.cyberkendra.com/2026/12/exchange-server-se-cu1-released.html)
+  - [Microsoft Ships Emergency IIS Patch for Exploited Login Bypass CVE-2026-105519](https://www.cyberkendra.com/2026/12/cve-2026-105519-iis-out-of-band-update.html)
 - CyberNews
   - [Brave gives AI-weary search users an alternative with answers switched off](https://cybernews.com/news/brave-search-ai-free-safe-search-options/)
   - [Eurojust launches hub to speed up cross-border data requests](https://cybernews.com/news/eurojust-evidence-hub-cross-border-digital-data/)
   - [Portugal mega-leak claimed: entire population records offered for sale, including IDs and phone numbers](https://cybernews.com/security/portugal-population-data-leak-investigation/)
+  - [Smart TV tracking block revealed 270,000 requests from LG and Samsung](https://cybernews.com/tech/smart-tv-tracking-block-lg-samsung/)
   - [US Cyber Command networks hit by “foreign adversary”](https://cybernews.com/security/us-cyber-command-networks-under-attack-by-foreign-adversary/)
 - daringfireball.net
   - [Flyrail — New (Pre-Release) Font by Dan Cederholm](https://simplebits.com/n/flyrail-pre-release/)
@@ -113,9 +118,12 @@
   - [Are we ever gonna have open source AI?](https://idiallo.com/byte-size/where-is-open-source-ai)
 - infosecurity-magazine.com
   - [AI Adoption Contributes to Cybersecurity Job Cuts, ISC2 Finds](https://www.infosecurity-magazine.com/news/ai-cybersecurity-job-cuts-isc2/)
+  - [Microsoft Warns of Active Exploitation of a Second Critical ISS Flaw](https://www.infosecurity-magazine.com/news/microsoft-exploitation-critical-iss/)
   - [Phishing Campaign Uses New Nvalt Tool to Drop PureHVNC Malware](https://www.infosecurity-magazine.com/news/nvalt-rmm-tool-purehvnc-phishing/)
 - Kali Linux Tutorials
   - [Best Security Platforms for SOC Analyst Productivity and Response](https://kalilinuxtutorials.com/best-security-platforms-for-soc-analyst-productivity-and-response/)
+- matduggan.com
+  - [Whoops We All Relied on Microsoft and Got Burned Again](https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/)
 - PortSwigger Research
   - [DOM Invader v3](https://portswigger.net/research/dom-invader-v3)
 - Product Hunt
@@ -172,6 +180,7 @@
   - [Japanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value](https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689)
   - [Maxine Waters retakes House Financial Services lead as Democrats eye crypto scrutiny: reports](https://www.theblock.co/news/regulation/2026-12-10-maxine-waters-retakes-house-financial-services-lead-democrats-eye-crypto-scrutiny-reports-454256)
   - [Strategy and Strive executives say Bitcoin’s quantum threat is overblown: StoneX](https://www.theblock.co/news/markets/2026-12-10-strategy-strive-executives-bitcoin-quantum-threat-overblown-stonex-454239)
+  - [Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years](https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704)
   - [Washington judge rules Coinbase staking is not a security, ends 3.5-year legal battle](https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684)
 - The Decoder
   - [Anthropic officially launches Claude Duet in more than 150 countries without a waitlist](https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/)
@@ -180,6 +189,7 @@
   - [Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors](https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/)
   - [UK court rules AI model weights aren't an infringing copy](https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/)
 - The Verge
+  - [2026 was a year for the film nerds](https://www.theverge.com/entertainment/1048359/film-2026)
   - [Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time](https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps)
   - [Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards](https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards)
   - [Cryptography for normies](https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai)
