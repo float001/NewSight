@@ -1,3 +1,62 @@
 # 今日安全资讯（2026-12-12）
 
-- （今日暂无安全相关资讯）
+- Ars Technica
+  - [Want to avoid mosquito bites? Skip the beer and sleep alone.](https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/)
+- ByteByteGo
+  - [Domain-Driven Design (DDD) Demystified](https://blog.bytebytego.com/p/domain-driven-design-ddd-demystified-182)
+- Chainalysis Blog
+  - [$30 Billion in Quantum-Vulnerable Bitcoin Moved to Safer Addresses Since AI Warning](https://www.chainalysis.com/blog/quantum-vulnerable-bitcoin-addresses-december-2026/)
+- Cyber Kendra
+  - [Google Builds Post-Quantum Security Into Android From the Chip Up, but Network Protection Has No Date](https://www.cyberkendra.com/2026/12/android-post-quantum-security-pixel-11-play-signing.html)
+- filfre.net
+  - [This Week on The Analog Antiquarian](https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian/)
+- Hacker News Frontpage
+  - [Claude suspected I was removing DRM from Kindle books (I own) & shut itself down](https://twitter.com/jcenters/status/2131159012800626885)
+  - [Gumtree Data Security Incident](https://www.gumtree.com/info/safety/protecting-users/)
+- Sploitus.com Exploits RSS Feed
+  - [CVE-2026-142748-NemesIIS exploit](https://sploitus.com/exploit?id=5912BABF-9FE7-571A-B4C2-E0D598D3DE84&utm_source=rss&utm_medium=rss)
+- TechCrunch
+  - [SpaceX-inspired heat pump startup raises $320M to cool data centers](https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/)
+- The Block
+  - [Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows](https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729)
+- The Decoder
+  - [OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load](https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/)
+- Vulners.com RSS Feed
+  - [CVE-2026-121840 Quarkus-vertx-http: quarkus-vertx-http: authorization bypass via method precedence discard in http security path matching](https://vulners.com/cvelist/CVELIST:CVE-2026-121840?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-121844 Quarkus-vertx-http: io.quarkus/quarkus-keycloak-authorization: quarkus-vertx-http: authorization bypass via path normalization discrepancy with encoded slashes and matrix parameters](https://vulners.com/cvelist/CVELIST:CVE-2026-121844?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-142748-NemesIIS](https://vulners.com/gitee/5912BABF-9FE7-571A-B4C2-E0D598D3DE84?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-146866 Apache Airflow FAB provider: FAB auth manager: logout leaves the server-side session alive, so a copied cookie keeps minting JWTs](https://vulners.com/cve/CVE-2026-146866?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-146866 Apache Airflow FAB provider: FAB auth manager: logout leaves the server-side session alive, so a copied cookie keeps minting JWTs](https://vulners.com/cvelist/CVELIST:CVE-2026-146866?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-149051 Apache Airflow Amazon provider: AwsToAwsBaseOperator renders dest_aws_conn_id twice, evaluating Dag run conf as Jinja](https://vulners.com/cve/CVE-2026-149051?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-149051 Apache Airflow Amazon provider: AwsToAwsBaseOperator renders dest_aws_conn_id twice, evaluating Dag run conf as Jinja](https://vulners.com/cvelist/CVELIST:CVE-2026-149051?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-149052 Apache Airflow Google provider: BigQueryToMySqlOperator renders dataset_id and table_id twice, evaluating Jinja](https://vulners.com/cve/CVE-2026-149052?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-149052 Apache Airflow Google provider: BigQueryToMySqlOperator renders dataset_id and table_id twice, evaluating Jinja](https://vulners.com/cvelist/CVELIST:CVE-2026-149052?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-149638 Upload Size Limits Are Not Enforced for Non-Multipart Uploads in Vaadin Flow](https://vulners.com/cve/CVE-2026-149638?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-149638 Upload Size Limits Are Not Enforced for Non-Multipart Uploads in Vaadin Flow](https://vulners.com/cvelist/CVELIST:CVE-2026-149638?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-149639 Cross-Site Scripting in Vaadin Flow Through Forged Type Markers in JavaScript Invocation Parameters](https://vulners.com/cve/CVE-2026-149639?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-149639 Cross-Site Scripting in Vaadin Flow Through Forged Type Markers in JavaScript Invocation Parameters](https://vulners.com/cvelist/CVELIST:CVE-2026-149639?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150202 DokuWiki before 2026-07-14d Reflected XSS via at Parameter](https://vulners.com/cve/CVE-2026-150202?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150202 DokuWiki before 2026-07-14d Reflected XSS via at Parameter](https://vulners.com/cvelist/CVELIST:CVE-2026-150202?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150203 Avo before 3.35.7 and 4.5.11 Uncontrolled Resource Consumption via per_page Parameter](https://vulners.com/cve/CVE-2026-150203?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150203 Avo before 3.35.7 and 4.5.11 Uncontrolled Resource Consumption via per_page Parameter](https://vulners.com/cvelist/CVELIST:CVE-2026-150203?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150204 Cyberduck through 9.6.0 XXE Injection via WebDAV PROPFIND Response](https://vulners.com/cve/CVE-2026-150204?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150204 Cyberduck through 9.6.0 XXE Injection via WebDAV PROPFIND Response](https://vulners.com/cvelist/CVELIST:CVE-2026-150204?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150205 Tinyhttp @tinyhttp/res before 2.3.3 and @tinyhttp/app before 3.0.19 Path Traversal via download()](https://vulners.com/cve/CVE-2026-150205?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150205 Tinyhttp @tinyhttp/res before 2.3.3 and @tinyhttp/app before 3.0.19 Path Traversal via download()](https://vulners.com/cvelist/CVELIST:CVE-2026-150205?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150206 Seafile Seafevents through 13.0.32 and 14.0.0 through 14.0.12 SQL Injection via Wiki Conversion](https://vulners.com/cve/CVE-2026-150206?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150206 Seafile Seafevents through 13.0.32 and 14.0.0 through 14.0.12 SQL Injection via Wiki Conversion](https://vulners.com/cvelist/CVELIST:CVE-2026-150206?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150207 Strawberry GraphQL 0.78.0 before 0.343.3 DoS via Repeated Fragment Spreads](https://vulners.com/cve/CVE-2026-150207?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150207 Strawberry GraphQL 0.78.0 before 0.343.3 DoS via Repeated Fragment Spreads](https://vulners.com/cvelist/CVELIST:CVE-2026-150207?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150208 NASA-AMMOS BSL commits 40d6ee6 before 8fab038 Heap Out-of-Bounds Write via BSLX_CoseSc_ExtractIV](https://vulners.com/cve/CVE-2026-150208?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150208 NASA-AMMOS BSL commits 40d6ee6 before 8fab038 Heap Out-of-Bounds Write via BSLX_CoseSc_ExtractIV](https://vulners.com/cvelist/CVELIST:CVE-2026-150208?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-24424 sane-airscan through 0.99.38 Out-of-Bounds Write via WS-Discovery Address](https://vulners.com/cve/CVE-2026-24424?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-24424 sane-airscan through 0.99.38 Out-of-Bounds Write via WS-Discovery Address](https://vulners.com/cvelist/CVELIST:CVE-2026-24424?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-73520 SDL_image 3.4.0 through 3.4.10 Heap Memory Disclosure via ANI INAM/IART Chunks](https://vulners.com/cve/CVE-2026-73520?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-73520 SDL_image 3.4.0 through 3.4.10 Heap Memory Disclosure via ANI INAM/IART Chunks](https://vulners.com/cvelist/CVELIST:CVE-2026-73520?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-73521 gopcua opcua before 0.9.4 Uncontrolled Recursion via Nested DiagnosticInfo Decoding](https://vulners.com/cve/CVE-2026-73521?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-73521 gopcua opcua before 0.9.4 Uncontrolled Recursion via Nested DiagnosticInfo Decoding](https://vulners.com/cvelist/CVELIST:CVE-2026-73521?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-91031 Sunhillo Sureline Command Injection](https://vulners.com/cvelist/CVELIST:CVE-2026-91031?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Exploit for CVE-2026-145892](https://vulners.com/githubexploit/7D071AFE-D07C-5BE9-933E-2913EF629601?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Exploit for Incorrect Authorization in Jetbrains Youtrack](https://vulners.com/githubexploit/2C350640-1FB7-556F-82DB-27AF495FC4CC?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+- Wired
+  - [It’s Time for Nvidia to Grow Up—For Better or Worse](https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/)
