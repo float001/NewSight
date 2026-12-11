@@ -4,9 +4,11 @@
   - [Arizona County Approved Elon Musk’s $50 Billion Data Center After 9 Hour Meeting](https://www.404media.co/arizona-county-approved-elon-musks-50-billion-data-center-after-9-hour-meeting/)
   - [Nothing burgers on the menu](https://www.404media.co/nothing-burgers-on-the-menu/)
 - Ars Technica
+  - [Ars is looking to hire a senior AI reporter—apply if that's you!](https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/)
   - [CDC finally reports all measles deaths after RFK Jr. deleted some from data](https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/)
   - [myQ revises terms of service after seeking “irrevocable” rights to users’ footage](https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/)
   - [Noise complaints soar as delivery drones reach more US cities, FAA data shows](https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/)
+  - [VMware now requires “entitlement-verified logins” to access support articles](https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/)
   - [Voyager 1 stopped communicating, so NASA tried turning it off and on again](https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/)
   - [Want to avoid mosquito bites? Skip the beer and sleep alone.](https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/)
   - [Why I didn’t miss CarPlay while driving the Rivian R2](https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/)
@@ -18,12 +20,16 @@
   - [$30 Billion in Quantum-Vulnerable Bitcoin Moved to Safer Addresses Since AI Warning](https://www.chainalysis.com/blog/quantum-vulnerable-bitcoin-addresses-december-2026/)
 - CoinTelegraph
   - [Bitcoin eyes $45K as oil tumbles, tech stocks rebound](https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Ledger finds seven more apps affected by private key vulnerability](https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network](https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [US lawmaker moves to block CFTC’s prediction market framework](https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
   - [Google Builds Post-Quantum Security Into Android From the Chip Up, but Network Protection Has No Date](https://www.cyberkendra.com/2026/12/android-post-quantum-security-pixel-11-play-signing.html)
 - daringfireball.net
   - [‘Rebuild What, Exactly?’](https://samhenri.gold/blog/20261209-rebuild-what-exactly/)
 - darkreading
+  - [International Police Take Down Chaos Ransomware, Arrest 4](https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4)
   - [NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys](https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys)
 - Der Flounder
   - [Deploying Jamf App Catalog apps on macOS Golden Gate using Blueprints in Jamf Pro](https://derflounder.wordpress.com/2026/12/11/deploying-jamf-app-catalog-apps-on-macos-golden-gate-using-blueprints-in-jamf-pro/)
@@ -37,6 +43,8 @@
   - [RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards](https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/)
 - idiallo.com
   - [Loud](https://idiallo.com/blog/loud)
+- jeffgeerling.com
+  - [Flashing the NanoVNA DipStick Firmware for a modern VNA UI](https://www.jeffgeerling.com/blog/2026/nanovna-dipstick-firmware/)
 - MIT Technology Review
   - [Why dim software factories are the way forward](https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/)
 - Sploitus.com Exploits RSS Feed
@@ -68,6 +76,7 @@
   - [Repairing Snap’s Specs AR glasses won’t be easy, iFixit’s teardown finds](https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue)
   - [Resident Evil Requiem is half off for the first time for a few more hours](https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox)
   - [Sneaking a warrantless wiretapping extension into Congress failed — for now](https://www.theverge.com/policy/1053262/fisa-section-702-ndaa)
+  - [The best microSD Express card for the Switch 2 is the cheapest one you can find](https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy)
   - [This is Microsoft’s new Windows 11 wallpaper](https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper)
 - Vulners.com RSS Feed
   - [CVE-2026-121840 Quarkus-vertx-http: quarkus-vertx-http: authorization bypass via method precedence discard in http security path matching](https://vulners.com/cvelist/CVELIST:CVE-2026-121840?utm_source=rss&utm_medium=rss&utm_campaign=rss)
