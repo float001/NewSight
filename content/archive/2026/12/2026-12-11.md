@@ -85,6 +85,7 @@
   - [Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco](https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure)
   - [MyTcl Is a Tcl/Tk IDE](https://wiki.tcl-lang.org/page/MyTcl+2)
   - [Private equity is making pet care worse, vets and owners say](https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care)
+  - [Show HN: Underlay, Arch Linux full screen on a Mac without dual booting](https://seg6.space/underlay/)
   - [The Vulnerability Flood Is 40 Years of Technical Debt by Gene Spafford [pdf]](https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf)
   - [Visualizing Code Helps a Lot](https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot)
 - HackerNews
@@ -103,6 +104,7 @@
 - rtl-sdr.com
   - [PDW Pager Decoder Revived with Direct RTL-SDR Support, Plus a Native ADS-B Desktop App for Windows](https://www.rtl-sdr.com/pdw-pager-decoder-revived-with-direct-rtl-sdr-support-plus-a-native-ads-b-desktop-app-for-windows/)
   - [SDR-Receiver Updated to V1.22: Adds Radiosonde Decoder and a Much Faster Scanner for macOS](https://www.rtl-sdr.com/sdr-receiver-updated-to-v1-22-adds-radiosonde-decoder-and-a-much-faster-scanner-for-macos/)
+  - [Type 5 Receiver Free: A Windows DRM30 and DRM+ Receiver for RTL-SDR with Built-In xHE-AAC Decoding](https://www.rtl-sdr.com/type-5-receiver-free-a-windows-drm30-and-drm-receiver-for-rtl-sdr-with-built-in-xhe-aac-decoding/)
 - seangoedecke.com
   - [Software factories should have a low output volume](https://seangoedecke.com/software-factories-should-have-a-low-output-volume/)
 - Sec-News 安全文摘
@@ -159,7 +161,9 @@
 - Vulners.com RSS Feed
   - [CVE-2026-103945 Unbounded retention of out-of-order TCP segments in GRUB2 leads to pre-OS denial of service](https://vulners.com/cve/CVE-2026-103945?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-103945 Unbounded retention of out-of-order TCP segments in GRUB2 leads to pre-OS denial of service](https://vulners.com/cvelist/CVELIST:CVE-2026-103945?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-104481](https://vulners.com/nvd/NVD:CVE-2026-104481?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-107766](https://vulners.com/cve/CVE-2026-107766?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-115945](https://vulners.com/nvd/NVD:CVE-2026-115945?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-119082](https://vulners.com/cve/CVE-2026-119082?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-120480](https://vulners.com/cve/CVE-2026-120480?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-125010](https://vulners.com/cve/CVE-2026-125010?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -271,6 +275,7 @@
   - [CVE-2026-71431 SamWaf: SQL query API lacks table-level authorization, allowing a system administrator to read the entire database (password hashes, OTP secrets, TLS private keys)](https://vulners.com/cvelist/CVELIST:CVE-2026-71431?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-71432 SamWaf: Weak password hashing (unsalted-per-user MD5 with a shared global salt) and hardcoded default administrator credentials](https://vulners.com/cvelist/CVELIST:CVE-2026-71432?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-81492](https://vulners.com/redhatcve/RH:CVE-2026-81492?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-84102](https://vulners.com/nvd/NVD:CVE-2026-84102?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-84466](https://vulners.com/nvd/NVD:CVE-2026-84466?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-84988](https://vulners.com/nvd/NVD:CVE-2026-84988?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-85273 Braintrust: Claude Agent SDK instrumentation may record API keys in Braintrust trace metadata](https://vulners.com/cvelist/CVELIST:CVE-2026-85273?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -331,6 +336,7 @@
   - [DHI-YCBE-PAOZ-TGDT-P3KL Parsing deeply nested JSON structures can exceed Go's stack limit, and decrypting a ciphertext with A128CBC-HS256…](https://vulners.com/osv_dhi/OSV:DHI-YCBE-PAOZ-TGDT-P3KL?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for Code Injection in Microsoft](https://vulners.com/githubexploit/2BC53D74-BFA4-5666-8B58-3082A104F758?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for Code Injection in Microsoft](https://vulners.com/githubexploit/3B442C9D-7107-582C-8E33-8156D44FE5CE?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Exploit for Code Injection in Microsoft](https://vulners.com/githubexploit/AE4C20F0-7E17-55CF-82DF-83116BA13000?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for Code Injection in Microsoft](https://vulners.com/githubexploit/CA90E194-32C1-543A-8AA4-005DFD97170F?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for CVE-2026-137827](https://vulners.com/githubexploit/841F0AE0-5C72-5022-B0EC-7BD806FDDA5D?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for CVE-2026-97034](https://vulners.com/githubexploit/8D1B4A6A-A4EB-510F-9FAB-77C73AF55806?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -367,6 +373,7 @@
   - [Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee](https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/)
   - [Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans](https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/)
   - [The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model](https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/)
+  - [‘GTA VI’ Wins Game of the Year Because of Course It Does](https://www.wired.com/story/gta-vi-nearly-sweeps-the-game-awards/)
 - 不安全
   - [Cloudflare 1.1.1.1/1.0.0.1宣布封禁比利时 从1月2日起不再为比利时用户提供DNS查询](https://buaq.net/go-460638.html)
   - [enclave](https://buaq.net/go-460617.html)
@@ -374,5 +381,7 @@
   - [赛博领鸡蛋：1年免费 .cv 顶级域名](https://buaq.net/go-460636.html)
 - 博客
   - [algorithm: OID(1.2.840.113549.1.1.1) 解析](https://dyrnq.com/algorithm-oid1-2-840-113549-1-1-1-%e8%a7%a3%e6%9e%90/)
+  - [机场列表](https://dyrnq.com/%e6%9c%ba%e5%9c%ba%e5%88%97%e8%a1%a8/)
 - 爱范儿
   - [早报｜明年全球手机出货或跌破10亿部/苹果靠MacBook Neo登顶美国PC榜/GTA6获IGN年度游戏](https://www.ifanr.com/1700325?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [预售价 33.98 万元！标配线控底盘，但智己 LS9 2.0 不只想做一辆好开的车](https://www.ifanr.com/1700384?utm_source=rss&utm_medium=rss&utm_campaign)
