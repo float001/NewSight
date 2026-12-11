@@ -1,11 +1,15 @@
 # 今日安全资讯（2026-12-12）
 
+- 404 Media
+  - [Arizona County Approved Elon Musk’s $50 Billion Data Center After 9 Hour Meeting](https://www.404media.co/arizona-county-approved-elon-musks-50-billion-data-center-after-9-hour-meeting/)
 - Ars Technica
   - [Want to avoid mosquito bites? Skip the beer and sleep alone.](https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/)
 - ByteByteGo
   - [Domain-Driven Design (DDD) Demystified](https://blog.bytebytego.com/p/domain-driven-design-ddd-demystified-182)
 - Chainalysis Blog
   - [$30 Billion in Quantum-Vulnerable Bitcoin Moved to Safer Addresses Since AI Warning](https://www.chainalysis.com/blog/quantum-vulnerable-bitcoin-addresses-december-2026/)
+- CoinTelegraph
+  - [Bitcoin eyes $45K as oil tumbles, tech stocks rebound](https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
   - [Google Builds Post-Quantum Security Into Android From the Chip Up, but Network Protection Has No Date](https://www.cyberkendra.com/2026/12/android-post-quantum-security-pixel-11-play-signing.html)
 - filfre.net
@@ -15,12 +19,20 @@
   - [Gumtree Data Security Incident](https://www.gumtree.com/info/safety/protecting-users/)
 - Sploitus.com Exploits RSS Feed
   - [CVE-2026-142748-NemesIIS exploit](https://sploitus.com/exploit?id=5912BABF-9FE7-571A-B4C2-E0D598D3DE84&utm_source=rss&utm_medium=rss)
+  - [NemesIIS-CVE-2026-142748 exploit](https://sploitus.com/exploit?id=B0C5A798-6FE4-5950-8EEC-E4C797656A12&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [SpaceX-inspired heat pump startup raises $320M to cool data centers](https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/)
+  - [Threads gets its own version of Instagram’s ‘Close Friends’](https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/)
 - The Block
   - [Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows](https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729)
+  - [Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition](https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762)
 - The Decoder
+  - [Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code](https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/)
   - [OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load](https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/)
+- The Verge
+  - [Netflix is reportedly paying up to $4 billion to stream the next two World Cups](https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal)
+  - [Repairing Snap’s Specs AR glasses won’t be easy, iFixit’s teardown finds](https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue)
+  - [Sneaking a warrantless wiretapping extension into Congress failed — for now](https://www.theverge.com/policy/1053262/fisa-section-702-ndaa)
 - Vulners.com RSS Feed
   - [CVE-2026-121840 Quarkus-vertx-http: quarkus-vertx-http: authorization bypass via method precedence discard in http security path matching](https://vulners.com/cvelist/CVELIST:CVE-2026-121840?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-121844 Quarkus-vertx-http: io.quarkus/quarkus-keycloak-authorization: quarkus-vertx-http: authorization bypass via path normalization discrepancy with encoded slashes and matrix parameters](https://vulners.com/cvelist/CVELIST:CVE-2026-121844?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -58,5 +70,9 @@
   - [CVE-2026-91031 Sunhillo Sureline Command Injection](https://vulners.com/cvelist/CVELIST:CVE-2026-91031?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for CVE-2026-145892](https://vulners.com/githubexploit/7D071AFE-D07C-5BE9-933E-2913EF629601?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for Incorrect Authorization in Jetbrains Youtrack](https://vulners.com/githubexploit/2C350640-1FB7-556F-82DB-27AF495FC4CC?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [NemesIIS-CVE-2026-142748](https://vulners.com/gitee/B0C5A798-6FE4-5950-8EEC-E4C797656A12?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+- wheresyoured.at
+  - [Premium: Did SoftBank Work With Alice Huang?](https://www.wheresyoured.at/premium-did-softbank-work-with-alice-huang/)
 - Wired
   - [It’s Time for Nvidia to Grow Up—For Better or Worse](https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/)
+  - [What Counts As a Measles Death?](https://www.wired.com/story/what-counts-as-a-measles-death/)
