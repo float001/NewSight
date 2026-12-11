@@ -2,8 +2,11 @@
 
 - 404 Media
   - [Arizona County Approved Elon Musk’s $50 Billion Data Center After 9 Hour Meeting](https://www.404media.co/arizona-county-approved-elon-musks-50-billion-data-center-after-9-hour-meeting/)
+  - [Nothing burgers on the menu](https://www.404media.co/nothing-burgers-on-the-menu/)
 - Ars Technica
+  - [myQ revises terms of service after seeking “irrevocable” rights to users’ footage](https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/)
   - [Want to avoid mosquito bites? Skip the beer and sleep alone.](https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/)
+  - [Why I didn’t miss CarPlay while driving the Rivian R2](https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/)
 - ByteByteGo
   - [Domain-Driven Design (DDD) Demystified](https://blog.bytebytego.com/p/domain-driven-design-ddd-demystified-182)
 - Chainalysis Blog
@@ -12,15 +15,27 @@
   - [Bitcoin eyes $45K as oil tumbles, tech stocks rebound](https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
   - [Google Builds Post-Quantum Security Into Android From the Chip Up, but Network Protection Has No Date](https://www.cyberkendra.com/2026/12/android-post-quantum-security-pixel-11-play-signing.html)
+- darkreading
+  - [NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys](https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys)
+- Der Flounder
+  - [Deploying Jamf App Catalog apps on macOS Golden Gate using Blueprints in Jamf Pro](https://derflounder.wordpress.com/2026/12/11/deploying-jamf-app-catalog-apps-on-macos-golden-gate-using-blueprints-in-jamf-pro/)
 - filfre.net
   - [This Week on The Analog Antiquarian](https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian/)
 - Hacker News Frontpage
   - [Claude suspected I was removing DRM from Kindle books (I own) & shut itself down](https://twitter.com/jcenters/status/2131159012800626885)
+  - [Dark Mode for HN (Request)](https://news.ycombinator.com/item?id=50856923)
   - [Gumtree Data Security Incident](https://www.gumtree.com/info/safety/protecting-users/)
+  - [RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards](https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/)
+- idiallo.com
+  - [Loud](https://idiallo.com/blog/loud)
+- MIT Technology Review
+  - [Why dim software factories are the way forward](https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/)
 - Sploitus.com Exploits RSS Feed
   - [CVE-2026-142748-NemesIIS exploit](https://sploitus.com/exploit?id=5912BABF-9FE7-571A-B4C2-E0D598D3DE84&utm_source=rss&utm_medium=rss)
+  - [Exploit for Code Injection in Microsoft](https://sploitus.com/exploit?id=A70B0D49-72A3-5BE0-B612-71FDA6B4BCEB&utm_source=rss&utm_medium=rss)
   - [NemesIIS-CVE-2026-142748 exploit](https://sploitus.com/exploit?id=B0C5A798-6FE4-5950-8EEC-E4C797656A12&utm_source=rss&utm_medium=rss)
 - TechCrunch
+  - [Anthropic co-founder Tom Brown is giving kids a piece of the AI boom](https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/)
   - [SpaceX-inspired heat pump startup raises $320M to cool data centers](https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/)
   - [Threads gets its own version of Instagram’s ‘Close Friends’](https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/)
 - The Block
@@ -30,15 +45,35 @@
   - [Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code](https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/)
   - [OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load](https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/)
 - The Verge
+  - [Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue](https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google)
   - [Netflix is reportedly paying up to $4 billion to stream the next two World Cups](https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal)
+  - [OpenAI says GPT-6.3 Astra now natively understands video and audio](https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra)
   - [Repairing Snap’s Specs AR glasses won’t be easy, iFixit’s teardown finds](https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue)
   - [Sneaking a warrantless wiretapping extension into Congress failed — for now](https://www.theverge.com/policy/1053262/fisa-section-702-ndaa)
+  - [This is Microsoft’s new Windows 11 wallpaper](https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper)
 - Vulners.com RSS Feed
   - [CVE-2026-121840 Quarkus-vertx-http: quarkus-vertx-http: authorization bypass via method precedence discard in http security path matching](https://vulners.com/cvelist/CVELIST:CVE-2026-121840?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-121844 Quarkus-vertx-http: io.quarkus/quarkus-keycloak-authorization: quarkus-vertx-http: authorization bypass via path normalization discrepancy with encoded slashes and matrix parameters](https://vulners.com/cvelist/CVELIST:CVE-2026-121844?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-125936](https://vulners.com/nvd/NVD:CVE-2026-125936?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-125937](https://vulners.com/nvd/NVD:CVE-2026-125937?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-125938](https://vulners.com/nvd/NVD:CVE-2026-125938?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-126927](https://vulners.com/nvd/NVD:CVE-2026-126927?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-126928](https://vulners.com/nvd/NVD:CVE-2026-126928?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-126929](https://vulners.com/nvd/NVD:CVE-2026-126929?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-126930](https://vulners.com/nvd/NVD:CVE-2026-126930?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-129313](https://vulners.com/nvd/NVD:CVE-2026-129313?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-136492](https://vulners.com/nvd/NVD:CVE-2026-136492?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-136493](https://vulners.com/nvd/NVD:CVE-2026-136493?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-136494](https://vulners.com/nvd/NVD:CVE-2026-136494?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-136495](https://vulners.com/nvd/NVD:CVE-2026-136495?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-136496](https://vulners.com/nvd/NVD:CVE-2026-136496?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-136498](https://vulners.com/nvd/NVD:CVE-2026-136498?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-142748-NemesIIS](https://vulners.com/gitee/5912BABF-9FE7-571A-B4C2-E0D598D3DE84?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-144168](https://vulners.com/nvd/NVD:CVE-2026-144168?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-146866 Apache Airflow FAB provider: FAB auth manager: logout leaves the server-side session alive, so a copied cookie keeps minting JWTs](https://vulners.com/cve/CVE-2026-146866?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-146866 Apache Airflow FAB provider: FAB auth manager: logout leaves the server-side session alive, so a copied cookie keeps minting JWTs](https://vulners.com/cvelist/CVELIST:CVE-2026-146866?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-148128](https://vulners.com/nvd/NVD:CVE-2026-148128?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-148129](https://vulners.com/nvd/NVD:CVE-2026-148129?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-149051 Apache Airflow Amazon provider: AwsToAwsBaseOperator renders dest_aws_conn_id twice, evaluating Dag run conf as Jinja](https://vulners.com/cve/CVE-2026-149051?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-149051 Apache Airflow Amazon provider: AwsToAwsBaseOperator renders dest_aws_conn_id twice, evaluating Dag run conf as Jinja](https://vulners.com/cvelist/CVELIST:CVE-2026-149051?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-149052 Apache Airflow Google provider: BigQueryToMySqlOperator renders dataset_id and table_id twice, evaluating Jinja](https://vulners.com/cve/CVE-2026-149052?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -63,14 +98,21 @@
   - [CVE-2026-150208 NASA-AMMOS BSL commits 40d6ee6 before 8fab038 Heap Out-of-Bounds Write via BSLX_CoseSc_ExtractIV](https://vulners.com/cvelist/CVELIST:CVE-2026-150208?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-24424 sane-airscan through 0.99.38 Out-of-Bounds Write via WS-Discovery Address](https://vulners.com/cve/CVE-2026-24424?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-24424 sane-airscan through 0.99.38 Out-of-Bounds Write via WS-Discovery Address](https://vulners.com/cvelist/CVELIST:CVE-2026-24424?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-72002 Homarr before 2.5.0 Cross-Site Request Forgery in MCP OAuth Authorization Endpoint](https://vulners.com/cvelist/CVELIST:CVE-2026-72002?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-73520 SDL_image 3.4.0 through 3.4.10 Heap Memory Disclosure via ANI INAM/IART Chunks](https://vulners.com/cve/CVE-2026-73520?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-73520 SDL_image 3.4.0 through 3.4.10 Heap Memory Disclosure via ANI INAM/IART Chunks](https://vulners.com/cvelist/CVELIST:CVE-2026-73520?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-73521 gopcua opcua before 0.9.4 Uncontrolled Recursion via Nested DiagnosticInfo Decoding](https://vulners.com/cve/CVE-2026-73521?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-73521 gopcua opcua before 0.9.4 Uncontrolled Recursion via Nested DiagnosticInfo Decoding](https://vulners.com/cvelist/CVELIST:CVE-2026-73521?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-81874](https://vulners.com/nvd/NVD:CVE-2026-81874?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-82534 OpenSign through 3.3.1 Missing Authorization in declinedoc Cloud Function](https://vulners.com/cvelist/CVELIST:CVE-2026-82534?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-85735](https://vulners.com/nvd/NVD:CVE-2026-85735?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-91031 Sunhillo Sureline Command Injection](https://vulners.com/cvelist/CVELIST:CVE-2026-91031?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Exploit for Code Injection in Microsoft](https://vulners.com/githubexploit/A70B0D49-72A3-5BE0-B612-71FDA6B4BCEB?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for CVE-2026-145892](https://vulners.com/githubexploit/7D071AFE-D07C-5BE9-933E-2913EF629601?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for Incorrect Authorization in Jetbrains Youtrack](https://vulners.com/githubexploit/2C350640-1FB7-556F-82DB-27AF495FC4CC?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [NemesIIS-CVE-2026-142748](https://vulners.com/gitee/B0C5A798-6FE4-5950-8EEC-E4C797656A12?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [NemesIIS-RCE-PoC](https://vulners.com/githubexploit/682B3783-9D47-5669-A935-2F87D5FA58A7?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [scopeward](https://vulners.com/githubexploit/65F02E0B-A063-576A-A8E6-2933A8C3512E?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - wheresyoured.at
   - [Premium: Did SoftBank Work With Alice Huang?](https://www.wheresyoured.at/premium-did-softbank-work-with-alice-huang/)
 - Wired
