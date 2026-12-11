@@ -7,10 +7,16 @@
   - [【💰】半夜深思](https://2libra.com/post/personal-life/zxokaex)
   - [【💰】报销拖了一年终于下来了](https://2libra.com/post/office-life/gADWQlO)
   - [分享新项目 upvian.com：一个处理多平台应用发布之后的版本更新等应用代码之外设施的项目](https://2libra.com/post/personal-works/X_7lDTE)
+  - [双十二薅羊毛｜Proxy001 注册送 500M 动态住宅流量，$0.5/GB 起先测后买](https://2libra.com/post/promotion/Ww3jORS)
   - [大家在公司一个月可以用几包纸](https://2libra.com/post/office-life/YwTuf_Q)
+  - [大家每个月在 ai 上花费多少，自费还是公司报销。](https://2libra.com/post/ai-tools/qm80Q-h)
+  - [如果不考虑收入和面子 你最想从事什么工作？](https://2libra.com/post/workplace-stories/BbY9cIv)
+  - [巫师 4 Steam 页面已上](https://2libra.com/post/game-discussion/nPkvBsW)
   - [感觉自己无法控制的想达成目标。](https://2libra.com/post/forum-function/4LuFSlA)
   - [昨天问了 AI 这个问题，差点给我整哭了，因为用了好几年的 gpt 网页聊天是一直都在用，询问你用的最多的 Ai](https://2libra.com/post/ai-emotion-guard/_ZBPfjq)
   - [有推荐好用的护手霜吗](https://2libra.com/post/recommendations/OYXiqOF)
+  - [还差 20 积分升 9 级了](https://2libra.com/post/forum-function/GUacIlS)
+  - [金币](https://2libra.com/post/forum-function/9x1NcLZ)
 - 404 Media
   - [PSA: 404 Media Hoodies & DOOM Code Shirts Back in Stock](https://www.404media.co/psa-404-media-hoodies-doom-code-shirts-back-in-stock/)
   - [The Horsemen of the Attention Economy Apocalypse Want You Hooked on an Endless AI Slop Scroll](https://www.404media.co/perfect-intelligent-media/)
@@ -38,6 +44,7 @@
   - [Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express](https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Ledger users warned of potential Bitcoin Taproot security flaw](https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Nasdaq steps up tokenization push with plans for 2027 stock trading venue](https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade](https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading](https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [US inflation holds at 3.7%, offers little relief for battered crypto markets](https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [US regulators push ahead with crypto rules before Democrats take control](https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -87,6 +94,8 @@
   - [Phishing Campaign Uses New Nvalt Tool to Drop PureHVNC Malware](https://www.infosecurity-magazine.com/news/nvalt-rmm-tool-purehvnc-phishing/)
 - Kali Linux Tutorials
   - [Best Security Platforms for SOC Analyst Productivity and Response](https://kalilinuxtutorials.com/best-security-platforms-for-soc-analyst-productivity-and-response/)
+- rtl-sdr.com
+  - [PDW Pager Decoder Revived with Direct RTL-SDR Support, Plus a Native ADS-B Desktop App for Windows](https://www.rtl-sdr.com/pdw-pager-decoder-revived-with-direct-rtl-sdr-support-plus-a-native-ads-b-desktop-app-for-windows/)
 - seangoedecke.com
   - [Software factories should have a low output volume](https://seangoedecke.com/software-factories-should-have-a-low-output-volume/)
 - Sec-News 安全文摘
@@ -131,6 +140,7 @@
   - [UK court rules AI model weights aren't an infringing copy](https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/)
 - The Verge
   - [Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time](https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps)
+  - [Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards](https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards)
   - [Cryptography for normies](https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai)
   - [Google’s new Gemini transcription models are built right into the app](https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model)
   - [Microsoft’s 25th anniversary Xbox Series X is available by invite again](https://www.theverge.com/gadgets/1053737/xbox-series-x-x25-25th-anniversary-translucent-console-invite-restock-availability)
@@ -248,6 +258,8 @@
   - [CVE-2026-3420](https://vulners.com/cve/CVE-2026-3420?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-39913 IRAD Inteli RIS Unauthenticated Patient Medical Record Disclosure via Missing Session Validation](https://vulners.com/cvelist/CVELIST:CVE-2026-39913?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-55868 Secure Reliable Transport: Encryption Downgrade via Spoofed KMREQ](https://vulners.com/cvelist/CVELIST:CVE-2026-55868?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-57594](https://vulners.com/cve/CVE-2026-57594?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-57594](https://vulners.com/cvelist/CVELIST:CVE-2026-57594?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-62678 Kanban: Command Execution via `runCommand` API is possible through DNS Rebinding](https://vulners.com/cvelist/CVELIST:CVE-2026-62678?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-71431 SamWaf: SQL query API lacks table-level authorization, allowing a system administrator to read the entire database (password hashes, OTP secrets, TLS private keys)](https://vulners.com/cvelist/CVELIST:CVE-2026-71431?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-71432 SamWaf: Weak password hashing (unsalted-per-user MD5 with a shared global salt) and hardcoded default administrator credentials](https://vulners.com/cvelist/CVELIST:CVE-2026-71432?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -309,12 +321,15 @@
   - [DHI-CQ25-4T5M-PWLQ-2PFT PostGIS through 3.7.0 contains an out-of-bounds read vulnerability in RASTER_reclass that allows low-privileged…](https://vulners.com/osv_dhi/OSV:DHI-CQ25-4T5M-PWLQ-2PFT?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [DHI-DGQX-WTXL-GEZG-KXRU - samba 2:4.25.3+dfsg-1](https://vulners.com/osv_dhi/OSV:DHI-DGQX-WTXL-GEZG-KXRU?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [DHI-F5YS-HOPV-HRVI-4QSA - samba 2:4.25.3+dfsg-1](https://vulners.com/osv_dhi/OSV:DHI-F5YS-HOPV-HRVI-4QSA?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [DHI-YCBE-PAOZ-TGDT-P3KL Parsing deeply nested JSON structures can exceed Go's stack limit, and decrypting a ciphertext with A128CBC-HS256…](https://vulners.com/osv_dhi/OSV:DHI-YCBE-PAOZ-TGDT-P3KL?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for Code Injection in Microsoft](https://vulners.com/githubexploit/2BC53D74-BFA4-5666-8B58-3082A104F758?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for Code Injection in Microsoft](https://vulners.com/githubexploit/3B442C9D-7107-582C-8E33-8156D44FE5CE?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for Code Injection in Microsoft](https://vulners.com/githubexploit/CA90E194-32C1-543A-8AA4-005DFD97170F?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for CVE-2026-137827](https://vulners.com/githubexploit/841F0AE0-5C72-5022-B0EC-7BD806FDDA5D?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Exploit for CVE-2026-97034](https://vulners.com/githubexploit/8D1B4A6A-A4EB-510F-9FAB-77C73AF55806?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for CVE-2026-98260](https://vulners.com/githubexploit/65B95B2F-6D4C-5B55-AA37-81449D683A99?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [gdm: gdm: Local privilege escalation via crafted environment variable during session reauthentication](https://vulners.com/redhat/RHSA-2026:112866-CVE-2026-133445?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [iis-sentinel](https://vulners.com/githubexploit/8539CCE4-D23E-59FF-A026-1F004DABC0A3?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Important: Red Hat Security Advisory: gdm security, bug fix, and enhancement update](https://vulners.com/redhat/RHSA-2026:112866?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [MAL-2026-21756 Malicious code in databse-json (npm)](https://vulners.com/osv_mal/OSV:MAL-2026-21756?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws](https://vulners.com/thn/THN:DA090DA786C3CDE8E925DF63133536CE?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -346,7 +361,10 @@
   - [Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans](https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/)
   - [The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model](https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/)
 - 不安全
+  - [Cloudflare 1.1.1.1/1.0.0.1宣布封禁比利时 从1月2日起不再为比利时用户提供DNS查询](https://buaq.net/go-460638.html)
   - [enclave](https://buaq.net/go-460617.html)
+  - [PDW Pager Decoder Revived with Direct RTL-SDR Support, Plus a Native ADS-B Desktop App for Windows](https://buaq.net/go-460635.html)
+  - [赛博领鸡蛋：1年免费 .cv 顶级域名](https://buaq.net/go-460636.html)
 - 博客
   - [algorithm: OID(1.2.840.113549.1.1.1) 解析](https://dyrnq.com/algorithm-oid1-2-840-113549-1-1-1-%e8%a7%a3%e6%9e%90/)
 - 爱范儿
