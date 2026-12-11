@@ -2,6 +2,8 @@
 
 - 2Libra
   - [【💰】半夜深思](https://2libra.com/post/personal-life/zxokaex)
+  - [【💰】报销拖了一年终于下来了](https://2libra.com/post/office-life/gADWQlO)
+  - [感觉自己无法控制的想达成目标。](https://2libra.com/post/forum-function/4LuFSlA)
 - 404 Media
   - [PSA: 404 Media Hoodies & DOOM Code Shirts Back in Stock](https://www.404media.co/psa-404-media-hoodies-doom-code-shirts-back-in-stock/)
   - [The Horsemen of the Attention Economy Apocalypse Want You Hooked on an Endless AI Slop Scroll](https://www.404media.co/perfect-intelligent-media/)
@@ -27,7 +29,9 @@
   - [Ethereum considers consensus overhaul in race against quantum threats](https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express](https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Ledger users warned of potential Bitcoin Taproot security flaw](https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Nasdaq steps up tokenization push with plans for 2027 stock trading venue](https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading](https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [US inflation holds at 3.7%, offers little relief for battered crypto markets](https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [US regulators push ahead with crypto rules before Democrats take control](https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
@@ -52,6 +56,7 @@
 - Fidelis Security
   - [After-Hours Threat Detection: How Enterprises Can Detect Threats When SOC is Short-Staffed](https://fidelissecurity.com/threatgeek/xdr-security/continuous-threat-detection-when-soc-is-short-staffed/)
 - Hacker News Frontpage
+  - [Artex: AI autonomous penetration testing system](https://github.com/BaaRai/ARTEX)
   - [Bring Back Netbooks Please](https://jetgirl.art/bring-back-netbooks-please/)
   - [CSS Wrapped 2026](https://developer.chrome.com/blog/css-wrapped-2026)
   - [DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO](https://maccus.fr/en/deepseek-ipo-250-billion/)
@@ -99,6 +104,7 @@
   - [It shouldn’t be this easy to launch an online smear campaign](https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/)
   - [Meta adds paid plan to Edits with more storage and higher AI limits](https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/)
   - [Muse now integrates with Adobe, HubSpot, and more business platforms](https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/)
+  - [Nvidia’s stock gives back its Huang bump entirely](https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/)
   - [Rocket Money promised subscription savings. Now it’s paying $27.5M to settle FTC claims](https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/)
   - [Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman](https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/)
   - [StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4](https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/)
@@ -122,6 +128,7 @@
   - [Microsoft’s 25th anniversary Xbox Series X is available by invite again](https://www.theverge.com/gadgets/1053737/xbox-series-x-x25-25th-anniversary-translucent-console-invite-restock-availability)
   - [Sony’s XM4C headphones are cheaper now than they were on Black Friday](https://www.theverge.com/gadgets/1053471/sony-wh-1000xm4c-noise-canceling-headphones-deal-sale)
   - [The FCC has failed to whack DJI’s latest mole](https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban)
+  - [The Game Awards 2026: All the biggest news and trailers](https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements)
   - [YouTube is launching a new hub that’s all about books](https://www.theverge.com/streaming/1053585/youtube-books-section-launch)
 - Vulners.com RSS Feed
   - [CVE-2026-103945 Unbounded retention of out-of-order TCP segments in GRUB2 leads to pre-OS denial of service](https://vulners.com/cve/CVE-2026-103945?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -329,3 +336,7 @@
   - [Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee](https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/)
   - [Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans](https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/)
   - [The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model](https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/)
+- 不安全
+  - [enclave](https://buaq.net/go-460617.html)
+- 爱范儿
+  - [早报｜明年全球手机出货或跌破10亿部/苹果靠MacBook Neo登顶美国PC榜/GTA6获IGN年度游戏](https://www.ifanr.com/1700325?utm_source=rss&utm_medium=rss&utm_campaign)
