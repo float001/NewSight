@@ -55,12 +55,15 @@
   - [Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading](https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [US inflation holds at 3.7%, offers little relief for battered crypto markets](https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [US regulators push ahead with crypto rules before Democrats take control](https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Washington state judge rules Coinbase staking is not a security](https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
   - [83 Crypto Firms Sign Post-Quantum Pledge, Set No Deadline](https://www.cyberkendra.com/2026/12/crypto-firms-post-quantum-letter-blockchain-association.html)
   - [Citrix Patches 12 NetScaler Flaws, Including Critical Bugs That Could Enable RCE](https://www.cyberkendra.com/2026/12/citrix-netscaler-cve-2026-141110-patched.html)
   - [Microsoft Releases Exchange Server SE CU1 — New Product Key Required, TLS 1.3 On by Default](https://www.cyberkendra.com/2026/12/exchange-server-se-cu1-released.html)
 - CyberNews
   - [Brave gives AI-weary search users an alternative with answers switched off](https://cybernews.com/news/brave-search-ai-free-safe-search-options/)
+  - [Eurojust launches hub to speed up cross-border data requests](https://cybernews.com/news/eurojust-evidence-hub-cross-border-digital-data/)
+  - [Portugal mega-leak claimed: entire population records offered for sale, including IDs and phone numbers](https://cybernews.com/security/portugal-population-data-leak-investigation/)
   - [US Cyber Command networks hit by “foreign adversary”](https://cybernews.com/security/us-cyber-command-networks-under-attack-by-foreign-adversary/)
 - daringfireball.net
   - [Flyrail — New (Pre-Release) Font by Dan Cederholm](https://simplebits.com/n/flyrail-pre-release/)
@@ -121,11 +124,14 @@
   - [Software factories should have a low output volume](https://seangoedecke.com/software-factories-should-have-a-low-output-volume/)
 - Sec-News 安全文摘
   - [h2oodwink: RCE in Apache httpd](https://govuln.com/news/url/rmdd)
+- Securelist
+  - [How we use ML tools to detect lateral movement](https://securelist.com/ml-algorithm-for-detecting-lateral-movement/122219/)
 - simonwillison.net
   - [sqlite-utils 4.3](https://simonwillison.net/2026/Dec/10/sqlite-utils/)
   - [sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)](https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/)
   - [Unpatched critical vulnerabilities in orjson](https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/)
 - Sploitus.com Exploits RSS Feed
+  - [ARTEX-CN-Mirror exploit](https://sploitus.com/exploit?id=9A8F6B89-9E7B-5990-A245-592D65809D67&utm_source=rss&utm_medium=rss)
   - [CVE-2026-142748-CVE-2026-105519-IIS-audit exploit](https://sploitus.com/exploit?id=227F4632-D631-576A-B74A-6CF93E2F3D88&utm_source=rss&utm_medium=rss)
   - [Exploit for Code Injection in Microsoft](https://sploitus.com/exploit?id=1AE5BD52-395C-5B92-86A5-71EFE5ADE610&utm_source=rss&utm_medium=rss)
   - [Exploit for Code Injection in Microsoft](https://sploitus.com/exploit?id=65B549BE-68C4-53A7-A35E-33BB8AA48472&utm_source=rss&utm_medium=rss)
@@ -133,6 +139,7 @@
   - [Exploit for CVE-2026-105519](https://sploitus.com/exploit?id=8379C3E8-1DB7-539E-8CFD-2165D6B2E085&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-105519](https://sploitus.com/exploit?id=C27005AC-AEDE-533B-A17A-F69D5D4E8EF9&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-145705](https://sploitus.com/exploit?id=51012E52-B37D-57FF-94A8-29F34E3D6ED9&utm_source=rss&utm_medium=rss)
+  - [自动化安全评估系统 exploit](https://sploitus.com/exploit?id=2B8116D6-1115-5EB7-92AC-CFC9D68220B6&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [AI agent Instinct rolls out its own app ahead of WhatsApp removal](https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/)
   - [AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise](https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/)
@@ -157,6 +164,7 @@
   - [Bitcoin long liquidations near $10 billion in Q4, second-highest on record](https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274)
   - [Cagney’s Navra says investors bought and financed AAA-rated onchain bonds in Figure’s $261M HELOC deal](https://www.theblock.co/news/defi/2026-12-10-navra-figure-aaa-onchain-heloc-bonds-custody-financing-454237)
   - [Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says](https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252)
+  - [FDIC board approves final rule implementing GENIUS Act for payment stablecoins](https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693)
   - [Japanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value](https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689)
   - [Maxine Waters retakes House Financial Services lead as Democrats eye crypto scrutiny: reports](https://www.theblock.co/news/regulation/2026-12-10-maxine-waters-retakes-house-financial-services-lead-democrats-eye-crypto-scrutiny-reports-454256)
   - [Strategy and Strive executives say Bitcoin’s quantum threat is overblown: StoneX](https://www.theblock.co/news/markets/2026-12-10-strategy-strive-executives-bitcoin-quantum-threat-overblown-stonex-454239)
@@ -179,6 +187,7 @@
   - [The next BioShock is a new shooter called Memento Mori](https://www.theverge.com/games/1054313/bioshock-memento-mori-remake)
   - [YouTube is launching a new hub that’s all about books](https://www.theverge.com/streaming/1053585/youtube-books-section-launch)
 - Vulners.com RSS Feed
+  - [ARTEX-CN-Mirror](https://vulners.com/gitee/9A8F6B89-9E7B-5990-A245-592D65809D67?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-103945 Unbounded retention of out-of-order TCP segments in GRUB2 leads to pre-OS denial of service](https://vulners.com/cve/CVE-2026-103945?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-103945 Unbounded retention of out-of-order TCP segments in GRUB2 leads to pre-OS denial of service](https://vulners.com/cvelist/CVELIST:CVE-2026-103945?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-104481](https://vulners.com/nvd/NVD:CVE-2026-104481?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -441,6 +450,7 @@
   - [WordPress WP Directory Kit plugin <= 1.6.5 - Unauthenticated Local File Inclusion vulnerability](https://vulners.com/patchstack/PATCHSTACK:6C0E4AD49F857CB39E93BB8AF949B2E9?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [WordPress WP fail2ban – Advanced Security plugin <= 5.4.2 - Unauthenticated Stored Cross-Site Scripting vulnerability](https://vulners.com/patchstack/PATCHSTACK:2CBD2FB0BD56A189A8BACF33320D81CB?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [WordPress WP Photo Album Plus plugin <= 9.3.08.001 - Unauthenticated Stored Cross-Site Scripting vulnerability](https://vulners.com/patchstack/PATCHSTACK:E61B1146383E49A80F2733EFAE3D074A?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [自动化安全评估系统](https://vulners.com/gitee/2B8116D6-1115-5EB7-92AC-CFC9D68220B6?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
   - [Acer Promo Codes: 40% Off](https://www.wired.com/story/acer-promo-code/)
   - [AirDoctor Coupon Codes: 40% Off | December 2026](https://www.wired.com/story/airdoctor-coupon-code/)
@@ -475,6 +485,7 @@
   - [algorithm: OID(1.2.840.113549.1.1.1) 解析](https://dyrnq.com/algorithm-oid1-2-840-113549-1-1-1-%e8%a7%a3%e6%9e%90/)
   - [机场列表](https://dyrnq.com/%e6%9c%ba%e5%9c%ba%e5%88%97%e8%a1%a8/)
 - 奇客Solidot–传递最新科技情报
+  - [一高危 Windows 漏洞正被大规模利用](https://www.solidot.org/story?sid=86144)
   - [亚马逊原住民 750 年前就会制作面包](https://www.solidot.org/story?sid=86139)
   - [旅行者 1 号恢复发送工程数据](https://www.solidot.org/story?sid=86143)
   - [时代杂志年度人物是 Dario Amodei](https://www.solidot.org/story?sid=86141)
@@ -484,4 +495,5 @@
   - [TGA 2026 汇总：《逆转裁判》十年归来，GTA 6 领跑诸神之战](https://www.ifanr.com/1700415?utm_source=rss&utm_medium=rss&utm_campaign)
   - [把六个座位换成六个气缸，宝马 M240i 才是「理想的家」](https://www.ifanr.com/1700562?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜明年全球手机出货或跌破10亿部/苹果靠MacBook Neo登顶美国PC榜/GTA6获IGN年度游戏](https://www.ifanr.com/1700325?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [老板的需求比战斗机还难追，珠海航展 AI 干活，我看飞机](https://www.ifanr.com/1700537?utm_source=rss&utm_medium=rss&utm_campaign)
   - [预售价 33.98 万元！标配线控底盘，但智己 LS9 2.0 不只想做一辆好开的车](https://www.ifanr.com/1700384?utm_source=rss&utm_medium=rss&utm_campaign)
