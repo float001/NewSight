@@ -4,7 +4,9 @@
   - [Arizona County Approved Elon Musk’s $50 Billion Data Center After 9 Hour Meeting](https://www.404media.co/arizona-county-approved-elon-musks-50-billion-data-center-after-9-hour-meeting/)
   - [Nothing burgers on the menu](https://www.404media.co/nothing-burgers-on-the-menu/)
 - Ars Technica
+  - [CDC finally reports all measles deaths after RFK Jr. deleted some from data](https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/)
   - [myQ revises terms of service after seeking “irrevocable” rights to users’ footage](https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/)
+  - [Noise complaints soar as delivery drones reach more US cities, FAA data shows](https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/)
   - [Want to avoid mosquito bites? Skip the beer and sleep alone.](https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/)
   - [Why I didn’t miss CarPlay while driving the Rivian R2](https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/)
 - ByteByteGo
@@ -13,6 +15,7 @@
   - [$30 Billion in Quantum-Vulnerable Bitcoin Moved to Safer Addresses Since AI Warning](https://www.chainalysis.com/blog/quantum-vulnerable-bitcoin-addresses-december-2026/)
 - CoinTelegraph
   - [Bitcoin eyes $45K as oil tumbles, tech stocks rebound](https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Ledger finds seven more apps affected by private key vulnerability](https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
   - [Google Builds Post-Quantum Security Into Android From the Chip Up, but Network Protection Has No Date](https://www.cyberkendra.com/2026/12/android-post-quantum-security-pixel-11-play-signing.html)
 - darkreading
@@ -43,12 +46,17 @@
   - [Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition](https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762)
 - The Decoder
   - [Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code](https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/)
+  - [Midjourney is back with a major V9 update to its AI image generator](https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/)
+  - [Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029](https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/)
   - [OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load](https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/)
 - The Verge
+  - [Amazon’s newest Kindles just received their first big discount](https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale)
+  - [Harley-Davidson&#8217;s electric motorcycle spin-off LiveWire filed for bankruptcy](https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy)
   - [Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue](https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google)
   - [Netflix is reportedly paying up to $4 billion to stream the next two World Cups](https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal)
   - [OpenAI says GPT-6.3 Astra now natively understands video and audio](https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra)
   - [Repairing Snap’s Specs AR glasses won’t be easy, iFixit’s teardown finds](https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue)
+  - [Resident Evil Requiem is half off for the first time for a few more hours](https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox)
   - [Sneaking a warrantless wiretapping extension into Congress failed — for now](https://www.theverge.com/policy/1053262/fisa-section-702-ndaa)
   - [This is Microsoft’s new Windows 11 wallpaper](https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper)
 - Vulners.com RSS Feed
@@ -116,5 +124,6 @@
 - wheresyoured.at
   - [Premium: Did SoftBank Work With Alice Huang?](https://www.wheresyoured.at/premium-did-softbank-work-with-alice-huang/)
 - Wired
+  - [Here’s How to Observe the Andromeda Galaxy This Weekend](https://www.wired.com/story/heres-how-to-observe-the-andromeda-galaxy-this-weekend/)
   - [It’s Time for Nvidia to Grow Up—For Better or Worse](https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/)
   - [What Counts As a Measles Death?](https://www.wired.com/story/what-counts-as-a-measles-death/)
