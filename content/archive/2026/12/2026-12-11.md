@@ -69,6 +69,8 @@
   - [Sharing Isn't Caring: Break One System, Chill a Whole Industry](https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk)
 - Data Breach
   - [Nestlé confirms data breach after two hacking groups claim to have stolen nearly one million records](https://securityaffairs.com/205204/data-breach/nestle-confirms-data-breach-after-two-hacking-groups-claim-to-have-stolen-nearly-one-million-records.html)
+- defend.network
+  - [Fortinet FortiManager, PAN-OS exploited; Nestlé breach](https://defend.network/briefings/fortinet-fortimanager-pan-os-exploited-nestle-breach-2026-12-11.html)
 - Emergent Minds | paddo.dev
   - [AI Found the Door. It Didn't Leave It Open: Woolworths, Australia Post and the AI Scapegoat](https://paddo.dev/blog/ai-found-the-door/)
 - Fidelis Security
@@ -123,6 +125,7 @@
 - TechCrunch
   - [AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise](https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/)
   - [Allstate’s website is down again, while agents complain of continued outages](https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/)
+  - [Ex-special forces founders raise $24.5M to bring military tactics to disasters](https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/)
   - [FBI data breach exposed personal information of 100,000 people, lawmaker says](https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/)
   - [Gemini in Chrome can now automatically apply saved AI skills](https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/)
   - [Google engineer resigns over ‘reckless pace of AI development’](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/)
@@ -167,9 +170,13 @@
   - [CVE-2026-103945 Unbounded retention of out-of-order TCP segments in GRUB2 leads to pre-OS denial of service](https://vulners.com/cvelist/CVELIST:CVE-2026-103945?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-104481](https://vulners.com/nvd/NVD:CVE-2026-104481?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-107766](https://vulners.com/cve/CVE-2026-107766?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-110929](https://vulners.com/nvd/NVD:CVE-2026-110929?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-115254](https://vulners.com/nvd/NVD:CVE-2026-115254?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-115945](https://vulners.com/nvd/NVD:CVE-2026-115945?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-119082](https://vulners.com/cve/CVE-2026-119082?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-120480](https://vulners.com/cve/CVE-2026-120480?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-121845](https://vulners.com/nvd/NVD:CVE-2026-121845?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-121846](https://vulners.com/nvd/NVD:CVE-2026-121846?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-125010](https://vulners.com/cve/CVE-2026-125010?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-128110](https://vulners.com/cve/CVE-2026-128110?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-133966 Elessi - WooCommerce AJAX WordPress Theme - RTL support <= 6.6.4.2 - Unauthenticated Arbitrary File Upload via 'ns_image_upload' File Upload](https://vulners.com/cve/CVE-2026-133966?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -269,6 +276,7 @@
   - [CVE-2026-149972 Ryot before 10.6.0 SSRF via Notification Platform base_url](https://vulners.com/cve/CVE-2026-149972?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-149972 Ryot before 10.6.0 SSRF via Notification Platform base_url](https://vulners.com/cvelist/CVELIST:CVE-2026-149972?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-16795](https://vulners.com/cve/CVE-2026-16795?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-16795](https://vulners.com/nvd/NVD:CVE-2026-16795?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-28731](https://vulners.com/redhatcve/RH:CVE-2026-28731?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-3420](https://vulners.com/cve/CVE-2026-3420?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-39913 IRAD Inteli RIS Unauthenticated Patient Medical Record Disclosure via Missing Session Validation](https://vulners.com/cvelist/CVELIST:CVE-2026-39913?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -350,6 +358,9 @@
   - [Important: Red Hat Security Advisory: gdm security, bug fix, and enhancement update](https://vulners.com/redhat/RHSA-2026:112866?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [MAL-2026-21756 Malicious code in databse-json (npm)](https://vulners.com/osv_mal/OSV:MAL-2026-21756?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws](https://vulners.com/thn/THN:DA090DA786C3CDE8E925DF63133536CE?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [RLSA-2026:112618 Important: .NET 11.0 security, bug fix, and enhancement update](https://vulners.com/osv_rlsa/OSV:RLSA-2026:112618?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [RLSA-2026:112621 Important: .NET 10.0 security, bug fix, and enhancement update](https://vulners.com/osv_rlsa/OSV:RLSA-2026:112621?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [RLSA-2026:112863 Important: gdm security update](https://vulners.com/osv_rlsa/OSV:RLSA-2026:112863?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [WordPress Access Governance for WordPress (aka AAM) plugin <= 7.0.11 - Authenticated (Contributor+) Local PHP File Inclusion vulnerability](https://vulners.com/patchstack/PATCHSTACK:EBAC80D5125B37E8A2F9CA9B5E61F027?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [WordPress Admin Columns plugin <= 7.1.8 - Authenticated (Subscriber+) Stored Cross-Site Scripting vulnerability](https://vulners.com/patchstack/PATCHSTACK:EDCDA0C5ABE59AF38242141105556633?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [WordPress Advanced Forms for ACF plugin <= 1.9.3.9 - Unauthenticated Stored Cross-Site Scripting vulnerability](https://vulners.com/patchstack/PATCHSTACK:BC548676F29231C1B56C350E159F862B?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -403,6 +414,8 @@
 - 博客
   - [algorithm: OID(1.2.840.113549.1.1.1) 解析](https://dyrnq.com/algorithm-oid1-2-840-113549-1-1-1-%e8%a7%a3%e6%9e%90/)
   - [机场列表](https://dyrnq.com/%e6%9c%ba%e5%9c%ba%e5%88%97%e8%a1%a8/)
+- 奇客Solidot–传递最新科技情报
+  - [亚马逊原住民 750 年前就会制作面包](https://www.solidot.org/story?sid=86139)
 - 爱范儿
   - [TGA 2026 汇总：《逆转裁判》十年归来，GTA 6 领跑诸神之战](https://www.ifanr.com/1700415?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜明年全球手机出货或跌破10亿部/苹果靠MacBook Neo登顶美国PC榜/GTA6获IGN年度游戏](https://www.ifanr.com/1700325?utm_source=rss&utm_medium=rss&utm_campaign)
