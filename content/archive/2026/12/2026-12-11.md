@@ -15,7 +15,9 @@
   - [感觉自己无法控制的想达成目标。](https://2libra.com/post/forum-function/4LuFSlA)
   - [昨天问了 AI 这个问题，差点给我整哭了，因为用了好几年的 gpt 网页聊天是一直都在用，询问你用的最多的 Ai](https://2libra.com/post/ai-emotion-guard/_ZBPfjq)
   - [有推荐好用的护手霜吗](https://2libra.com/post/recommendations/OYXiqOF)
+  - [线下购买时太快下单，容易出岔子。](https://2libra.com/post/small-things/GBQeBgZ)
   - [还差 20 积分升 9 级了](https://2libra.com/post/forum-function/GUacIlS)
+  - [逆向一个 chrome 插件都需要什么](https://2libra.com/post/reverse-engineering/Eo5Eb22)
   - [金币](https://2libra.com/post/forum-function/9x1NcLZ)
 - 404 Media
   - [PSA: 404 Media Hoodies & DOOM Code Shirts Back in Stock](https://www.404media.co/psa-404-media-hoodies-doom-code-shirts-back-in-stock/)
@@ -36,6 +38,7 @@
 - ByteByteGo
   - [The Full Spectrum Of Data Consistency Models](https://blog.bytebytego.com/p/the-full-spectrum-of-data-consistency)
 - CoinTelegraph
+  - [Anthropic warns it may be unable to stop AI from deploying itself](https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Aptos Labs names new CTO to lead post-quantum push](https://cointelegraph.com/news/aptos-labs-taps-founding-engineer-as-cto-to-lead-post-quantum-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets](https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Coinbase sets January deadline for Bitcoin quantum security upgrades](https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -84,6 +87,9 @@
   - [Private equity is making pet care worse, vets and owners say](https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care)
   - [The Vulnerability Flood Is 40 Years of Technical Debt by Gene Spafford [pdf]](https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf)
   - [Visualizing Code Helps a Lot](https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot)
+- HackerNews
+  - [Microsoft 发布紧急补丁，修复遭在野利用的新 IIS 零日漏洞](http://0.0.0.0:8080/post/65023)
+  - [暴露的 ransomware 服务器揭示 238 台 FortiGate 防火墙遭入侵](http://0.0.0.0:8080/post/65024)
 - HackerNoon
   - [Beyond Data Pipelines: What You Need to Know](https://hackernoon.com/beyond-data-pipelines-what-you-need-to-know?source=rss)
   - [How a Bank Connection Powers Everything VANSi Does](https://hackernoon.com/how-a-bank-connection-powers-everything-vansi-does?source=rss)
@@ -96,6 +102,7 @@
   - [Best Security Platforms for SOC Analyst Productivity and Response](https://kalilinuxtutorials.com/best-security-platforms-for-soc-analyst-productivity-and-response/)
 - rtl-sdr.com
   - [PDW Pager Decoder Revived with Direct RTL-SDR Support, Plus a Native ADS-B Desktop App for Windows](https://www.rtl-sdr.com/pdw-pager-decoder-revived-with-direct-rtl-sdr-support-plus-a-native-ads-b-desktop-app-for-windows/)
+  - [SDR-Receiver Updated to V1.22: Adds Radiosonde Decoder and a Much Faster Scanner for macOS](https://www.rtl-sdr.com/sdr-receiver-updated-to-v1-22-adds-radiosonde-decoder-and-a-much-faster-scanner-for-macos/)
 - seangoedecke.com
   - [Software factories should have a low output volume](https://seangoedecke.com/software-factories-should-have-a-low-output-volume/)
 - Sec-News 安全文摘
