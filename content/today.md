@@ -17,6 +17,7 @@
   - [有推荐好用的护手霜吗](https://2libra.com/post/recommendations/OYXiqOF)
   - [有没有各大自媒体数据分析工具？比如小红书、今日头条等。](https://2libra.com/post/recommendations/4FRWHMn)
   - [线下购买时太快下单，容易出岔子。](https://2libra.com/post/small-things/GBQeBgZ)
+  - [该死的 java 崽](https://2libra.com/post/backend/h3KDe1x)
   - [还差 20 积分升 9 级了](https://2libra.com/post/forum-function/GUacIlS)
   - [逆向一个 chrome 插件都需要什么](https://2libra.com/post/reverse-engineering/Eo5Eb22)
   - [金币](https://2libra.com/post/forum-function/9x1NcLZ)
@@ -41,6 +42,7 @@
 - CoinTelegraph
   - [Anthropic warns it may be unable to stop AI from deploying itself](https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Aptos Labs names new CTO to lead post-quantum push](https://cointelegraph.com/news/aptos-labs-taps-founding-engineer-as-cto-to-lead-post-quantum-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Bitcoin extends losses as AI financing fears hit Asian stocks](https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets](https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Coinbase sets January deadline for Bitcoin quantum security upgrades](https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Ethereum considers consensus overhaul in race against quantum threats](https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -56,6 +58,8 @@
   - [83 Crypto Firms Sign Post-Quantum Pledge, Set No Deadline](https://www.cyberkendra.com/2026/12/crypto-firms-post-quantum-letter-blockchain-association.html)
   - [Citrix Patches 12 NetScaler Flaws, Including Critical Bugs That Could Enable RCE](https://www.cyberkendra.com/2026/12/citrix-netscaler-cve-2026-141110-patched.html)
   - [Microsoft Releases Exchange Server SE CU1 — New Product Key Required, TLS 1.3 On by Default](https://www.cyberkendra.com/2026/12/exchange-server-se-cu1-released.html)
+- CyberNews
+  - [Brave gives AI-weary search users an alternative with answers switched off](https://cybernews.com/news/brave-search-ai-free-safe-search-options/)
 - daringfireball.net
   - [Flyrail — New (Pre-Release) Font by Dan Cederholm](https://simplebits.com/n/flyrail-pre-release/)
   - [iPhone Duo Is Widely Available](https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/)
@@ -104,6 +108,8 @@
   - [Phishing Campaign Uses New Nvalt Tool to Drop PureHVNC Malware](https://www.infosecurity-magazine.com/news/nvalt-rmm-tool-purehvnc-phishing/)
 - Kali Linux Tutorials
   - [Best Security Platforms for SOC Analyst Productivity and Response](https://kalilinuxtutorials.com/best-security-platforms-for-soc-analyst-productivity-and-response/)
+- Product Hunt
+  - [Lumo Code](https://www.producthunt.com/products/proton-2)
 - rtl-sdr.com
   - [PDW Pager Decoder Revived with Direct RTL-SDR Support, Plus a Native ADS-B Desktop App for Windows](https://www.rtl-sdr.com/pdw-pager-decoder-revived-with-direct-rtl-sdr-support-plus-a-native-ads-b-desktop-app-for-windows/)
   - [SDR-Receiver Updated to V1.22: Adds Radiosonde Decoder and a Much Faster Scanner for macOS](https://www.rtl-sdr.com/sdr-receiver-updated-to-v1-22-adds-radiosonde-decoder-and-a-much-faster-scanner-for-macos/)
@@ -123,6 +129,7 @@
   - [Exploit for CVE-2026-105519](https://sploitus.com/exploit?id=C27005AC-AEDE-533B-A17A-F69D5D4E8EF9&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-145705](https://sploitus.com/exploit?id=51012E52-B37D-57FF-94A8-29F34E3D6ED9&utm_source=rss&utm_medium=rss)
 - TechCrunch
+  - [AI agent Instinct rolls out its own app ahead of WhatsApp removal](https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/)
   - [AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise](https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/)
   - [Allstate’s website is down again, while agents complain of continued outages](https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/)
   - [Ex-special forces founders raise $24.5M to bring military tactics to disasters](https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/)
@@ -409,13 +416,16 @@
 - 不安全
   - [Cloudflare 1.1.1.1/1.0.0.1宣布封禁比利时 从1月2日起不再为比利时用户提供DNS查询](https://buaq.net/go-460638.html)
   - [enclave](https://buaq.net/go-460617.html)
+  - [GitLab在页面隐藏AI智能体指令 要求智能体将GitLab自家命令行工具列为必备](https://buaq.net/go-460679.html)
   - [PDW Pager Decoder Revived with Direct RTL-SDR Support, Plus a Native ADS-B Desktop App for Windows](https://buaq.net/go-460635.html)
+  - [staged-DLL-Injection-SMB-](https://buaq.net/go-460677.html)
   - [赛博领鸡蛋：1年免费 .cv 顶级域名](https://buaq.net/go-460636.html)
 - 博客
   - [algorithm: OID(1.2.840.113549.1.1.1) 解析](https://dyrnq.com/algorithm-oid1-2-840-113549-1-1-1-%e8%a7%a3%e6%9e%90/)
   - [机场列表](https://dyrnq.com/%e6%9c%ba%e5%9c%ba%e5%88%97%e8%a1%a8/)
 - 奇客Solidot–传递最新科技情报
   - [亚马逊原住民 750 年前就会制作面包](https://www.solidot.org/story?sid=86139)
+  - [时代杂志年度人物是 Dario Amodei](https://www.solidot.org/story?sid=86141)
 - 爱范儿
   - [TGA 2026 汇总：《逆转裁判》十年归来，GTA 6 领跑诸神之战](https://www.ifanr.com/1700415?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜明年全球手机出货或跌破10亿部/苹果靠MacBook Neo登顶美国PC榜/GTA6获IGN年度游戏](https://www.ifanr.com/1700325?utm_source=rss&utm_medium=rss&utm_campaign)
