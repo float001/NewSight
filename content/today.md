@@ -6,6 +6,7 @@
   - [有比这个更离谱的吗](https://2libra.com/post/social-observation/xWVRTvQ)
 - 404 Media
   - [Arizona County Approved Elon Musk’s $50 Billion Data Center After 9 Hour Meeting](https://www.404media.co/arizona-county-approved-elon-musks-50-billion-data-center-after-9-hour-meeting/)
+  - [Just Like Us: Baboons Love to Play Games on Touchscreens, Scientists Discover](https://www.404media.co/just-like-us-baboons-love-to-play-games-on-touchscreens-scientists-discover/)
   - [Nothing burgers on the menu](https://www.404media.co/nothing-burgers-on-the-menu/)
 - Ars Technica
   - [Ars is looking to hire a senior AI reporter—apply if that's you!](https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/)
@@ -27,6 +28,7 @@
   - [$30 Billion in Quantum-Vulnerable Bitcoin Moved to Safer Addresses Since AI Warning](https://www.chainalysis.com/blog/quantum-vulnerable-bitcoin-addresses-december-2026/)
 - CoinTelegraph
   - [Bitcoin eyes $45K as oil tumbles, tech stocks rebound](https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Coinbase chief Armstrong says crypto will become preferred currency of AI](https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says](https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Ledger finds seven more apps affected by private key vulnerability](https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -92,6 +94,7 @@
   - [OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO](https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/)
   - [OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load](https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/)
 - The Verge
+  - [AI fan films have none of their low-budget predecessors’ human charm](https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman)
   - [Amazon’s newest Kindles just received their first big discount](https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale)
   - [Google’s SynthID Detector is checking for C2PA metadata now](https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video)
   - [Harley-Davidson&#8217;s electric motorcycle spin-off LiveWire filed for bankruptcy](https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy)
@@ -426,11 +429,13 @@
   - [Reebok Discount Code: 15% Off: December 2026](https://www.wired.com/story/reebok-discount-code/)
   - [Sportsman's Warehouse Promo Code: Save in December 2026](https://www.wired.com/story/sportsmans-warehouse-promo-code/)
   - [Staples Promo Codes 40% Off in December 2026](https://www.wired.com/story/staples-promo-codes/)
+  - [The Arctic Gets a Failing Report Card for 2026](https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/)
   - [Uber Eats Promo Codes: $15 Off│December 2026](https://www.wired.com/story/uber-eats-promo-code/)
   - [Walgreens Photo Coupons: Up to 70% Off This December 2026](https://www.wired.com/story/walgreens-photo-coupon/)
   - [We-Vibe Discount Codes and Deals: Up to 60% Off](https://www.wired.com/story/we-vibe-discount-code/)
   - [What Counts As a Measles Death?](https://www.wired.com/story/what-counts-as-a-measles-death/)
   - [WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works](https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/)
+  - [‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion](https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/)
 - 不安全
   - [NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access](https://buaq.net/go-460938.html)
   - [时代杂志披露A社达里奥阿莫迪离开百度经过 与吴恩达产生争论后被辞退](https://buaq.net/go-460872.html)
