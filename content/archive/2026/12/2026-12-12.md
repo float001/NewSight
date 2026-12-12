@@ -62,6 +62,7 @@
   - [CVE-2026-142748-NemesIIS exploit](https://sploitus.com/exploit?id=5912BABF-9FE7-571A-B4C2-E0D598D3DE84&utm_source=rss&utm_medium=rss)
   - [Exploit for Code Injection in Microsoft](https://sploitus.com/exploit?id=A70B0D49-72A3-5BE0-B612-71FDA6B4BCEB&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-67532](https://sploitus.com/exploit?id=4855413B-9FAB-5AB3-8C65-F6CADF05773C&utm_source=rss&utm_medium=rss)
+  - [Exploit for Integer Overflow or Wraparound in Gnu Glibc](https://sploitus.com/exploit?id=569D8E09-806E-5FEF-AA5D-A88DF9A88845&utm_source=rss&utm_medium=rss)
   - [hunt-packs exploit](https://sploitus.com/exploit?id=583177F4-BA30-57F2-9656-F70CEB40C3C9&utm_source=rss&utm_medium=rss)
   - [kashif exploit](https://sploitus.com/exploit?id=2010E4EA-CB16-5921-9E5A-2B22475BDB87&utm_source=rss&utm_medium=rss)
   - [NemesIIS-CVE-2026-142748 exploit](https://sploitus.com/exploit?id=B0C5A798-6FE4-5950-8EEC-E4C797656A12&utm_source=rss&utm_medium=rss)
@@ -364,6 +365,7 @@
 - 不安全
   - [时代杂志披露A社达里奥阿莫迪离开百度经过 与吴恩达产生争论后被辞退](https://buaq.net/go-460872.html)
 - 博客
+  - [systemd linger](https://dyrnq.com/systemd-linger/)
   - [唐朝的十二卫和神策军](https://dyrnq.com/%e5%94%90%e6%9c%9d%e7%9a%84%e5%8d%81%e4%ba%8c%e5%8d%ab%e5%92%8c%e7%a5%9e%e7%ad%96%e5%86%9b/)
   - [唐朝的折冲都尉和节度使](https://dyrnq.com/%e5%94%90%e6%9c%9d%e7%9a%84%e6%8a%98%e5%86%b2%e9%83%bd%e5%b0%89%e5%92%8c%e8%8a%82%e5%ba%a6%e4%bd%bf/)
 - 嘶吼
