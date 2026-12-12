@@ -4,27 +4,58 @@
   - [Muse 最新安装包（含多款多账号独立环境登录软件）](https://2libra.com/post/ai-companies/o1A8pCt)
 - ByteByteGo
   - [EP236: 9 Popular MCP Servers Every Engineer Should Know](https://blog.bytebytego.com/p/ep236-9-popular-mcp-servers-every)
+- daringfireball.net
+  - [Original 2007 iPhone OS 1.0, Emulated on the Web](https://2007.mobile/)
+- Hacker News Frontpage
+  - [OpenAI proves the abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
 - PortSwigger Research
   - [Pwned as intended: weaponizing documentation at scale](https://portswigger.net/research/pwned-as-intended)
 - Sploitus.com Exploits RSS Feed
   - [Exploit for Code Injection in Microsoft](https://sploitus.com/exploit?id=3F28EE41-3C40-5197-8F63-9264C98EBA40&utm_source=rss&utm_medium=rss)
   - [Exploit for Code Injection in Microsoft](https://sploitus.com/exploit?id=CDDF5720-F9FF-545A-84E9-388FDDA4FDF5&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-118368](https://sploitus.com/exploit?id=26F7721C-0CBE-5A23-B9FF-0EF50BAD0649&utm_source=rss&utm_medium=rss)
+  - [Exploit for Improper Resolution of Path Equivalence in Microsoft](https://sploitus.com/exploit?id=97661DD4-3660-542E-B186-EACBC9E1D125&utm_source=rss&utm_medium=rss)
 - TechCrunch
+  - [Can Rivian’s adventurous spirit survive the robotaxi era?](https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/)
   - [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)
   - [OpenAI reportedly sees major revenue slowdown](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/)
   - [Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game](https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/)
   - [The best apps for tracking your reading and discovering new books](https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/)
 - The Block
+  - [Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses](https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042)
   - [‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds](https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033)
 - The Decoder
   - [Britain's AI safety watchdog laid out its first playbook for frontier models](https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/)
+  - [OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts](https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/)
 - The Verge
   - [Boys Noize on his tech obsessions and investing in yourself](https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire)
   - [Ledger tells Taproot users to move funds](https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds)
   - [OpenAI’s new water and power numbers are missing the big picture](https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures)
 - Vulners.com RSS Feed
+  - [CVE-2026-130877 External-secrets: bug in external secrets operator for red hat openshift](https://vulners.com/cve/CVE-2026-130877?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-130877 External-secrets: bug in external secrets operator for red hat openshift](https://vulners.com/cvelist/CVELIST:CVE-2026-130877?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-132151](https://vulners.com/cve/CVE-2026-132151?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-132151 cluster-observability-operator: Privilege escalation via Perses operator token forwarding and cross-namespace Secret disclosure](https://vulners.com/cvelist/CVELIST:CVE-2026-132151?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-134923](https://vulners.com/cve/CVE-2026-134923?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-134923 self-node-remediation: namespace editors can reboot nodes and delete pods in other namespaces via SelfNodeRemediation CR](https://vulners.com/cvelist/CVELIST:CVE-2026-134923?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-150425 Dromara Jpom SSH File Management BaseSshFileController.java newFileFolder os command injection](https://vulners.com/cve/CVE-2026-150425?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-150425 Dromara Jpom SSH File Management BaseSshFileController.java newFileFolder os command injection](https://vulners.com/cvelist/CVELIST:CVE-2026-150425?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150434 modified eCommerce Shopsoftware Tax Classes tax_classes.php cross site scripting](https://vulners.com/cve/CVE-2026-150434?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150434 modified eCommerce Shopsoftware Tax Classes tax_classes.php cross site scripting](https://vulners.com/cvelist/CVELIST:CVE-2026-150434?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150704 Gin through 1.12.0 Validation Bypass via BSON Binding](https://vulners.com/cve/CVE-2026-150704?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150704 Gin through 1.12.0 Validation Bypass via BSON Binding](https://vulners.com/cvelist/CVELIST:CVE-2026-150704?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150705 goshs 2.1.1 through 2.1.9 Authorization Bypass via ?bulk Download](https://vulners.com/cve/CVE-2026-150705?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150705 goshs 2.1.1 through 2.1.9 Authorization Bypass via ?bulk Download](https://vulners.com/cvelist/CVELIST:CVE-2026-150705?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150706 goshs 2.0.0-beta.1 through 2.1.9 Missing Authorization via ?goshs-info Endpoint](https://vulners.com/cve/CVE-2026-150706?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150706 goshs 2.0.0-beta.1 through 2.1.9 Missing Authorization via ?goshs-info Endpoint](https://vulners.com/cvelist/CVELIST:CVE-2026-150706?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150707 goshs 2.0.0-beta.2 through 2.1.9 Incorrect Authorization via Unapplied -smtp-domain Restriction](https://vulners.com/cve/CVE-2026-150707?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150707 goshs 2.0.0-beta.2 through 2.1.9 Incorrect Authorization via Unapplied -smtp-domain Restriction](https://vulners.com/cvelist/CVELIST:CVE-2026-150707?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150711 D-Link DIR-865L 1.08B01 through 1.20B01 beta01 OS Command Injection via wand.php](https://vulners.com/cve/CVE-2026-150711?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150711 D-Link DIR-865L 1.08B01 through 1.20B01 beta01 OS Command Injection via wand.php](https://vulners.com/cvelist/CVELIST:CVE-2026-150711?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150712 GNU a2ps through 4.15.8 OS Command Injection via Delegated Input File Name](https://vulners.com/cve/CVE-2026-150712?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150712 GNU a2ps through 4.15.8 OS Command Injection via Delegated Input File Name](https://vulners.com/cvelist/CVELIST:CVE-2026-150712?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-150727 ssldump exposes private key passphrase through command-line arguments](https://vulners.com/cve/CVE-2026-150727?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-150727 ssldump exposes private key passphrase through command-line arguments](https://vulners.com/cvelist/CVELIST:CVE-2026-150727?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Exploit for Improper Resolution of Path Equivalence in Microsoft](https://vulners.com/githubexploit/97661DD4-3660-542E-B186-EACBC9E1D125?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [RLSA-2026:113668 Important: kernel security, bug fix, and enhancement update](https://vulners.com/osv_rlsa/OSV:RLSA-2026:113668?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [RLSA-2026:113742 Important: kernel security, bug fix, and enhancement update](https://vulners.com/osv_rlsa/OSV:RLSA-2026:113742?utm_source=rss&utm_medium=rss&utm_campaign=rss)
