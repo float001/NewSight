@@ -6,13 +6,23 @@
   - [EP236: 9 Popular MCP Servers Every Engineer Should Know](https://blog.bytebytego.com/p/ep236-9-popular-mcp-servers-every)
 - PortSwigger Research
   - [Pwned as intended: weaponizing documentation at scale](https://portswigger.net/research/pwned-as-intended)
+- Sploitus.com Exploits RSS Feed
+  - [Exploit for Code Injection in Microsoft](https://sploitus.com/exploit?id=3F28EE41-3C40-5197-8F63-9264C98EBA40&utm_source=rss&utm_medium=rss)
+  - [Exploit for Code Injection in Microsoft](https://sploitus.com/exploit?id=CDDF5720-F9FF-545A-84E9-388FDDA4FDF5&utm_source=rss&utm_medium=rss)
+  - [Exploit for CVE-2026-118368](https://sploitus.com/exploit?id=26F7721C-0CBE-5A23-B9FF-0EF50BAD0649&utm_source=rss&utm_medium=rss)
 - TechCrunch
+  - [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)
+  - [OpenAI reportedly sees major revenue slowdown](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/)
   - [Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game](https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/)
   - [The best apps for tracking your reading and discovering new books](https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/)
 - The Block
   - [‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds](https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033)
+- The Decoder
+  - [Britain's AI safety watchdog laid out its first playbook for frontier models](https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/)
 - The Verge
   - [Boys Noize on his tech obsessions and investing in yourself](https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire)
+  - [Ledger tells Taproot users to move funds](https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds)
+  - [OpenAI’s new water and power numbers are missing the big picture](https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures)
 - Vulners.com RSS Feed
   - [CVE-2026-150425 Dromara Jpom SSH File Management BaseSshFileController.java newFileFolder os command injection](https://vulners.com/cve/CVE-2026-150425?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-150425 Dromara Jpom SSH File Management BaseSshFileController.java newFileFolder os command injection](https://vulners.com/cvelist/CVELIST:CVE-2026-150425?utm_source=rss&utm_medium=rss&utm_campaign=rss)
