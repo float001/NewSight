@@ -308,6 +308,11 @@
   - [What Counts As a Measles Death?](https://www.wired.com/story/what-counts-as-a-measles-death/)
 - 不安全
   - [时代杂志披露A社达里奥阿莫迪离开百度经过 与吴恩达产生争论后被辞退](https://buaq.net/go-460872.html)
+- 嘶吼
+  - [AI时代商业窃密 | 先从OpenAI高管会议室开始](https://www.4hou.com/posts/Mg8G)
+  - [Ledger硬件钱包事件 | 悄然伸向Web3圈的黑手](https://www.4hou.com/posts/DrkK)
+  - [白宫收缴了从中国返程记者的手机](https://www.4hou.com/posts/Rn6E)
+  - [重磅 | 24~48GHz 高频检测是伪命题？](https://www.4hou.com/posts/AoDl)
 - 爱范儿
   - [刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7](https://www.ifanr.com/1700660?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司](https://www.ifanr.com/1700690?utm_source=rss&utm_medium=rss&utm_campaign)
