@@ -1,7 +1,10 @@
 # 今日安全资讯（2026-12-12）
 
 - 2Libra
+  - [12 月 12 日微语报，星期六，农历十一月初四，周末愉快！](https://2libra.com/post/hotspot-tracking/STWCdxE)
+  - [关于帖子被移动，但是没有修正日志，是 AI 所为？](https://2libra.com/post/community/fheLRQu)
   - [又获一枚徽章“幸运儿”&&金币池命中时获得的金币增加 4 倍](https://2libra.com/post/forum-function/GHeBhVh)
+  - [小时候看刻舟求剑，觉得这个人好傻](https://2libra.com/post/idea/1xvNe4M)
   - [年底小羊毛](https://2libra.com/post/deal-hunter/2DuJG90)
   - [有比这个更离谱的吗](https://2libra.com/post/social-observation/xWVRTvQ)
 - 404 Media
@@ -114,6 +117,7 @@
   - [Repairing Snap’s Specs AR glasses won’t be easy, iFixit’s teardown finds](https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue)
   - [Resident Evil Requiem is half off for the first time for a few more hours](https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox)
   - [Sneaking a warrantless wiretapping extension into Congress failed — for now](https://www.theverge.com/policy/1053262/fisa-section-702-ndaa)
+  - [Teenage Engineering’s KO-Amp is almost a knockout](https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review)
   - [The best microSD Express card for the Switch 2 is the cheapest one you can find](https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy)
   - [This is Microsoft’s new Windows 11 wallpaper](https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper)
 - Vulners.com RSS Feed
