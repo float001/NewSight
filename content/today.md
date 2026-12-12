@@ -33,6 +33,8 @@
 - darkreading
   - [International Police Take Down Chaos Ransomware, Arrest 4](https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4)
   - [NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys](https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys)
+- Data Breach
+  - [Ryanair Confirms 500,000 Passengers Exposed in Breach at Payment Firm Apexx](https://securityaffairs.com/205313/data-breach/ryanair-confirms-500000-passengers-exposed-in-breach-at-payment-firm-apexx.html)
 - Der Flounder
   - [Deploying Jamf App Catalog apps on macOS Golden Gate using Blueprints in Jamf Pro](https://derflounder.wordpress.com/2026/12/11/deploying-jamf-app-catalog-apps-on-macos-golden-gate-using-blueprints-in-jamf-pro/)
 - filfre.net
@@ -70,6 +72,7 @@
   - [OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load](https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/)
 - The Verge
   - [Amazon’s newest Kindles just received their first big discount](https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale)
+  - [Google’s SynthID Detector is checking for C2PA metadata now](https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video)
   - [Harley-Davidson&#8217;s electric motorcycle spin-off LiveWire filed for bankruptcy](https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy)
   - [Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue](https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google)
   - [Matic is making a robot with arms](https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser)
@@ -248,3 +251,5 @@
   - [Here’s How to Observe the Andromeda Galaxy This Weekend](https://www.wired.com/story/heres-how-to-observe-the-andromeda-galaxy-this-weekend/)
   - [It’s Time for Nvidia to Grow Up—For Better or Worse](https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/)
   - [What Counts As a Measles Death?](https://www.wired.com/story/what-counts-as-a-measles-death/)
+- 爱范儿
+  - [刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7](https://www.ifanr.com/1700660?utm_source=rss&utm_medium=rss&utm_campaign)
