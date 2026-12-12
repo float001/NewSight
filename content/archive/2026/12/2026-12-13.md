@@ -8,10 +8,15 @@
   - [Original 2007 iPhone OS 1.0, Emulated on the Web](https://2007.mobile/)
   - [SoundSource 6.3 and the New MacOS 27.3 App Permission Warnings](https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/)
 - Hacker News Frontpage
+  - [AI has cracked Russia's doomsday radio, the most famous numbers station](https://100toolkit.com/blog/uvb-76/)
+  - [Claude Ultra Plan now only 10x Pro](https://claude.com/pricing)
+  - [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)
   - [Is your son giving his computer an allowance?](https://dennis.text-incubation.com/)
   - [Kodak Revives Microfilm Manufacturing in Fight Against Cyberattacks](https://www.manufacturing.net/operations/video/22979924/kodak-revives-microfilm-to-combat-cyberattacks)
+  - [OpenAI claims a proof of Schanuel's conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf)
   - [OpenAI proves the abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
   - [Show HN: OiaPeda, a tiny junkbox on your home WiFi](https://github.com/victorcarrico/oiapeda)
+  - [Zinc: An OCaml Bytecode CPU on FPGA](https://www.tunbury.org/2026/12/02/zinc-fpga/)
 - PortSwigger Research
   - [Pwned as intended: weaponizing documentation at scale](https://portswigger.net/research/pwned-as-intended)
 - Sploitus.com Exploits RSS Feed
@@ -19,6 +24,7 @@
   - [Exploit for Code Injection in Microsoft](https://sploitus.com/exploit?id=CDDF5720-F9FF-545A-84E9-388FDDA4FDF5&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-118368](https://sploitus.com/exploit?id=26F7721C-0CBE-5A23-B9FF-0EF50BAD0649&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-143951](https://sploitus.com/exploit?id=C4F12640-DAAE-56EF-B40C-45A65883A2DB&utm_source=rss&utm_medium=rss)
+  - [Exploit for CVE-2026-147791](https://sploitus.com/exploit?id=77083082-8792-5347-9DE8-2C31970A195C&utm_source=rss&utm_medium=rss)
   - [Exploit for Improper Resolution of Path Equivalence in Microsoft](https://sploitus.com/exploit?id=97661DD4-3660-542E-B186-EACBC9E1D125&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [Can Rivian’s adventurous spirit survive the robotaxi era?](https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/)
@@ -29,6 +35,7 @@
   - [Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game](https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/)
   - [The best apps for tracking your reading and discovering new books](https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/)
 - The Block
+  - [Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’](https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046)
   - [Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses](https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042)
   - [‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds](https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033)
 - The Decoder
