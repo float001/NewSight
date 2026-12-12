@@ -13,6 +13,7 @@
   - [As medical bills crush Americans, healthcare CEOs take home $4.3B: Report](https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/)
   - [CDC finally reports all measles deaths after RFK Jr. deleted some from data](https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/)
   - [Discord is ditching Electron for a new Rust-based client](https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/)
+  - [For sale: Custom space program, ready to launch](https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/)
   - [myQ revises terms of service after seeking “irrevocable” rights to users’ footage](https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/)
   - [Noise complaints soar as delivery drones reach more US cities, FAA data shows](https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/)
   - [VMware now requires “entitlement-verified logins” to access support articles](https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/)
@@ -67,11 +68,17 @@
   - [Flashing the NanoVNA DipStick Firmware for a modern VNA UI](https://www.jeffgeerling.com/blog/2026/nanovna-dipstick-firmware/)
 - MIT Technology Review
   - [Why dim software factories are the way forward](https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/)
+- Sebastian Raschka
+  - [How US and Chinese LLMs Build on Each Other](https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on)
+- shkspr.mobi
+  - [Book Review: 81 Jokes for the ZX-81 by Rob Manuel ★★★★★](https://shkspr.mobi/blog/2026/12/book-review-81-jokes-for-the-zx-81-by-rob-manuel/)
 - Sploitus.com Exploits RSS Feed
   - [CVE-2026-142748-NemesIIS exploit](https://sploitus.com/exploit?id=5912BABF-9FE7-571A-B4C2-E0D598D3DE84&utm_source=rss&utm_medium=rss)
+  - [Exploit for Code Injection in Microsoft](https://sploitus.com/exploit?id=09D3A49A-D463-57A5-A087-92D9836ABC22&utm_source=rss&utm_medium=rss)
   - [Exploit for Code Injection in Microsoft](https://sploitus.com/exploit?id=A70B0D49-72A3-5BE0-B612-71FDA6B4BCEB&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-67532](https://sploitus.com/exploit?id=4855413B-9FAB-5AB3-8C65-F6CADF05773C&utm_source=rss&utm_medium=rss)
   - [Exploit for Integer Overflow or Wraparound in Gnu Glibc](https://sploitus.com/exploit?id=569D8E09-806E-5FEF-AA5D-A88DF9A88845&utm_source=rss&utm_medium=rss)
+  - [Exploit for Use After Free in Linux Linux_Kernel](https://sploitus.com/exploit?id=82877F28-8CD3-58D3-A42E-7368A5162785&utm_source=rss&utm_medium=rss)
   - [hunt-packs exploit](https://sploitus.com/exploit?id=583177F4-BA30-57F2-9656-F70CEB40C3C9&utm_source=rss&utm_medium=rss)
   - [kashif exploit](https://sploitus.com/exploit?id=2010E4EA-CB16-5921-9E5A-2B22475BDB87&utm_source=rss&utm_medium=rss)
   - [NemesIIS-CVE-2026-142748 exploit](https://sploitus.com/exploit?id=B0C5A798-6FE4-5950-8EEC-E4C797656A12&utm_source=rss&utm_medium=rss)
@@ -89,10 +96,12 @@
 - The Decoder
   - [Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code](https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/)
   - [Midjourney is back with a major V9 update to its AI image generator](https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/)
+  - [Molmo 3 brings open-source 3D spatial understanding to compact vision models](https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/)
   - [Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029](https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/)
   - [OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode](https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/)
   - [OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO](https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/)
   - [OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load](https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/)
+  - [OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds](https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/)
 - The Verge
   - [AI fan films have none of their low-budget predecessors’ human charm](https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman)
   - [Amazon’s newest Kindles just received their first big discount](https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale)
@@ -378,6 +387,7 @@
   - [DHI-R7R5-YR5G-XGSV-E5UA An issue was discovered in Django 6.1 before 6.1.4, 6.0 before 6.0.11, and 5.2 before 5.2.20.](https://vulners.com/osv_dhi/OSV:DHI-R7R5-YR5G-XGSV-E5UA?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [DHI-WGSX-6R2F-YUPM-WNZJ An integer overflow in the target_sws_fuzzer() function (libswscale/output.c) of FFmpeg N-122528-gdd2976b9e1 allows…](https://vulners.com/osv_dhi/OSV:DHI-WGSX-6R2F-YUPM-WNZJ?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [DHI-ZU2T-NRXE-4OIG-QFVD A vulnerability was found in FFmpeg 8.0.x. This affects the function parse_playlist of the file libavformat/hlsproto.c…](https://vulners.com/osv_dhi/OSV:DHI-ZU2T-NRXE-4OIG-QFVD?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Exploit for Code Injection in Microsoft](https://vulners.com/githubexploit/09D3A49A-D463-57A5-A087-92D9836ABC22?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for Code Injection in Microsoft](https://vulners.com/githubexploit/A70B0D49-72A3-5BE0-B612-71FDA6B4BCEB?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for Code Injection in Microsoft](https://vulners.com/githubexploit/D72C6A34-3011-52A3-AC3E-2D601B9432EB?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for CVE-2026-136270](https://vulners.com/githubexploit/1275C3CA-BEFE-50C3-8727-B32152F068BD?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -385,6 +395,7 @@
   - [Exploit for CVE-2026-67532](https://vulners.com/githubexploit/4855413B-9FAB-5AB3-8C65-F6CADF05773C?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for Incorrect Authorization in Jetbrains Youtrack](https://vulners.com/githubexploit/2C350640-1FB7-556F-82DB-27AF495FC4CC?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for Use After Free in Linux Linux_Kernel](https://vulners.com/githubexploit/2E4BAB4B-DDE9-5131-B078-15782C8CE680?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Exploit for Use After Free in Linux Linux_Kernel](https://vulners.com/githubexploit/82877F28-8CD3-58D3-A42E-7368A5162785?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for Use After Free in Netapp H300S_Firmware](https://vulners.com/githubexploit/5B8AD6C5-4335-525F-92EC-79F4E8F14DED?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [GHSA-479R-GV45-RQJ9 DevGuard: Missing server-side validation of dependency-proxy "Minimum release age" allows silently disabling the cooldown supply-chain protection](https://vulners.com/osv_ghsa/OSV:GHSA-479R-GV45-RQJ9?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [GHSA-4PXC-9X5P-39FC CircleCI MCP Server: Path Traversal / Arbitrary File Write](https://vulners.com/osv_ghsa/OSV:GHSA-4PXC-9X5P-39FC?utm_source=rss&utm_medium=rss&utm_campaign=rss)
