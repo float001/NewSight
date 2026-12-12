@@ -42,10 +42,12 @@
 - filfre.net
   - [This Week on The Analog Antiquarian](https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian/)
 - Hacker News Frontpage
+  - [Biology · Left to Solve](https://lefttosolve.com/biology)
   - [Claude suspected I was removing DRM from Kindle books (I own) & shut itself down](https://twitter.com/jcenters/status/2131159012800626885)
   - [Dark Mode for HN (Request)](https://news.ycombinator.com/item?id=50856923)
   - [Gumtree Data Security Incident](https://www.gumtree.com/info/safety/protecting-users/)
   - [IBM banning communications about HashiCorp incident](https://twitter.com/GergelyOrosz/status/2131474363119800642)
+  - [Pesto – free, open-source desktop client for Kubernetes](https://pesto.pt/)
   - [RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards](https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/)
 - idiallo.com
   - [Loud](https://idiallo.com/blog/loud)
@@ -291,6 +293,8 @@
   - [Here’s How to Observe the Andromeda Galaxy This Weekend](https://www.wired.com/story/heres-how-to-observe-the-andromeda-galaxy-this-weekend/)
   - [It’s Time for Nvidia to Grow Up—For Better or Worse](https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/)
   - [What Counts As a Measles Death?](https://www.wired.com/story/what-counts-as-a-measles-death/)
+- 不安全
+  - [时代杂志披露A社达里奥阿莫迪离开百度经过 与吴恩达产生争论后被辞退](https://buaq.net/go-460872.html)
 - 爱范儿
   - [刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7](https://www.ifanr.com/1700660?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司](https://www.ifanr.com/1700690?utm_source=rss&utm_medium=rss&utm_campaign)
