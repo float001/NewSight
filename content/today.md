@@ -2,6 +2,7 @@
 
 - 2Libra
   - [又获一枚徽章“幸运儿”&&金币池命中时获得的金币增加 4 倍](https://2libra.com/post/forum-function/GHeBhVh)
+  - [年底小羊毛](https://2libra.com/post/deal-hunter/2DuJG90)
 - 404 Media
   - [Arizona County Approved Elon Musk’s $50 Billion Data Center After 9 Hour Meeting](https://www.404media.co/arizona-county-approved-elon-musks-50-billion-data-center-after-9-hour-meeting/)
   - [Nothing burgers on the menu](https://www.404media.co/nothing-burgers-on-the-menu/)
@@ -29,6 +30,7 @@
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Ledger finds seven more apps affected by private key vulnerability](https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network](https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report](https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [US lawmaker moves to block CFTC’s prediction market framework](https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
   - [Google Builds Post-Quantum Security Into Android From the Chip Up, but Network Protection Has No Date](https://www.cyberkendra.com/2026/12/android-post-quantum-security-pixel-11-play-signing.html)
@@ -39,6 +41,7 @@
   - [NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys](https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys)
 - Data Breach
   - [Ryanair Confirms 500,000 Passengers Exposed in Breach at Payment Firm Apexx](https://securityaffairs.com/205313/data-breach/ryanair-confirms-500000-passengers-exposed-in-breach-at-payment-firm-apexx.html)
+  - [Ryanair Wasn’t Alone: Wizz Air and Jet2 Confirm Data Breaches](https://securityaffairs.com/205338/data-breach/ryanair-wasnt-alone-wizz-air-and-jet2-confirm-data-breaches.html)
 - defend.network
   - [Vite exploited to drop Havoc; NetScaler bootkit, GitHub breach](https://defend.network/briefings/vite-havoc-netscaler-bootkit-github-breach-2026-12-12.html)
 - Der Flounder
@@ -390,6 +393,7 @@
   - [systemd linger](https://dyrnq.com/systemd-linger/)
   - [唐朝的十二卫和神策军](https://dyrnq.com/%e5%94%90%e6%9c%9d%e7%9a%84%e5%8d%81%e4%ba%8c%e5%8d%ab%e5%92%8c%e7%a5%9e%e7%ad%96%e5%86%9b/)
   - [唐朝的折冲都尉和节度使](https://dyrnq.com/%e5%94%90%e6%9c%9d%e7%9a%84%e6%8a%98%e5%86%b2%e9%83%bd%e5%b0%89%e5%92%8c%e8%8a%82%e5%ba%a6%e4%bd%bf/)
+  - [永贞革新对比小元祐](https://dyrnq.com/%e6%b0%b8%e8%b4%9e%e9%9d%a9%e6%96%b0%e5%af%b9%e6%af%94%e5%b0%8f%e5%85%83%e7%a5%90/)
 - 嘶吼
   - [AI时代商业窃密 | 先从OpenAI高管会议室开始](https://www.4hou.com/posts/Mg8G)
   - [Ledger硬件钱包事件 | 悄然伸向Web3圈的黑手](https://www.4hou.com/posts/DrkK)
