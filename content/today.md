@@ -70,6 +70,7 @@
   - [Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows](https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729)
   - [Fed’s Waller says ‘DeFi crypto bros’ can’t escape the need for trust](https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916)
   - [Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition](https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762)
+  - [Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more](https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016)
 - The Decoder
   - [Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code](https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/)
   - [Midjourney is back with a major V9 update to its AI image generator](https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/)
@@ -313,8 +314,24 @@
 - wheresyoured.at
   - [Premium: Did SoftBank Work With Alice Huang?](https://www.wheresyoured.at/premium-did-softbank-work-with-alice-huang/)
 - Wired
+  - [50% Off Blue Apron Promo Codes | December 2026](https://www.wired.com/story/blue-apron-coupon/)
+  - [Adorama Camera Coupon Codes & Promo Codes: December 2026](https://www.wired.com/story/adorama-promo-code/)
+  - [Ancestry Coupons│50% Off│December 2026](https://www.wired.com/story/ancestry-coupon-codes/)
+  - [Anker Solix Discount Code: 5% Off](https://www.wired.com/story/anker-solix-discount-code/)
+  - [Booking.com Promo Codes: 20% Off | December 2026](https://www.wired.com/story/booking-com-promo-code/)
+  - [Castlery Promo Codes: $600 Off for December 2026](https://www.wired.com/story/castlery-promo-code/)
   - [Here’s How to Observe the Andromeda Galaxy This Weekend](https://www.wired.com/story/heres-how-to-observe-the-andromeda-galaxy-this-weekend/)
+  - [Herman Miller Promo Codes: 40% Off December 2026](https://www.wired.com/story/herman-miller-promo-code/)
+  - [Home Chef Promo Codes for December 2026](https://www.wired.com/story/home-chef-promo-code/)
+  - [iRobot Promo Code: 15% Off](https://www.wired.com/story/irobot-promo-code/)
   - [It’s Time for Nvidia to Grow Up—For Better or Worse](https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/)
+  - [Lowe’s Promo Codes and Deals: Up to $300 Off Appliances](https://www.wired.com/story/lowes-promo-code/)
+  - [Reebok Discount Code: 15% Off: December 2026](https://www.wired.com/story/reebok-discount-code/)
+  - [Sportsman's Warehouse Promo Code: Save in December 2026](https://www.wired.com/story/sportsmans-warehouse-promo-code/)
+  - [Staples Promo Codes 40% Off in December 2026](https://www.wired.com/story/staples-promo-codes/)
+  - [Uber Eats Promo Codes: $15 Off│December 2026](https://www.wired.com/story/uber-eats-promo-code/)
+  - [Walgreens Photo Coupons: Up to 70% Off This December 2026](https://www.wired.com/story/walgreens-photo-coupon/)
+  - [We-Vibe Discount Codes and Deals: Up to 60% Off](https://www.wired.com/story/we-vibe-discount-code/)
   - [What Counts As a Measles Death?](https://www.wired.com/story/what-counts-as-a-measles-death/)
 - 不安全
   - [时代杂志披露A社达里奥阿莫迪离开百度经过 与吴恩达产生争论后被辞退](https://buaq.net/go-460872.html)
