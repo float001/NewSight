@@ -17,6 +17,8 @@
   - [OpenAI proves the abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
   - [Show HN: OiaPeda, a tiny junkbox on your home WiFi](https://github.com/victorcarrico/oiapeda)
   - [Zinc: An OCaml Bytecode CPU on FPGA](https://www.tunbury.org/2026/12/02/zinc-fpga/)
+- johndcook.com
+  - [ERH and abc](https://www.johndcook.com/blog/2026/12/12/erh-and-abc/)
 - PortSwigger Research
   - [Pwned as intended: weaponizing documentation at scale](https://portswigger.net/research/pwned-as-intended)
 - Sploitus.com Exploits RSS Feed
@@ -27,6 +29,7 @@
   - [Exploit for CVE-2026-147791](https://sploitus.com/exploit?id=77083082-8792-5347-9DE8-2C31970A195C&utm_source=rss&utm_medium=rss)
   - [Exploit for Improper Resolution of Path Equivalence in Microsoft](https://sploitus.com/exploit?id=97661DD4-3660-542E-B186-EACBC9E1D125&utm_source=rss&utm_medium=rss)
 - TechCrunch
+  - [Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party](https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/)
   - [Can Rivian’s adventurous spirit survive the robotaxi era?](https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/)
   - [Done obsessing over Spotify Wrapped? Meet the copycats](https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/)
   - [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)
@@ -59,6 +62,8 @@
   - [CVE-2026-150434 modified eCommerce Shopsoftware Tax Classes tax_classes.php cross site scripting](https://vulners.com/cvelist/CVELIST:CVE-2026-150434?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-150439 OutSystems Ultimate PDF UltimatePDF_Management Home authorization](https://vulners.com/cve/CVE-2026-150439?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-150439 OutSystems Ultimate PDF UltimatePDF_Management Home authorization](https://vulners.com/cvelist/CVELIST:CVE-2026-150439?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150456 Microweber missing authentication](https://vulners.com/cve/CVE-2026-150456?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150456 Microweber missing authentication](https://vulners.com/cvelist/CVELIST:CVE-2026-150456?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-150704 Gin through 1.12.0 Validation Bypass via BSON Binding](https://vulners.com/cve/CVE-2026-150704?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-150704 Gin through 1.12.0 Validation Bypass via BSON Binding](https://vulners.com/cvelist/CVELIST:CVE-2026-150704?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-150705 goshs 2.1.1 through 2.1.9 Authorization Bypass via ?bulk Download](https://vulners.com/cve/CVE-2026-150705?utm_source=rss&utm_medium=rss&utm_campaign=rss)
