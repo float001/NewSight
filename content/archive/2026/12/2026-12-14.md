@@ -4,6 +4,7 @@
   - [Free workshop: How to Evaluate an AI Agent (Muse)](https://blog.bytebytego.com/p/free-workshop-how-to-evaluate-an)
 - Hacker News Frontpage
   - ['The era of NDAs is over': Tech companies retrench under pressure](https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006)
+  - [AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text)
   - [Ask HN: AI Engineers, how do you deal with overwhelm?](https://news.ycombinator.com/item?id=50879332)
   - [Lee Majors, Star of 'The Six Million Dollar Man,' Dies at 87](https://www.nytimes.com/2026/12/13/obituaries/lee-majors-dead.html)
 - HackerNoon
@@ -18,10 +19,17 @@
   - [TryHackMe Advent of Cyber 2026 Day 10 : Let Myself In](https://infosecwriteups.com/tryhackme-advent-of-cyber-2026-day-10-let-myself-in-72778b0a413d?source=rss----7b722bfd1b8d---4)
   - [TryHackMe Advent of Cyber 2026 Day 12 : Last Cookie Standing](https://infosecwriteups.com/advent-of-cyber-2026-day-12-last-cookie-standing-3a995446fe65?source=rss----7b722bfd1b8d---4)
 - TechCrunch
+  - [Claude users’ biggest request is AI safety](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)
+  - [The best apps to make new friends right now](https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/)
   - [The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’](https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/)
   - [There’s more to the AI viking slop that’s circulating the internet](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/)
 - The Block
   - [Sanctioned Russian firm A7 swapped Moscow cash for Tether’s USDT in $10 billion scheme: FT](https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059)
+  - [Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter](https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068)
+- The Decoder
+  - [People worry they'll forget how to think for themselves, Anthropic survey finds](https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/)
+- The Verge
+  - [Justice made more music for GTA VI than the rest of their albums combined](https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview)
 - Vulners.com RSS Feed
   - [CVE-2026-112367 Authorization Bypass Through User-Controlled Key in Crafty Controller](https://vulners.com/cve/CVE-2026-112367?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-112367 Authorization Bypass Through User-Controlled Key in Crafty Controller](https://vulners.com/cvelist/CVELIST:CVE-2026-112367?utm_source=rss&utm_medium=rss&utm_campaign=rss)
