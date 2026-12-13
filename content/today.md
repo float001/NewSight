@@ -5,6 +5,7 @@
 - ByteByteGo
   - [EP236: 9 Popular MCP Servers Every Engineer Should Know](https://blog.bytebytego.com/p/ep236-9-popular-mcp-servers-every)
 - daringfireball.net
+  - [Copilot Money](https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_120726&promo=DARING)
   - [Original 2007 iPhone OS 1.0, Emulated on the Web](https://2007.mobile/)
   - [SoundSource 6.3 and the New MacOS 27.3 App Permission Warnings](https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/)
 - Hacker News Frontpage
@@ -16,11 +17,14 @@
   - [OpenAI claims a proof of Schanuel's conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf)
   - [OpenAI proves the abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
   - [Show HN: OiaPeda, a tiny junkbox on your home WiFi](https://github.com/victorcarrico/oiapeda)
+  - [Why JRR Tolkien never goes out of date](https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date)
   - [Zinc: An OCaml Bytecode CPU on FPGA](https://www.tunbury.org/2026/12/02/zinc-fpga/)
 - johndcook.com
   - [ERH and abc](https://www.johndcook.com/blog/2026/12/12/erh-and-abc/)
 - PortSwigger Research
   - [Pwned as intended: weaponizing documentation at scale](https://portswigger.net/research/pwned-as-intended)
+- seangoedecke.com
+  - [Software bugs are socially constructed](https://seangoedecke.com/software-bugs-are-socially-constructed/)
 - Sploitus.com Exploits RSS Feed
   - [Exploit for Code Injection in Microsoft](https://sploitus.com/exploit?id=3F28EE41-3C40-5197-8F63-9264C98EBA40&utm_source=rss&utm_medium=rss)
   - [Exploit for Code Injection in Microsoft](https://sploitus.com/exploit?id=CDDF5720-F9FF-545A-84E9-388FDDA4FDF5&utm_source=rss&utm_medium=rss)
