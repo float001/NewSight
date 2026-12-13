@@ -3,6 +3,7 @@
 - 2Libra
   - [Muse 最新安装包（含多款多账号独立环境登录软件）](https://2libra.com/post/ai-companies/o1A8pCt)
   - [【NemesIIS 受害实录】Weaxor .rox 勒索样本分析](https://2libra.com/post/network-security/QDTTgoT)
+  - [做了一个浏览器在线音域测试工具 VoiceTestLab，唱一分钟测出最低/最高音和声部](https://2libra.com/post/personal-works/Eskk8TI)
   - [小丑又来了](https://2libra.com/post/forum-function/V0C493J)
   - [还没开始就结束了](https://2libra.com/post/matchmaking-corner/DLOvf2X)
 - ByteByteGo
@@ -14,6 +15,7 @@
 - defend.network
   - [Principal, Ryanair breaches; NemesIIS hunts ASP.NET keys](https://defend.network/briefings/principal-ryanair-breach-nemesiis-aspnet-keys-2026-12-13.html)
 - Hacker News Frontpage
+  - [Ace Music V1 Flash: Local open weight text to song](https://github.com/ACE-Music/ACE-Music-V1-Flash)
   - [AI has cracked Russia's doomsday radio, the most famous numbers station](https://100toolkit.com/blog/uvb-76/)
   - [Cat Petting Simulator – Astra 6.3 Edition](https://dthree.github.io/cat-petting-simluator-2-0/)
   - [Claude Ultra Plan now only 10x Pro](https://claude.com/pricing)
