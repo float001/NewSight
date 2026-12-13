@@ -65,6 +65,7 @@
 - The Decoder
   - [Britain's AI safety watchdog laid out its first playbook for frontier models](https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/)
   - [How decades of human management research could guide the design of AI agent teams](https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/)
+  - [Math professor calls OpenAI's new extended Riemann hypothesis proof "a psychedelic dream conjured up by a superhuman AI"](https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/)
   - [OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts](https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/)
 - The Verge
   - [Boys Noize on his tech obsessions and investing in yourself](https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire)
@@ -214,6 +215,8 @@
   - [RLSA-2026:113742 Important: kernel security, bug fix, and enhancement update](https://vulners.com/osv_rlsa/OSV:RLSA-2026:113742?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
   - [Dyson Gifting Sale (2026): Deals on Cordless Vacuums and Hair Tools](https://www.wired.com/story/dyson-holiday-sale-december-2026/)
+  - [I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here](https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/)
+  - [They Started a Threads Community for Black ‘Gilded Age’ Fans. They Want to Keep It That Way](https://www.wired.com/story/threads-community-da-gild-for-black-gilded-age-fans/)
 - 博客
   - [士当以器识为先，一号为文人，无足观矣。](https://dyrnq.com/%e5%a3%ab%e5%bd%93%e4%bb%a5%e5%99%a8%e8%af%86%e4%b8%ba%e5%85%88%ef%bc%8c%e4%b8%80%e5%8f%b7%e4%b8%ba%e6%96%87%e4%ba%ba%ef%bc%8c%e6%97%a0%e8%b6%b3%e8%a7%82%e7%9f%a3%e3%80%82/)
   - [经义诗赋](https://dyrnq.com/%e7%bb%8f%e4%b9%89%e8%af%97%e8%b5%8b/)
