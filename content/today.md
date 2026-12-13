@@ -1,5 +1,7 @@
 # 今日安全资讯（2026-12-14）
 
+- 2Libra
+  - [测谎小游戏](https://2libra.com/post/game-share/7js2eRG)
 - ByteByteGo
   - [Free workshop: How to Evaluate an AI Agent (Muse)](https://blog.bytebytego.com/p/free-workshop-how-to-evaluate-an)
 - Hacker News Frontpage
@@ -18,6 +20,8 @@
   - [PivotSmarter: Windows Network Pivoting with Chisel (HackSmarter)](https://infosecwriteups.com/pivotsmarter-windows-network-pivoting-with-chisel-hacksmarter-d9290b74c9c8?source=rss----7b722bfd1b8d---4)
   - [TryHackMe Advent of Cyber 2026 Day 10 : Let Myself In](https://infosecwriteups.com/tryhackme-advent-of-cyber-2026-day-10-let-myself-in-72778b0a413d?source=rss----7b722bfd1b8d---4)
   - [TryHackMe Advent of Cyber 2026 Day 12 : Last Cookie Standing](https://infosecwriteups.com/advent-of-cyber-2026-day-12-last-cookie-standing-3a995446fe65?source=rss----7b722bfd1b8d---4)
+- simonwillison.net
+  - [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
 - TechCrunch
   - [Claude users’ biggest request is AI safety](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)
   - [Next year, Apple could launch smart glasses and so many iPhones](https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/)
@@ -74,6 +78,14 @@
   - [CVE-2026-150750 zhangbw409 library_manager_system AdminController.java adminLogin session fixiation](https://vulners.com/cvelist/CVELIST:CVE-2026-150750?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-150751 2017YANR02 CubeRoot Social OAuth Account Linking social_login.ts signSocialState cross-site request forgery](https://vulners.com/cve/CVE-2026-150751?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-150751 2017YANR02 CubeRoot Social OAuth Account Linking social_login.ts signSocialState cross-site request forgery](https://vulners.com/cvelist/CVELIST:CVE-2026-150751?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150755](https://vulners.com/nvd/NVD:CVE-2026-150755?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150756](https://vulners.com/nvd/NVD:CVE-2026-150756?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150757](https://vulners.com/nvd/NVD:CVE-2026-150757?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150767](https://vulners.com/nvd/NVD:CVE-2026-150767?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150768 Aklivity Zilla binding-risingwave SqlCreateZtableTopicListener.java enterQualified_name sql injection](https://vulners.com/cve/CVE-2026-150768?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150768 Aklivity Zilla binding-risingwave SqlCreateZtableTopicListener.java enterQualified_name sql injection](https://vulners.com/cvelist/CVELIST:CVE-2026-150768?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150769 samanhappy MCPHub Better Auth SSO Session Resolution betterAuthSession.ts resolveBetterAuthUser improper authentication](https://vulners.com/cve/CVE-2026-150769?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150769 samanhappy MCPHub Better Auth SSO Session Resolution betterAuthSession.ts resolveBetterAuthUser improper authentication](https://vulners.com/cvelist/CVELIST:CVE-2026-150769?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-151059](https://vulners.com/nvd/NVD:CVE-2026-151059?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-151060](https://vulners.com/nvd/NVD:CVE-2026-151060?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-151061](https://vulners.com/nvd/NVD:CVE-2026-151061?utm_source=rss&utm_medium=rss&utm_campaign=rss)
