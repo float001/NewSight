@@ -11,6 +11,8 @@
   - [Copilot Money](https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_120726&promo=DARING)
   - [Original 2007 iPhone OS 1.0, Emulated on the Web](https://2007.mobile/)
   - [SoundSource 6.3 and the New MacOS 27.3 App Permission Warnings](https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/)
+- defend.network
+  - [Principal, Ryanair breaches; NemesIIS hunts ASP.NET keys](https://defend.network/briefings/principal-ryanair-breach-nemesiis-aspnet-keys-2026-12-13.html)
 - Hacker News Frontpage
   - [AI has cracked Russia's doomsday radio, the most famous numbers station](https://100toolkit.com/blog/uvb-76/)
   - [Cat Petting Simulator – Astra 6.3 Edition](https://dthree.github.io/cat-petting-simluator-2-0/)
@@ -64,6 +66,7 @@
   - [OpenAI’s new water and power numbers are missing the big picture](https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures)
   - [Researchers derailed AI cyberattacks with video games](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games)
 - Vulners.com RSS Feed
+  - [China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200](https://vulners.com/thn/THN:F9B852C8B3891D6451083C5D7970558E?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-130877 External-secrets: bug in external secrets operator for red hat openshift](https://vulners.com/cve/CVE-2026-130877?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-130877 External-secrets: bug in external secrets operator for red hat openshift](https://vulners.com/cvelist/CVELIST:CVE-2026-130877?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-132151](https://vulners.com/cve/CVE-2026-132151?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -97,6 +100,12 @@
   - [CVE-2026-150617 elunez eladmin eladmin-system UserController.java updateUser improper authorization](https://vulners.com/cvelist/CVELIST:CVE-2026-150617?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-150618 Jinher OA WorkFlat RssModulesMoreList.aspx sql injection](https://vulners.com/cve/CVE-2026-150618?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-150618 Jinher OA WorkFlat RssModulesMoreList.aspx sql injection](https://vulners.com/cvelist/CVELIST:CVE-2026-150618?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150619](https://vulners.com/nvd/NVD:CVE-2026-150619?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150620](https://vulners.com/nvd/NVD:CVE-2026-150620?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150621](https://vulners.com/nvd/NVD:CVE-2026-150621?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150623 django-files Webhook views.py send_webhook server-side request forgery](https://vulners.com/cve/CVE-2026-150623?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150623 django-files Webhook views.py send_webhook server-side request forgery](https://vulners.com/cvelist/CVELIST:CVE-2026-150623?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150624 mackron miniaudio dr_wav Decoder miniaudio.h ma_dr_wav_init__internal infinite loop](https://vulners.com/cvelist/CVELIST:CVE-2026-150624?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-150704 Gin through 1.12.0 Validation Bypass via BSON Binding](https://vulners.com/cve/CVE-2026-150704?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-150704 Gin through 1.12.0 Validation Bypass via BSON Binding](https://vulners.com/cvelist/CVELIST:CVE-2026-150704?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-150705 goshs 2.1.1 through 2.1.9 Authorization Bypass via ?bulk Download](https://vulners.com/cve/CVE-2026-150705?utm_source=rss&utm_medium=rss&utm_campaign=rss)
