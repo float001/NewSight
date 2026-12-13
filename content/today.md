@@ -1,11 +1,13 @@
 # 今日安全资讯（2026-12-13）
 
 - 2Libra
+  - [Anthropic CEO Amodei 批评同行不理解 AI 系统本质（感觉又在放屁）](https://2libra.com/post/ai-trends/R3oS9Wf)
   - [Muse 最新安装包（含多款多账号独立环境登录软件）](https://2libra.com/post/ai-companies/o1A8pCt)
   - [【NemesIIS 受害实录】Weaxor .rox 勒索样本分析](https://2libra.com/post/network-security/QDTTgoT)
   - [做了一个浏览器在线音域测试工具 VoiceTestLab，唱一分钟测出最低/最高音和声部](https://2libra.com/post/personal-works/Eskk8TI)
   - [小丑又来了](https://2libra.com/post/forum-function/V0C493J)
   - [手里有上千个 gpt 的免费账号，怎么才能利用起来？](https://2libra.com/post/deal-hunter/NYZlp32)
+  - [神人之开户前所有提示都不看](https://2libra.com/post/financial-management/lsFGhmv)
   - [还没开始就结束了](https://2libra.com/post/matchmaking-corner/DLOvf2X)
   - [🏆 2Libra 龙虎榜 2026-12-06 ~ 2026-12-13](https://2libra.com/post/forum-function/ID38y2o)
 - ByteByteGo
@@ -46,6 +48,7 @@
 - Sploitus.com Exploits RSS Feed
   - [dvwa-web-app-testing exploit](https://sploitus.com/exploit?id=47F71EF7-57B6-5A18-AED2-45CE4C63A127&utm_source=rss&utm_medium=rss)
   - [Exploit for Code Injection in Microsoft](https://sploitus.com/exploit?id=3F28EE41-3C40-5197-8F63-9264C98EBA40&utm_source=rss&utm_medium=rss)
+  - [Exploit for Code Injection in Microsoft](https://sploitus.com/exploit?id=666F6700-3E63-5A29-9352-4B2FAA0480CF&utm_source=rss&utm_medium=rss)
   - [Exploit for Code Injection in Microsoft](https://sploitus.com/exploit?id=CDDF5720-F9FF-545A-84E9-388FDDA4FDF5&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-118368](https://sploitus.com/exploit?id=26F7721C-0CBE-5A23-B9FF-0EF50BAD0649&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-140097](https://sploitus.com/exploit?id=A4ACBBB2-E1F6-5E3A-8564-35A3731C01B4&utm_source=rss&utm_medium=rss)
@@ -70,6 +73,7 @@
   - [Britain's AI safety watchdog laid out its first playbook for frontier models](https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/)
   - [How decades of human management research could guide the design of AI agent teams](https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/)
   - [Math professor calls OpenAI's new extended Riemann hypothesis proof "a psychedelic dream conjured up by a superhuman AI"](https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/)
+  - [Messy, open-ended tasks might not be the permanent wall for AI that critics expect](https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/)
   - [OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts](https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/)
 - The Verge
   - [Boys Noize on his tech obsessions and investing in yourself](https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire)
