@@ -33,6 +33,7 @@
   - [Exploit for CVE-2026-118368](https://sploitus.com/exploit?id=26F7721C-0CBE-5A23-B9FF-0EF50BAD0649&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-143951](https://sploitus.com/exploit?id=C4F12640-DAAE-56EF-B40C-45A65883A2DB&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-147791](https://sploitus.com/exploit?id=77083082-8792-5347-9DE8-2C31970A195C&utm_source=rss&utm_medium=rss)
+  - [Exploit for CVE-2026-88965](https://sploitus.com/exploit?id=35B9A8A0-E738-50B7-B490-B92798E7BF8A&utm_source=rss&utm_medium=rss)
   - [Exploit for Improper Resolution of Path Equivalence in Microsoft](https://sploitus.com/exploit?id=97661DD4-3660-542E-B186-EACBC9E1D125&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party](https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/)
