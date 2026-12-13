@@ -4,6 +4,7 @@
   - [Free workshop: How to Evaluate an AI Agent (Muse)](https://blog.bytebytego.com/p/free-workshop-how-to-evaluate-an)
 - Hacker News Frontpage
   - ['The era of NDAs is over': Tech companies retrench under pressure](https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006)
+  - [Ask HN: AI Engineers, how do you deal with overwhelm?](https://news.ycombinator.com/item?id=50879332)
   - [Lee Majors, Star of 'The Six Million Dollar Man,' Dies at 87](https://www.nytimes.com/2026/12/13/obituaries/lee-majors-dead.html)
 - HackerNoon
   - [Testing Drone Code Without a Drone; Seven Simulated Flights With flypi: Flypi Part 2](https://hackernoon.com/testing-drone-code-without-a-drone-seven-simulated-flights-with-flypi-flypi-part-2?source=rss)
@@ -17,6 +18,7 @@
   - [TryHackMe Advent of Cyber 2026 Day 10 : Let Myself In](https://infosecwriteups.com/tryhackme-advent-of-cyber-2026-day-10-let-myself-in-72778b0a413d?source=rss----7b722bfd1b8d---4)
   - [TryHackMe Advent of Cyber 2026 Day 12 : Last Cookie Standing](https://infosecwriteups.com/advent-of-cyber-2026-day-12-last-cookie-standing-3a995446fe65?source=rss----7b722bfd1b8d---4)
 - TechCrunch
+  - [The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’](https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/)
   - [There’s more to the AI viking slop that’s circulating the internet](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/)
 - The Block
   - [Sanctioned Russian firm A7 swapped Moscow cash for Tether’s USDT in $10 billion scheme: FT](https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059)
@@ -49,6 +51,12 @@
   - [CVE-2026-150725 D-Link E15 DHMAPI Login Action httpd null pointer dereference](https://vulners.com/cvelist/CVELIST:CVE-2026-150725?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-150734 pinpoint-apm pinpoint Collector application.yml missing authentication](https://vulners.com/cve/CVE-2026-150734?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-150734 pinpoint-apm pinpoint Collector application.yml missing authentication](https://vulners.com/cvelist/CVELIST:CVE-2026-150734?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150737](https://vulners.com/nvd/NVD:CVE-2026-150737?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150741](https://vulners.com/nvd/NVD:CVE-2026-150741?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150742 Shinobi-Systems Shinobi Socket.IO Live-Stream Subscription Handlers socketio.js authorization](https://vulners.com/cve/CVE-2026-150742?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150742 Shinobi-Systems Shinobi Socket.IO Live-Stream Subscription Handlers socketio.js authorization](https://vulners.com/cvelist/CVELIST:CVE-2026-150742?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150743 Artifex MuJS jsproperty.c itflatten recursion](https://vulners.com/cve/CVE-2026-150743?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150743 Artifex MuJS jsproperty.c itflatten recursion](https://vulners.com/cvelist/CVELIST:CVE-2026-150743?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-151059](https://vulners.com/nvd/NVD:CVE-2026-151059?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-151060](https://vulners.com/nvd/NVD:CVE-2026-151060?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-151061](https://vulners.com/nvd/NVD:CVE-2026-151061?utm_source=rss&utm_medium=rss&utm_campaign=rss)
