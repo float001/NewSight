@@ -1,9 +1,20 @@
 # 今日安全资讯（2026-12-14）
 
+- ByteByteGo
+  - [Free workshop: How to Evaluate an AI Agent (Muse)](https://blog.bytebytego.com/p/free-workshop-how-to-evaluate-an)
+- Hacker News Frontpage
+  - ['The era of NDAs is over': Tech companies retrench under pressure](https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006)
+  - [Lee Majors, Star of 'The Six Million Dollar Man,' Dies at 87](https://www.nytimes.com/2026/12/13/obituaries/lee-majors-dead.html)
 - HackerNoon
   - [Testing Drone Code Without a Drone; Seven Simulated Flights With flypi: Flypi Part 2](https://hackernoon.com/testing-drone-code-without-a-drone-seven-simulated-flights-with-flypi-flypi-part-2?source=rss)
 - InfoSec Write-ups - Medium
+  - [Arasaka: Active Directory Enumeration & Privilege Escalation (HackSmarter)](https://infosecwriteups.com/arasaka-active-directory-enumeration-privilege-escalation-hacksmarter-5e186a14a47d?source=rss----7b722bfd1b8d---4)
+  - [CVE-2025–29927: Authentication Bypass on KOMDIGI Subdomain](https://infosecwriteups.com/cve-2025-29927-authentication-bypass-on-komdigi-subdomain-3a640a3fedfc?source=rss----7b722bfd1b8d---4)
+  - [CVE-2026–111497: How an 8-Byte Buffer Put .NET Applications at Risk](https://infosecwriteups.com/cve-2026-111497-how-an-8-byte-buffer-put-net-applications-at-risk-5176acb69312?source=rss----7b722bfd1b8d---4)
+  - [How I Gather Intelligence Using Just an Email Address | The Power of HUMINT](https://infosecwriteups.com/how-i-gather-intelligence-using-just-an-email-address-the-power-of-humint-50fa2f507467?source=rss----7b722bfd1b8d---4)
+  - [OAuth Redirect URI Manipulation via X-Forwarded-Host Injection](https://infosecwriteups.com/oauth-redirect-uri-manipulation-via-x-forwarded-host-injection-8900a5cc1522?source=rss----7b722bfd1b8d---4)
   - [PivotSmarter: Windows Network Pivoting with Chisel (HackSmarter)](https://infosecwriteups.com/pivotsmarter-windows-network-pivoting-with-chisel-hacksmarter-d9290b74c9c8?source=rss----7b722bfd1b8d---4)
+  - [TryHackMe Advent of Cyber 2026 Day 10 : Let Myself In](https://infosecwriteups.com/tryhackme-advent-of-cyber-2026-day-10-let-myself-in-72778b0a413d?source=rss----7b722bfd1b8d---4)
   - [TryHackMe Advent of Cyber 2026 Day 12 : Last Cookie Standing](https://infosecwriteups.com/advent-of-cyber-2026-day-12-last-cookie-standing-3a995446fe65?source=rss----7b722bfd1b8d---4)
 - TechCrunch
   - [There’s more to the AI viking slop that’s circulating the internet](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/)
