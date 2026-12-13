@@ -2,6 +2,7 @@
 
 - 2Libra
   - [Muse 最新安装包（含多款多账号独立环境登录软件）](https://2libra.com/post/ai-companies/o1A8pCt)
+  - [【NemesIIS 受害实录】Weaxor .rox 勒索样本分析](https://2libra.com/post/network-security/QDTTgoT)
   - [小丑又来了](https://2libra.com/post/forum-function/V0C493J)
   - [还没开始就结束了](https://2libra.com/post/matchmaking-corner/DLOvf2X)
 - ByteByteGo
@@ -19,6 +20,7 @@
   - [Installing PWA just became way easier](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/)
   - [Is your son giving his computer an allowance?](https://dennis.text-incubation.com/)
   - [Kodak Revives Microfilm Manufacturing in Fight Against Cyberattacks](https://www.manufacturing.net/operations/video/22979924/kodak-revives-microfilm-to-combat-cyberattacks)
+  - [Memory safe C and C++, checked at compile time](https://safe-c-project.github.io/)
   - [OpenAI claims a proof of Schanuel's conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf)
   - [OpenAI proves the abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
   - [Show HN: OiaPeda, a tiny junkbox on your home WiFi](https://github.com/victorcarrico/oiapeda)
@@ -31,9 +33,11 @@
 - seangoedecke.com
   - [Software bugs are socially constructed](https://seangoedecke.com/software-bugs-are-socially-constructed/)
 - Sploitus.com Exploits RSS Feed
+  - [dvwa-web-app-testing exploit](https://sploitus.com/exploit?id=47F71EF7-57B6-5A18-AED2-45CE4C63A127&utm_source=rss&utm_medium=rss)
   - [Exploit for Code Injection in Microsoft](https://sploitus.com/exploit?id=3F28EE41-3C40-5197-8F63-9264C98EBA40&utm_source=rss&utm_medium=rss)
   - [Exploit for Code Injection in Microsoft](https://sploitus.com/exploit?id=CDDF5720-F9FF-545A-84E9-388FDDA4FDF5&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-118368](https://sploitus.com/exploit?id=26F7721C-0CBE-5A23-B9FF-0EF50BAD0649&utm_source=rss&utm_medium=rss)
+  - [Exploit for CVE-2026-140097](https://sploitus.com/exploit?id=A4ACBBB2-E1F6-5E3A-8564-35A3731C01B4&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-143951](https://sploitus.com/exploit?id=C4F12640-DAAE-56EF-B40C-45A65883A2DB&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-147791](https://sploitus.com/exploit?id=77083082-8792-5347-9DE8-2C31970A195C&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-88965](https://sploitus.com/exploit?id=35B9A8A0-E738-50B7-B490-B92798E7BF8A&utm_source=rss&utm_medium=rss)
@@ -156,5 +160,8 @@
   - [Portswigger-Walkthroughs-Simplified](https://vulners.com/githubexploit/2DD53375-E437-547D-B1A2-8BAF12A8CD48?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [RLSA-2026:113668 Important: kernel security, bug fix, and enhancement update](https://vulners.com/osv_rlsa/OSV:RLSA-2026:113668?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [RLSA-2026:113742 Important: kernel security, bug fix, and enhancement update](https://vulners.com/osv_rlsa/OSV:RLSA-2026:113742?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+- 博客
+  - [士当以器识为先，一号为文人，无足观矣。](https://dyrnq.com/%e5%a3%ab%e5%bd%93%e4%bb%a5%e5%99%a8%e8%af%86%e4%b8%ba%e5%85%88%ef%bc%8c%e4%b8%80%e5%8f%b7%e4%b8%ba%e6%96%87%e4%ba%ba%ef%bc%8c%e6%97%a0%e8%b6%b3%e8%a7%82%e7%9f%a3%e3%80%82/)
+  - [经义诗赋](https://dyrnq.com/%e7%bb%8f%e4%b9%89%e8%af%97%e8%b5%8b/)
 - 爱范儿
   - [刚刚，OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜](https://www.ifanr.com/1700755?utm_source=rss&utm_medium=rss&utm_campaign)
