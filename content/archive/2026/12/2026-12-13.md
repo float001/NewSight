@@ -7,10 +7,12 @@
   - [小丑又来了](https://2libra.com/post/forum-function/V0C493J)
   - [手里有上千个 gpt 的免费账号，怎么才能利用起来？](https://2libra.com/post/deal-hunter/NYZlp32)
   - [还没开始就结束了](https://2libra.com/post/matchmaking-corner/DLOvf2X)
+  - [🏆 2Libra 龙虎榜 2026-12-06 ~ 2026-12-13](https://2libra.com/post/forum-function/ID38y2o)
 - ByteByteGo
   - [EP236: 9 Popular MCP Servers Every Engineer Should Know](https://blog.bytebytego.com/p/ep236-9-popular-mcp-servers-every)
 - CoinTelegraph
   - [Australian PM to discuss wave of cyberattacks with AI chiefs at G-20](https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Sports betting reportedly linked to increases in US bankruptcy, suicide](https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - daringfireball.net
   - [Copilot Money](https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_120726&promo=DARING)
   - [Original 2007 iPhone OS 1.0, Emulated on the Web](https://2007.mobile/)
@@ -39,6 +41,8 @@
   - [Pwned as intended: weaponizing documentation at scale](https://portswigger.net/research/pwned-as-intended)
 - seangoedecke.com
   - [Software bugs are socially constructed](https://seangoedecke.com/software-bugs-are-socially-constructed/)
+- shkspr.mobi
+  - [RSS to LinkedIn](https://shkspr.mobi/blog/2026/12/rss-to-linkedin/)
 - Sploitus.com Exploits RSS Feed
   - [dvwa-web-app-testing exploit](https://sploitus.com/exploit?id=47F71EF7-57B6-5A18-AED2-45CE4C63A127&utm_source=rss&utm_medium=rss)
   - [Exploit for Code Injection in Microsoft](https://sploitus.com/exploit?id=3F28EE41-3C40-5197-8F63-9264C98EBA40&utm_source=rss&utm_medium=rss)
@@ -69,6 +73,7 @@
   - [OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts](https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/)
 - The Verge
   - [Boys Noize on his tech obsessions and investing in yourself](https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire)
+  - [Dune vs. Avengers is a fight for the soul of blockbuster movies](https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend)
   - [Ledger tells Taproot users to move funds](https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds)
   - [OpenAI’s new water and power numbers are missing the big picture](https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures)
   - [Researchers derailed AI cyberattacks with video games](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games)
@@ -146,6 +151,14 @@
   - [CVE-2026-150692](https://vulners.com/nvd/NVD:CVE-2026-150692?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-150693 yangzongzhuan RuoYi-Cloud session expiration](https://vulners.com/cve/CVE-2026-150693?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-150693 yangzongzhuan RuoYi-Cloud session expiration](https://vulners.com/cvelist/CVELIST:CVE-2026-150693?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150694](https://vulners.com/nvd/NVD:CVE-2026-150694?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150695](https://vulners.com/nvd/NVD:CVE-2026-150695?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150696](https://vulners.com/nvd/NVD:CVE-2026-150696?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150697](https://vulners.com/nvd/NVD:CVE-2026-150697?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150698 SourceCodester Website Link Extractor index.php updateHistoryDisplay cross site scripting](https://vulners.com/cve/CVE-2026-150698?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150698 SourceCodester Website Link Extractor index.php updateHistoryDisplay cross site scripting](https://vulners.com/cvelist/CVELIST:CVE-2026-150698?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150699 SourceCodester Secured E-Voting System edit_voter.php authorization](https://vulners.com/cve/CVE-2026-150699?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150699 SourceCodester Secured E-Voting System edit_voter.php authorization](https://vulners.com/cvelist/CVELIST:CVE-2026-150699?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-150704 Gin through 1.12.0 Validation Bypass via BSON Binding](https://vulners.com/cve/CVE-2026-150704?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-150704 Gin through 1.12.0 Validation Bypass via BSON Binding](https://vulners.com/cvelist/CVELIST:CVE-2026-150704?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-150705 goshs 2.1.1 through 2.1.9 Authorization Bypass via ?bulk Download](https://vulners.com/cve/CVE-2026-150705?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -207,17 +220,20 @@
   - [Exploit for CVE-2026-143951](https://vulners.com/githubexploit/C4F12640-DAAE-56EF-B40C-45A65883A2DB?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for CVE-2026-144982](https://vulners.com/githubexploit/B6CC1D8B-9690-527B-B771-D561381FD80C?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for CVE-2026-150674](https://vulners.com/githubexploit/BF8D9E99-1BDE-52D5-81FA-4DD0D1C4518A?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Exploit for CVE-2026-150678](https://vulners.com/githubexploit/15F37F03-AD3A-57A3-A19B-B868C2072D10?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for Improper Resolution of Path Equivalence in Microsoft](https://vulners.com/githubexploit/97661DD4-3660-542E-B186-EACBC9E1D125?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [MAL-2026-21799 Malicious code in @piezas/mock-win32-x64 (npm)](https://vulners.com/osv_mal/OSV:MAL-2026-21799?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [MAL-2026-21800 Malicious code in dsh-blender-hud (npm)](https://vulners.com/osv_mal/OSV:MAL-2026-21800?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Portswigger-Walkthroughs-Simplified](https://vulners.com/githubexploit/2DD53375-E437-547D-B1A2-8BAF12A8CD48?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [RLSA-2026:113668 Important: kernel security, bug fix, and enhancement update](https://vulners.com/osv_rlsa/OSV:RLSA-2026:113668?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [RLSA-2026:113742 Important: kernel security, bug fix, and enhancement update](https://vulners.com/osv_rlsa/OSV:RLSA-2026:113742?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [tethered-exploit-harness](https://vulners.com/githubexploit/28000697-DECE-5CC0-B543-5B1447EE2700?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
   - [Dyson Gifting Sale (2026): Deals on Cordless Vacuums and Hair Tools](https://www.wired.com/story/dyson-holiday-sale-december-2026/)
   - [I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here](https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/)
   - [They Started a Threads Community for Black ‘Gilded Age’ Fans. They Want to Keep It That Way](https://www.wired.com/story/threads-community-da-gild-for-black-gilded-age-fans/)
 - 博客
+  - [Linux noprefixroute](https://dyrnq.com/linux-noprefixroute/)
   - [士当以器识为先，一号为文人，无足观矣。](https://dyrnq.com/%e5%a3%ab%e5%bd%93%e4%bb%a5%e5%99%a8%e8%af%86%e4%b8%ba%e5%85%88%ef%bc%8c%e4%b8%80%e5%8f%b7%e4%b8%ba%e6%96%87%e4%ba%ba%ef%bc%8c%e6%97%a0%e8%b6%b3%e8%a7%82%e7%9f%a3%e3%80%82/)
   - [经义诗赋](https://dyrnq.com/%e7%bb%8f%e4%b9%89%e8%af%97%e8%b5%8b/)
 - 爱范儿
