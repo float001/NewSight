@@ -3,6 +3,7 @@
 - 2Libra
   - [GPT 牛回，速归](https://2libra.com/post/large-models/HHRTl0F)
   - [gpt6.3 使用需要更新提示词吗？有可以让他自己更新的提示词吗？求推荐](https://2libra.com/post/prompts/z5FIfBE)
+  - [“单曲红人”会不会太超模了](https://2libra.com/post/forum-function/hARt_E1)
   - [【投票】28 岁，单身+30 万存款 vs 备婚+3 万存款，哪个更好？](https://2libra.com/post/marriage/QPF_d2F)
   - [国内目前最便宜的是不是就是 DeepSeek 了？](https://2libra.com/post/large-models/37ckjIf)
   - [如何看待睡大觉理论](https://2libra.com/post/questions/QhkrwiB)
@@ -11,6 +12,7 @@
   - [有比 Zed 更轻的文本编辑器么？](https://2libra.com/post/software-tools/OKFWi5y)
   - [朋友和我说北京比家冷 😑 我觉得她可能已经忘记家乡的冬天了。祝她好运。](https://2libra.com/post/small-things/dgIAHvo)
   - [测谎小游戏](https://2libra.com/post/game-share/7js2eRG)
+  - [现在国内有工作模式的 AI，大家用的哪家？](https://2libra.com/post/ai-tools/g7CYTV2)
   - [轮到我刷到头像新样式了-我的讨打小猫会躲人](https://2libra.com/post/forum-function/lkUa1Wu)
 - abortretry.fail
   - [A Brief History of Modern AI Systems](https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems)
@@ -20,6 +22,10 @@
   - [Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week](https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest](https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+- CyberNews
+  - [Instagram, WhatsApp and Facebook hit by Meta's US outages](https://cybernews.com/news/meta-instagram-whatsapp-facebook-us-outage/)
+- defend.network
+  - [IIS NemesIIS ransomware; orjson flaws; EVE Online breach](https://defend.network/briefings/nemesiis-iis-ransomware-orjson-eve-online-breach-2026-12-14.html)
 - Hacker News Frontpage
   - ['The era of NDAs is over': Tech companies retrench under pressure](https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006)
   - [AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text)
@@ -144,6 +150,10 @@
   - [CVE-2026-150792 zhangbw409 library_manager_system library-manager-system.sql default credentials](https://vulners.com/cvelist/CVELIST:CVE-2026-150792?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-150793 lelong182 FileManager filemanager.php download_file missing authentication](https://vulners.com/cve/CVE-2026-150793?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-150793 lelong182 FileManager filemanager.php download_file missing authentication](https://vulners.com/cvelist/CVELIST:CVE-2026-150793?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150805 linnovate mean Jwt Authentication docker-compose.yml hard-coded key](https://vulners.com/cve/CVE-2026-150805?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150805 linnovate mean Jwt Authentication docker-compose.yml hard-coded key](https://vulners.com/cvelist/CVELIST:CVE-2026-150805?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150806 eddycjy go-gin-example JWT Authentication Middleware app.ini hard-coded key](https://vulners.com/cve/CVE-2026-150806?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150806 eddycjy go-gin-example JWT Authentication Middleware app.ini hard-coded key](https://vulners.com/cvelist/CVELIST:CVE-2026-150806?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-151059](https://vulners.com/nvd/NVD:CVE-2026-151059?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-151060](https://vulners.com/nvd/NVD:CVE-2026-151060?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-151061](https://vulners.com/nvd/NVD:CVE-2026-151061?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -192,9 +202,12 @@
   - [CVE-2026-151185 Vim 9.2.0839 before 9.2.1346 OS Command Injection via PowerShell ftplugin GetHelp](https://vulners.com/cvelist/CVELIST:CVE-2026-151185?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-151186 mcp-memory-service 12.4.0 before 12.11.0 Store Confinement Bypass via memory_store auto_extract](https://vulners.com/cve/CVE-2026-151186?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-151186 mcp-memory-service 12.4.0 before 12.11.0 Store Confinement Bypass via memory_store auto_extract](https://vulners.com/cvelist/CVELIST:CVE-2026-151186?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-151197 2100 Technology｜Electronic Document and Records Management System - Improper Authentication](https://vulners.com/cve/CVE-2026-151197?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-151197 2100 Technology｜Electronic Document and Records Management System - Improper Authentication](https://vulners.com/cvelist/CVELIST:CVE-2026-151197?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for CVE-2026-151114](https://vulners.com/githubexploit/F8DC2BEC-A7E2-56ED-A9A8-5D7DABAF12B1?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - 博客
   - [gateway.envoyproxy.io/v1alpha1](https://dyrnq.com/gateway-envoyproxy-io-v1alpha1/)
+  - [北宋鄜延防区、种家将与元丰伐夏惨败始末](https://dyrnq.com/%e5%8c%97%e5%ae%8b%e9%84%9c%e5%bb%b6%e9%98%b2%e5%8c%ba%e3%80%81%e7%a7%8d%e5%ae%b6%e5%b0%86%e4%b8%8e%e5%85%83%e4%b8%b0%e4%bc%90%e5%a4%8f%e6%83%a8%e8%b4%a5%e5%a7%8b%e6%9c%ab/)
 - 爱范儿
   - [iPhone 20 周年最强新品潮，苹果还藏了一款你买不到的硬件](https://www.ifanr.com/1700842?utm_source=rss&utm_medium=rss&utm_campaign)
   - [「豆包手机」官宣下线智能体服务，这是 2026 年最可惜的 AI 硬件](https://www.ifanr.com/1700857?utm_source=rss&utm_medium=rss&utm_campaign)
