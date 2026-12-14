@@ -37,7 +37,9 @@
   - [Worst December in 13 years? Three things to know in Bitcoin this week](https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CyberNews
   - [Instagram, WhatsApp and Facebook hit by Meta's US outages](https://cybernews.com/news/meta-instagram-whatsapp-facebook-us-outage/)
+  - [Linus Torvalds tells developers to ignore AI noise and take a proper holiday](https://cybernews.com/tech/linus-torvalds-holidays/)
   - [Microsoft restores services after outage, says cybersecurity incident wasn’t to blame](https://cybernews.com/security/microsoft-azure-global-outage/)
+  - [Supreme Court Opens the Door to a Wave of VPPA Lawsuits](https://cybernews.com/partner-content/supreme-court-opens-the-door-to-a-wave-of-vppa-lawsuits/)
 - defend.network
   - [IIS NemesIIS ransomware; orjson flaws; EVE Online breach](https://defend.network/briefings/nemesiis-iis-ransomware-orjson-eve-online-breach-2026-12-14.html)
 - Hacker News Frontpage
@@ -237,13 +239,19 @@
   - [Exploit for Code Injection in Microsoft](https://vulners.com/githubexploit/600DF77B-F549-5C7E-997A-0BDF7F6B386C?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for CVE-2026-148833](https://vulners.com/githubexploit/BDF5E409-B40F-52B2-A515-512592E686BB?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for CVE-2026-151114](https://vulners.com/githubexploit/F8DC2BEC-A7E2-56ED-A9A8-5D7DABAF12B1?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+- Wired
+  - [Police-Tech Giant Axon Is Testing Surveillance Tools Its Own Ethics Advisers Warned Against](https://www.wired.com/story/axon-taser-drone-face-recognition-investigation/)
 - 博客
   - [gateway.envoyproxy.io/v1alpha1](https://dyrnq.com/gateway-envoyproxy-io-v1alpha1/)
   - [北宋鄜延防区、种家将与元丰伐夏惨败始末](https://dyrnq.com/%e5%8c%97%e5%ae%8b%e9%84%9c%e5%bb%b6%e9%98%b2%e5%8c%ba%e3%80%81%e7%a7%8d%e5%ae%b6%e5%b0%86%e4%b8%8e%e5%85%83%e4%b8%b0%e4%bc%90%e5%a4%8f%e6%83%a8%e8%b4%a5%e5%a7%8b%e6%9c%ab/)
   - [德顺军吴家将百年兴衰](https://dyrnq.com/%e5%be%b7%e9%a1%ba%e5%86%9b%e5%90%b4%e5%ae%b6%e5%b0%86%e7%99%be%e5%b9%b4%e5%85%b4%e8%a1%b0/)
+- 奇客Solidot–传递最新科技情报
+  - [法国计划新建 14 座核反应堆](https://www.solidot.org/story?sid=86160)
 - 爱范儿
   - [iPhone 20 周年最强新品潮，苹果还藏了一款你买不到的硬件](https://www.ifanr.com/1700842?utm_source=rss&utm_medium=rss&utm_campaign)
   - [「豆包手机」官宣下线智能体服务，这是 2026 年最可惜的 AI 硬件](https://www.ifanr.com/1700857?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [专访 Apple 谢恩伟：AI 时代，我们得重新定义「开发者」](https://www.ifanr.com/1700882?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [代码交给 GPT 6.3，脑洞留给弹幕，这届年轻人在 B 站「野生」造万物](https://www.ifanr.com/1700946?utm_source=rss&utm_medium=rss&utm_campaign)
   - [拍照讲究天时地利人和，现在「天时」可以自己造了](https://www.ifanr.com/1700831?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜苹果明年新品曝光，智能眼镜、四曲面iPhone或将亮相/充电宝乘机新规拟收紧，仅有3C或不够/OiiOii推出视频模型「大众点评」](https://www.ifanr.com/1700774?utm_source=rss&utm_medium=rss&utm_campaign)
   - [领克 900L 上市，28.98 万元的七座大车，装下了一家人，也装下了这个品牌的十年](https://www.ifanr.com/1700814?utm_source=rss&utm_medium=rss&utm_campaign)
