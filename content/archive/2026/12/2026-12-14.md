@@ -5,6 +5,7 @@
   - [GPT 牛回，速归](https://2libra.com/post/large-models/HHRTl0F)
   - [gpt6.3 使用需要更新提示词吗？有可以让他自己更新的提示词吗？求推荐](https://2libra.com/post/prompts/z5FIfBE)
   - [MacBook ac+换电池经历](https://2libra.com/post/apple/87ZhqiB)
+  - [Steam 貌似快冬促了，有啥推荐的游戏不？](https://2libra.com/post/game-share/jcEm8es)
   - [“单曲红人”会不会太超模了](https://2libra.com/post/forum-function/hARt_E1)
   - [【投票】28 岁，单身+30 万存款 vs 备婚+3 万存款，哪个更好？](https://2libra.com/post/marriage/QPF_d2F)
   - [【💰】听说 GPT6.3 很顶，你们的作品分享看看](https://2libra.com/post/personal-works/TpZyuUq)
@@ -37,6 +38,7 @@
   - [Bitwise lines up 10 crypto ETPs for Italy’s retail market](https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Japan’s SBI and Upbit’s banking partner eye cross-border stablecoin payments](https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Vitalik Buterin floats 2-day window to cancel crypto transfers](https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest](https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Worst December in 13 years? Three things to know in Bitcoin this week](https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CyberNews
@@ -47,8 +49,11 @@
   - [Supreme Court Opens the Door to a Wave of VPPA Lawsuits](https://cybernews.com/partner-content/supreme-court-opens-the-door-to-a-wave-of-vppa-lawsuits/)
 - defend.network
   - [IIS NemesIIS ransomware; orjson flaws; EVE Online breach](https://defend.network/briefings/nemesiis-iis-ransomware-orjson-eve-online-breach-2026-12-14.html)
+- dfarq.homeip.net
+  - [How Jeff Bruette trolled his boss, Jack Tramiel](https://dfarq.homeip.net/how-jeff-bruette-trolled-his-boss-jack-tramiel/?utm_source=rss&utm_medium=rss&utm_campaign=how-jeff-bruette-trolled-his-boss-jack-tramiel)
 - Hacker News Frontpage
   - ['The era of NDAs is over': Tech companies retrench under pressure](https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006)
+  - [Advent of NT4](https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html)
   - [AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text)
   - [Ask HN: AI Engineers, how do you deal with overwhelm?](https://news.ycombinator.com/item?id=50879332)
   - [High Disruption WhatsApp Business API](https://metastatus.com/whatsapp-business-api)
@@ -66,6 +71,7 @@
   - [TryHackMe Advent of Cyber 2026 Day 10 : Let Myself In](https://infosecwriteups.com/tryhackme-advent-of-cyber-2026-day-10-let-myself-in-72778b0a413d?source=rss----7b722bfd1b8d---4)
   - [TryHackMe Advent of Cyber 2026 Day 12 : Last Cookie Standing](https://infosecwriteups.com/advent-of-cyber-2026-day-12-last-cookie-standing-3a995446fe65?source=rss----7b722bfd1b8d---4)
 - infosecurity-magazine.com
+  - [International Law Enforcement Dismantles Kazu Ransomware Operation](https://www.infosecurity-magazine.com/news/law-enforcement-dismantles-kazu/)
   - [UK Holds Largest Ever Cyber-Attack Exercise](https://www.infosecurity-magazine.com/news/uk-holds-largest-ever-cyberattack/)
 - it-notes.dragas.net
   - [I Already Had OpenSSH](https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/)
@@ -92,6 +98,7 @@
   - [South Korea’s Kbank partners with SBI Holdings for stablecoin remittance system: reports](https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087)
 - The Decoder
   - [People worry they'll forget how to think for themselves, Anthropic survey finds](https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/)
+  - [Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them](https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/)
   - [What happened when Shanghai's AI industry grew too fast for the party to keep up](https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/)
 - The Verge
   - [Justice made more music for GTA VI than the rest of their albums combined](https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview)
@@ -268,8 +275,10 @@
   - [Exploit for CVE-2026-151114](https://vulners.com/githubexploit/F8DC2BEC-A7E2-56ED-A9A8-5D7DABAF12B1?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [zyxel-nr2101-rce](https://vulners.com/githubexploit/99F811CA-F050-5FA2-ABFA-3731238324DE?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
+  - [Is Your AI Employee Struggling? Try Saying ‘I Love You’](https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/)
   - [Our Favorite Oakywood Office Accessories Are Up to 30 Percent Off](https://www.wired.com/story/best-oakywood-deals-december-2026/)
   - [Police-Tech Giant Axon Is Testing Surveillance Tools Its Own Ethics Advisers Warned Against](https://www.wired.com/story/axon-taser-drone-face-recognition-investigation/)
+  - [That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store](https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/)
   - [The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump](https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/)
 - 博客
   - [gateway.envoyproxy.io/v1alpha1](https://dyrnq.com/gateway-envoyproxy-io-v1alpha1/)
@@ -278,6 +287,7 @@
 - 奇客Solidot–传递最新科技情报
   - [法国计划新建 14 座核反应堆](https://www.solidot.org/story?sid=86160)
 - 爱范儿
+  - [AI 视频模型太多不会选？OiiOii 模型竞技场做了个「大众点评」](https://www.ifanr.com/1701115?utm_source=rss&utm_medium=rss&utm_campaign)
   - [iPhone 20 周年最强新品潮，苹果还藏了一款你买不到的硬件](https://www.ifanr.com/1700842?utm_source=rss&utm_medium=rss&utm_campaign)
   - [「豆包手机」官宣下线智能体服务，这是 2026 年最可惜的 AI 硬件](https://www.ifanr.com/1700857?utm_source=rss&utm_medium=rss&utm_campaign)
   - [不挑设备、没有续航焦虑：Bose 用一根 USB-C 线，让降噪耳机回归「即插即用」](https://www.ifanr.com/1700529?utm_source=rss&utm_medium=rss&utm_campaign)
