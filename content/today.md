@@ -8,6 +8,7 @@
   - [如何看待睡大觉理论](https://2libra.com/post/questions/QhkrwiB)
   - [我真的觉得现在有的小孩说话很气人。](https://2libra.com/post/social-observation/MgpUOkM)
   - [有比 Zed 更轻的文本编辑器么？](https://2libra.com/post/software-tools/OKFWi5y)
+  - [朋友和我说北京比家冷 😑 我觉得她可能已经忘记家乡的冬天了。祝她好运。](https://2libra.com/post/small-things/dgIAHvo)
   - [测谎小游戏](https://2libra.com/post/game-share/7js2eRG)
   - [轮到我刷到头像新样式了-我的讨打小猫会躲人](https://2libra.com/post/forum-function/lkUa1Wu)
 - abortretry.fail
@@ -44,6 +45,7 @@
   - [The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’](https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/)
   - [There’s more to the AI viking slop that’s circulating the internet](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/)
 - The Block
+  - [Bitcoin OG wallet moves $186 million worth of BTC after six years of dormancy](https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073)
   - [Sanctioned Russian firm A7 swapped Moscow cash for Tether’s USDT in $10 billion scheme: FT](https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059)
   - [Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter](https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068)
 - The Decoder
@@ -126,6 +128,15 @@
   - [CVE-2026-150783](https://vulners.com/nvd/NVD:CVE-2026-150783?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-150784 itsourcecode Laundry Management System manage_receiving.php sql injection](https://vulners.com/cve/CVE-2026-150784?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-150784 itsourcecode Laundry Management System manage_receiving.php sql injection](https://vulners.com/cvelist/CVELIST:CVE-2026-150784?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150787](https://vulners.com/nvd/NVD:CVE-2026-150787?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150788](https://vulners.com/nvd/NVD:CVE-2026-150788?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150789](https://vulners.com/nvd/NVD:CVE-2026-150789?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150790](https://vulners.com/nvd/NVD:CVE-2026-150790?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150791](https://vulners.com/nvd/NVD:CVE-2026-150791?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150792 zhangbw409 library_manager_system library-manager-system.sql default credentials](https://vulners.com/cve/CVE-2026-150792?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150792 zhangbw409 library_manager_system library-manager-system.sql default credentials](https://vulners.com/cvelist/CVELIST:CVE-2026-150792?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150793 lelong182 FileManager filemanager.php download_file missing authentication](https://vulners.com/cve/CVE-2026-150793?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150793 lelong182 FileManager filemanager.php download_file missing authentication](https://vulners.com/cvelist/CVELIST:CVE-2026-150793?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-151059](https://vulners.com/nvd/NVD:CVE-2026-151059?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-151060](https://vulners.com/nvd/NVD:CVE-2026-151060?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-151061](https://vulners.com/nvd/NVD:CVE-2026-151061?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -178,6 +189,8 @@
 - 博客
   - [gateway.envoyproxy.io/v1alpha1](https://dyrnq.com/gateway-envoyproxy-io-v1alpha1/)
 - 爱范儿
+  - [iPhone 20 周年最强新品潮，苹果还藏了一款你买不到的硬件](https://www.ifanr.com/1700842?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [「豆包手机」官宣下线智能体服务，这是 2026 年最可惜的 AI 硬件](https://www.ifanr.com/1700857?utm_source=rss&utm_medium=rss&utm_campaign)
   - [拍照讲究天时地利人和，现在「天时」可以自己造了](https://www.ifanr.com/1700831?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜苹果明年新品曝光，智能眼镜、四曲面iPhone或将亮相/充电宝乘机新规拟收紧，仅有3C或不够/OiiOii推出视频模型「大众点评」](https://www.ifanr.com/1700774?utm_source=rss&utm_medium=rss&utm_campaign)
   - [领克 900L 上市，28.98 万元的七座大车，装下了一家人，也装下了这个品牌的十年](https://www.ifanr.com/1700814?utm_source=rss&utm_medium=rss&utm_campaign)
