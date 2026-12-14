@@ -3,6 +3,8 @@
 - 404 Media
   - [Meta wanted an 'army of contractors' on book eating duty](https://www.404media.co/meta-project-vellum/)
 - Ars Technica
+  - [Are those mods California-compliant? Ars visits SEMA's emissions lab.](https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab/)
+  - [Microsoft cloud reliability woes continue with 11-hour Azure outage](https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/)
   - [Monkeys solve the "knapsack problem" using approaches like algorithms](https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/)
   - [The free Gemini Agent begins rolling out in Gemini app today](https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/)
   - [The Nissan Sentra review: Someone remembered how to make a good car](https://arstechnica.com/cars/2026/12/thought-regular-cars-were-extinct-the-nissan-sentra-says-otherwise/)
@@ -15,6 +17,8 @@
 - daringfireball.net
   - [The Internet Archive: ‘Preserving 30 Years of Salon Journalism’](https://blog.archive.org/2026/11/12/preserving-30-years-of-salon-journalism/)
   - [TinyHand](https://tinyhand.app/)
+- Fidelis Security
+  - [Using Fidelis Network® to Hunt Advanced Threats Across Enterprise Traffic](https://fidelissecurity.com/threatgeek/network-security/advanced-network-threat-hunting-enterprise-traffic/)
 - Hacker News Frontpage
   - [3M open-weight models, and what's inside one](https://ngrok.com/blog/open-weight-models)
   - [Agent Orange Associated with Higher Myelodysplastic Syndromes in Vietnam Vets](https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/)
@@ -30,16 +34,22 @@
   - [The AI clone economy](https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/)
 - NowSecure
   - [Prosecutors Will Ask Where Your Company Uses AI. Can You Answer for Mobile Apps?](https://www.nowsecure.com/blog/2026/12/14/prosecutors-will-ask-where-your-company-uses-ai-can-you-answer-for-mobile-apps/)
+- OpenAI Blog
+  - [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](https://openai.com/index/norad-tracks-santa-2026)
 - Sploitus.com Exploits RSS Feed
   - [Exploit for Improper Validation of Consistency within Input in Linux Linux_Kernel](https://sploitus.com/exploit?id=A48DE109-8265-5FA3-B4C0-42B931AC3FA8&utm_source=rss&utm_medium=rss)
   - [Exploit for Missing Authentication for Critical Function in Langflow](https://sploitus.com/exploit?id=4CE0185C-93F9-5D0D-8833-B1790C74C407&utm_source=rss&utm_medium=rss)
   - [Exploit for Unrestricted Upload of File with Dangerous Type in Stefanprodan Podinfo](https://sploitus.com/exploit?id=E90A79AC-0DE2-5292-A1C4-BC222F0D7E8E&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [A fresh wave of AI-led hacks hit dozens of U.S. government websites](https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/)
+  - [Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise](https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/)
+  - [Apple says Siri Recap and Live Rewind won’t ship with its latest software update](https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/)
+  - [ClickHouse raises $500M at $25B valuation from Goldman Sachs](https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/)
   - [Disney+ will soon include TikTok videos from fans and creators](https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/)
   - [Google’s new Gemini agent takes on Muse and Instinct](https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/)
   - [Kara raises $8.2M to cool AI chips with lab-grown diamonds](https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/)
   - [Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams](https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/)
+  - [OpenAI’s Skydive offers high-speed voice-controlled computer use](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/)
   - [This iPhone app recreates the iPod — and turns the Duo into an iTunes library](https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/)
   - [Vay is bringing its remotely driven cars to robotaxi country](https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/)
 - The Block
@@ -48,10 +58,12 @@
 - The Decoder
   - [ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures](https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/)
   - [Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant](https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/)
+  - [OpenAI is folding ChatGPT's "Work" agent mode into regular chat](https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/)
 - The Verge
   - [Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri](https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview)
   - [Apple is delaying Siri Recap and Live Rewind](https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind)
   - [Apple’s iOS 27.3 update expands Siri AI](https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability)
+  - [One label is about to change how you shop online](https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok)
   - [OpenAI claims ChatGPT will use your computer faster than you can with Skydive](https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use)
   - [The sweat-resistant Beats 360 headphones are back to their best price](https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale)
 - Vulnerabilities and Threat Research – Qualys Security Blog
