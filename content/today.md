@@ -1,12 +1,16 @@
 # 今日安全资讯（2026-12-15）
 
 - 404 Media
+  - [Apple Delaying AI Listening Features on Apple Watch After Backlash](https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/)
   - [Meta wanted an 'army of contractors' on book eating duty](https://www.404media.co/meta-project-vellum/)
 - Ars Technica
+  - [Apple’s messy compliance with Russia sanctions hits developers who left country](https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/)
   - [Are those mods California-compliant? Ars visits SEMA's emissions lab.](https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab/)
   - [Microsoft cloud reliability woes continue with 11-hour Azure outage](https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/)
   - [Monkeys solve the "knapsack problem" using approaches like algorithms](https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/)
+  - [One of the most critical Windows vulnerabilities ever keeps getting hammered](https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/)
   - [R.I.P. Lee Majors: Remembering our Six Million Dollar Man](https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/)
+  - [SpaceX's next Starship flight will shut main engines down 1 second earlier](https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/)
   - [The free Gemini Agent begins rolling out in Gemini app today](https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/)
   - [The looming shortage of astronaut transportation is no longer theoretical](https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/)
   - [The Nissan Sentra review: Someone remembered how to make a good car](https://arstechnica.com/cars/2026/12/thought-regular-cars-were-extinct-the-nissan-sentra-says-otherwise/)
@@ -17,7 +21,10 @@
   - [Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks](https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Drift’s $150M recovery plan falls apart as successor exchange shuts down](https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Etherscan discloses server breach linked to Microsoft vulnerabilities](https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [US disrupts Akira ransomware network following $3M USDT seizure](https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [US regulator kicks off stablecoin licensing under new federal rules](https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - daringfireball.net
+  - [Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’](https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/)
   - [The Internet Archive: ‘Preserving 30 Years of Salon Journalism’](https://blog.archive.org/2026/11/12/preserving-30-years-of-salon-journalism/)
   - [TinyHand](https://tinyhand.app/)
 - Fidelis Security
@@ -28,6 +35,7 @@
   - [No Home.](https://ethanmarcotte.com/wrote/no-home/)
   - [Permission received from Arm to keep running this site](https://arm.jonpalmisc.com/?date=20261214)
   - [Show HN: Grad – open-source post-training stack for developers](https://github.com/gradiated/grad)
+  - [Unauthorized access to the information system of France's Ministry of Finance](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/)
   - [US cybersecurity firm Kryptos Logic provided code which powered Predator spyware](https://www.lighthousereports.com/investigation/hidden-exploits/)
   - [Wait till AI turns its attention to papers in the humanities and social sciences](https://twitter.com/paulg/status/2132515722815316160)
   - [Why birth rates are falling](https://www.publicnotice.co/p/birth-rates-trump-katie-miller)
@@ -45,6 +53,7 @@
   - [Exploit for Code Injection in Microsoft](https://sploitus.com/exploit?id=B8A413BA-A049-538F-B688-5963538DE294&utm_source=rss&utm_medium=rss)
   - [Exploit for Improper Validation of Consistency within Input in Linux Linux_Kernel](https://sploitus.com/exploit?id=A48DE109-8265-5FA3-B4C0-42B931AC3FA8&utm_source=rss&utm_medium=rss)
   - [Exploit for Missing Authentication for Critical Function in Langflow](https://sploitus.com/exploit?id=4CE0185C-93F9-5D0D-8833-B1790C74C407&utm_source=rss&utm_medium=rss)
+  - [Exploit for Out-of-bounds Write in Fortinet Fortiproxy](https://sploitus.com/exploit?id=C9022432-436E-5CB3-9D16-C27D80780111&utm_source=rss&utm_medium=rss)
   - [Exploit for Unrestricted Upload of File with Dangerous Type in Stefanprodan Podinfo](https://sploitus.com/exploit?id=E90A79AC-0DE2-5292-A1C4-BC222F0D7E8E&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [A fresh wave of AI-led hacks hit dozens of U.S. government websites](https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/)
@@ -72,6 +81,7 @@
   - [Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri](https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview)
   - [Apple is delaying Siri Recap and Live Rewind](https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind)
   - [Apple’s iOS 27.3 update expands Siri AI](https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability)
+  - [Kodiak launches daily driverless freight runs in Texas](https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas)
   - [One label is about to change how you shop online](https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok)
   - [OpenAI claims ChatGPT will use your computer faster than you can with Skydive](https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use)
   - [The EPA is about to pull the plug on 30 years of environmental records](https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters)
