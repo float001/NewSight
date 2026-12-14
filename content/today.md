@@ -31,6 +31,7 @@
   - [论坛规则是怎么样的呀？ 有新人帖子吗？](https://2libra.com/post/forum-function/3pQk0bb)
   - [谷歌 AI pro 现在还有什么优惠可以薅吗](https://2libra.com/post/ai-companies/JoFUrDx)
   - [轮到我刷到头像新样式了-我的讨打小猫会躲人](https://2libra.com/post/forum-function/lkUa1Wu)
+  - [震惊瘫坐，联发科芯片路由器 wifi 无认证漏洞](https://2libra.com/post/network-security/MrYiXqb)
 - abortretry.fail
   - [A Brief History of Modern AI Systems](https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems)
 - ByteByteGo
@@ -43,12 +44,14 @@
   - [Bitwise lines up 10 crypto ETPs for Italy’s retail market](https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Japan’s SBI and Upbit’s banking partner eye cross-border stablecoin payments](https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B](https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Vitalik Buterin floats 2-day window to cancel crypto transfers](https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest](https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Worst December in 13 years? Three things to know in Bitcoin this week](https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
   - [Etherscan Says Hackers Breached Some Servers via NemesIIS and IIS2Bleed Microsoft IIS Flaws](https://www.cyberkendra.com/2026/12/etherscan-breach-nemesiis-iis2bleed.html)
 - CyberNews
+  - [Can social media companies collect my data even if I've never used their apps?](https://cybernews.com/tech/social-media-data-tracking-non-users-shadow-profiles/)
   - [HDMI copy protection HDCP defeated: Researcher finds a dozen secret keys in the open](https://cybernews.com/security/hdcp-defeated-reused-private-keys-firmware/)
   - [Instagram, WhatsApp and Facebook hit by Meta's US outages](https://cybernews.com/news/meta-instagram-whatsapp-facebook-us-outage/)
   - [Linus Torvalds tells developers to ignore AI noise and take a proper holiday](https://cybernews.com/tech/linus-torvalds-holidays/)
@@ -80,6 +83,7 @@
   - [TryHackMe Advent of Cyber 2026 Day 12 : Last Cookie Standing](https://infosecwriteups.com/advent-of-cyber-2026-day-12-last-cookie-standing-3a995446fe65?source=rss----7b722bfd1b8d---4)
 - infosecurity-magazine.com
   - [International Law Enforcement Dismantles Kazu Ransomware Operation](https://www.infosecurity-magazine.com/news/law-enforcement-dismantles-kazu/)
+  - [Monash IVF Patient Data Published Online Following Cyber-Attack](https://www.infosecurity-magazine.com/news/monash-ivf-data-published/)
   - [UK Holds Largest Ever Cyber-Attack Exercise](https://www.infosecurity-magazine.com/news/uk-holds-largest-ever-cyberattack/)
 - it-notes.dragas.net
   - [I Already Had OpenSSH](https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/)
@@ -89,10 +93,14 @@
   - [Book Review: The Wizard of the Kremlin by Giuliano da Empoli ★★★☆☆](https://shkspr.mobi/blog/2026/12/book-review-the-wizard-of-the-kremlin-by-giuliano-da-empoli/)
 - simonwillison.net
   - [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
+- Sonar Blog
+  - [SonarQube Server 2026.6: Verify more of what you ship, from cryptography to architecture](https://www.sonarsource.com/blog/sonarqube-server-2026-6-release/)
 - Sploitus.com Exploits RSS Feed
   - [Exploit for Code Injection in Microsoft](https://sploitus.com/exploit?id=600DF77B-F549-5C7E-997A-0BDF7F6B386C&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-137827](https://sploitus.com/exploit?id=27AC58CA-F849-5504-BFBB-48E1253F7D8F&utm_source=rss&utm_medium=rss)
   - [Relapse-Exploit](https://sploitus.com/exploit?id=0314D8F3-24F9-5B73-867D-940E431CF1BA&utm_source=rss&utm_medium=rss)
+- steveblank.com
+  - [What We Learned at the Lean Educator Conference](https://steveblank.com/2026/12/14/what-we-learned-at-the-lean-educator-conference/)
 - TechCrunch
   - [Claude users’ biggest request is AI safety](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)
   - [Next year, Apple could launch smart glasses and so many iPhones](https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/)
@@ -345,10 +353,15 @@
   - [北宋鄜延防区、种家将与元丰伐夏惨败始末](https://dyrnq.com/%e5%8c%97%e5%ae%8b%e9%84%9c%e5%bb%b6%e9%98%b2%e5%8c%ba%e3%80%81%e7%a7%8d%e5%ae%b6%e5%b0%86%e4%b8%8e%e5%85%83%e4%b8%b0%e4%bc%90%e5%a4%8f%e6%83%a8%e8%b4%a5%e5%a7%8b%e6%9c%ab/)
   - [德顺军吴家将百年兴衰](https://dyrnq.com/%e5%be%b7%e9%a1%ba%e5%86%9b%e5%90%b4%e5%ae%b6%e5%b0%86%e7%99%be%e5%b9%b4%e5%85%b4%e8%a1%b0/)
 - 奇客Solidot–传递最新科技情报
+  - [印度要求消息应用新账户绑定手机卡](https://www.solidot.org/story?sid=86162)
   - [比特币的知名投资者纷纷退出](https://www.solidot.org/story?sid=86161)
   - [法国计划新建 14 座核反应堆](https://www.solidot.org/story?sid=86160)
 - 安全客
+  - [36万份文件、8000万美元：雀巢这一夜，勒索团伙开了个天价](https://www.anquanke.com/post/id/316657)
+  - [你下架一个AI黑客框架，它反手长出7596个](https://www.anquanke.com/post/id/316654)
   - [八巨头罕见联手：AI正在拆掉HTTPS的地基](https://www.anquanke.com/post/id/316648)
+  - [富士康被勒索 1 亿：55GB 员工数据挂上暗网](https://www.anquanke.com/post/id/316651)
+  - [底层模型备过案就安全了？公安部通报：200余款AI服务连等保都没做](https://www.anquanke.com/post/id/316660)
 - 爱范儿
   - [AI 视频模型太多不会选？OiiOii 模型竞技场做了个「大众点评」](https://www.ifanr.com/1701115?utm_source=rss&utm_medium=rss&utm_campaign)
   - [iPhone 20 周年最强新品潮，苹果还藏了一款你买不到的硬件](https://www.ifanr.com/1700842?utm_source=rss&utm_medium=rss&utm_campaign)
