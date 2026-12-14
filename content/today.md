@@ -2,9 +2,16 @@
 
 - 2Libra
   - [GPT 牛回，速归](https://2libra.com/post/large-models/HHRTl0F)
+  - [gpt6.3 使用需要更新提示词吗？有可以让他自己更新的提示词吗？求推荐](https://2libra.com/post/prompts/z5FIfBE)
   - [【投票】28 岁，单身+30 万存款 vs 备婚+3 万存款，哪个更好？](https://2libra.com/post/marriage/QPF_d2F)
+  - [国内目前最便宜的是不是就是 DeepSeek 了？](https://2libra.com/post/large-models/37ckjIf)
+  - [如何看待睡大觉理论](https://2libra.com/post/questions/QhkrwiB)
+  - [我真的觉得现在有的小孩说话很气人。](https://2libra.com/post/social-observation/MgpUOkM)
   - [有比 Zed 更轻的文本编辑器么？](https://2libra.com/post/software-tools/OKFWi5y)
   - [测谎小游戏](https://2libra.com/post/game-share/7js2eRG)
+  - [轮到我刷到头像新样式了-我的讨打小猫会躲人](https://2libra.com/post/forum-function/lkUa1Wu)
+- abortretry.fail
+  - [A Brief History of Modern AI Systems](https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems)
 - ByteByteGo
   - [Free workshop: How to Evaluate an AI Agent (Muse)](https://blog.bytebytego.com/p/free-workshop-how-to-evaluate-an)
 - CoinTelegraph
@@ -171,5 +178,6 @@
 - 博客
   - [gateway.envoyproxy.io/v1alpha1](https://dyrnq.com/gateway-envoyproxy-io-v1alpha1/)
 - 爱范儿
+  - [拍照讲究天时地利人和，现在「天时」可以自己造了](https://www.ifanr.com/1700831?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜苹果明年新品曝光，智能眼镜、四曲面iPhone或将亮相/充电宝乘机新规拟收紧，仅有3C或不够/OiiOii推出视频模型「大众点评」](https://www.ifanr.com/1700774?utm_source=rss&utm_medium=rss&utm_campaign)
   - [领克 900L 上市，28.98 万元的七座大车，装下了一家人，也装下了这个品牌的十年](https://www.ifanr.com/1700814?utm_source=rss&utm_medium=rss&utm_campaign)
