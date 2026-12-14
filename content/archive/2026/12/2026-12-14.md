@@ -4,6 +4,8 @@
   - [测谎小游戏](https://2libra.com/post/game-share/7js2eRG)
 - ByteByteGo
   - [Free workshop: How to Evaluate an AI Agent (Muse)](https://blog.bytebytego.com/p/free-workshop-how-to-evaluate-an)
+- CoinTelegraph
+  - [Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest](https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Hacker News Frontpage
   - ['The era of NDAs is over': Tech companies retrench under pressure](https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006)
   - [AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text)
@@ -98,3 +100,5 @@
   - [CVE-2026-151068](https://vulners.com/nvd/NVD:CVE-2026-151068?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-151073](https://vulners.com/nvd/NVD:CVE-2026-151073?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Exploit for CVE-2026-151114](https://vulners.com/githubexploit/F8DC2BEC-A7E2-56ED-A9A8-5D7DABAF12B1?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+- 爱范儿
+  - [早报｜苹果明年新品曝光，智能眼镜、四曲面iPhone或将亮相/充电宝乘机新规拟收紧，仅有3C或不够/OiiOii推出视频模型「大众点评」](https://www.ifanr.com/1700774?utm_source=rss&utm_medium=rss&utm_campaign)
