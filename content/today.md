@@ -5,25 +5,33 @@
   - [gpt6.3 使用需要更新提示词吗？有可以让他自己更新的提示词吗？求推荐](https://2libra.com/post/prompts/z5FIfBE)
   - [“单曲红人”会不会太超模了](https://2libra.com/post/forum-function/hARt_E1)
   - [【投票】28 岁，单身+30 万存款 vs 备婚+3 万存款，哪个更好？](https://2libra.com/post/marriage/QPF_d2F)
+  - [万恶的马赛克](https://2libra.com/post/movie-sharing/MUdtD8g)
   - [国内目前最便宜的是不是就是 DeepSeek 了？](https://2libra.com/post/large-models/37ckjIf)
   - [如何看待睡大觉理论](https://2libra.com/post/questions/QhkrwiB)
+  - [我为 upvian 增加了反馈模块，现在可以让 AI 一键接入反馈功能了](https://2libra.com/post/promotion/-hJlA6v)
   - [我真的觉得现在有的小孩说话很气人。](https://2libra.com/post/social-observation/MgpUOkM)
   - [最近刷到鸡蛋蒜，有人吃过么？有没有什么祖传秘方？](https://2libra.com/post/small-things/uqCDVcL)
   - [有比 Zed 更轻的文本编辑器么？](https://2libra.com/post/software-tools/OKFWi5y)
   - [朋友和我说北京比家冷 😑 我觉得她可能已经忘记家乡的冬天了。祝她好运。](https://2libra.com/post/small-things/dgIAHvo)
   - [测谎小游戏](https://2libra.com/post/game-share/7js2eRG)
   - [现在国内有工作模式的 AI，大家用的哪家？](https://2libra.com/post/ai-tools/g7CYTV2)
+  - [论坛帖子怎么收藏呀？](https://2libra.com/post/forum-function/PxGc_Yh)
+  - [谷歌 AI pro 现在还有什么优惠可以薅吗](https://2libra.com/post/ai-companies/JoFUrDx)
   - [轮到我刷到头像新样式了-我的讨打小猫会躲人](https://2libra.com/post/forum-function/lkUa1Wu)
 - abortretry.fail
   - [A Brief History of Modern AI Systems](https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems)
 - ByteByteGo
   - [Free workshop: How to Evaluate an AI Agent (Muse)](https://blog.bytebytego.com/p/free-workshop-how-to-evaluate-an)
+- Chainalysis Blog
+  - [The Chainalysis 2026 Geography of Crypto Report (Part 2 of 2): Podcast Ep. 178](https://www.chainalysis.com/blog/2026-geography-of-crypto-report-part-2-ep-178/)
 - CoinTelegraph
+  - [Bitcoin ETFs draw $571M in first weekly inflows in seven weeks](https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week](https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest](https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CyberNews
   - [Instagram, WhatsApp and Facebook hit by Meta's US outages](https://cybernews.com/news/meta-instagram-whatsapp-facebook-us-outage/)
+  - [Microsoft restores services after outage, says cybersecurity incident wasn’t to blame](https://cybernews.com/security/microsoft-azure-global-outage/)
 - defend.network
   - [IIS NemesIIS ransomware; orjson flaws; EVE Online breach](https://defend.network/briefings/nemesiis-iis-ransomware-orjson-eve-online-breach-2026-12-14.html)
 - Hacker News Frontpage
@@ -61,6 +69,7 @@
   - [Bitcoin OG wallet moves $186 million worth of BTC after six years of dormancy](https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073)
   - [Sanctioned Russian firm A7 swapped Moscow cash for Tether’s USDT in $10 billion scheme: FT](https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059)
   - [Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter](https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068)
+  - [South Korea’s Kbank partners with SBI Holdings for stablecoin remittance system: reports](https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087)
 - The Decoder
   - [People worry they'll forget how to think for themselves, Anthropic survey finds](https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/)
 - The Verge
