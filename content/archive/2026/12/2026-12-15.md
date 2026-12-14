@@ -3,23 +3,44 @@
 - 404 Media
   - [Meta wanted an 'army of contractors' on book eating duty](https://www.404media.co/meta-project-vellum/)
 - Ars Technica
+  - [Monkeys solve the "knapsack problem" using approaches like algorithms](https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/)
   - [The free Gemini Agent begins rolling out in Gemini app today](https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/)
+  - [The Nissan Sentra review: Someone remembered how to make a good car](https://arstechnica.com/cars/2026/12/thought-regular-cars-were-extinct-the-nissan-sentra-says-otherwise/)
+  - [Trolls exploit Xbox moderation to get players suspended over GTA VI achievement](https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/)
 - ByteByteGo
   - [How OpenAI Built ChatGPT’s Ad Stack: An Intro to Chat-Based Ad Systems](https://blog.bytebytego.com/p/how-openai-built-chatgpts-ad-stack)
+- CoinTelegraph
+  - [Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks](https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+- daringfireball.net
+  - [The Internet Archive: ‘Preserving 30 Years of Salon Journalism’](https://blog.archive.org/2026/11/12/preserving-30-years-of-salon-journalism/)
 - Hacker News Frontpage
+  - [3M open-weight models, and what's inside one](https://ngrok.com/blog/open-weight-models)
   - [Agent Orange Associated with Higher Myelodysplastic Syndromes in Vietnam Vets](https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/)
+  - [Show HN: Grad – open-source post-training stack for developers](https://github.com/gradiated/grad)
+  - [US cybersecurity firm Kryptos Logic provided code which powered Predator spyware](https://www.lighthousereports.com/investigation/hidden-exploits/)
   - [Why birth rates are falling](https://www.publicnotice.co/p/birth-rates-trump-katie-miller)
 - infosecurity-magazine.com
   - [Vite Flaw Exploited to Steal AI Coding Tool Logins](https://www.infosecurity-magazine.com/news/vite-flaw-ai-coding-tool-logins/)
+- NowSecure
+  - [Prosecutors Will Ask Where Your Company Uses AI. Can You Answer for Mobile Apps?](https://www.nowsecure.com/blog/2026/12/14/prosecutors-will-ask-where-your-company-uses-ai-can-you-answer-for-mobile-apps/)
+- Sploitus.com Exploits RSS Feed
+  - [Exploit for Improper Validation of Consistency within Input in Linux Linux_Kernel](https://sploitus.com/exploit?id=A48DE109-8265-5FA3-B4C0-42B931AC3FA8&utm_source=rss&utm_medium=rss)
+  - [Exploit for Missing Authentication for Critical Function in Langflow](https://sploitus.com/exploit?id=4CE0185C-93F9-5D0D-8833-B1790C74C407&utm_source=rss&utm_medium=rss)
+  - [Exploit for Unrestricted Upload of File with Dangerous Type in Stefanprodan Podinfo](https://sploitus.com/exploit?id=E90A79AC-0DE2-5292-A1C4-BC222F0D7E8E&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [A fresh wave of AI-led hacks hit dozens of U.S. government websites](https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/)
   - [Google’s new Gemini agent takes on Muse and Instinct](https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/)
   - [Kara raises $8.2M to cool AI chips with lab-grown diamonds](https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/)
+  - [Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams](https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/)
   - [This iPhone app recreates the iPod — and turns the Duo into an iTunes library](https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/)
   - [Vay is bringing its remotely driven cars to robotaxi country](https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/)
 - The Block
   - [Fed’s Kashkari says crypto has ‘no actual use case’ while touting AI](https://www.theblock.co/news/regulation/2026-12-14-minneapolis-fed-neel-kashkari-no-use-case-crypto-ai-bubble-455323)
   - [Tether froze more than 3,800 wallets in 2026, bringing its total to $7.2 billion in USDT](https://www.theblock.co/news/regulation/2026-12-14-tether-froze-3800-wallets-2026-7-2-billion-usdt-455309)
+- The Verge
+  - [Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri](https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview)
+- Vulnerabilities and Threat Research – Qualys Security Blog
+  - [Windows 11 Update Boot Loops: Identify Patch Risk Before You Deploy](https://blog.qualys.com/category/product-tech)
 - Vulners.com RSS Feed
   - [Convex Auth v1: Account takeover with phone sign-in](https://vulners.com/github/GHSA-V5F6-VR9P-5PR6?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Convex Auth v1: Password brute force bypassing the sign-in rate limit](https://vulners.com/github/GHSA-8294-QRGQ-R2PW?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -72,4 +93,5 @@
   - [Malware in node-crypto-validater](https://vulners.com/github/GHSA-627F-W35H-G27P?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Securite-des-reseaux](https://vulners.com/githubexploit/9E1E1624-45CF-568E-B462-81F7449E7D72?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
+  - [A Child Safety Bill Would Make Using Encryption a Liability for Companies](https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/)
   - [Google Takes on Meta’s Muse With Gemini Agent](https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/)
