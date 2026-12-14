@@ -7,6 +7,7 @@
   - [国内目前最便宜的是不是就是 DeepSeek 了？](https://2libra.com/post/large-models/37ckjIf)
   - [如何看待睡大觉理论](https://2libra.com/post/questions/QhkrwiB)
   - [我真的觉得现在有的小孩说话很气人。](https://2libra.com/post/social-observation/MgpUOkM)
+  - [最近刷到鸡蛋蒜，有人吃过么？有没有什么祖传秘方？](https://2libra.com/post/small-things/uqCDVcL)
   - [有比 Zed 更轻的文本编辑器么？](https://2libra.com/post/software-tools/OKFWi5y)
   - [朋友和我说北京比家冷 😑 我觉得她可能已经忘记家乡的冬天了。祝她好运。](https://2libra.com/post/small-things/dgIAHvo)
   - [测谎小游戏](https://2libra.com/post/game-share/7js2eRG)
@@ -17,12 +18,15 @@
   - [Free workshop: How to Evaluate an AI Agent (Muse)](https://blog.bytebytego.com/p/free-workshop-how-to-evaluate-an)
 - CoinTelegraph
   - [Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week](https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest](https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Hacker News Frontpage
   - ['The era of NDAs is over': Tech companies retrench under pressure](https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006)
   - [AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text)
   - [Ask HN: AI Engineers, how do you deal with overwhelm?](https://news.ycombinator.com/item?id=50879332)
+  - [High Disruption WhatsApp Business API](https://metastatus.com/whatsapp-business-api)
   - [Lee Majors, Star of 'The Six Million Dollar Man,' Dies at 87](https://www.nytimes.com/2026/12/13/obituaries/lee-majors-dead.html)
+  - [TortoiseGit for Everyone](https://github.com/TurkeyMan/tortilla)
 - HackerNoon
   - [Testing Drone Code Without a Drone; Seven Simulated Flights With flypi: Flypi Part 2](https://hackernoon.com/testing-drone-code-without-a-drone-seven-simulated-flights-with-flypi-flypi-part-2?source=rss)
 - InfoSec Write-ups - Medium
@@ -38,6 +42,9 @@
   - [Bound a function, bound its series coefficients](https://www.johndcook.com/blog/2026/12/13/krzyz/)
 - simonwillison.net
   - [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
+- Sploitus.com Exploits RSS Feed
+  - [Exploit for CVE-2026-137827](https://sploitus.com/exploit?id=27AC58CA-F849-5504-BFBB-48E1253F7D8F&utm_source=rss&utm_medium=rss)
+  - [Relapse-Exploit](https://sploitus.com/exploit?id=0314D8F3-24F9-5B73-867D-940E431CF1BA&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [Claude users’ biggest request is AI safety](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)
   - [Next year, Apple could launch smart glasses and so many iPhones](https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/)
