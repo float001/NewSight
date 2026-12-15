@@ -42,6 +42,7 @@
   - [US disrupts Akira ransomware network following $3M USDT seizure](https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [US regulator kicks off stablecoin licensing under new federal rules](https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [US states sue to block CFTC’s new prediction market rule](https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security](https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - daringfireball.net
   - [[Sponsor] WorkOS: Give AI Agents Their Own Identity](https://www.agentauth.com/?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026)
   - [Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’](https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/)
@@ -82,10 +83,13 @@
 - Sploitus.com Exploits RSS Feed
   - [Exploit for Code Injection in Microsoft](https://sploitus.com/exploit?id=B8A413BA-A049-538F-B688-5963538DE294&utm_source=rss&utm_medium=rss)
   - [Exploit for CVE-2026-151154](https://sploitus.com/exploit?id=9A06B1A9-6E67-5DBA-A2EA-29B516F1D359&utm_source=rss&utm_medium=rss)
+  - [Exploit for CVE-2026-98260](https://sploitus.com/exploit?id=3E3B33F9-E922-5FB4-B874-D87275548B13&utm_source=rss&utm_medium=rss)
   - [Exploit for Improper Validation of Consistency within Input in Linux Linux_Kernel](https://sploitus.com/exploit?id=A48DE109-8265-5FA3-B4C0-42B931AC3FA8&utm_source=rss&utm_medium=rss)
   - [Exploit for Missing Authentication for Critical Function in Langflow](https://sploitus.com/exploit?id=4CE0185C-93F9-5D0D-8833-B1790C74C407&utm_source=rss&utm_medium=rss)
   - [Exploit for Out-of-bounds Write in Fortinet Fortiproxy](https://sploitus.com/exploit?id=C9022432-436E-5CB3-9D16-C27D80780111&utm_source=rss&utm_medium=rss)
+  - [Exploit for Server-Side Request Forgery in Apache Cxf](https://sploitus.com/exploit?id=2EA34B35-BB7D-548E-A42C-BC6938620AF6&utm_source=rss&utm_medium=rss)
   - [Exploit for Unrestricted Upload of File with Dangerous Type in Stefanprodan Podinfo](https://sploitus.com/exploit?id=E90A79AC-0DE2-5292-A1C4-BC222F0D7E8E&utm_source=rss&utm_medium=rss)
+  - [sast-lens exploit](https://sploitus.com/exploit?id=1DED3881-A472-5F3D-BF18-A38E9BD53E57&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [A fresh wave of AI-led hacks hit dozens of U.S. government websites](https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/)
   - [Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise](https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/)
@@ -104,6 +108,7 @@
   - [Vay is bringing its remotely driven cars to robotaxi country](https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/)
 - The Block
   - [Fed’s Kashkari says crypto has ‘no actual use case’ while touting AI](https://www.theblock.co/news/regulation/2026-12-14-minneapolis-fed-neel-kashkari-no-use-case-crypto-ai-bubble-455323)
+  - [Jack Mallers opposes freezing Satoshi’s bitcoin, dormant BTC whale moves $186 million, and more](https://www.theblock.co/newsletters/the-daily/2026-12-15-jack-mallers-satoshis-bitcoin-dormant-btc-whale-moves-186-million-more-crypto-news-455359)
   - [NYC Council threatens Polymarket with subpoena at heated prediction market hearing](https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371)
   - [OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers](https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353)
   - [Tether froze more than 3,800 wallets in 2026, bringing its total to $7.2 billion in USDT](https://www.theblock.co/news/regulation/2026-12-14-tether-froze-3800-wallets-2026-7-2-billion-usdt-455309)
@@ -359,11 +364,25 @@
   - [Securite-des-reseaux](https://vulners.com/githubexploit/9E1E1624-45CF-568E-B462-81F7449E7D72?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Securite-des-reseaux](https://vulners.com/githubexploit/DE8F5E90-AACD-5513-93A3-BA0CE6396B56?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
+  - [20% Off Samsung Promo Code | December 2026](https://www.wired.com/story/samsung-promo-codes/)
+  - [20% Off Sephora Promo Code | December 2026](https://www.wired.com/story/sephora-promo-code/)
+  - [30% Off Canon Promo Codes | December 2026](https://www.wired.com/story/canon-promo-code/)
   - [A Child Safety Bill Would Make Using Encryption a Liability for Companies](https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/)
+  - [Altra Running Promo Codes: 10% Off December 2026](https://www.wired.com/story/altra-promo-code/)
+  - [B&H Photo Promo Codes and Deals This December 2026](https://www.wired.com/story/bh-photo-coupon/)
+  - [Columbia Promo Codes: 15% Off | December 2026](https://www.wired.com/story/columbia-promo-code/)
+  - [Design Within Reach Promo Codes: 30% Off | December 2026](https://www.wired.com/story/design-within-reach-promo-code/)
+  - [Disney Plus Discount Codes: 52% Off December 2026](https://www.wired.com/story/disney-plus-discounts/)
   - [Google Takes on Meta’s Muse With Gemini Agent](https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/)
+  - [Google Workspace Promo Codes: 14% Off for December 2026](https://www.wired.com/story/google-workspace-promo-code/)
+  - [H&R Block Coupon: 25% Off DIY + Tax Pro Assist](https://www.wired.com/story/hr-block-coupon/)
+  - [LegalZoom Promo Code: Exclusive 10% Off LLC Formations](https://www.wired.com/story/legalzoom-promo-code/)
+  - [Litter-Robot Promo Codes: Up to $150 Off](https://www.wired.com/story/litter-robot-promo-code/)
   - [The 8 Best Movies to Stream Right Now (December 2026)](https://www.wired.com/story/the-8-best-movies-to-stream-in-december/)
   - [The Internet Turned on Chipotle’s New ‘Teflon’ Grill. Lots of Fast-Food Chains Use It](https://www.wired.com/story/the-internet-turned-on-chipotles-new-teflon-grill-lots-of-fast-food-chains-use-it/)
   - [Tru-Tone Christmas Lights Review: Vintage Glow, Modern LEDs](https://www.wired.com/review/tru-tone-christmas-lights/)
+  - [TurboTax Full Service Coupons This December 2026](https://www.wired.com/story/turbotax-coupon/)
+  - [Valvoline Coupons and Promo Codes for December 2026](https://www.wired.com/story/valvoline-coupons/)
 - 博客
   - [宋末四川战局](https://dyrnq.com/%e5%ae%8b%e6%9c%ab%e5%9b%9b%e5%b7%9d%e6%88%98%e5%b1%80/)
 - 爱范儿
