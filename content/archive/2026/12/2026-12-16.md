@@ -4,10 +4,12 @@
   - [Apple 智能 Siri](https://2libra.com/post/apple/nQsDkUp)
 - Ars Technica
   - [24 states challenge Trump admin's "unlawful power grab" over sports gambling](https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/)
+  - [Texas lawmakers beg Trump for "Operation Warp Speed approach" to screwworm surge](https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/)
   - [Wikipedia publisher’s hardware costs tripled as AI data centers drive up prices](https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/)
 - ByteByteGo
   - [Inside Microsoft’s AI Agent Platform](https://blog.bytebytego.com/p/inside-microsofts-ai-agent-platform)
 - CoinTelegraph
+  - [Ethereum tests faster staking exits as $2B in ETH awaits withdrawal](https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Google Cloud shuts down blockchain node services amid institutional push](https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [US stablecoin rules could push Circle and SoFi toward Treasurys](https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CXSecurity: World Laboratory of Bugtraq 2
@@ -16,6 +18,7 @@
   - [MISP <  2.5.54 - Protected Event Integrity Bypass via Feed](https://cxsecurity.com/issue/WLB-2026120003)
   - [TTPnt Windows Adversary Behavior, Detection & Evasion Framework](https://cxsecurity.com/issue/WLB-2026120002)
 - daringfireball.net
+  - [Apple Begins Mac Mini Final Assembly in Houston](https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/)
   - [The Best Sign That Apple Has iPhone Duo Production Ramped Up: TV Commercials](https://www.youtube.com/watch?v=6DPaNzHxq-w)
 - darkreading
   - [Self-Spreading NemesIIS Worm Targeting Vulnerable Servers](https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers)
@@ -23,15 +26,20 @@
   - [How Gemini 4 is helping scientists accelerate their research](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/)
   - [Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/)
 - Hacker News Frontpage
+  - [A Public Acme CA That Signs with ML-DSA – Smallstep](https://pqc.step.toys/)
   - [Amazon is stealing your voice](https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/)
   - [Fibmalloc, the new fastest general-purpose memory allocator](https://github.com/rfgplk/fibmalloc)
+  - [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)
   - [Stellantis to Pause Production at Nine North American Plants](https://www.edmunds.com/car-news/stellantis-to-pause-production-across-nine-plants-2027.html)
   - [Windows testing 2 new sub system NtBasic and TrustedApp](https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/)
 - HackerNoon
   - [86,000 NYT Readers Preferred AI Prose: 110 Spot-the-AI Writing Quizzes to Test Your Eye](https://hackernoon.com/86000-nyt-readers-preferred-ai-prose-110-spot-the-ai-writing-quizzes-to-test-your-eye?source=rss)
 - infosecurity-magazine.com
   - [Pendlock Backdoor Waits for Attacker Sign-Off Before Deploying](https://www.infosecurity-magazine.com/news/pendlock-rust-backdoor-attacker/)
+- Microsoft Security Blog
+  - [Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026](https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/)
 - TechCrunch
+  - [AI agents are running into a busywork problem](https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/)
   - [Apple expands the App Store’s business model by letting devs offer group subscriptions](https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/)
   - [As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund](https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/)
   - [GM’s CEO succession plans are being shaped by AI, autonomy, and robotics](https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/)
@@ -43,12 +51,17 @@
   - [SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF](https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657)
   - [Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October](https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632)
 - The Decoder
+  - [Anthropic rejects UK Parliament's second request for unredacted AI safety report](https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/)
+  - [Companies are using more AI, but the leaders are pulling further ahead, OpenAI says](https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/)
   - [Deepseek's newest model beat rivals on hacking performance and price](https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/)
+  - [Google opens background Computer Use to free Gemini Mac users](https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/)
   - [Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass](https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/)
 - The Verge
   - [AI is getting smarter — and better at hiding what it’s up to](https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research)
+  - [Bluesky gets an edit button](https://www.theverge.com/tech/1056900/bluesky-post-edit-button)
   - [Former Microsoft exec Joe Belfiore is back with a new AI app](https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch)
   - [Google’s Lyria 4 lays out a song’s structure before generating it](https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music)
+  - [Grand Theft Auto VI on PS5 is discounted for the first time](https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale)
   - [I tried Apple’s new indoor security camera](https://www.theverge.com/tech/1056241/apple-home-collection-lg-indoor-camera-hands-on)
   - [Muse AI now has a Windows app](https://www.theverge.com/games/1056824/meta-muse-windows-app)
   - [Nintendo’s Switch 2 Pro Controller is receiving a rare discount right now](https://www.theverge.com/gadgets/1050034/nintendo-switch-2-pro-controller-deal-woot-holiday-sale-2026)
