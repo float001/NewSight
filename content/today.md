@@ -1,7 +1,11 @@
 # 今日安全资讯（2026-12-15）
 
 - 2Libra
+  - [gpt 偷偷刷新，6.3 上线重置（12 号），13 号重置卡，今早又偷偷重置，薅不到羊毛好难受](https://2libra.com/post/ai-tools/j5Z-05X)
+  - [上班开铲](https://2libra.com/post/workplace-stories/CFEX1BN)
+  - [代理 IP 地区显示不一致的原因](https://2libra.com/post/network-security/GLy3y5r)
   - [支付宝支付有礼合成 2 元碰一碰红包](https://2libra.com/post/deal-hunter/7JvJ5XY)
+  - [逛了一下 V 站，我把 zed 换成了 winc](https://2libra.com/post/sharing-discoveries/QtxLF7Q)
 - 404 Media
   - [Apple Delaying AI Listening Features on Apple Watch After Backlash](https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/)
   - [Meta wanted an 'army of contractors' on book eating duty](https://www.404media.co/meta-project-vellum/)
@@ -29,7 +33,9 @@
   - [Trezor says more data leaked from Skladon, affecting 114K customers](https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [US disrupts Akira ransomware network following $3M USDT seizure](https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [US regulator kicks off stablecoin licensing under new federal rules](https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [US states sue to block CFTC’s new prediction market rule](https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - daringfireball.net
+  - [[Sponsor] WorkOS: Give AI Agents Their Own Identity](https://www.agentauth.com/?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026)
   - [Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’](https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/)
   - [The Internet Archive: ‘Preserving 30 Years of Salon Journalism’](https://blog.archive.org/2026/11/12/preserving-30-years-of-salon-journalism/)
   - [TinyHand](https://tinyhand.app/)
@@ -38,6 +44,7 @@
 - Hacker News Frontpage
   - [3M open-weight models, and what's inside one](https://ngrok.com/blog/open-weight-models)
   - [Agent Orange Associated with Higher Myelodysplastic Syndromes in Vietnam Vets](https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/)
+  - [Haiku Activity and Contract Report, November 2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026)
   - [No Home.](https://ethanmarcotte.com/wrote/no-home/)
   - [Permission received from Arm to keep running this site](https://arm.jonpalmisc.com/?date=20261214)
   - [Show HN: Grad – open-source post-training stack for developers](https://github.com/gradiated/grad)
@@ -49,6 +56,8 @@
   - [Vite Flaw Exploited to Steal AI Coding Tool Logins](https://www.infosecurity-magazine.com/news/vite-flaw-ai-coding-tool-logins/)
 - jeffgeerling.com
   - [The Xserve RAID Battery Module has an iBook G3 battery inside](https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/)
+- johndcook.com
+  - [New discrete logarithm algorithm](https://www.johndcook.com/blog/2026/12/14/binary-field-discrete-log/)
 - matduggan.com
   - [How Can I Prove This Wasn’t Written by an LLM?](https://matduggan.com/how-can-i-prove-this-wasnt-written-by-an-llm/)
 - MIT Technology Review
@@ -77,6 +86,7 @@
   - [Kodiak AI makes the leap to commercial driverless trucking on public highways](https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/)
   - [Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams](https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/)
   - [OpenAI’s Skydive offers high-speed voice-controlled computer use](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/)
+  - [Oracle said it immediately sold Microsoft’s abandoned GPUs](https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/)
   - [Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out](https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/)
   - [Perplexity raises at $35 billion valuation with participation from Nvidia](https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/)
   - [This iPhone app recreates the iPod — and turns the Duo into an iTunes library](https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/)
