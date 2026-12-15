@@ -3,6 +3,7 @@
 - 2Libra
   - [20261215 移动灵犀口令：火锅聚福利](https://2libra.com/post/deal-hunter/vqReHfq)
   - [gpt 偷偷刷新，6.3 上线重置（12 号），13 号重置卡，今早又偷偷重置，薅不到羊毛好难受](https://2libra.com/post/ai-tools/j5Z-05X)
+  - [WorkBuddy Deepseek 已更新至 V4.1-Flash-1214 最新版](https://2libra.com/post/ai-updates/qMRS26d)
   - [上班开铲](https://2libra.com/post/workplace-stories/CFEX1BN)
   - [代理 IP 地区显示不一致的原因](https://2libra.com/post/network-security/GLy3y5r)
   - [如何快速升级到 lv5 呀](https://2libra.com/post/forum-function/U6rms2j)
