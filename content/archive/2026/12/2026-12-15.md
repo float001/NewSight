@@ -33,6 +33,7 @@
 - Ars Technica
   - [Apple’s messy compliance with Russia sanctions hits developers who left country](https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/)
   - [Are those mods California-compliant? Ars visits SEMA's emissions lab.](https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab/)
+  - [Ars is looking to hire a senior AI reporter—apply if that's you!](https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/)
   - [Microsoft cloud reliability woes continue with 11-hour Azure outage](https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/)
   - [Monkeys solve the "knapsack problem" using approaches like algorithms](https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/)
   - [One of the most critical Windows vulnerabilities ever keeps getting hammered](https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/)
@@ -47,6 +48,7 @@
 - ByteByteGo
   - [How OpenAI Built ChatGPT’s Ad Stack: An Intro to Chat-Based Ad Systems](https://blog.bytebytego.com/p/how-openai-built-chatgpts-ad-stack)
 - CoinTelegraph
+  - [AI listings could suck oxygen from crypto for 6 months: Bybit CEO](https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin falls below $45K as tech sell-off spreads to Asia](https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks](https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK](https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -55,6 +57,7 @@
   - [EU regulator urges crypto users to avoid unauthorized providers](https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Euroclear, French central bank launch tokenized debt in $322B market](https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Hong Kong taps wholesale CBDC for after-hours derivatives trading](https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Massachusetts top court upholds ban on Kalshi sports contracts](https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Perpetuals targets perps trading losses with mandatory stop-loss contracts](https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Trezor says more data leaked from Skladon, affecting 114K customers](https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -64,6 +67,7 @@
   - [‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security](https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CyberNews
   - [AI bros go wild over new DeepSeek model, breaking records in hours](https://cybernews.com/ai-news/deepseek-flash-release-breaking-records/)
+  - [Apple knew? Researcher reveals zero-day vulnerability affecting iOS apps](https://cybernews.com/security/apple-zero-day-vulnerability-ios-apps/)
   - [Barnes and Noble customer data exposed in Yotpo breach](https://cybernews.com/security/barnes-noble-data-breach/)
   - [Gym security camera footage used to digitally undress female clients](https://cybernews.com/ai-news/gym-sexualized-deepfakes/)
   - [Hacker gang accused of $381 million extortion faces international police crackdown](https://cybernews.com/news/hacker-gang-accused-of-381-million-extortion-faces-international-police-crackdown/)
@@ -91,6 +95,7 @@
   - [Why birth rates are falling](https://www.publicnotice.co/p/birth-rates-trump-katie-miller)
 - infosecurity-magazine.com
   - [Attackers Ramp Up Exploit Attempts of Legacy Vulnerabilities](https://www.infosecurity-magazine.com/news/attackers-exploit-legacy/)
+  - [EU Sanctions Iranian Hacking Group Over Fridge Cyber-Attacks in France and Europe](https://www.infosecurity-magazine.com/news/eu-sanctions-iranian-fridge/)
   - [G7 Issues New Advice to Boost SME Cybersecurity](https://www.infosecurity-magazine.com/news/g7-new-advice-boost-sme/)
   - [Vite Flaw Exploited to Steal AI Coding Tool Logins](https://www.infosecurity-magazine.com/news/vite-flaw-ai-coding-tool-logins/)
 - jeffgeerling.com
@@ -102,6 +107,7 @@
 - MIT Technology Review
   - [AI taught robots to think. Now they need to learn to move.](https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/)
   - [The AI clone economy](https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/)
+  - [The Download: Teaching robots to move and the AI clone economy](https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/)
 - NowSecure
   - [Prosecutors Will Ask Where Your Company Uses AI. Can You Answer for Mobile Apps?](https://www.nowsecure.com/blog/2026/12/14/prosecutors-will-ask-where-your-company-uses-ai-can-you-answer-for-mobile-apps/)
 - OpenAI Blog
@@ -138,6 +144,7 @@
   - [Claude now lets you create widgets on iOS and Android](https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/)
   - [ClickHouse raises $500M at $25B valuation from Goldman Sachs](https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/)
   - [Disney+ will soon include TikTok videos from fans and creators](https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/)
+  - [Freebuff raises $15M as it bets ads can pay for free AI tools](https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/)
   - [Google’s new Gemini agent takes on Muse and Instinct](https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/)
   - [Kara raises $8.2M to cool AI chips with lab-grown diamonds](https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/)
   - [Kodiak AI makes the leap to commercial driverless trucking on public highways](https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/)
@@ -153,18 +160,22 @@
   - [Vay is bringing its remotely driven cars to robotaxi country](https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/)
 - The Block
   - [Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting](https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411)
+  - [Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains](https://www.theblock.co/news/markets/2026-12-15-chainlink-nyse-market-data-datalink-70-blockchains-455390)
   - [Circle sets March 2027 target to make USDC, core product keys quantum-safe](https://www.theblock.co/news/business/2026-12-15-circle-march-2027-deadline-quantum-safe-455418)
   - [Ethereum staking queues tilt more than 4 to 1 toward exits after market selloff](https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432)
   - [Fed’s Kashkari says crypto has ‘no actual use case’ while touting AI](https://www.theblock.co/news/regulation/2026-12-14-minneapolis-fed-neel-kashkari-no-use-case-crypto-ai-bubble-455323)
   - [Jack Mallers opposes freezing Satoshi’s bitcoin, dormant BTC whale moves $186 million, and more](https://www.theblock.co/newsletters/the-daily/2026-12-15-jack-mallers-satoshis-bitcoin-dormant-btc-whale-moves-186-million-more-crypto-news-455359)
+  - [Ledger details randomness flaw affecting some Bitcoin Taproot users and multiple wallet apps in postmortem](https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465)
   - [NYC Council threatens Polymarket with subpoena at heated prediction market hearing](https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371)
   - [OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers](https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353)
+  - [RedStone, Securitize test post-quantum signatures for data from BlackRock’s BUIDL and other tokenized funds on Ethereum](https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426)
   - [Swiss bank Swissquote signs USDC transfer with NIST post-quantum algorithm](https://www.theblock.co/news/business/2026-12-15-swissquote-taurus-post-quantum-usdc-transaction-circle-arc-455362)
   - [Tether froze more than 3,800 wallets in 2026, bringing its total to $7.2 billion in USDT](https://www.theblock.co/news/regulation/2026-12-14-tether-froze-3800-wallets-2026-7-2-billion-usdt-455309)
   - [Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof](https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403)
   - [Zama expands beyond Ethereum with confidential tokens on BNB Chain, targets 2027 mainnet launch](https://www.theblock.co/news/ecosystems/2026-12-15-zama-expands-beyond-ethereum-with-confidential-tokens-bnb-chain-targets-2027-mainnet-launch-455300)
 - The Decoder
   - [ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures](https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/)
+  - [Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus](https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/)
   - [Claude's new widgets hint at a future where you prompt your own phone OS](https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/)
   - [Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant](https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/)
   - [Nvidia halts shipments of four US-compliant AI chips to China](https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/)
@@ -186,6 +197,8 @@
   - [States sue to block rule that would allow sports betting on prediction markets](https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule)
   - [The EPA is about to pull the plug on 30 years of environmental records](https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters)
   - [The sweat-resistant Beats 360 headphones are back to their best price](https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale)
+- troyhunt.com
+  - [Weekly Update 534: Live from Vienna, all the week’s data breaches](https://www.troyhunt.com/weekly-update-534/)
 - Vulnerabilities and Threat Research – Qualys Security Blog
   - [NSPM-19: What Security Leaders at Federal Agencies Need to Know](https://blog.qualys.com/category/qualys-insights)
   - [Windows 11 Update Boot Loops: Identify Patch Risk Before You Deploy](https://blog.qualys.com/category/product-tech)
@@ -631,6 +644,7 @@
   - [维基媒体的硬件成本自 2025 年 12 月以来增至三倍](https://www.solidot.org/story?sid=86166)
 - 爱范儿
   - [Apple Watch，苹果第一个被抵制的 AI 硬件](https://www.ifanr.com/1701566?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了](https://www.ifanr.com/1701553?utm_source=rss&utm_medium=rss&utm_campaign)
   - [GPT-6.3 Astra 有多「惨绝人寰」，让《黑神话》制作人都「怀疑人生」？](https://www.ifanr.com/1701500?utm_source=rss&utm_medium=rss&utm_campaign)
   - [《时代》年度人物的事，能叫偷书吗？](https://www.ifanr.com/1700594?utm_source=rss&utm_medium=rss&utm_campaign)
   - [一瓶水能聊 23 年，为啥他们都说 AI 费水？](https://www.ifanr.com/1701436?utm_source=rss&utm_medium=rss&utm_campaign)
