@@ -12,6 +12,7 @@
   - [如何快速升级到 lv5 呀](https://2libra.com/post/forum-function/U6rms2j)
   - [帖子怎么删呀](https://2libra.com/post/forum-function/E2leuR4)
   - [支付宝支付有礼合成 2 元碰一碰红包](https://2libra.com/post/deal-hunter/7JvJ5XY)
+  - [没品的产品](https://2libra.com/post/workplace-stories/qdyZvWA)
   - [看着空的迅雷下载文件夹，发现已经好久没有用过迅雷下载了。](https://2libra.com/post/software-tools/kjsWut4)
   - [获得新徽章](https://2libra.com/post/forum-function/78-2ACG)
   - [请问大家平时用代理的时候都用的什么指纹浏览器啊？](https://2libra.com/post/tech-qa/DO1iK4K)
@@ -35,6 +36,7 @@
 - ByteByteGo
   - [How OpenAI Built ChatGPT’s Ad Stack: An Intro to Chat-Based Ad Systems](https://blog.bytebytego.com/p/how-openai-built-chatgpts-ad-stack)
 - CoinTelegraph
+  - [Bitcoin falls below $45K as tech sell-off spreads to Asia](https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks](https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Drift’s $150M recovery plan falls apart as successor exchange shuts down](https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Etherscan discloses server breach linked to Microsoft vulnerabilities](https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -59,6 +61,7 @@
   - [Agent Orange Associated with Higher Myelodysplastic Syndromes in Vietnam Vets](https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/)
   - [Haiku Activity and Contract Report, November 2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026)
   - [No Home.](https://ethanmarcotte.com/wrote/no-home/)
+  - [Open 486](https://open486.com/)
   - [Permission received from Arm to keep running this site](https://arm.jonpalmisc.com/?date=20261214)
   - [Show HN: Grad – open-source post-training stack for developers](https://github.com/gradiated/grad)
   - [Unauthorized access to the information system of France's Ministry of Finance](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/)
@@ -119,6 +122,7 @@
   - [NYC Council threatens Polymarket with subpoena at heated prediction market hearing](https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371)
   - [OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers](https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353)
   - [Tether froze more than 3,800 wallets in 2026, bringing its total to $7.2 billion in USDT](https://www.theblock.co/news/regulation/2026-12-14-tether-froze-3800-wallets-2026-7-2-billion-usdt-455309)
+  - [Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof](https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403)
 - The Decoder
   - [ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures](https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/)
   - [Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant](https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/)
@@ -441,6 +445,10 @@
 - 博客
   - [宋末四川战局](https://dyrnq.com/%e5%ae%8b%e6%9c%ab%e5%9b%9b%e5%b7%9d%e6%88%98%e5%b1%80/)
   - [读书人的经世致用应该如何落地](https://dyrnq.com/%e8%af%bb%e4%b9%a6%e4%ba%ba%e7%9a%84%e7%bb%8f%e4%b8%96%e8%87%b4%e7%94%a8%e5%ba%94%e8%af%a5%e5%a6%82%e4%bd%95%e8%90%bd%e5%9c%b0/)
+  - [通天浮屠和玉清昭应宫](https://dyrnq.com/%e9%80%9a%e5%a4%a9%e6%b5%ae%e5%b1%a0%e5%92%8c%e7%8e%89%e6%b8%85%e6%98%ad%e5%ba%94%e5%ae%ab/)
+- 奇客Solidot–传递最新科技情报
+  - [微软用 Rust 重写 Xbox app，将启动时间减少到 1.7 秒](https://www.solidot.org/story?sid=86168)
+  - [维基媒体的硬件成本自 2025 年 12 月以来增至三倍](https://www.solidot.org/story?sid=86166)
 - 爱范儿
   - [Apple Watch，苹果第一个被抵制的 AI 硬件](https://www.ifanr.com/1701566?utm_source=rss&utm_medium=rss&utm_campaign)
   - [GPT-6.3 Astra 有多「惨绝人寰」，让《黑神话》制作人都「怀疑人生」？](https://www.ifanr.com/1701500?utm_source=rss&utm_medium=rss&utm_campaign)
