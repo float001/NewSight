@@ -17,6 +17,7 @@
   - [帖子怎么删呀](https://2libra.com/post/forum-function/E2leuR4)
   - [支付宝支付有礼合成 2 元碰一碰红包](https://2libra.com/post/deal-hunter/7JvJ5XY)
   - [没品的产品](https://2libra.com/post/workplace-stories/qdyZvWA)
+  - [潘多拉事件：摸不着头脑](https://2libra.com/post/forum-function/5LBni9T)
   - [看着空的迅雷下载文件夹，发现已经好久没有用过迅雷下载了。](https://2libra.com/post/software-tools/kjsWut4)
   - [获得新徽章](https://2libra.com/post/forum-function/78-2ACG)
   - [请问大家平时用代理的时候都用的什么指纹浏览器啊？](https://2libra.com/post/tech-qa/DO1iK4K)
@@ -48,8 +49,10 @@
   - [Drift’s $150M recovery plan falls apart as successor exchange shuts down](https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Etherscan discloses server breach linked to Microsoft vulnerabilities](https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [EU regulator urges crypto users to avoid unauthorized providers](https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Euroclear, French central bank launch tokenized debt in $322B market](https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Massachusetts top court upholds ban on Kalshi sports contracts](https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Perpetuals targets perps trading losses with mandatory stop-loss contracts](https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Trezor says more data leaked from Skladon, affecting 114K customers](https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [US disrupts Akira ransomware network following $3M USDT seizure](https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [US regulator kicks off stablecoin licensing under new federal rules](https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -57,6 +60,7 @@
   - [‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security](https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CyberNews
   - [AI bros go wild over new DeepSeek model, breaking records in hours](https://cybernews.com/ai-news/deepseek-flash-release-breaking-records/)
+  - [Barnes and Noble customer data exposed in Yotpo breach](https://cybernews.com/security/barnes-noble-data-breach/)
   - [Gym security camera footage used to digitally undress female clients](https://cybernews.com/ai-news/gym-sexualized-deepfakes/)
   - [Hacker gang accused of $381 million extortion faces international police crackdown](https://cybernews.com/news/hacker-gang-accused-of-381-million-extortion-faces-international-police-crackdown/)
   - [Hackers breach NASA and 80 other US agencies using AI and Microsoft exploit](https://cybernews.com/security/ai-hackers-breach-us-government-servers-nemesiis/)
@@ -82,6 +86,7 @@
   - [Wait till AI turns its attention to papers in the humanities and social sciences](https://twitter.com/paulg/status/2132515722815316160)
   - [Why birth rates are falling](https://www.publicnotice.co/p/birth-rates-trump-katie-miller)
 - infosecurity-magazine.com
+  - [Attackers Ramp Up Exploit Attempts of Legacy Vulnerabilities](https://www.infosecurity-magazine.com/news/attackers-exploit-legacy/)
   - [G7 Issues New Advice to Boost SME Cybersecurity](https://www.infosecurity-magazine.com/news/g7-new-advice-boost-sme/)
   - [Vite Flaw Exploited to Steal AI Coding Tool Logins](https://www.infosecurity-magazine.com/news/vite-flaw-ai-coding-tool-logins/)
 - jeffgeerling.com
@@ -130,6 +135,7 @@
   - [Kara raises $8.2M to cool AI chips with lab-grown diamonds](https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/)
   - [Kodiak AI makes the leap to commercial driverless trucking on public highways](https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/)
   - [Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams](https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/)
+  - [Neuralwatt says it can double inference capacity without new power plants — here’s how](https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/)
   - [OpenAI’s Skydive offers high-speed voice-controlled computer use](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/)
   - [Oracle said it immediately sold Microsoft’s abandoned GPUs](https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/)
   - [Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out](https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/)
@@ -140,6 +146,7 @@
 - The Block
   - [Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting](https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411)
   - [Circle sets March 2027 target to make USDC, core product keys quantum-safe](https://www.theblock.co/news/business/2026-12-15-circle-march-2027-deadline-quantum-safe-455418)
+  - [Ethereum staking queues tilt more than 4 to 1 toward exits after market selloff](https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432)
   - [Fed’s Kashkari says crypto has ‘no actual use case’ while touting AI](https://www.theblock.co/news/regulation/2026-12-14-minneapolis-fed-neel-kashkari-no-use-case-crypto-ai-bubble-455323)
   - [Jack Mallers opposes freezing Satoshi’s bitcoin, dormant BTC whale moves $186 million, and more](https://www.theblock.co/newsletters/the-daily/2026-12-15-jack-mallers-satoshis-bitcoin-dormant-btc-whale-moves-186-million-more-crypto-news-455359)
   - [NYC Council threatens Polymarket with subpoena at heated prediction market hearing](https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371)
@@ -152,10 +159,16 @@
   - [Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant](https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/)
   - [OpenAI is folding ChatGPT's "Work" agent mode into regular chat](https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/)
   - [OpenAI launches Skydive to let ChatGPT control computers via live video](https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/)
+  - [Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks](https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/)
+  - [Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras](https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/)
+  - [This developer got a real college diploma while an AI agent handled his coursework and exams](https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/)
 - The Verge
   - [Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri](https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview)
   - [Apple is delaying Siri Recap and Live Rewind](https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind)
   - [Apple’s iOS 27.3 update expands Siri AI](https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability)
+  - [Fujifilm issues warning as vibe-coded firmware goes viral](https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software)
+  - [In 2026, AI entertainment was still too sloppy for its own good](https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky)
+  - [Insta360’s Toast is a pocket-sized color E Ink photo frame](https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame)
   - [Kodiak launches daily driverless freight runs in Texas](https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas)
   - [One label is about to change how you shop online](https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok)
   - [OpenAI claims ChatGPT will use your computer faster than you can with Skydive](https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use)
@@ -520,6 +533,7 @@
   - [WordPress Restrict Content plugin < 4.0.8 - Cross Site Request Forgery (CSRF) vulnerability](https://vulners.com/patchstack/PATCHSTACK:ECE815DA491487AEA0E653D192DBAD84?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [WordPress Restrict User Access – Membership Plugin with Force plugin < 2.8.5 - Broken Access Control vulnerability](https://vulners.com/patchstack/PATCHSTACK:AA12364F63427A5A85467E88BA3284AA?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
+  - [11 Peculiar Gifts Sure to Please the Weirdest Person You Know](https://www.wired.com/story/curious-gifts-for-the-weirdest-person-you-know/)
   - [20% Off Samsung Promo Code | December 2026](https://www.wired.com/story/samsung-promo-codes/)
   - [20% Off Sephora Promo Code | December 2026](https://www.wired.com/story/sephora-promo-code/)
   - [26 Best Gifts for Men, Manly Men, and Manly Man Men (2026)](https://www.wired.com/gallery/best-gifts-for-manly-men-2026/)
@@ -527,6 +541,7 @@
   - [A Child Safety Bill Would Make Using Encryption a Liability for Companies](https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/)
   - [Altra Running Promo Codes: 10% Off December 2026](https://www.wired.com/story/altra-promo-code/)
   - [B&H Photo Promo Codes and Deals This December 2026](https://www.wired.com/story/bh-photo-coupon/)
+  - [Best Gifts for Parents (and Their Babies): Bottle Washers, Prepared Meals, and More](https://www.wired.com/story/gifts-for-parents-2026/)
   - [Columbia Promo Codes: 15% Off | December 2026](https://www.wired.com/story/columbia-promo-code/)
   - [Design Within Reach Promo Codes: 30% Off | December 2026](https://www.wired.com/story/design-within-reach-promo-code/)
   - [Disney Plus Discount Codes: 52% Off December 2026](https://www.wired.com/story/disney-plus-discounts/)
@@ -548,7 +563,9 @@
   - [通天浮屠和玉清昭应宫](https://dyrnq.com/%e9%80%9a%e5%a4%a9%e6%b5%ae%e5%b1%a0%e5%92%8c%e7%8e%89%e6%b8%85%e6%98%ad%e5%ba%94%e5%ae%ab/)
 - 奇客Solidot–传递最新科技情报
   - [AI 如何影响哈佛的 Math 55 课](https://www.solidot.org/story?sid=86169)
+  - [减少娱乐性质的屏幕使用有助于改善心理健康](https://www.solidot.org/story?sid=86172)
   - [微软用 Rust 重写 Xbox app，将启动时间减少到 1.7 秒](https://www.solidot.org/story?sid=86168)
+  - [猴子使用类似算法的方法解决背包问题](https://www.solidot.org/story?sid=86171)
   - [维基媒体的硬件成本自 2025 年 12 月以来增至三倍](https://www.solidot.org/story?sid=86166)
 - 爱范儿
   - [Apple Watch，苹果第一个被抵制的 AI 硬件](https://www.ifanr.com/1701566?utm_source=rss&utm_medium=rss&utm_campaign)
