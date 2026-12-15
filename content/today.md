@@ -2,10 +2,12 @@
 
 - 2Libra
   - [20261215 移动灵犀口令：火锅聚福利](https://2libra.com/post/deal-hunter/vqReHfq)
+  - [30 块钱不到在杭州注册一家公司，开启 OPC 生涯（包含工位、执照、公章、基本户）](https://2libra.com/post/startup-logs/xbCYbqi)
   - [gpt 偷偷刷新，6.3 上线重置（12 号），13 号重置卡，今早又偷偷重置，薅不到羊毛好难受](https://2libra.com/post/ai-tools/j5Z-05X)
   - [WorkBuddy Deepseek 已更新至 V4.1-Flash-1214 最新版](https://2libra.com/post/ai-updates/qMRS26d)
   - [【吐槽向】年底了焦虑仍在继续](https://2libra.com/post/workplace-stories/YifvwQl)
   - [上班开铲](https://2libra.com/post/workplace-stories/CFEX1BN)
+  - [为防止需求扯皮，写了一个需求记录记事本](https://2libra.com/post/collaboration/Mu_1Hp3)
   - [云服务器 7 折优惠码：2libra，全场云产品+续费同价](https://2libra.com/post/promotion/bwk5kG6)
   - [代理 IP 地区显示不一致的原因](https://2libra.com/post/network-security/GLy3y5r)
   - [关于用户名修改的问题](https://2libra.com/post/forum-function/dsITh-B)
@@ -77,6 +79,7 @@
 - matduggan.com
   - [How Can I Prove This Wasn’t Written by an LLM?](https://matduggan.com/how-can-i-prove-this-wasnt-written-by-an-llm/)
 - MIT Technology Review
+  - [AI taught robots to think. Now they need to learn to move.](https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/)
   - [The AI clone economy](https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/)
 - NowSecure
   - [Prosecutors Will Ask Where Your Company Uses AI. Can You Answer for Mobile Apps?](https://www.nowsecure.com/blog/2026/12/14/prosecutors-will-ask-where-your-company-uses-ai-can-you-answer-for-mobile-apps/)
@@ -84,6 +87,8 @@
   - [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](https://openai.com/index/norad-tracks-santa-2026)
 - Sec-News 安全文摘
   - [CVE-2026-105519: working IIS paths and Azure WAF custom-rule gaps](https://govuln.com/news/url/ZNrE)
+- Securelist
+  - [Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT](https://securelist.com/tr/valleyrat-targets-belarus/122281/)
 - simonwillison.net
   - [Quoting Sarah Drasner](https://simonwillison.net/2026/Dec/14/sarah-drasner/)
   - [Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)](https://simonwillison.net/2026/Dec/14/refactoring-tables/)
@@ -117,6 +122,7 @@
   - [This iPhone app recreates the iPod — and turns the Duo into an iTunes library](https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/)
   - [Vay is bringing its remotely driven cars to robotaxi country](https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/)
 - The Block
+  - [Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting](https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411)
   - [Fed’s Kashkari says crypto has ‘no actual use case’ while touting AI](https://www.theblock.co/news/regulation/2026-12-14-minneapolis-fed-neel-kashkari-no-use-case-crypto-ai-bubble-455323)
   - [Jack Mallers opposes freezing Satoshi’s bitcoin, dormant BTC whale moves $186 million, and more](https://www.theblock.co/newsletters/the-daily/2026-12-15-jack-mallers-satoshis-bitcoin-dormant-btc-whale-moves-186-million-more-crypto-news-455359)
   - [NYC Council threatens Polymarket with subpoena at heated prediction market hearing](https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371)
@@ -200,6 +206,7 @@
   - [CVE-2026-147688 ARTEX 0.7.1 SSRF via Custom HTTP Tool Sandbox Egress Bypass](https://vulners.com/cvelist/CVELIST:CVE-2026-147688?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-147764](https://vulners.com/nvd/NVD:CVE-2026-147764?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-148625](https://vulners.com/nvd/NVD:CVE-2026-148625?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-148808](https://vulners.com/cve/CVE-2026-148808?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-149191](https://vulners.com/nvd/NVD:CVE-2026-149191?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-149518](https://vulners.com/nvd/NVD:CVE-2026-149518?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-149518 Filter checks decided against records in Ash evaluate calculations without the actor or the action's context](https://vulners.com/cve/CVE-2026-149518?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -233,6 +240,8 @@
   - [CVE-2026-150448](https://vulners.com/nvd/NVD:CVE-2026-150448?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-150449](https://vulners.com/nvd/NVD:CVE-2026-150449?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-150450](https://vulners.com/nvd/NVD:CVE-2026-150450?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150911 WordPress Restrict Content plugin < 4.0.8 - Cross Site Request Forgery (CSRF) vulnerability](https://vulners.com/cve/CVE-2026-150911?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150911 WordPress Restrict Content plugin < 4.0.8 - Cross Site Request Forgery (CSRF) vulnerability](https://vulners.com/cvelist/CVELIST:CVE-2026-150911?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-151128](https://vulners.com/nvd/NVD:CVE-2026-151128?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-151128 Module::Load versions before 0.40 for Perl allow code injection through the package, module and import names passed to load_remote and autoload_remote](https://vulners.com/cve/CVE-2026-151128?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-151128 Module::Load versions before 0.40 for Perl allow code injection through the package, module and import names passed to load_remote and autoload_remote](https://vulners.com/cvelist/CVELIST:CVE-2026-151128?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -302,7 +311,13 @@
   - [CVE-2026-151559](https://vulners.com/nvd/NVD:CVE-2026-151559?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-151565 Biosig libbiosig Medilog File Reader sopen_medilog.c medilog_decode_region heap-based overflow](https://vulners.com/cve/CVE-2026-151565?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-151565 Biosig libbiosig Medilog File Reader sopen_medilog.c medilog_decode_region heap-based overflow](https://vulners.com/cvelist/CVELIST:CVE-2026-151565?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-151572 D-Link DIR-651 caKey.pem information disclosure](https://vulners.com/cve/CVE-2026-151572?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-151572 D-Link DIR-651 caKey.pem information disclosure](https://vulners.com/cvelist/CVELIST:CVE-2026-151572?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-151615 TOTOLINK N300RH lighttpd ExportSettings.sh authorization](https://vulners.com/cve/CVE-2026-151615?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-151615 TOTOLINK N300RH lighttpd ExportSettings.sh authorization](https://vulners.com/cvelist/CVELIST:CVE-2026-151615?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-151626](https://vulners.com/nvd/NVD:CVE-2026-151626?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-151635 Groundhogg <= 4.14.1 - Authenticated (Custom+) Local File Inclusion via 'meta.template' Parameter of the '/gh/v4/emails' REST Endpoint](https://vulners.com/cve/CVE-2026-151635?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-151635 Groundhogg <= 4.14.1 - Authenticated (Custom+) Local File Inclusion via 'meta.template' Parameter of the '/gh/v4/emails' REST Endpoint](https://vulners.com/cvelist/CVELIST:CVE-2026-151635?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-151650](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-151650?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-151651](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-151651?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-151658](https://vulners.com/nvd/NVD:CVE-2026-151658?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -367,6 +382,8 @@
   - [CVE-2026-152084](https://vulners.com/nvd/NVD:CVE-2026-152084?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-152115 XWiki Pro Macros vulnerable to denial of service via the Recently Updated macro service](https://vulners.com/cve/CVE-2026-152115?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-152115 XWiki Pro Macros vulnerable to denial of service via the Recently Updated macro service](https://vulners.com/cvelist/CVELIST:CVE-2026-152115?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-152155 XWiki Platform Wiki Application for subwikis vulnerable to stored cross-site scripting via the join request comment](https://vulners.com/cve/CVE-2026-152155?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-152155 XWiki Platform Wiki Application for subwikis vulnerable to stored cross-site scripting via the join request comment](https://vulners.com/cvelist/CVELIST:CVE-2026-152155?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-16803](https://vulners.com/nvd/NVD:CVE-2026-16803?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-17174](https://vulners.com/nvd/NVD:CVE-2026-17174?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-35384](https://vulners.com/nvd/NVD:CVE-2026-35384?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -391,6 +408,16 @@
   - [CVE-2026-83529](https://vulners.com/nvd/NVD:CVE-2026-83529?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-92710](https://vulners.com/nvd/NVD:CVE-2026-92710?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-Radar](https://vulners.com/githubexploit/D42131B2-3FF8-5AC3-A763-2AF81BB65832?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [DHI-4GCA-5PEX-HD4J-YSUN File::Path versions before 2.21 for Perl allow CPU and memory exhaustion via a long path of many components in…](https://vulners.com/osv_dhi/OSV:DHI-4GCA-5PEX-HD4J-YSUN?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [DHI-4QJT-B2DT-FQGB-5HHF In MIT krb5 (aka Kerberos 5) before 1.22.4, the KDC skips the TGS authenticator checksum validation if the request…](https://vulners.com/osv_dhi/OSV:DHI-4QJT-B2DT-FQGB-5HHF?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [DHI-5XXB-QOQR-UA2U-HFOM In MIT krb5 (aka Kerberos 5) 1.10 through 1.22.x before 1.22.4, an unauthenticated attacker can crash the KDC by…](https://vulners.com/osv_dhi/OSV:DHI-5XXB-QOQR-UA2U-HFOM?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [DHI-BKU3-GDFJ-KLII-AFC2 File::Path versions before 2.21 for Perl allow memory exhaustion via a deeply nested directory tree in remove_tree.](https://vulners.com/osv_dhi/OSV:DHI-BKU3-GDFJ-KLII-AFC2?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [DHI-GBGH-H2BJ-ADHI-XUCD In MIT krb5 (aka Kerberos 5) 1.7 through 1.22.x before 1.22.4, an attacker in possession of a two-component principal…](https://vulners.com/osv_dhi/OSV:DHI-GBGH-H2BJ-ADHI-XUCD?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [DHI-QLL3-4RVH-IHDI-R3QW In MIT krb5 (aka Kerberos 5) before 1.22.4, an authenticated attacker can exhaust the memory resources of a KDC via a…](https://vulners.com/osv_dhi/OSV:DHI-QLL3-4RVH-IHDI-R3QW?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [DHI-QMAA-25NL-6PCZ-EJ6S In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an attacker with control of a Kerberos realm connected…](https://vulners.com/osv_dhi/OSV:DHI-QMAA-25NL-6PCZ-EJ6S?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [DHI-VBYI-NJDO-52I5-GHZW MIT krb5 (aka Kerberos 5) before 1.22.4 is vulnerable to a ping-pong denial of service attack against kadmind via the…](https://vulners.com/osv_dhi/OSV:DHI-VBYI-NJDO-52I5-GHZW?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [DHI-XO4I-MMOV-GR2Z-GOM2 File::Path versions from 2.12_008 before 2.21 for Perl block indefinitely in remove_tree when a directory is replaced…](https://vulners.com/osv_dhi/OSV:DHI-XO4I-MMOV-GR2Z-GOM2?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [DHI-YRQ7-QIHG-UQLC-XXGF File::Path versions before 2.21 for Perl change the mode or owner of arbitrary files when a directory just created by…](https://vulners.com/osv_dhi/OSV:DHI-YRQ7-QIHG-UQLC-XXGF?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [EEF-CVE-2026-137158 Read policies that need a runtime check in Ash are skipped by an atomic bulk destroy and by lateral-join loads](https://vulners.com/osv_eef/OSV:EEF-CVE-2026-137158?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [EEF-CVE-2026-149518 Filter checks decided against records in Ash evaluate calculations without the actor or the action's context](https://vulners.com/osv_eef/OSV:EEF-CVE-2026-149518?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [EEF-CVE-2026-149755 Ash calculations with authorize? true load data unauthorized through a related resource that has no authorizer](https://vulners.com/osv_eef/OSV:EEF-CVE-2026-149755?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -422,6 +449,8 @@
   - [Relapse-Exploit](https://vulners.com/githubexploit/282EB9C1-6B4D-5BB7-91CF-50137F87710F?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Securite-des-reseaux](https://vulners.com/githubexploit/9E1E1624-45CF-568E-B462-81F7449E7D72?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Securite-des-reseaux](https://vulners.com/githubexploit/DE8F5E90-AACD-5513-93A3-BA0CE6396B56?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [WordPress Restrict Content plugin < 4.0.8 - Cross Site Request Forgery (CSRF) vulnerability](https://vulners.com/patchstack/PATCHSTACK:ECE815DA491487AEA0E653D192DBAD84?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [WordPress Restrict User Access – Membership Plugin with Force plugin < 2.8.5 - Broken Access Control vulnerability](https://vulners.com/patchstack/PATCHSTACK:AA12364F63427A5A85467E88BA3284AA?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
   - [20% Off Samsung Promo Code | December 2026](https://www.wired.com/story/samsung-promo-codes/)
   - [20% Off Sephora Promo Code | December 2026](https://www.wired.com/story/sephora-promo-code/)
@@ -447,6 +476,7 @@
   - [读书人的经世致用应该如何落地](https://dyrnq.com/%e8%af%bb%e4%b9%a6%e4%ba%ba%e7%9a%84%e7%bb%8f%e4%b8%96%e8%87%b4%e7%94%a8%e5%ba%94%e8%af%a5%e5%a6%82%e4%bd%95%e8%90%bd%e5%9c%b0/)
   - [通天浮屠和玉清昭应宫](https://dyrnq.com/%e9%80%9a%e5%a4%a9%e6%b5%ae%e5%b1%a0%e5%92%8c%e7%8e%89%e6%b8%85%e6%98%ad%e5%ba%94%e5%ae%ab/)
 - 奇客Solidot–传递最新科技情报
+  - [AI 如何影响哈佛的 Math 55 课](https://www.solidot.org/story?sid=86169)
   - [微软用 Rust 重写 Xbox app，将启动时间减少到 1.7 秒](https://www.solidot.org/story?sid=86168)
   - [维基媒体的硬件成本自 2025 年 12 月以来增至三倍](https://www.solidot.org/story?sid=86166)
 - 爱范儿
