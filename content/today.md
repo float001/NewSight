@@ -2,15 +2,27 @@
 
 - 2Libra
   - [Apple 智能 Siri](https://2libra.com/post/apple/nQsDkUp)
+- Ars Technica
+  - [24 states challenge Trump admin's "unlawful power grab" over sports gambling](https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/)
 - ByteByteGo
   - [Inside Microsoft’s AI Agent Platform](https://blog.bytebytego.com/p/inside-microsofts-ai-agent-platform)
+- CoinTelegraph
+  - [Google Cloud shuts down blockchain node services amid institutional push](https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CXSecurity: World Laboratory of Bugtraq 2
   - [Backdoor.Win32.Agent.amt / Port Bounce Scan](https://cxsecurity.com/issue/WLB-2026120004)
   - [Backdoor.Win32.BotNet.dv (ZeuS) / Cleartext Communications](https://cxsecurity.com/issue/WLB-2026120001)
   - [MISP <  2.5.54 - Protected Event Integrity Bypass via Feed](https://cxsecurity.com/issue/WLB-2026120003)
   - [TTPnt Windows Adversary Behavior, Detection & Evasion Framework](https://cxsecurity.com/issue/WLB-2026120002)
+- darkreading
+  - [Self-Spreading NemesIIS Worm Targeting Vulnerable Servers](https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers)
+- Google DeepMind Blog
+  - [How Gemini 4 is helping scientists accelerate their research](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/)
+  - [Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/)
 - Hacker News Frontpage
   - [Amazon is stealing your voice](https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/)
+  - [Fibmalloc, the new fastest general-purpose memory allocator](https://github.com/rfgplk/fibmalloc)
+  - [Stellantis to Pause Production at Nine North American Plants](https://www.edmunds.com/car-news/stellantis-to-pause-production-across-nine-plants-2027.html)
+  - [Windows testing 2 new sub system NtBasic and TrustedApp](https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/)
 - HackerNoon
   - [86,000 NYT Readers Preferred AI Prose: 110 Spot-the-AI Writing Quizzes to Test Your Eye](https://hackernoon.com/86000-nyt-readers-preferred-ai-prose-110-spot-the-ai-writing-quizzes-to-test-your-eye?source=rss)
 - infosecurity-magazine.com
@@ -18,13 +30,18 @@
 - TechCrunch
   - [Apple expands the App Store’s business model by letting devs offer group subscriptions](https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/)
   - [GM’s CEO succession plans are being shaped by AI, autonomy, and robotics](https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/)
+  - [Tesla gets green light to sell its assisted driving software across the EU](https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/)
 - The Block
   - [Coinbase brings stock perps to the US with 57 listings, including JPMorgan, Visa and Tesla](https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631)
   - [Coinbase fast-tracks post-quantum vault upgrade, cryptography chief says it’s ‘all hands on deck’](https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628)
+  - [SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF](https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657)
   - [Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October](https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632)
+- The Decoder
+  - [Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass](https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/)
 - The Verge
   - [Former Microsoft exec Joe Belfiore is back with a new AI app](https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch)
   - [I tried Apple’s new indoor security camera](https://www.theverge.com/tech/1056241/apple-home-collection-lg-indoor-camera-hands-on)
+  - [Nintendo’s Switch 2 Pro Controller is receiving a rare discount right now](https://www.theverge.com/gadgets/1050034/nintendo-switch-2-pro-controller-deal-woot-holiday-sale-2026)
   - [Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping](https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots)
 - Vulners.com RSS Feed
   - [Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs](https://vulners.com/thn/THN:D6B9FD5629179D2B6409CDDAB841E6FD?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -80,6 +97,7 @@
 - wheresyoured.at
   - [SkyVault Doesn't Want You Reading This Article](https://www.wheresyoured.at/skyvault-doesnt-want-you-reading-this-article/)
 - Wired
+  - [Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying](https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/)
   - [‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s](https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/)
 - 奇客Solidot–传递最新科技情报
   - [韩国全民 AI 服务启用第一天故障频发](https://www.solidot.org/story?sid=86175)
