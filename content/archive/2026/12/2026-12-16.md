@@ -6,14 +6,18 @@
   - [Apple 智能 Siri](https://2libra.com/post/apple/nQsDkUp)
   - [macOS 的 SiriAI 有没有人尝鲜？](https://2libra.com/post/apple/BX2nb66)
   - [Steam2026 年度报告已出](https://2libra.com/post/steam/uRwgj3F)
+  - [【宽带】联通宽带 晚上总是卡 怎么提工单](https://2libra.com/post/networking/JcopFwy)
   - [【投票】AI 似乎让人更关注生活了。](https://2libra.com/post/social-observation/fWHDE9n)
   - [【💰】年底了老哥们，你们准备如何安排](https://2libra.com/post/promotion/21au_Gd)
   - [【💰】请教，现在 apple 美区礼品卡冲](https://2libra.com/post/help-requests/eWjeecl)
+  - [【🔒】《复仇者联盟 5》点评：8 分｜很期待的看了，略低于预期。剧情短版，同时其他好像也没多少是长板。有 7 分，加一分是多年的漫威情怀分。](https://2libra.com/post/movie-experience/3DHxNY7)
   - [二鬼子才是最可恶的](https://2libra.com/post/office-life/NPsRkZc)
   - [分享 MUSE 的邀请机器人，可以免费拉 6 个邀请额度](https://2libra.com/post/promotion/q9IK8aJ)
   - [发工资时间是越来越晚了](https://2libra.com/post/workplace-stories/cLiVCXi)
   - [哪里可以看到匿名代理发布的帖子](https://2libra.com/post/questions/toCBcmi)
   - [国产 AI 最让人反感的点-积分制](https://2libra.com/post/ai-trends/eIOmZFB)
+  - [好消息，大家可以生成 Raycast2026 年度回顾了](https://2libra.com/post/tools-sharing/GRadlYQ)
+  - [金币](https://2libra.com/post/forum-function/UU8-VRb)
 - anildash.com
   - [How to install an app on your Commodore 64](https://www.anildash.com/2026/10/08/install-an-app-commodore-64/)
   - [NYC’s venture capitalists need to love themselves](https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/)
@@ -549,6 +553,8 @@
   - [以河工事传问淮扬七州县籍现任京官](https://dyrnq.com/%e4%bb%a5%e6%b2%b3%e5%b7%a5%e4%ba%8b%e4%bc%a0%e9%97%ae%e6%b7%ae%e6%89%ac%e4%b8%83%e5%b7%9e%e5%8e%bf%e7%b1%8d%e7%8e%b0%e4%bb%bb%e4%ba%ac%e5%ae%98/)
   - [南宋的孟珙和京湖战区](https://dyrnq.com/%e5%8d%97%e5%ae%8b%e7%9a%84%e5%ad%9f%e7%8f%99%e5%92%8c%e4%ba%ac%e6%b9%96%e6%88%98%e5%8c%ba/)
 - 奇客Solidot–传递最新科技情报
+  - [好莱坞电影中被杀死次数最多的人艾尔·梁去世，享年 74 岁](https://www.solidot.org/story?sid=86180)
+  - [研究证实有健康的胖子](https://www.solidot.org/story?sid=86181)
   - [趋势科技成为正在进行的 IIS 漏洞攻击的受害者](https://www.solidot.org/story?sid=86179)
   - [韩国全民 AI 服务启用第一天故障频发](https://www.solidot.org/story?sid=86175)
 - 爱范儿
