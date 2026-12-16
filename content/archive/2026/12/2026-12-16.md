@@ -2,10 +2,14 @@
 
 - 2Libra
   - [3 个 GPT Pro 账号全被降智了](https://2libra.com/post/ai-gateway/EJw2jFj)
+  - [AI 盛行之后，干啥都差点意思了...](https://2libra.com/post/slacking-off/GUh-PeR)
   - [Apple 智能 Siri](https://2libra.com/post/apple/nQsDkUp)
   - [macOS 的 SiriAI 有没有人尝鲜？](https://2libra.com/post/apple/BX2nb66)
+  - [【投票】AI 似乎让人更关注生活了。](https://2libra.com/post/social-observation/fWHDE9n)
   - [【💰】年底了老哥们，你们准备如何安排](https://2libra.com/post/promotion/21au_Gd)
+  - [【💰】请教，现在 apple 美区礼品卡冲](https://2libra.com/post/help-requests/eWjeecl)
   - [发工资时间是越来越晚了](https://2libra.com/post/workplace-stories/cLiVCXi)
+  - [国产 AI 最让人反感的点-积分制](https://2libra.com/post/ai-trends/eIOmZFB)
 - anildash.com
   - [How to install an app on your Commodore 64](https://www.anildash.com/2026/10/08/install-an-app-commodore-64/)
   - [NYC’s venture capitalists need to love themselves](https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/)
@@ -20,6 +24,7 @@
   - [Detection Engineering with the Windows Sandbox](https://rastamouse.me/detection-engineering-wsb/)
 - CoinTelegraph
   - [Aave proposal seeks to scale back token borrowing as risks outweigh revenue](https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Ava Labs CEO denies promoting prediction markets amid Turkey probe](https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bank of England lays out final terms for sterling stablecoins](https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin dormant for 15 years moves at record pace: Galaxy](https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Ethereum tests faster staking exits as $2B in ETH awaits withdrawal](https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -56,10 +61,14 @@
   - [Show HN: Ocelot – Compiled programming language for modelling programs with FSP](https://github.com/ocelotlang/ocelot)
   - [Stellantis to Pause Production at Nine North American Plants](https://www.edmunds.com/car-news/stellantis-to-pause-production-across-nine-plants-2027.html)
   - [Windows testing 2 new sub system NtBasic and TrustedApp](https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/)
+- HackerNews
+  - [黑客入侵 Redsys 支付网关，50 万张信用卡信息泄露](http://0.0.0.0:8080/post/65032)
 - HackerNoon
   - [86,000 NYT Readers Preferred AI Prose: 110 Spot-the-AI Writing Quizzes to Test Your Eye](https://hackernoon.com/86000-nyt-readers-preferred-ai-prose-110-spot-the-ai-writing-quizzes-to-test-your-eye?source=rss)
 - infosecurity-magazine.com
   - [Pendlock Backdoor Waits for Attacker Sign-Off Before Deploying](https://www.infosecurity-magazine.com/news/pendlock-rust-backdoor-attacker/)
+- jeffgeerling.com
+  - [macOS 27 runs on Raspberry Pi 5 (bare metal XNU)](https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/)
 - johndcook.com
   - [New discrete logarithm algorithm for elliptic curves](https://www.johndcook.com/blog/2026/12/15/elliptic-curve-discrete-log-algorithm/)
 - krebsonsecurity.com
@@ -68,6 +77,11 @@
   - [Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026](https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/)
 - pluralistic.net
   - [Pluralistic: Fixing the world without being a buzzkill (15 Dec 2026)](https://pluralistic.net/2026/12/15/hoa/)
+- rtl-sdr.com
+  - [HIFI80SDR: An 80s Hi-Fi Stereo Rack Simulator with an RTL-SDR Tuner, MP3 Cassette Deck and Equalizer](https://www.rtl-sdr.com/hifi80sdr-an-80s-hi-fi-stereo-rack-simulator-with-an-rtl-sdr-tuner-mp3-cassette-deck-and-equalizer/)
+  - [Jeff Geerling: Direction Finding with the Dragon Labs CR-8 8-Channel SDR on a Car Roof](https://www.rtl-sdr.com/jeff-geerling-direction-finding-with-the-dragon-labs-cr-8-8-channel-sdr-on-a-car-roof/)
+  - [OpenDial-DAB: A DAB/DAB+ Version of the OpenDial RTL-SDR Radio App for Windows and Android](https://www.rtl-sdr.com/opendial-dab-a-dab-dab-version-of-the-opendial-rtl-sdr-radio-app-for-windows-and-android/)
+  - [SoapyFL2K: Use a Cheap USB 3.0 to VGA Adapter as Three Independent Transmitters](https://www.rtl-sdr.com/soapyfl2k-use-a-cheap-usb-3-0-to-vga-adapter-as-three-independent-transmitters/)
 - TechCrunch
   - [A new kind of cyberattack is targeting coding agents](https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/)
   - [AI agents are running into a busywork problem](https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/)
@@ -77,6 +91,7 @@
   - [Cash cow? Halter’s smart collars now have it valued at $5.3B](https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/)
   - [GM’s CEO succession plans are being shaped by AI, autonomy, and robotics](https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/)
   - [Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation](https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/)
+  - [Meta brings Muse to India after forcing Instinct off WhatsApp](https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/)
   - [Nvidia is latest to challenge Jev with its first open weight decision model](https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/)
   - [Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog](https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/)
   - [Tesla gets green light to sell its assisted driving software across the EU](https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/)
@@ -86,6 +101,7 @@
   - [Coinbase brings stock perps to the US with 57 listings, including JPMorgan, Visa and Tesla](https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631)
   - [Coinbase fast-tracks post-quantum vault upgrade, cryptography chief says it’s ‘all hands on deck’](https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628)
   - [DOJ charges alleged facilitator of multimillion-dollar crypto scam center in Myanmar](https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701)
+  - [Kalshi agrees to pay $150,000 to settle Michigan contempt motion as sports betting lawsuit continues](https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716)
   - [SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF](https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657)
   - [Senators press OCC over World Liberty Financial bank charter after WLFI token fall](https://www.theblock.co/news/regulation/2026-12-15-senators-press-occ-over-world-liberty-financial-bank-charter-after-wlfi-token-fall-455693)
   - [Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October](https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632)
@@ -420,6 +436,7 @@
   - [Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying](https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/)
   - [‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s](https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/)
 - 博客
+  - [spring-cloud-starter-gateway-server-webmvc](https://dyrnq.com/spring-cloud-starter-gateway-server-webmvc/)
   - [南宋的孟珙和京湖战区](https://dyrnq.com/%e5%8d%97%e5%ae%8b%e7%9a%84%e5%ad%9f%e7%8f%99%e5%92%8c%e4%ba%ac%e6%b9%96%e6%88%98%e5%8c%ba/)
 - 奇客Solidot–传递最新科技情报
   - [韩国全民 AI 服务启用第一天故障频发](https://www.solidot.org/story?sid=86175)
