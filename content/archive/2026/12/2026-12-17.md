@@ -2,8 +2,12 @@
 
 - 404 Media
   - [Take a picture, it lasts longer](https://www.404media.co/take-a-picture-it-lasts-longer/)
+- Ars Technica
+  - [Google’s hard stance on AI search in schools just cost it $1 billion](https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/)
 - ByteByteGo
   - [How Uber Evaluates A Million Agentic Skill Calls Every Month](https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic)
+- CERT Recently Published Vulnerability Notes
+  - [VU#234332: Rowhammer-based fault-injection attacks can expose keys in CRYSTALS-Kyber and CRYSTALS-Dilithium](https://kb.cert.org/vuls/id/234332)
 - CoinTelegraph
   - [Bitcoin sinks below $43K as investors pull $780M from ETFs](https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
@@ -15,6 +19,7 @@
 - Hacker News Frontpage
   - [$799-a-month water heater uses two RTX 4090s to heat your shower and run AI](https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html)
   - [Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate)
+  - [I Believe Anthropic Is Not Trustworthy](https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy)
 - HackerNoon
   - [Autonomous Agents Are Already Working Jobs. Who Verifies What They Read?](https://hackernoon.com/autonomous-agents-are-already-working-jobs-who-verifies-what-they-read?source=rss)
   - [Players Spotted the Bot Only 60% of the Time: 82 Chat Turing Tests You Can Play](https://hackernoon.com/players-spotted-the-bot-only-60percent-of-the-time-82-chat-turing-tests-you-can-play?source=rss)
@@ -22,13 +27,19 @@
 - infosecurity-magazine.com
   - [Oracle Patches Database Bug That Went Unnoticed Since 2002](https://www.infosecurity-magazine.com/news/oracle-database-bug-unnoticed/)
 - TechCrunch
+  - [Cognition acquires Zellic, its second cyber acquisition in as many months](https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/)
+  - [Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google](https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/)
+  - [Google will let schools switch off AI in Search after $1B FTC settlement](https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/)
   - [North Korean hackers stole a record $7.4 billion in cryptocurrency in 2026](https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/)
 - The Block
   - [Stablecoin Supply Lowest Level Since 2025](https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785)
 - The Decoder
+  - [AI isn't killing US jobs yet, Anthropic says](https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/)
   - [OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding](https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/)
 - The Verge
   - [8BitDo’s new aluminum keyboard is a shiny tribute to the Nintendo GameCube](https://www.theverge.com/tech/1056978/8bitdo-retro-68he-gaming-keyboard-magnetic-switch-machined-aluminum)
+  - [Even Apple can’t make ‘health age’ a good idea](https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app)
+  - [Here are our favorite on-sale gifts that will arrive in time for Christmas](https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026)
   - [OpenAI thinks AI agents need to get simpler](https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview)
 - Vulners.com RSS Feed
   - [19 Firefox Extensions Pose as Support Tools to Steal Banking Passwords](https://vulners.com/hackread/HACKREAD:75B464FE5E2AFE36DA922CD335619218?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -81,3 +92,8 @@
   - [GHSA-M42H-3232-VPV3 vulnerabilities](https://vulners.com/wolfi/WOLFI:GHSA-M42H-3232-VPV3?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [GHSA-PMF6-RCX4-V53V vulnerabilities](https://vulners.com/wolfi/WOLFI:GHSA-PMF6-RCX4-V53V?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [GHSA-XV5W-CW7X-72GJ vulnerabilities](https://vulners.com/wolfi/WOLFI:GHSA-XV5W-CW7X-72GJ?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+- 奇客Solidot–传递最新科技情报
+  - [《Squadron 42》将于 6 月 30 日发售](https://www.solidot.org/story?sid=86188)
+- 安全客
+  - [AITM、BATM、AI安全网关协同，瑞数信息为企业AI安全筑起“防护墙”](https://www.anquanke.com/post/id/316668)
+  - [科技云报到：算力之外，谁掌握着AI的另一张底牌？](https://www.anquanke.com/post/id/316665)
