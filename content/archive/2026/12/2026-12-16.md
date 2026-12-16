@@ -5,9 +5,11 @@
   - [AI 盛行之后，干啥都差点意思了...](https://2libra.com/post/slacking-off/GUh-PeR)
   - [Apple 智能 Siri](https://2libra.com/post/apple/nQsDkUp)
   - [macOS 的 SiriAI 有没有人尝鲜？](https://2libra.com/post/apple/BX2nb66)
+  - [SPSSluntan 的论坛 - 我的个人论坛](https://2libra.com/post/slacking-off/HJUm7EF)
   - [Steam2026 年度报告已出](https://2libra.com/post/steam/uRwgj3F)
   - [【宽带】联通宽带 晚上总是卡 怎么提工单](https://2libra.com/post/networking/JcopFwy)
   - [【投票】AI 似乎让人更关注生活了。](https://2libra.com/post/social-observation/fWHDE9n)
+  - [【💰】Antigravity 对于代理要求高吗](https://2libra.com/post/ai-tools/pSjFUPe)
   - [【💰】别只拿 AI 聊天了：征集 2libra 站友手搓的 AI 小工具/脚本/奇葩项目（优质项目额外打赏金币）](https://2libra.com/post/forum-function/SvCTk3f)
   - [【💰】年底了老哥们，你们准备如何安排](https://2libra.com/post/promotion/21au_Gd)
   - [【💰】请教，现在 apple 美区礼品卡冲](https://2libra.com/post/help-requests/eWjeecl)
@@ -53,7 +55,9 @@
   - [MISP <  2.5.54 - Protected Event Integrity Bypass via Feed](https://cxsecurity.com/issue/WLB-2026120003)
   - [TTPnt Windows Adversary Behavior, Detection & Evasion Framework](https://cxsecurity.com/issue/WLB-2026120002)
 - CyberNews
+  - [RTINGS finds test-optimization tweaks in TV firmware, with code even mentioning its name](https://cybernews.com/tech/tv-firmware-gaming-rtings-performance-benchmarks/)
   - [Surfshark’s full post-quantum VPN protocol Dausos is now open source](https://cybernews.com/press-releases/surfsharks-full-post-quantum-vpn-protocol-dausos-is-now-open-source/)
+  - [Woolworths forced to keep services offline until New Year following major cyberattack](https://cybernews.com/security/woolworths-cyberattack-online-shopping/)
   - [YouTube forced to pay millions to Premium users over price hikes](https://cybernews.com/tech/youtube-premium-poland-price-hike-refunds/)
 - daringfireball.net
   - [Apple Begins Mac Mini Final Assembly in Houston](https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/)
@@ -85,6 +89,7 @@
 - HackerNoon
   - [86,000 NYT Readers Preferred AI Prose: 110 Spot-the-AI Writing Quizzes to Test Your Eye](https://hackernoon.com/86000-nyt-readers-preferred-ai-prose-110-spot-the-ai-writing-quizzes-to-test-your-eye?source=rss)
 - infosecurity-magazine.com
+  - [Nine in 10 Companies Report a Printer Compromise](https://www.infosecurity-magazine.com/news/nine-10-companies-report-printer/)
   - [Pendlock Backdoor Waits for Attacker Sign-Off Before Deploying](https://www.infosecurity-magazine.com/news/pendlock-rust-backdoor-attacker/)
 - jeffgeerling.com
   - [macOS 27 runs on Raspberry Pi 5 (bare metal XNU)](https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/)
@@ -137,6 +142,7 @@
   - [Companies are using more AI, but the leaders are pulling further ahead, OpenAI says](https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/)
   - [Deepseek's newest model beat rivals on hacking performance and price](https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/)
   - [Google opens background Computer Use to free Gemini Mac users](https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/)
+  - [Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs](https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/)
   - [Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass](https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/)
 - The Verge
   - [AI is getting smarter — and better at hiding what it’s up to](https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research)
@@ -610,11 +616,16 @@
   - [spring-cloud-starter-gateway-server-webmvc](https://dyrnq.com/spring-cloud-starter-gateway-server-webmvc/)
   - [以河工事传问淮扬七州县籍现任京官](https://dyrnq.com/%e4%bb%a5%e6%b2%b3%e5%b7%a5%e4%ba%8b%e4%bc%a0%e9%97%ae%e6%b7%ae%e6%89%ac%e4%b8%83%e5%b7%9e%e5%8e%bf%e7%b1%8d%e7%8e%b0%e4%bb%bb%e4%ba%ac%e5%ae%98/)
   - [南宋的孟珙和京湖战区](https://dyrnq.com/%e5%8d%97%e5%ae%8b%e7%9a%84%e5%ad%9f%e7%8f%99%e5%92%8c%e4%ba%ac%e6%b9%96%e6%88%98%e5%8c%ba/)
+  - [无冬区](https://dyrnq.com/%e6%97%a0%e5%86%ac%e5%8c%ba/)
+  - [高海拔盆地分布与气候](https://dyrnq.com/%e9%ab%98%e6%b5%b7%e6%8b%94%e7%9b%86%e5%9c%b0%e5%88%86%e5%b8%83%e4%b8%8e%e6%b0%94%e5%80%99/)
 - 奇客Solidot–传递最新科技情报
+  - [为追赶 AI 竞争对手 Meta 大规模拆书扫描](https://www.solidot.org/story?sid=86183)
   - [好莱坞电影中被杀死次数最多的人艾尔·梁去世，享年 74 岁](https://www.solidot.org/story?sid=86180)
   - [研究证实有健康的胖子](https://www.solidot.org/story?sid=86181)
+  - [美国卫星市场面临发射危机](https://www.solidot.org/story?sid=86184)
   - [趋势科技成为正在进行的 IIS 漏洞攻击的受害者](https://www.solidot.org/story?sid=86179)
   - [韩国全民 AI 服务启用第一天故障频发](https://www.solidot.org/story?sid=86175)
 - 爱范儿
+  - [Agent 太闹腾，亚马逊云科技「用 AI 管 AI」立规矩了](https://www.ifanr.com/1701064?utm_source=rss&utm_medium=rss&utm_campaign)
   - [刚刚，Seedance2.6正式发布！视频模型史上最卷一周，3.0已在路上](https://www.ifanr.com/1701883?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜iPhone Duo壁纸将支持动态变色/iOS 27.4 Beta推送/高通联发科旗舰芯片再涨价](https://www.ifanr.com/1701805?utm_source=rss&utm_medium=rss&utm_campaign)
