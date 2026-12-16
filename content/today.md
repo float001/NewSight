@@ -8,7 +8,9 @@
   - [【投票】AI 似乎让人更关注生活了。](https://2libra.com/post/social-observation/fWHDE9n)
   - [【💰】年底了老哥们，你们准备如何安排](https://2libra.com/post/promotion/21au_Gd)
   - [【💰】请教，现在 apple 美区礼品卡冲](https://2libra.com/post/help-requests/eWjeecl)
+  - [分享 MUSE 的邀请机器人，可以免费拉 6 个邀请额度](https://2libra.com/post/promotion/q9IK8aJ)
   - [发工资时间是越来越晚了](https://2libra.com/post/workplace-stories/cLiVCXi)
+  - [哪里可以看到匿名代理发布的帖子](https://2libra.com/post/questions/toCBcmi)
   - [国产 AI 最让人反感的点-积分制](https://2libra.com/post/ai-trends/eIOmZFB)
 - anildash.com
   - [How to install an app on your Commodore 64](https://www.anildash.com/2026/10/08/install-an-app-commodore-64/)
@@ -84,6 +86,8 @@
   - [Jeff Geerling: Direction Finding with the Dragon Labs CR-8 8-Channel SDR on a Car Roof](https://www.rtl-sdr.com/jeff-geerling-direction-finding-with-the-dragon-labs-cr-8-8-channel-sdr-on-a-car-roof/)
   - [OpenDial-DAB: A DAB/DAB+ Version of the OpenDial RTL-SDR Radio App for Windows and Android](https://www.rtl-sdr.com/opendial-dab-a-dab-dab-version-of-the-opendial-rtl-sdr-radio-app-for-windows-and-android/)
   - [SoapyFL2K: Use a Cheap USB 3.0 to VGA Adapter as Three Independent Transmitters](https://www.rtl-sdr.com/soapyfl2k-use-a-cheap-usb-3-0-to-vga-adapter-as-three-independent-transmitters/)
+- simonwillison.net
+  - [datasette 1.0a49](https://simonwillison.net/2026/Dec/16/datasette/)
 - TechCrunch
   - [A new kind of cyberattack is targeting coding agents](https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/)
   - [AI agents are running into a busywork problem](https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/)
@@ -100,6 +104,7 @@
   - [Three former Sequoia investors raise $335M to make 20 bets on Indian founders](https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/)
   - [Will a cuter robot get physical AI into homes faster?](https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/)
 - The Block
+  - [Bitcoin losses point to worst bear market since 2015, senators scrutinize WLFI’s bank charter, and more](https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704)
   - [Coinbase brings stock perps to the US with 57 listings, including JPMorgan, Visa and Tesla](https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631)
   - [Coinbase fast-tracks post-quantum vault upgrade, cryptography chief says it’s ‘all hands on deck’](https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628)
   - [DOJ charges alleged facilitator of multimillion-dollar crypto scam center in Myanmar](https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701)
@@ -461,7 +466,22 @@
 - wheresyoured.at
   - [SkyVault Doesn't Want You Reading This Article](https://www.wheresyoured.at/skyvault-doesnt-want-you-reading-this-article/)
 - Wired
+  - [Alo Discount Code: 20% Off December 2026](https://www.wired.com/story/alo-yoga-discount-code/)
+  - [Dell Coupon Codes: 20% Off for December 2026](https://www.wired.com/story/dell-coupon-code/)
+  - [Dyson Promo Codes: 25% Off in December 2026](https://www.wired.com/story/dyson-cordless-vacuum-promo-code/)
+  - [eBay Coupons: 20% Off in December 2026](https://www.wired.com/story/ebay-coupon-code/)
+  - [Groupon Promo Codes: 60% Off in December 2026](https://www.wired.com/story/groupon-promo-code/)
+  - [HBO Max Promo Code: 50% Off | December 2026](https://www.wired.com/story/max-promo-code/)
+  - [Home Depot Promo Codes: 30% Off in December 2026](https://www.wired.com/story/home-depot-promo-code/)
   - [Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying](https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/)
+  - [LG Promo Code: 20% Off for December 2026](https://www.wired.com/story/lg-promo-code/)
+  - [Motorola Coupon Code for December 2026](https://www.wired.com/story/motorola-coupon-code/)
+  - [Mountain Hardwear Coupon Code 15% Off December 2026](https://www.wired.com/story/mountain-hardwear-promo-codes/)
+  - [Nike Promo Codes and Discounts: 30% for December 2026](https://www.wired.com/story/nike-promo-code/)
+  - [Therabody Promo Codes: 15% Off December 2026](https://www.wired.com/story/therabody-promo-code/)
+  - [Total Wireless Promo Codes & Deals: 50% Off Select Plans](https://www.wired.com/story/total-wireless-promo-code/)
+  - [Ulta Promo Codes: Up to 20% Off in December 2026](https://www.wired.com/story/ulta-coupon/)
+  - [Vimeo Promo Codes: 40% Off This December 2026](https://www.wired.com/story/vimeo-promo-code/)
   - [‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s](https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/)
 - 博客
   - [spring-cloud-starter-gateway-server-webmvc](https://dyrnq.com/spring-cloud-starter-gateway-server-webmvc/)
