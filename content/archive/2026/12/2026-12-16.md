@@ -46,6 +46,7 @@
   - [Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says](https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin dormant for 15 years moves at record pace: Galaxy](https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Crypto insurers could scrutinize post-quantum plans at next renewals](https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Ethereum staking holds up despite 1.5M ETH exit queue: Figment](https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Ethereum tests faster staking exits as $2B in ETH awaits withdrawal](https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Google Cloud shuts down blockchain node services amid institutional push](https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -59,7 +60,10 @@
   - [MISP <  2.5.54 - Protected Event Integrity Bypass via Feed](https://cxsecurity.com/issue/WLB-2026120003)
   - [TTPnt Windows Adversary Behavior, Detection & Evasion Framework](https://cxsecurity.com/issue/WLB-2026120002)
 - CyberNews
+  - [Free car driving AI gets a massive upgrade: comma launches openpilot 1.0](https://cybernews.com/tech/comma-ai-releases-openpilot-driving-assistant/)
   - [Hacker’s server reveals 742,000 Frontier booking records and payment-card data](https://cybernews.com/security/frontier-airlines-booking-records-payment-card-exposure/)
+  - [Meta’s scan-and-destroy mission “Project Vellum” exposed](https://cybernews.com/ai-news/meta-planned-destroy-20m-books-train-ai/)
+  - [Mozilla disables age-check bypass extension, leaving its developer asking why](https://cybernews.com/news/mozilla-age-check-bypass-extension-disabled/)
   - [RTINGS finds test-optimization tweaks in TV firmware, with code even mentioning its name](https://cybernews.com/tech/tv-firmware-gaming-rtings-performance-benchmarks/)
   - [Surfshark’s full post-quantum VPN protocol Dausos is now open source](https://cybernews.com/press-releases/surfsharks-full-post-quantum-vpn-protocol-dausos-is-now-open-source/)
   - [Woolworths forced to keep services offline until New Year following major cyberattack](https://cybernews.com/security/woolworths-cyberattack-online-shopping/)
@@ -106,6 +110,8 @@
   - [AI Attack Tools are Making Margin Calls on Tech Debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
 - Microsoft Security Blog
   - [Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026](https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/)
+- MIT Technology Review
+  - [Modernizing enterprise infrastructure for AI](https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/)
 - pluralistic.net
   - [Pluralistic: Fixing the world without being a buzzkill (15 Dec 2026)](https://pluralistic.net/2026/12/15/hoa/)
 - rtl-sdr.com
@@ -120,6 +126,7 @@
   - [datasette 1.0a49](https://simonwillison.net/2026/Dec/16/datasette/)
 - TechCrunch
   - [A new kind of cyberattack is targeting coding agents](https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/)
+  - [Adobe will let Photoshop and Lightroom users turn off generative AI](https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/)
   - [AI agents are running into a busywork problem](https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/)
   - [Allstate finally admits massive tech outage was caused by AI-driven cyberattacks](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/)
   - [Apple expands the App Store’s business model by letting devs offer group subscriptions](https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/)
@@ -135,6 +142,7 @@
   - [Vanta lays off 16% of staff, CEO says company got more sluggish as it grew](https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/)
   - [Will a cuter robot get physical AI into homes faster?](https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/)
 - The Block
+  - [AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical](https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792)
   - [Ark Invest buys Coinbase and Circle shares as both hit fresh 52-week lows](https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746)
   - [Bitcoin losses point to worst bear market since 2015, senators scrutinize WLFI’s bank charter, and more](https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704)
   - [Coinbase brings stock perps to the US with 57 listings, including JPMorgan, Visa and Tesla](https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631)
@@ -143,6 +151,7 @@
   - [DOJ charges alleged facilitator of multimillion-dollar crypto scam center in Myanmar](https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701)
   - [Kalshi agrees to pay $150,000 to settle Michigan contempt motion as sports betting lawsuit continues](https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716)
   - [SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF](https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657)
+  - [Securitize’s tokenized funds can now be used as DeFi collateral on Injective](https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710)
   - [Senators press OCC over World Liberty Financial bank charter after WLFI token fall](https://www.theblock.co/news/regulation/2026-12-15-senators-press-occ-over-world-liberty-financial-bank-charter-after-wlfi-token-fall-455693)
   - [Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October](https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632)
   - [The quantum sell-off and what’s next for crypto liquid funds](https://www.theblock.co/newsletters/the-funding/2026-12-15-quantum-sell-off-whats-next-for-crypto-liquid-funds-455072)
@@ -158,6 +167,7 @@
 - The Verge
   - [AI is getting smarter — and better at hiding what it’s up to](https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research)
   - [Avengers: Doomsday’s post-credits scene is exclusive to ‘Infinity Vision’](https://www.theverge.com/entertainment/1057352/avengers-doomsday-post-credits-scene-infinity-vision)
+  - [Avride’s delivery robots are taking over Jersey City — your town could be next](https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion)
   - [Bluesky gets an edit button](https://www.theverge.com/tech/1056900/bluesky-post-edit-button)
   - [ChatGPT’s desktop voice control is a wild glimpse of the future](https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on)
   - [Former Microsoft exec Joe Belfiore is back with a new AI app](https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch)
@@ -165,12 +175,15 @@
   - [Google’s Lyria 4 lays out a song’s structure before generating it](https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music)
   - [Grand Theft Auto VI on PS5 is discounted for the first time](https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale)
   - [I tried Apple’s new indoor security camera](https://www.theverge.com/tech/1056241/apple-home-collection-lg-indoor-camera-hands-on)
+  - [Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school](https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens)
   - [Muse AI now has a Windows app](https://www.theverge.com/games/1056824/meta-muse-windows-app)
   - [Nintendo’s Switch 2 Pro Controller is receiving a rare discount right now](https://www.theverge.com/gadgets/1050034/nintendo-switch-2-pro-controller-deal-woot-holiday-sale-2026)
   - [Of course the Avengers sat down with Kai Cenat](https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers)
+  - [Playdate is getting a $30 price cut](https://www.theverge.com/games/1057147/panic-playdate-price-cut)
   - [Siri AI makes the HomePod Mini 2 smarter but slower](https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on)
   - [Sky blue is the future of LG’s RGB LED TVs](https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027)
   - [Skylight’s latest smart calendars have returned to their best price of the year](https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal)
+  - [States sue AI giants to halt ‘ultrahazardous’ AI development](https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity)
   - [The New York Times reaches AI licensing deal with Google](https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal)
   - [Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping](https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots)
 - Vulnerabilities and Threat Research – Qualys Security Blog
@@ -724,6 +737,7 @@
   - [Motorola Coupon Code for December 2026](https://www.wired.com/story/motorola-coupon-code/)
   - [Mountain Hardwear Coupon Code 15% Off December 2026](https://www.wired.com/story/mountain-hardwear-promo-codes/)
   - [Nike Promo Codes and Discounts: 30% for December 2026](https://www.wired.com/story/nike-promo-code/)
+  - [Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA](https://www.wired.com/story/parents-fighting-for-coverage-of-mysterious-conditions-have-found-an-ally-in-maha/)
   - [The Best Smart Bird Feeders for Backyard Birding (2026)](https://www.wired.com/story/best-smart-bird-feeders/)
   - [Therabody Promo Codes: 15% Off December 2026](https://www.wired.com/story/therabody-promo-code/)
   - [Total Wireless Promo Codes & Deals: 50% Off Select Plans](https://www.wired.com/story/total-wireless-promo-code/)
@@ -752,5 +766,6 @@
   - [韩国全民 AI 服务启用第一天故障频发](https://www.solidot.org/story?sid=86175)
 - 爱范儿
   - [Agent 太闹腾，亚马逊云科技「用 AI 管 AI」立规矩了](https://www.ifanr.com/1701064?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [《复联 5》口碑出炉，看电影前你需要知道这些｜附影院指南](https://www.ifanr.com/1701988?utm_source=rss&utm_medium=rss&utm_campaign)
   - [刚刚，Seedance2.6正式发布！视频模型史上最卷一周，3.0已在路上](https://www.ifanr.com/1701883?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜iPhone Duo壁纸将支持动态变色/iOS 27.4 Beta推送/高通联发科旗舰芯片再涨价](https://www.ifanr.com/1701805?utm_source=rss&utm_medium=rss&utm_campaign)
