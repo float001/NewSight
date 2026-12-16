@@ -7,6 +7,7 @@
   - [NYC’s venture capitalists need to love themselves](https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/)
 - Ars Technica
   - [24 states challenge Trump admin's "unlawful power grab" over sports gambling](https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/)
+  - [FDA approves unproven blood test for multiple cancers; experts wary](https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/)
   - [Texas lawmakers beg Trump for "Operation Warp Speed approach" to screwworm surge](https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/)
   - [Wikipedia publisher’s hardware costs tripled as AI data centers drive up prices](https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/)
 - ByteByteGo
@@ -59,9 +60,11 @@
 - TechCrunch
   - [A new kind of cyberattack is targeting coding agents](https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/)
   - [AI agents are running into a busywork problem](https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/)
+  - [Allstate finally admits massive tech outage was caused by AI-driven cyberattacks](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/)
   - [Apple expands the App Store’s business model by letting devs offer group subscriptions](https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/)
   - [As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund](https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/)
   - [GM’s CEO succession plans are being shaped by AI, autonomy, and robotics](https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/)
+  - [Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation](https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/)
   - [Nvidia is latest to challenge Jev with its first open weight decision model](https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/)
   - [Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog](https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/)
   - [Tesla gets green light to sell its assisted driving software across the EU](https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/)
@@ -93,6 +96,8 @@
   - [Skylight’s latest smart calendars have returned to their best price of the year](https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal)
   - [The New York Times reaches AI licensing deal with Google](https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal)
   - [Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping](https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots)
+- Vulnerabilities and Threat Research – Qualys Security Blog
+  - [Why Qualys Scored Highest in All Categories in the 2026 GigaOm Radar for Patch Management](https://blog.qualys.com/category/qualys-insights)
 - Vulners.com RSS Feed
   - [Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs](https://vulners.com/thn/THN:D6B9FD5629179D2B6409CDDAB841E6FD?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Critical: Red Hat Security Advisory: Red Hat Single Sign-On 7.6.15 security update](https://vulners.com/redhat/RHSA-2026:115640?utm_source=rss&utm_medium=rss&utm_campaign=rss)
