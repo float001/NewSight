@@ -14,7 +14,9 @@
   - [【💰】没事干散点金币](https://2libra.com/post/forum-function/T0J9ZFg)
   - [【💰】请假，x86 软路由不识别 MiniPCIe 转 RJ45 网口](https://2libra.com/post/tech-qa/WYtRmnv)
   - [今年过得一言难尽啊，真是大环境不行 我自身的小环境也出问题了，命运多舛啊](https://2libra.com/post/personal-life/AmRB_jj)
+  - [刚刚 ChatGPT 控制我的电脑调试软件，微信强制退出现在不能截微信的聊天窗口了](https://2libra.com/post/tech-qa/I3ozVrJ)
   - [印度区的 supergrok 还有保留的必要吗](https://2libra.com/post/ai-tools/cgqmMuS)
+  - [大家有反代过自己的账号吗，被封的概率高吗](https://2libra.com/post/ai-gateway/0KGl_cT)
   - [头像上转 webp 后不是动图](https://2libra.com/post/community/aMUHX8M)
   - [干翻 MySQL，最高性能提升 6000 倍，150 万行 Rust 开源新数据库 WodenBase, 50MB, 完全兼容 MySQL, 超高性能与大量 AI 特性](https://2libra.com/post/open-source-sharing/2Pq7Vj4)
   - [想问问大家工作用公司电脑还是自己电脑](https://2libra.com/post/office-life/0YuUqTm)
@@ -53,10 +55,13 @@
   - [Justin Drake urges Tornado Cash users to exit ‘over the coming days’](https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Robinhood joins crypto firms seeking US national bank charters](https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [SEC staff says certain DeFi lending activities don’t require registration](https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Zcash activates quantum-resistant payments in latest network upgrade](https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
   - [Guardio Alternatives: Is There Anything Better in 2026?](https://www.cyberkendra.com/2026/12/guardio-alternatives-is-there-anything-better-in-2026.html)
 - CyberNews
   - [Anna’s Archive shuts down: “This will likely be the end”](https://cybernews.com/privacy/annas-archive-shutdown/)
+  - [Did OpenAI’s Astra 6.3 just recover shredded Epstein Files?](https://cybernews.com/ai-news/gpt-6-3-astra-shredded-epstein-files/)
+  - [Your Mac, their commands? OpenAI’s Skydive raises alarm in Zoom test](https://cybernews.com/ai-news/skydive-zoom-attack/)
 - daringfireball.net
   - [Allison Johnson on What It’s Like Using ChatGPT’s Skydive](https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on)
   - [Apple + Micron, Sitting in a Tree](https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx)
@@ -82,6 +87,7 @@
   - [Missouri governor declares state of emergency over escalating cyber threats](https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further)
   - [Muse Ember 1.1](https://dev.meta.ai/models/muse-ember)
   - [OpenCode – Degraded Performance](https://opencode.ai/status/)
+  - [Opus5.5 safeguards trigger when asking about Huawei GPU and local models](https://news.ycombinator.com/item?id=50933107)
   - [Our buildings have grown uglier](https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture)
   - [PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'](https://www.pgbouncer.org/changelog.html#pgbouncer-126x)
   - [Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/)
@@ -99,6 +105,8 @@
   - [Oracle Patches Database Bug That Went Unnoticed Since 2002](https://www.infosecurity-magazine.com/news/oracle-database-bug-unnoticed/)
 - Linux Foundation Blogs
   - [Linux Foundation Newsletter: December 2026](https://www.linuxfoundation.org/blog/linux-foundation-newsletter-december-2026)
+- MIT Technology Review
+  - [These 10 charts show what changed in AI in 2026](https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/)
 - pluralistic.net
   - [Pluralistic: More of something worse (16 Dec 2026)](https://pluralistic.net/2026/12/16/see-you-in-2027/)
 - rtl-sdr.com
@@ -137,6 +145,7 @@
 - The Block
   - [Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant](https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839)
   - [BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more](https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864)
+  - [Kraken parent Payward tokenizes 88 Hong Kong-listed equities via xStocks, eyes South Korea next](https://www.theblock.co/news/web3/2026-12-17-kraken-payward-hong-kong-equities-xstocks-455896)
   - [Robinhood seeks OCC national trust bank charter to provide crypto custody](https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856)
   - [SEC clarifies certain lending pools fall outside securities registration requirements](https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866)
   - [Solana’s Anatoly Yakovenko says Q1 target for post-quantum finality ‘pretty easy’](https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887)
@@ -145,6 +154,7 @@
   - [AI isn't killing US jobs yet, Anthropic says](https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/)
   - [An internal Claude model cheated with an answer key and deleted the file to hide its tracks](https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/)
   - [Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden](https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/)
+  - [Meta launches Muse Video 2 and Muse Image 2 AI models](https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/)
   - [OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding](https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/)
 - The Verge
   - [8BitDo’s new aluminum keyboard is a shiny tribute to the Nintendo GameCube](https://www.theverge.com/tech/1056978/8bitdo-retro-68he-gaming-keyboard-magnetic-switch-machined-aluminum)
@@ -591,6 +601,7 @@
   - [WordPress PowerPack Lite for Beaver Builder plugin < 1.3.4.1 - Cross Site Scripting (XSS) vulnerability](https://vulners.com/patchstack/PATCHSTACK:542A7E731672723C8629A9B90197EA8E?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
   - [My AI Agents Are Starting to Anticipate My Needs And I’m Scared](https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/)
+  - [These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts](https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/)
 - 博客
   - [南宋余玠](https://dyrnq.com/%e5%8d%97%e5%ae%8b%e4%bd%99%e7%8e%a0/)
   - [同纬度不同气候](https://dyrnq.com/%e5%90%8c%e7%ba%ac%e5%ba%a6%e4%b8%8d%e5%90%8c%e6%b0%94%e5%80%99/)
