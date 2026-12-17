@@ -5,6 +5,7 @@
   - [GPT-6.3 Astra 好强啊](https://2libra.com/post/ai-tools/BtKPFVq)
   - [Oracle 爆出 24 年老漏洞 Oracle24Shell，攻击者无需登录即可执行系统命令](https://2libra.com/post/network-security/FmIaRys)
   - [【轰动演出一下】快年底了部门要我 交 出一份满意的答卷](https://2libra.com/post/office-life/Bi5FJ85)
+  - [【💰】休闲时间](https://2libra.com/post/slacking-off/bGEzxr0)
   - [【💰】各位来一些 AI 剧~](https://2libra.com/post/recommendations/smcI1bB)
   - [【💰】各位来点老剧推荐](https://2libra.com/post/movie-resources/ItbTVdl)
   - [【💰】没事干散点金币](https://2libra.com/post/forum-function/T0J9ZFg)
@@ -23,6 +24,7 @@
   - [维达卷纸，有需要的朋友来拼个团](https://2libra.com/post/sharing/HkihfJB)
   - [装了个夸克网盘，卸载后还有一大堆遗留](https://2libra.com/post/software-tools/A96gICT)
   - [跟着下载了 winc，发现官网动效很不错](https://2libra.com/post/frontend/pvI78jp)
+  - [马赛克没有意义了？关于“用 GPT-6.3 Astra 逆向还原被打马赛克的文字”](https://2libra.com/post/large-models/MunlL3t)
 - 404 Media
   - [Take a picture, it lasts longer](https://www.404media.co/take-a-picture-it-lasts-longer/)
 - Ars Technica
@@ -128,6 +130,7 @@
   - [BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more](https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864)
   - [Robinhood seeks OCC national trust bank charter to provide crypto custody](https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856)
   - [SEC clarifies certain lending pools fall outside securities registration requirements](https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866)
+  - [Solana’s Anatoly Yakovenko says Q1 target for post-quantum finality ‘pretty easy’](https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887)
   - [Stablecoin Supply Lowest Level Since 2025](https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785)
 - The Decoder
   - [AI isn't killing US jobs yet, Anthropic says](https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/)
@@ -540,7 +543,9 @@
   - [高海拔城市](https://dyrnq.com/%e9%ab%98%e6%b5%b7%e6%8b%94%e5%9f%8e%e5%b8%82/)
 - 奇客Solidot–传递最新科技情报
   - [Google 将允许美国学校退出 AI Mode](https://www.solidot.org/story?sid=86191)
+  - [LG 电视固件包含针对评测网站的特别优化](https://www.solidot.org/story?sid=86192)
   - [《Squadron 42》将于 6 月 30 日发售](https://www.solidot.org/story?sid=86188)
+  - [中国碳排放预计十年来首次下降](https://www.solidot.org/story?sid=86193)
   - [安娜的档案宣布终止运营](https://www.solidot.org/story?sid=86189)
 - 安全客
   - [170 万本护照躺在泄露数据里：樟宜机场栽在一次云端「辅助系统」上](https://www.anquanke.com/post/id/316672)
