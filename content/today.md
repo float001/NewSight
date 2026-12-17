@@ -8,9 +8,11 @@
   - [Gift Subscription Discount and a Very Sloppy Doomsday](https://www.404media.co/gift-subscription-discount-and-a-very-sloppy-doomsday/)
   - [Podcast: Meta’s Secret Plan to Destroy Millions of Books to Train AI](https://www.404media.co/podcast-metas-secret-plan-to-destroy-millions-of-books-to-train-ai/)
 - Ars Technica
+  - [Apple and Micron announce $8.5 billion deal for American-made memory](https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/)
   - [California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M](https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/)
   - [Caution: That typeface could be hazardous to your driving](https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/)
   - [Gazelle's Ultimate C380+: A eurobike meets Class 3](https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/)
+  - [LG announces "AI sidekick" software for its 2027 monitors](https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/)
   - [TikTok fined $2 billion—largest yet under strict EU tech law](https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/)
 - ByteByteGo
   - [FanOut and FanIn: Two Shapes of Distribution](https://blog.bytebytego.com/p/fanout-and-fanin-two-shapes-of-distribution)
@@ -36,6 +38,7 @@
   - [Claude will now let you trigger tasks and write emails by voice](https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/)
   - [Google Finance lands on iPhone with a dedicated iOS app](https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/)
   - [Lovable now lets you vibe-code native iOS and Android apps](https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/)
+  - [Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China](https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/)
   - [Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer](https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/)
   - [Meta’s Muse wants to be the voice of your app](https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/)
   - [Mistral takes aim at China’s open AI dominance with two new models](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/)
@@ -43,8 +46,10 @@
   - [Pocket says it has sold 600k devices as it preps to launch an agent for work automation](https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/)
   - [Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll](https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/)
   - [Readwise Books launches its all-in-one alternative to Kindle and Goodreads](https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/)
+  - [Small pipes could be a big business—if Autofac can automate it](https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/)
   - [Suno’s new Spin feature lets users remix AI music without writing prompts](https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/)
 - The Block
+  - [Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding](https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008)
   - [Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million](https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966)
   - [CleanSpark sells 7,442 BTC and secures 585 MW in Texas from ERCOT](https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953)
   - [Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI](https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974)
@@ -54,10 +59,12 @@
   - [Anthropic publishes hundreds of AI-generated biology hypotheses](https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/)
   - [Arm and Anthropic want one standard for AI agents in robotics and industry](https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/)
   - [OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues](https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/)
+  - [Suspected AI-powered cyberattacks continue to hit the private sector and US government](https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/)
 - The Verge
   - [Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays](https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026)
   - [People are going viral turning GPT-6.3 Astra into a surveillance machine](https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine)
   - [The Fitbit Air and Fitbit Edge are both on sale for the first time](https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals)
+  - [The latest MacBook Air is now as cheap as it was on Black Friday](https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale)
   - [You can use Claude to dictate text in other apps and websites now](https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation)
 - Vulners.com RSS Feed
   - [Android kernel exploit for CVE-2026-53362 with automated profile derivation](https://vulners.com/sploithound/7BA84EDB-6684-5982-8F80-988EB4056EF6?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -162,4 +169,5 @@
   - [GHSA-RFGR-CJWV-66J6 vulnerabilities](https://vulners.com/wolfi/WOLFI:GHSA-RFGR-CJWV-66J6?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
   - [AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI](https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/)
+  - [Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault But His Own](https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/)
   - [Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s](https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/)
