@@ -14,20 +14,31 @@
   - [Celebrate the holidays with this nanoscale Christmas tree](https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/)
   - [Gazelle's Ultimate C380+: A eurobike meets Class 3](https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/)
   - [LG announces "AI sidekick" software for its 2027 monitors](https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/)
+  - [OpenAI reportedly delays smart speaker as it mulls potential business use](https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/)
   - [TikTok fined $2 billion—largest yet under strict EU tech law](https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/)
 - ByteByteGo
   - [FanOut and FanIn: Two Shapes of Distribution](https://blog.bytebytego.com/p/fanout-and-fanin-two-shapes-of-distribution)
+- Chainalysis Blog
+  - [EU 22nd Russia Sanctions Package Targets KuCoin, Kyrgyzstan-Based Crypto Providers](https://www.chainalysis.com/blog/european-union-22nd-russia-sanctions-packages-crypto/)
 - CoinTelegraph
+  - [Base forms quantum security group with Coinbase, Ledger and Uniswap](https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin holds above $45K as tech stocks rally, ECB raises rates](https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Crypto lobby resets Washington strategy as Democrats take Congress](https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Japan’s megabanks near stablecoin trading approval: Report](https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Russia, Brazil move to close gaps in crypto regulation](https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+- CoinTelegraph Security
+  - [Base forms quantum security group with Coinbase, Ledger and Uniswap](https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
+  - [North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Hodler’s Digest](https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - daringfireball.net
   - [★ Skydemo](https://daringfireball.net/2026/12/skydemo)
+- darkreading
+  - [What We Missed: Chinese Code Found in Air Force's Platform One](https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one)
 - Hacker News Frontpage
   - [1Password Autofill Leaked Name, Email and Card Digits](https://www.terra.security/blog/1leak-1password-autofill-leak)
   - [1Password incident fake interview to production in 21 minutes](https://1password.com/blog/security-incident-technical-analysis-nov-2026)
   - [9.6 CVE in RedHat's Keycloak actively being exploited](https://nvd.nist.gov/vuln/detail/cve-2026-127227)
+  - [AI companies said the quiet part out loud](https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud)
   - [Cloudflare warrant cannary **RSS FEED** last updated 2024](https://www.cloudflare.com/transparency/rss.xml)
   - [Go 1.28 Release Candidate is released](https://go.dev/doc/go1.28)
   - [I Miss My Humans](https://www.parand.com/i-miss-my-humans.html)
@@ -40,6 +51,8 @@
   - [Pell’s equation and Chebyshev’s polynomials](https://www.johndcook.com/blog/2026/12/17/pell-chebyshev/)
 - MIT Technology Review
   - [Longevity seekers are usually the bad guys. One couple wants to flip the script.](https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/)
+- simonwillison.net
+  - [Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)](https://simonwillison.net/2026/Dec/17/datasette-paper/)
 - TechCrunch
   - [Claude will now let you trigger tasks and write emails by voice](https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/)
   - [Google Finance lands on iPhone with a dedicated iOS app](https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/)
@@ -70,6 +83,7 @@
   - [OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues](https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/)
   - [Suspected AI-powered cyberattacks continue to hit the private sector and US government](https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/)
 - The Verge
+  - [Congress found a guy they’re madder at than Jensen Huang](https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing)
   - [Hoto’s electric PixelDrive screwdriver is matching its lowest price to date](https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale)
   - [Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays](https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026)
   - [People are going viral turning GPT-6.3 Astra into a surveillance machine](https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine)
@@ -232,3 +246,4 @@
   - [An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him](https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/)
   - [Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault But His Own](https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/)
   - [Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s](https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/)
+  - [Why Do Feds Care About AI Researchers’ Sex Lives?](https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/)
