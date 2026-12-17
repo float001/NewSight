@@ -57,7 +57,10 @@
   - [Justin Drake urges Tornado Cash users to exit ‘over the coming days’](https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Robinhood joins crypto firms seeking US national bank charters](https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [SEC staff says certain DeFi lending activities don’t require registration](https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Solana co-founder eyes quantum-resistant block finality in Q1 2027](https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Zcash activates quantum-resistant payments in latest network upgrade](https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+- CoinTelegraph Security
+  - [Solana co-founder eyes quantum-resistant block finality in Q1 2027](https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
   - [Guardio Alternatives: Is There Anything Better in 2026?](https://www.cyberkendra.com/2026/12/guardio-alternatives-is-there-anything-better-in-2026.html)
 - CyberNews
@@ -107,6 +110,7 @@
 - IEEE Spectrum
   - [Celebrating the IEEE Future Tech Explorers Challenge Champions](https://spectrum.ieee.org/2026-ieee-future-tech-explorers)
 - infosecurity-magazine.com
+  - [N0n Group Makes Up Quarter of Ransomware Attacks in November](https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/)
   - [Oracle Patches Database Bug That Went Unnoticed Since 2002](https://www.infosecurity-magazine.com/news/oracle-database-bug-unnoticed/)
 - Linux Foundation Blogs
   - [Linux Foundation Newsletter: December 2026](https://www.linuxfoundation.org/blog/linux-foundation-newsletter-december-2026)
@@ -124,6 +128,7 @@
 - simonwillison.net
   - [xkcd 3338: Internet Friends](https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/)
 - Sploitus.com Exploits RSS Feed
+  - [Android kernel exploit and root toolkit for vivo 5.15.197](https://sploitus.com/exploit?id=AAB3A7CA-1760-53F1-A3A5-C78E2E5DF59C&utm_source=rss&utm_medium=rss)
   - [Android KernelSU Root Exploit Kit with LD_PRELOAD Injection and OPPO Bypass](https://sploitus.com/exploit?id=0F0AA11A-F1CA-58EF-9C8E-D1B51ADD40E0&utm_source=rss&utm_medium=rss)
   - [CVE-2021-31568 sudo ASL Log Module Privilege Escalation Exploit](https://sploitus.com/exploit?id=7AB728AB-275D-5EF0-AED6-5680C9BA1DF1&utm_source=rss&utm_medium=rss)
   - [NemesIIS Unauthenticated ASP.NET RCE Exploit for IIS](https://sploitus.com/exploit?id=C208957D-BCA7-59B2-A01D-E27A87EF0805&utm_source=rss&utm_medium=rss)
@@ -163,8 +168,10 @@
   - [An internal Claude model cheated with an answer key and deleted the file to hide its tracks](https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/)
   - [Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden](https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/)
   - [Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement](https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/)
+  - [Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations](https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/)
   - [Meta launches Muse Video 2 and Muse Image 2 AI models](https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/)
   - [OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding](https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/)
+  - [OpenAI's "Dynamic Weird Machine Programming" lets AI adapt cyberattacks in real time](https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/)
   - [Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China](https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/)
 - The Verge
   - [8BitDo’s new aluminum keyboard is a shiny tribute to the Nintendo GameCube](https://www.theverge.com/tech/1056978/8bitdo-retro-68he-gaming-keyboard-magnetic-switch-machined-aluminum)
@@ -172,6 +179,7 @@
   - [Apple Vision Pro availability has reportedly dried up at most of Apple’s stores](https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply)
   - [Avengers: Doomsday is the quintessential Marvel disappointment](https://www.theverge.com/entertainment/1057402/avengers-doomsday-review)
   - [Even Apple can’t make ‘health age’ a good idea](https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app)
+  - [Google is limiting Search results for users who aren’t signed in](https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in)
   - [Google scraps plan to force schools to allow AI summaries to use search](https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc)
   - [Here are our favorite on-sale gifts that will arrive in time for Christmas](https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026)
   - [I tested several cases for the Switch 2 and these are the best](https://www.theverge.com/reviews/691319/best-switch-2-cases)
@@ -645,10 +653,15 @@
   - [WordPress Houzez theme <= 4.4.4 - Authenticated (Subscriber+) PHP Object Injection vulnerability](https://vulners.com/patchstack/PATCHSTACK:C924422F26057607562C31371C481D55?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [WordPress PowerPack Lite for Beaver Builder plugin < 1.3.4.1 - Cross Site Scripting (XSS) vulnerability](https://vulners.com/patchstack/PATCHSTACK:542A7E731672723C8629A9B90197EA8E?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
+  - [A New ‘Pristine Galaxy’ Is Challenging Astronomers’ Ideas About How Stars Form](https://www.wired.com/story/pristine-galaxy-challenging-astronomers-ideas-about-how-stars-form/)
+  - [A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat](https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/)
+  - [Dell XPS 13 vs. MacBook Air: More Similar Than You Might Think](https://www.wired.com/story/dell-xps-13-vs-macbook-air/)
+  - [Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks](https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/)
   - [My AI Agents Are Starting to Anticipate My Needs And I’m Scared](https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/)
   - [These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts](https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/)
   - [‘Dune: Part Three’ Is Fan Fiction. And That’s a Good Thing](https://www.wired.com/story/dune-part-three-is-fan-fiction-and-thats-a-good-thing/)
 - 博客
+  - [java io_uring](https://dyrnq.com/java-io_uring/)
   - [南宋余玠](https://dyrnq.com/%e5%8d%97%e5%ae%8b%e4%bd%99%e7%8e%a0/)
   - [同纬度不同气候](https://dyrnq.com/%e5%90%8c%e7%ba%ac%e5%ba%a6%e4%b8%8d%e5%90%8c%e6%b0%94%e5%80%99/)
   - [嘉庆四年（1799年）](https://dyrnq.com/%e5%98%89%e5%ba%86%e5%9b%9b%e5%b9%b4%ef%bc%881799%e5%b9%b4%ef%bc%89/)
@@ -662,6 +675,7 @@
   - [高海拔城市](https://dyrnq.com/%e9%ab%98%e6%b5%b7%e6%8b%94%e5%9f%8e%e5%b8%82/)
 - 奇客Solidot–传递最新科技情报
   - [2.3 万年前埋在法国的女性携带了西伯利亚的 DNA](https://www.solidot.org/story?sid=86194)
+  - [Adobe 为其应用加入生成式 AI 关闭开关](https://www.solidot.org/story?sid=86197)
   - [Google 将允许美国学校退出 AI Mode](https://www.solidot.org/story?sid=86191)
   - [LG 电视固件包含针对评测网站的特别优化](https://www.solidot.org/story?sid=86192)
   - [《Squadron 42》将于 6 月 30 日发售](https://www.solidot.org/story?sid=86188)
