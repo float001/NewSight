@@ -1,5 +1,7 @@
 # 今日安全资讯（2026-12-17）
 
+- 2Libra
+  - [Oracle 爆出 24 年老漏洞 Oracle24Shell，攻击者无需登录即可执行系统命令](https://2libra.com/post/network-security/FmIaRys)
 - 404 Media
   - [Take a picture, it lasts longer](https://www.404media.co/take-a-picture-it-lasts-longer/)
 - Ars Technica
@@ -20,9 +22,11 @@
   - [Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax](https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Gemini seeks $50M debt raise, flags potential Bitcoin sales](https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Robinhood joins crypto firms seeking US national bank charters](https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
   - [Guardio Alternatives: Is There Anything Better in 2026?](https://www.cyberkendra.com/2026/12/guardio-alternatives-is-there-anything-better-in-2026.html)
 - daringfireball.net
+  - [Allison Johnson on What It’s Like Using ChatGPT’s Skydive](https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on)
   - [Apple + Micron, Sitting in a Tree](https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx)
 - darkreading
   - [Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks](https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks)
@@ -35,9 +39,11 @@
 - Hacker News Frontpage
   - [$799-a-month water heater uses two RTX 4090s to heat your shower and run AI](https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html)
   - [Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate)
+  - [CU scientists discover first new land mammal from the US in 8 decades](https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades)
   - [Further theorems beyond the 41 dropped by Alpöge–Anon–Claude](https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html)
   - [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)
   - [I Believe Anthropic Is Not Trustworthy](https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy)
+  - [I don't want your goddamn Claude output](https://news.ycombinator.com/item?id=50927814)
   - [Missouri governor declares state of emergency over escalating cyber threats](https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further)
   - [Muse Ember 1.1](https://dev.meta.ai/models/muse-ember)
   - [OpenCode – Degraded Performance](https://opencode.ai/status/)
@@ -309,3 +315,4 @@
   - [科技云报到：算力之外，谁掌握着AI的另一张底牌？](https://www.anquanke.com/post/id/316665)
 - 爱范儿
   - [刚刚，Gemini 又发新模型，但这次不敢给你用](https://www.ifanr.com/1702019?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [早报｜国行iPhone可接收地震预警/民航局回应充电宝新规/汽车新国标要求保留实体按键](https://www.ifanr.com/1702057?utm_source=rss&utm_medium=rss&utm_campaign)
