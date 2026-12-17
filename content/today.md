@@ -5,11 +5,14 @@
   - [GPT-6.3 Astra 好强啊](https://2libra.com/post/ai-tools/BtKPFVq)
   - [Oracle 爆出 24 年老漏洞 Oracle24Shell，攻击者无需登录即可执行系统命令](https://2libra.com/post/network-security/FmIaRys)
   - [【轰动演出一下】快年底了部门要我 交 出一份满意的答卷](https://2libra.com/post/office-life/Bi5FJ85)
+  - [【💰】各位来一些 AI 剧~](https://2libra.com/post/recommendations/smcI1bB)
   - [【💰】各位来点老剧推荐](https://2libra.com/post/movie-resources/ItbTVdl)
+  - [【💰】没事干散点金币](https://2libra.com/post/forum-function/T0J9ZFg)
   - [【💰】请假，x86 软路由不识别 MiniPCIe 转 RJ45 网口](https://2libra.com/post/tech-qa/WYtRmnv)
   - [今年过得一言难尽啊，真是大环境不行 我自身的小环境也出问题了，命运多舛啊](https://2libra.com/post/personal-life/AmRB_jj)
   - [印度区的 supergrok 还有保留的必要吗](https://2libra.com/post/ai-tools/cgqmMuS)
   - [头像上转 webp 后不是动图](https://2libra.com/post/community/aMUHX8M)
+  - [想问问大家工作用公司电脑还是自己电脑](https://2libra.com/post/office-life/0YuUqTm)
   - [感慨 AI 时代写代码的效率和难度](https://2libra.com/post/ai-programming/vRwGvrz)
   - [漏洞的风也是吹到前端了（慢报），vite 爆出高危漏洞 CVE-2026-140097](https://2libra.com/post/network-security/f8v_Ugv)
   - [潘多拉时效问题请教](https://2libra.com/post/forum-function/hHqjJH8)
@@ -66,6 +69,8 @@
   - [Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/)
   - [They're Made Out of Meat](https://web.mit.edu/people/dpolicar/writing/prose/text/thinkingMeat.html)
   - [You won't find me on LinkedIn anymore](https://www.shokunin.studio/blog/2026/12/16/you-wont-find-me-on-linkedin-anymore)
+- HackerNews
+  - [奢侈腕表品牌 OMEGA 披露影响客户的数据泄露](http://0.0.0.0:8080/post/65038)
 - HackerNoon
   - [Autonomous Agents Are Already Working Jobs. Who Verifies What They Read?](https://hackernoon.com/autonomous-agents-are-already-working-jobs-who-verifies-what-they-read?source=rss)
   - [Players Spotted the Bot Only 60% of the Time: 82 Chat Turing Tests You Can Play](https://hackernoon.com/players-spotted-the-bot-only-60percent-of-the-time-82-chat-turing-tests-you-can-play?source=rss)
@@ -440,6 +445,7 @@
 - Wired
   - [My AI Agents Are Starting to Anticipate My Needs And I’m Scared](https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/)
 - 博客
+  - [南宋余玠](https://dyrnq.com/%e5%8d%97%e5%ae%8b%e4%bd%99%e7%8e%a0/)
   - [近端缓存](https://dyrnq.com/%e8%bf%91%e7%ab%af%e7%bc%93%e5%ad%98/)
   - [陆游入蜀岁月](https://dyrnq.com/%e9%99%86%e6%b8%b8%e5%85%a5%e8%9c%80%e5%b2%81%e6%9c%88/)
   - [高海拔城市](https://dyrnq.com/%e9%ab%98%e6%b5%b7%e6%8b%94%e5%9f%8e%e5%b8%82/)
