@@ -2,6 +2,7 @@
 
 - 2Libra
   - [Oracle 爆出 24 年老漏洞 Oracle24Shell，攻击者无需登录即可执行系统命令](https://2libra.com/post/network-security/FmIaRys)
+  - [疯狂星期四，抽 2 人，各 100 金币。](https://2libra.com/post/forum-function/wo-DBSb)
 - 404 Media
   - [Take a picture, it lasts longer](https://www.404media.co/take-a-picture-it-lasts-longer/)
 - Ars Technica
@@ -23,6 +24,7 @@
   - [Gemini seeks $50M debt raise, flags potential Bitcoin sales](https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Robinhood joins crypto firms seeking US national bank charters](https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [SEC staff says certain DeFi lending activities don’t require registration](https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
   - [Guardio Alternatives: Is There Anything Better in 2026?](https://www.cyberkendra.com/2026/12/guardio-alternatives-is-there-anything-better-in-2026.html)
 - daringfireball.net
@@ -66,11 +68,13 @@
   - [xkcd 3338: Internet Friends](https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/)
 - Sploitus.com Exploits RSS Feed
   - [PS4 14.04 kernel exploit chain with JIT spray and AF_UNIX primitives](https://sploitus.com/exploit?id=FE0C3B9C-E2F0-5F4F-943D-A84E09EB92DA&utm_source=rss&utm_medium=rss)
+  - [PS4 5.05 kernel exploit chain with JIT spray and AF_UNIX sandbox probe](https://sploitus.com/exploit?id=3EA43C1D-4406-5D66-81BF-9D0EC6CCB458&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [Cognition acquires Zellic, its second cyber acquisition in as many months](https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/)
   - [Cyera, a cybersecurity startup focused on agent safety, raises $1B](https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/)
   - [Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google](https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/)
   - [Fintech VC Ribbit Capital eyes $1.5B across three new funds](https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/)
+  - [Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/)
   - [Google launches Titanium, its first dedicated frontier cyber model](https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/)
   - [Google will let schools switch off AI in Search after $1B FTC settlement](https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/)
   - [Making embarrassing home videos is fun again, thanks to this mini camcorder](https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/)
@@ -105,9 +109,62 @@
   - [You can talk to Muse on Meta’s AI smart glasses now](https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse)
 - Vulners.com RSS Feed
   - [19 Firefox Extensions Pose as Support Tools to Steal Banking Passwords](https://vulners.com/hackread/HACKREAD:75B464FE5E2AFE36DA922CD335619218?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-AH38363 Apache Log4j Core's  Rfc5424Layout https://logging](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-AH38363?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-AU18249 JLine is a Java library for handling console input](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-AU18249?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-AZ73537 Security fix for GHSA-h383-gmxw-35v2 applied in: kafka 4.0.2-r1](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-AZ73537?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-BO63914 Security fix for GHSA-259r-337f-4rfw applied in: gitlab-shell 14.56.1-r1, vault-k8s 1.5.0-r3](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-BO63914?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-DL69086 Security fix for GHSA-jp3c-6v3g-mpxv applied in: kube-vip-fips 1.2.1-r2](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-DL69086?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-DP61832 In Eclipse Jetty, across various versions of `jetty-security`, and `jetty-eeN-security`, two or more security constraints with the same http-method-omission set, and no url-patterns, are not combin...](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-DP61832?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-EB05365 etcd is a distributed key-value store for the data of a distributed system](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-EB05365?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-FE77823 yawkat LZ4 Java provides LZ4 compression for Java](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-FE77823?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-GS36381 jackson-databind's deserializer for java](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-GS36381?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-GW18494 Security fix for GHSA-6fmv-xxpf-w3cw applied in: kafka 4.0.2-r1](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-GW18494?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-HB43518 yawkat LZ4 Java provides LZ4 compression for Java](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-HB43518?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-IA58710 jackson-databind contains the general-purpose data-binding functionality and tree-model for Jackson Data Processor](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-IA58710?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-ID00174 Log4j1XmlLayout from the Apache Log4j 1-to-Log4j 2 bridge fails to escape characters forbidden by the XML 1](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-ID00174?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-IH76485 yawkat LZ4 Java provides LZ4 compression for Java](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-IH76485?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-JG29472 fix for  CVE-2025-68161 https://logging](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-JG29472?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-JM51523 In Eclipse Jetty, an HTTP URI of this form:
+
+
+
+
+
+/public;/](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-JM51523?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-JO87453 snappy-java through 1](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-JO87453?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-JT42212 Security fix for GHSA-445c-vh5m-36rj applied in: kafka 4.0.2-r1](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-JT42212?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-JW01590 Security fix for GHSA-6hg6-v5c8-fphq applied in: kafka 4.0.2-r1](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-JW01590?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-KT01565 jackson-databind contains the general-purpose data-binding functionality and tree-model for Jackson Data Processor](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-KT01565?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-LA27702 Security fix for GHSA-3pxv-7cmr-fjr4 applied in: kafka 4.0.2-r1](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-LA27702?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-LB93290 Previously, DecodeElement would reset the depth counter causing it to never fire; this could lead to stack exhaustion](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-LB93290?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-LC27770 In Eclipse Jetty, a first HTTP/1](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-LC27770?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-MX46876 jackson-databind contains the general-purpose data-binding functionality and tree-model for Jackson Data Processor](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-MX46876?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-OQ74201 In Eclipse Jetty, the HTTP/1](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-OQ74201?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-QN93466 Out-of-bounds memory operations in org](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-QN93466?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-QO29022 Security fix for GHSA-355h-qmc2-wpwf applied in: kafka 4.0.2-r1](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-QO29022?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-RG60545 jackson-databind contains the general-purpose data-binding functionality and tree-model for Jackson Data Processor](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-RG60545?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-RH23853 Handshakes which used Encrypted Client Hello could be de-anonymized by a passive network observer due to a disclosure of pre-shared key identities in the unencrypted client hello](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-RH23853?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-RS60789 Apache Log4j Core's  XmlLayout https://logging](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-RS60789?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-SC17680 In Eclipse Jetty, for HTTP/1, HTTP/2 and HTTP/3 requests, there is no strict check that the request authority (host and port) matches what provided in the Host header (if present)](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-SC17680?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-UC62061 yawkat LZ4 Java provides LZ4 compression for Java](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-UC62061?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-UC87102 Security fix for GHSA-47qp-hqvx-6r3f applied in: kafka 4.0.2-r3](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-UC87102?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-UL69189 yawkat LZ4 Java provides LZ4 compression for Java](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-UL69189?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-VD48442 In Eclipse Jetty, the Digest authentication server-side component uses ISO-8859-1 to encode the password as bytes](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-VD48442?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-VG44904 JLine is a Java library for handling console input](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-VG44904?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-VS47954 norm](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-VS47954?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-XE23033 Directory Traversal vulnerability in the extractFile method of org](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-XE23033?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-XI44646 In Eclipse Jetty, across various versions of `jetty-security`, and `jetty-eeN-security`, and `jetty-eeN-servlet`, the Jakarta Spec constraints defined as `http-method-omission` can be bypassed by u...](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-XI44646?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-XT18254 yawkat LZ4 Java provides LZ4 compression for Java](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-XT18254?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-YB88336 On Unix systems, opening a file in an os](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-YB88336?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-YC87957 DefaultBaseTypeLimitingValidator is the PolymorphicTypeValidator applied automatically whenever @JsonTypeInfo is used without an explicitly configured custom validator](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-YC87957?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-YI70082 JLine is a Java library for handling console input](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-YI70082?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-YJ74291 Improper encoding of non-finite floating-point values during MapMessage JSON serialization in Apache Log4j API produces output that is not valid JSON](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-YJ74291?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CLEANSTART-2026-YO16203 Security fix for GHSA-2r2c-cx56-8933 applied in: kafka 4.0.2-r3](https://vulners.com/osv_cleanstart/OSV:CLEANSTART-2026-YO16203?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-104655](https://vulners.com/cve/CVE-2026-104655?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-104655](https://vulners.com/cvelist/CVELIST:CVE-2026-104655?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-122268 vulnerabilities](https://vulners.com/wolfi/WOLFI:CVE-2026-122268?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138658](https://vulners.com/circl/CIRCL:CVE-2026-138658?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138660](https://vulners.com/circl/CIRCL:CVE-2026-138660?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-144191](https://vulners.com/circl/CIRCL:CVE-2026-144191?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-144192](https://vulners.com/circl/CIRCL:CVE-2026-144192?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-144475](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-144475?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -270,6 +327,7 @@
   - [CVE-2026-154224](https://vulners.com/cvelist/CVELIST:CVE-2026-154224?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-154329](https://vulners.com/circl/CIRCL:CVE-2026-154329?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-154395](https://vulners.com/circl/CIRCL:CVE-2026-154395?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-154419](https://vulners.com/circl/CIRCL:CVE-2026-154419?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-154462](https://vulners.com/circl/CIRCL:CVE-2026-154462?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-16271](https://vulners.com/circl/CIRCL:CVE-2026-16271?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-18494](https://vulners.com/circl/CIRCL:CVE-2026-18494?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -289,6 +347,8 @@
   - [CVE-2026-94468 ChurchCRM has stored XSS via unescaped person name in person/family views (attribute injection)](https://vulners.com/cve/CVE-2026-94468?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-94468 ChurchCRM has stored XSS via unescaped person name in person/family views (attribute injection)](https://vulners.com/cvelist/CVELIST:CVE-2026-94468?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-94469](https://vulners.com/circl/CIRCL:CVE-2026-94469?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [DHI-2PF4-NRPT-R4XU-HP3U Out-of-bounds Read vulnerability in Apache Thrift.](https://vulners.com/osv_dhi/OSV:DHI-2PF4-NRPT-R4XU-HP3U?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [DHI-PVUS-CB77-I343-2KNR In uriparser before 1.0.2, there is pointer difference truncation to int in various places.](https://vulners.com/osv_dhi/OSV:DHI-PVUS-CB77-I343-2KNR?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [GHSA-369J-C5W2-48M4](https://vulners.com/circl/CIRCL:GHSA-369J-C5W2-48M4?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [GHSA-47C7-QRM7-MQW7 vulnerabilities](https://vulners.com/wolfi/WOLFI:GHSA-47C7-QRM7-MQW7?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [GHSA-7QRP-HGC9-5878](https://vulners.com/circl/CIRCL:GHSA-7QRP-HGC9-5878?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -306,6 +366,9 @@
   - [MAL-2026-21931 Malicious code in eslint-plugin-intelligent-network (npm)](https://vulners.com/osv_mal/OSV:MAL-2026-21931?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
   - [My AI Agents Are Starting to Anticipate My Needs And I’m Scared](https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/)
+- 博客
+  - [近端缓存](https://dyrnq.com/%e8%bf%91%e7%ab%af%e7%bc%93%e5%ad%98/)
+  - [陆游入蜀岁月](https://dyrnq.com/%e9%99%86%e6%b8%b8%e5%85%a5%e8%9c%80%e5%b2%81%e6%9c%88/)
 - 奇客Solidot–传递最新科技情报
   - [《Squadron 42》将于 6 月 30 日发售](https://www.solidot.org/story?sid=86188)
 - 安全客
