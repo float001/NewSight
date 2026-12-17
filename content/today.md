@@ -15,6 +15,7 @@
   - [干翻 MySQL，最高性能提升 6000 倍，150 万行 Rust 开源新数据库 WodenBase, 50MB, 完全兼容 MySQL, 超高性能与大量 AI 特性](https://2libra.com/post/open-source-sharing/2Pq7Vj4)
   - [想问问大家工作用公司电脑还是自己电脑](https://2libra.com/post/office-life/0YuUqTm)
   - [感慨 AI 时代写代码的效率和难度](https://2libra.com/post/ai-programming/vRwGvrz)
+  - [拼多多三人团有什么成团技巧么？](https://2libra.com/post/help-requests/KPG5-Bl)
   - [无处不在的二手烟](https://2libra.com/post/social-observation/9nxBAY7)
   - [漏洞的风也是吹到前端了（慢报），vite 爆出高危漏洞 CVE-2026-140097](https://2libra.com/post/network-security/f8v_Ugv)
   - [潘多拉时效问题请教](https://2libra.com/post/forum-function/hHqjJH8)
@@ -41,6 +42,7 @@
   - [Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax](https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Gemini seeks $50M debt raise, flags potential Bitcoin sales](https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Justin Drake urges Tornado Cash users to exit ‘over the coming days’](https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Robinhood joins crypto firms seeking US national bank charters](https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [SEC staff says certain DeFi lending activities don’t require registration](https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
@@ -51,6 +53,7 @@
 - darkreading
   - [Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks](https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks)
   - [RandReaper UEFI Wiper Targets Israeli Security Ecosystem](https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem)
+  - [UAE, Saudi Institutions Targeted by Hackers for Hire](https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire)
 - Der Flounder
   - [Enrolling macOS Golden Gate virtual machines with MDM servers now works as of 27.3.0](https://derflounder.wordpress.com/2026/12/16/enrolling-macos-golden-gate-virtual-machines-with-mdm-servers-now-works-as-of-27-3-0/)
 - Google DeepMind Blog
@@ -477,11 +480,13 @@
   - [南宋余玠](https://dyrnq.com/%e5%8d%97%e5%ae%8b%e4%bd%99%e7%8e%a0/)
   - [同纬度不同气候](https://dyrnq.com/%e5%90%8c%e7%ba%ac%e5%ba%a6%e4%b8%8d%e5%90%8c%e6%b0%94%e5%80%99/)
   - [热寒雨旱级](https://dyrnq.com/%e7%83%ad%e5%af%92%e9%9b%a8%e6%97%b1%e7%ba%a7/)
+  - [辛弃疾1177-1180](https://dyrnq.com/%e8%be%9b%e5%bc%83%e7%96%be1177-1180/)
   - [近端缓存](https://dyrnq.com/%e8%bf%91%e7%ab%af%e7%bc%93%e5%ad%98/)
   - [陆游入蜀岁月](https://dyrnq.com/%e9%99%86%e6%b8%b8%e5%85%a5%e8%9c%80%e5%b2%81%e6%9c%88/)
   - [高海拔城市](https://dyrnq.com/%e9%ab%98%e6%b5%b7%e6%8b%94%e5%9f%8e%e5%b8%82/)
 - 奇客Solidot–传递最新科技情报
   - [《Squadron 42》将于 6 月 30 日发售](https://www.solidot.org/story?sid=86188)
+  - [安娜的档案宣布终止运营](https://www.solidot.org/story?sid=86189)
 - 安全客
   - [170 万本护照躺在泄露数据里：樟宜机场栽在一次云端「辅助系统」上](https://www.anquanke.com/post/id/316672)
   - [AITM、BATM、AI安全网关协同，瑞数信息为企业AI安全筑起“防护墙”](https://www.anquanke.com/post/id/316668)
