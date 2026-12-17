@@ -2,30 +2,48 @@
 
 - 2Libra
   - [交个底，用爽了直接赞助了开源的 Kettu：聊聊怎么一窗管 Claude Code 和 Codex 还能手机批 Diff](https://2libra.com/post/ai-tools/0cDGKJA)
+  - [双开 Claude Code 和 Codex 老把本地分支盖乱，最近换成了开源的 Kettu](https://2libra.com/post/ai-tools/t6nY9PW)
 - 404 Media
+  - [A Physicist Investigated the Christmas Story by Simulating Millions of Astronomical Objects. This Is What He Found.](https://www.404media.co/christmas-story-astronomical-objects-study/)
   - [Gift Subscription Discount and a Very Sloppy Doomsday](https://www.404media.co/gift-subscription-discount-and-a-very-sloppy-doomsday/)
+  - [Podcast: Meta’s Secret Plan to Destroy Millions of Books to Train AI](https://www.404media.co/podcast-metas-secret-plan-to-destroy-millions-of-books-to-train-ai/)
 - Ars Technica
   - [California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M](https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/)
   - [Caution: That typeface could be hazardous to your driving](https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/)
+  - [Gazelle's Ultimate C380+: A eurobike meets Class 3](https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/)
 - ByteByteGo
   - [FanOut and FanIn: Two Shapes of Distribution](https://blog.bytebytego.com/p/fanout-and-fanin-two-shapes-of-distribution)
+- CoinTelegraph
+  - [Bitcoin holds above $45K as tech stocks rally, ECB raises rates](https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Crypto lobby resets Washington strategy as Democrats take Congress](https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Hacker News Frontpage
+  - [1Password Autofill Leaked Name, Email and Card Digits](https://www.terra.security/blog/1leak-1password-autofill-leak)
+  - [1Password incident fake interview to production in 21 minutes](https://1password.com/blog/security-incident-technical-analysis-nov-2026)
   - [Cloudflare warrant cannary **RSS FEED** last updated 2024](https://www.cloudflare.com/transparency/rss.xml)
+  - [Go 1.28 Release Candidate is released](https://go.dev/doc/go1.28)
   - [I Miss My Humans](https://www.parand.com/i-miss-my-humans.html)
   - [WebKit Features for Safari 27.3](https://webkit.org/blog/18661/webkit-features-for-safari-27-3/)
 - HackerNoon
   - [Troubleshooting Persistent Docker Containers After Running wp-env Stop](https://hackernoon.com/troubleshooting-persistent-docker-containers-after-running-wp-env-stop?source=rss)
+- johndcook.com
+  - [Pell’s equation and Chebyshev’s polynomials](https://www.johndcook.com/blog/2026/12/17/pell-chebyshev/)
 - TechCrunch
+  - [Claude will now let you trigger tasks and write emails by voice](https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/)
   - [Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer](https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/)
+  - [Meta’s Muse wants to be the voice of your app](https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/)
+  - [Nvidia’s board told to testify publicly about chip smuggling next year](https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/)
   - [Pocket says it has sold 600k devices as it preps to launch an agent for work automation](https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/)
   - [Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll](https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/)
   - [Readwise Books launches its all-in-one alternative to Kindle and Goodreads](https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/)
+  - [Suno’s new Spin feature lets users remix AI music without writing prompts](https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/)
 - The Block
   - [Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million](https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966)
   - [CleanSpark sells 7,442 BTC and secures 585 MW in Texas from ERCOT](https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953)
   - [Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI](https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974)
   - [Ethereum earns top score in S&P Global blockchain risk report, Base ranks last](https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943)
+  - [Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla](https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969)
 - The Decoder
+  - [Arm and Anthropic want one standard for AI agents in robotics and industry](https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/)
   - [OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues](https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/)
 - The Verge
   - [The Fitbit Air and Fitbit Edge are both on sale for the first time](https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals)
