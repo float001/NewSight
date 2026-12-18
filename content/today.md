@@ -1,9 +1,13 @@
 # 今日安全资讯（2026-12-18）
 
 - 2Libra
+  - [NetNewsWire 已支持 Miniflux](https://2libra.com/post/tool-sharing/sckRDn0)
+  - [Windows 装了个灵动岛，消息和 AI 额度都帮你盯着](https://2libra.com/post/open-source-tools/0lwuRPh)
   - [【兑换码】圣诞礼物提前发！Proxy001 4 个 1GB CDK 免费送，1 亿 + 住宅 IP/$0.55/GB 起，每号限 1 个](https://2libra.com/post/promotion/CGvNRsP)
   - [【💰】周五周五](https://2libra.com/post/slacking-off/OYKaiu8)
+  - [【💰】排行榜新增多项榜单、2Libra 三方应用目录上线](https://2libra.com/post/product-updates/Xq6XYA8)
   - [一点有关 AI 的思考，我好像有些悲观](https://2libra.com/post/ai-emotion-guard/HpDaefr)
+  - [不亏是 pro，一周就用了我以前好几周才能用的 token 量](https://2libra.com/post/forum-function/ypKMhau)
   - [交个底，用爽了直接赞助了开源的 Kettu：聊聊怎么一窗管 Claude Code 和 Codex 还能手机批 Diff](https://2libra.com/post/ai-tools/0cDGKJA)
   - [分享一下我在追的 AI 剧](https://2libra.com/post/movie-sharing/DnTEhn8)
   - [双开 Claude Code 和 Codex 老把本地分支盖乱，最近换成了开源的 Kettu](https://2libra.com/post/ai-tools/t6nY9PW)
@@ -11,6 +15,7 @@
   - [大家都是晚饭饭量大吗](https://2libra.com/post/interaction/U8GwiKz)
   - [快过年了，回家相亲吗](https://2libra.com/post/matchmaking-corner/sqz5lWs)
   - [我认为现在 一人公司 OPC = 家庭联产承包制单身版，两者太相似了，你们觉得呢。](https://2libra.com/post/startup-logs/NQx5bNI)
+  - [用本地 MCP 工具给独立站做 GEO 体检，两周后扒出四份日志的完整记录](https://2libra.com/post/ai-tools/f1xb0bO)
   - [继续下雪了，早上下到现在了](https://2libra.com/post/personal-life/Kx4eAi3)
   - [这企 e 现在都这么 low 了，发这种通知吸引眼球](https://2libra.com/post/social-observation/wKKEwBC)
 - 404 Media
@@ -37,6 +42,7 @@
   - [Coinbase joins OKX in offering retail perpetual futures in Australia](https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Crypto firms make case for flexibility in Ethereum’s quantum upgrade](https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Crypto lobby resets Washington strategy as Democrats take Congress](https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K](https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Japan’s megabanks near stablecoin trading approval: Report](https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Russia, Brazil move to close gaps in crypto regulation](https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -511,8 +517,10 @@
   - [Why Do Feds Care About AI Researchers’ Sex Lives?](https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/)
 - 博客
   - [无忧菩提娑罗](https://dyrnq.com/%e6%97%a0%e5%bf%a7%e8%8f%a9%e6%8f%90%e5%a8%91%e7%bd%97/)
+  - [梅州盆地梅江和韩江](https://dyrnq.com/%e6%a2%85%e5%b7%9e%e7%9b%86%e5%9c%b0%e6%a2%85%e6%b1%9f%e5%92%8c%e9%9f%a9%e6%b1%9f/)
   - [橫斷山脈與南嶺（嶺南五嶺）地理格局](https://dyrnq.com/%e6%a9%ab%e6%96%b7%e5%b1%b1%e8%84%88%e8%88%87%e5%8d%97%e5%b6%ba%ef%bc%88%e5%b6%ba%e5%8d%97%e4%ba%94%e5%b6%ba%ef%bc%89%e5%9c%b0%e7%90%86%e6%a0%bc%e5%b1%80/)
 - 奇客Solidot–传递最新科技情报
+  - [加州警方破获价值逾 2 亿美元的英伟达芯片盗窃案](https://www.solidot.org/story?sid=86204)
   - [男子从电竞酒店盗窃逾 70 根内存条](https://www.solidot.org/story?sid=86200)
 - 爱范儿
   - [2026 年度单词：AI 时代，我们更需要「能动性」](https://www.ifanr.com/1701933?utm_source=rss&utm_medium=rss&utm_campaign)
