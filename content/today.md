@@ -43,6 +43,7 @@
 - CoinTelegraph Security
   - [Base forms quantum security group with Coinbase, Ledger and Uniswap](https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Crypto firms make case for flexibility in Ethereum’s quantum upgrade](https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
+  - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Hodler’s Digest](https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - daringfireball.net
   - [In-Store Good vs. At-Home Good](https://medium.com/signal-v-noise/in-store-good-vs-at-home-good-ffc9001824b9)
@@ -63,6 +64,7 @@
   - [I Miss My Humans](https://www.parand.com/i-miss-my-humans.html)
   - [Mathocalypse Tracker](https://defensesindepth.bio/mathocalypse-tracker/)
   - [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)
+  - [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup)
   - [Sprites (YC W22) is hiring an AI harness engineer in San Francisco](https://www.workatastartup.com/jobs/131519)
   - [WebKit Features for Safari 27.3](https://webkit.org/blog/18661/webkit-features-for-safari-27-3/)
 - HackerNoon
@@ -104,6 +106,7 @@
   - [Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI](https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974)
   - [Ethereum earns top score in S&P Global blockchain risk report, Base ranks last](https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943)
   - [JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears](https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018)
+  - [JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more](https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033)
   - [Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla](https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969)
   - [‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus](https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043)
 - The Decoder
@@ -456,6 +459,8 @@
 - 博客
   - [无忧菩提娑罗](https://dyrnq.com/%e6%97%a0%e5%bf%a7%e8%8f%a9%e6%8f%90%e5%a8%91%e7%bd%97/)
   - [橫斷山脈與南嶺（嶺南五嶺）地理格局](https://dyrnq.com/%e6%a9%ab%e6%96%b7%e5%b1%b1%e8%84%88%e8%88%87%e5%8d%97%e5%b6%ba%ef%bc%88%e5%b6%ba%e5%8d%97%e4%ba%94%e5%b6%ba%ef%bc%89%e5%9c%b0%e7%90%86%e6%a0%bc%e5%b1%80/)
+- 奇客Solidot–传递最新科技情报
+  - [男子从电竞酒店盗窃逾 70 根内存条](https://www.solidot.org/story?sid=86200)
 - 爱范儿
   - [2026 年度单词：AI 时代，我们更需要「能动性」](https://www.ifanr.com/1701933?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜全球手机产量同比降近两成/微信语音新增清晰度增强/GTA6创美国首发销售纪录](https://www.ifanr.com/1702325?utm_source=rss&utm_medium=rss&utm_campaign)
