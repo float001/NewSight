@@ -1,6 +1,7 @@
 # 今日安全资讯（2026-12-19）
 
 - 2Libra
+  - [Photoshoot Lab: Free Daily Preview From One Selfie](https://2libra.com/post/tools-sharing/gHncwkH)
   - [The Invoice Creator: Mobile-Ready Invoicing in Any Browser](https://2libra.com/post/tools-sharing/odFD3TN)
 - 404 Media
   - [Behind the Blog: Internet Road Rage](https://www.404media.co/behind-the-blog-internet-road-rage/)
@@ -9,17 +10,26 @@
   - [A new era of meaner, stealthier payment card skimming attacks is dawning](https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/)
   - [Dozens of ICE critics may be unmasked as judge declines to block data demands](https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/)
   - [Foxfire is the key to this wooden necklace's green glow](https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/)
+  - [Here's the roadmap for Starship's first flight from Florida's Space Coast](https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/)
+  - [Mom sues Google, says Gemini urged teen daughter to run away](https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/)
   - [Reminder: Donate to win swag in our annual Charity Drive sweepstakes](https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/)
   - [State Department takes systems offline amid cybersecurity investigation](https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/)
 - CoinTelegraph
   - [Bitcoin reclaims $45K as Japan raises interest rates to 31-year high](https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’](https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [French Parliament passes 2027 budget without stablecoin swap tax](https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [SEC staff grants relief for Bullish, Equiniti stock tokenization](https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Texas adopts new power grid fees for Bitcoin miners, AI data centers](https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+- CoinTelegraph Security
+  - [Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’](https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
+  - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - daringfireball.net
+  - [Ben Sandofsky’s iPhone 18 Pro Camera Review: The Everywhere Camera](https://www.lux.camera/iphone-18-pro-review/)
   - [Ben Sandofsky’s iPhone Duo Camera Review](https://www.lux.camera/iphone-duo-camera-review/)
   - [The iPhone Duo Is Marques Brownlee’s Phone of the Year](https://www.youtube.com/watch?v=FKPw0JcmFrE)
   - [Tyler Stalman’s Photographer’s Review of the iPhone Duo](https://www.youtube.com/watch?v=dxF1r2BMqjU)
 - darkreading
+  - [Hackers Hit 2 Polish Energy Companies, Cause Disruption](https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption)
   - [Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack](https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack)
 - filfre.net
   - [Baldur’s Gate II](https://www.filfre.net/2026/12/baldurs-gate-ii/)
@@ -30,15 +40,21 @@
   - [British tax agency was hacked and never told 8.5M people their data was stolen](https://therecord.media/british-tax-agency-hacked-and-never-told-victims)
   - [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
   - [Gemini Helium](https://docs.cloud.google.com/gemini/platform/models/gemini/helium)
+  - [Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO](https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/)
   - [Major US retailers pull AI chatbot toys after troubling consumer tests](https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc)
+  - [Muse Glimmer 30B](https://dev.meta.ai/models/muse-glimmer)
   - [Personal data of 600k Belgians stolen in cyberattack on tax authority](https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/)
+  - [The Issue with Nvidia No One Is Talking About](https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking)
 - Sec-News 安全文摘
   - [探寻 Agent 的本质——Cairn 与 sapper-v2 的底层分析](https://govuln.com/news/url/Ll1K)
+- simonwillison.net
+  - [Search open data portals and import data into Datasette (Datasette Advent Day 18)](https://simonwillison.net/2026/Dec/18/search-open-data-portals/)
 - TechCrunch
   - [Anthropic wants to pace AI development. Wall Street is betting on acceleration.](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/)
   - [OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/)
   - [TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt](https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/)
 - The Block
+  - [Binance adds USDC-settled perpetuals for chip stocks, gold and silver](https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186)
   - [Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security](https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159)
   - [Kalshi and five Native American tribes launch prediction-markets consortium](https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187)
   - [‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin](https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171)
