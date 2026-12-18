@@ -10,6 +10,7 @@
   - [大家都是晚饭饭量大吗](https://2libra.com/post/interaction/U8GwiKz)
   - [快过年了，回家相亲吗](https://2libra.com/post/matchmaking-corner/sqz5lWs)
   - [我认为现在 一人公司 OPC = 家庭联产承包制单身版，两者太相似了，你们觉得呢。](https://2libra.com/post/startup-logs/NQx5bNI)
+  - [这企 e 现在都这么 low 了，发这种通知吸引眼球](https://2libra.com/post/social-observation/wKKEwBC)
 - 404 Media
   - [A Physicist Investigated the Christmas Story by Simulating Millions of Astronomical Objects. This Is What He Found.](https://www.404media.co/christmas-story-astronomical-objects-study/)
   - [Gift Subscription Discount and a Very Sloppy Doomsday](https://www.404media.co/gift-subscription-discount-and-a-very-sloppy-doomsday/)
@@ -422,6 +423,10 @@
   - [Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s](https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/)
   - [The Gear That’s Helping Me Become a Minimalist Traveler](https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler/)
   - [Why Do Feds Care About AI Researchers’ Sex Lives?](https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/)
+- 博客
+  - [无忧菩提娑罗](https://dyrnq.com/%e6%97%a0%e5%bf%a7%e8%8f%a9%e6%8f%90%e5%a8%91%e7%bd%97/)
+  - [橫斷山脈與南嶺（嶺南五嶺）地理格局](https://dyrnq.com/%e6%a9%ab%e6%96%b7%e5%b1%b1%e8%84%88%e8%88%87%e5%8d%97%e5%b6%ba%ef%bc%88%e5%b6%ba%e5%8d%97%e4%ba%94%e5%b6%ba%ef%bc%89%e5%9c%b0%e7%90%86%e6%a0%bc%e5%b1%80/)
 - 爱范儿
+  - [2026 年度单词：AI 时代，我们更需要「能动性」](https://www.ifanr.com/1701933?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜全球手机产量同比降近两成/微信语音新增清晰度增强/GTA6创美国首发销售纪录](https://www.ifanr.com/1702325?utm_source=rss&utm_medium=rss&utm_campaign)
   - [页问 Tabbit 深度体验：好看的皮囊，实用的全能 AI 工作台](https://www.ifanr.com/1702137?utm_source=rss&utm_medium=rss&utm_campaign)
