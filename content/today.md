@@ -39,6 +39,7 @@
   - [EU 22nd Russia Sanctions Package Targets KuCoin, Kyrgyzstan-Based Crypto Providers](https://www.chainalysis.com/blog/european-union-22nd-russia-sanctions-packages-crypto/)
 - CoinTelegraph
   - [Base forms quantum security group with Coinbase, Ledger and Uniswap](https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft](https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin holds above $45K as tech stocks rally, ECB raises rates](https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Block agrees to $964M penalty over Cash App anti-money laundering failures](https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Coinbase joins OKX in offering retail perpetual futures in Australia](https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -50,6 +51,7 @@
   - [Russia, Brazil move to close gaps in crypto regulation](https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [Base forms quantum security group with Coinbase, Ledger and Uniswap](https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
+  - [Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft](https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Crypto firms make case for flexibility in Ethereum’s quantum upgrade](https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Hodler’s Digest](https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
@@ -81,6 +83,8 @@
   - [WebKit Features for Safari 27.3](https://webkit.org/blog/18661/webkit-features-for-safari-27-3/)
 - HackerNoon
   - [Troubleshooting Persistent Docker Containers After Running wp-env Stop](https://hackernoon.com/troubleshooting-persistent-docker-containers-after-running-wp-env-stop?source=rss)
+- infosecurity-magazine.com
+  - [Employee Readiness for AI Cyber Threats Falls Short](https://www.infosecurity-magazine.com/news/employee-readiness-ai-threats/)
 - johndcook.com
   - [Pell’s equation and Chebyshev’s polynomials](https://www.johndcook.com/blog/2026/12/17/pell-chebyshev/)
 - MIT Technology Review
@@ -117,6 +121,7 @@
   - [CleanSpark sells 7,442 BTC and secures 585 MW in Texas from ERCOT](https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953)
   - [Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI](https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974)
   - [Ethereum earns top score in S&P Global blockchain risk report, Base ranks last](https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943)
+  - [FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion](https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080)
   - [Jack Dorsey’s Block to pay $964 million to settle DOJ anti-money laundering charges](https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074)
   - [JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears](https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018)
   - [JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more](https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033)
@@ -566,6 +571,7 @@
   - [WordPress WordPress File Upload plugin < 5.3.6 - Cross Site Scripting (XSS) vulnerability](https://vulners.com/patchstack/PATCHSTACK:D36264CB5B593F2D689A579F4F388424?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [XSpider PRO MaxPatrol VM Mobile Resource Consumption DoS](https://vulners.com/bdu_fstec/BDU:2026-16702?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
+  - [A Fusion Company Put Its Power Plant Design Through Peer Review](https://www.wired.com/story/fusion-startup-xcimer-energy-uses-lasers-to-create-power/)
   - [AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI](https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/)
   - [An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him](https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/)
   - [Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault But His Own](https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/)
@@ -582,5 +588,7 @@
   - [男子从电竞酒店盗窃逾 70 根内存条](https://www.solidot.org/story?sid=86200)
 - 爱范儿
   - [2026 年度单词：AI 时代，我们更需要「能动性」](https://www.ifanr.com/1701933?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [博主教我学 AI，ChatGPT 却说这是在毁掉我？](https://www.ifanr.com/1702504?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜全球手机产量同比降近两成/微信语音新增清晰度增强/GTA6创美国首发销售纪录](https://www.ifanr.com/1702325?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [给汽车智驾开会员，为什么让人这么别扭？](https://www.ifanr.com/1702556?utm_source=rss&utm_medium=rss&utm_campaign)
   - [页问 Tabbit 深度体验：好看的皮囊，实用的全能 AI 工作台](https://www.ifanr.com/1702137?utm_source=rss&utm_medium=rss&utm_campaign)
