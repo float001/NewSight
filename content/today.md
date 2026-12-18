@@ -13,6 +13,7 @@
   - [你的 2026B 站年度报告来啦](https://2libra.com/post/sharing-discoveries/-l5JdMN)
   - [出息了，金币可见排行榜第一名，虽然是倒数的](https://2libra.com/post/forum-function/DMrRY3d)
   - [分享一下我在追的 AI 剧](https://2libra.com/post/movie-sharing/DnTEhn8)
+  - [分享外面 9.9 帮处理的这个我们已禁止您的账号使用 Gemini 的部分功能解决方法！【搬运】](https://2libra.com/post/ai-tools/b7fPyKS)
   - [双开 Claude Code 和 Codex 老把本地分支盖乱，最近换成了开源的 Kettu](https://2libra.com/post/ai-tools/t6nY9PW)
   - [发现本坛的一个手机 App，没发现作者推广呢？是我漏掉了？](https://2libra.com/post/tool-sharing/EY3n6d7)
   - [大家都是晚饭饭量大吗](https://2libra.com/post/interaction/U8GwiKz)
@@ -21,6 +22,7 @@
   - [我认为现在 一人公司 OPC = 家庭联产承包制单身版，两者太相似了，你们觉得呢。](https://2libra.com/post/startup-logs/NQx5bNI)
   - [用本地 MCP 工具给独立站做 GEO 体检，两周后扒出四份日志的完整记录](https://2libra.com/post/ai-tools/f1xb0bO)
   - [继续下雪了，早上下到现在了](https://2libra.com/post/personal-life/Kx4eAi3)
+  - [苹果收紧 Apple 账户换区限制：针对中国内地新增 90 天等待期](https://2libra.com/post/tech-news/irhyGlp)
   - [谁写一个 2libra 年度报告的插件](https://2libra.com/post/forum-function/ThFGaTh)
   - [这企 e 现在都这么 low 了，发这种通知吸引眼球](https://2libra.com/post/social-observation/wKKEwBC)
 - 360 Netlab Blog - 360
@@ -54,6 +56,7 @@
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Japan’s megabanks near stablecoin trading approval: Report](https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Russia, Brazil move to close gaps in crypto regulation](https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs](https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum](https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Base forms quantum security group with Coinbase, Ledger and Uniswap](https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
@@ -68,6 +71,7 @@
   - [★ Skydemo](https://daringfireball.net/2026/12/skydemo)
 - darkreading
   - [Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall](https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall)
+  - [Amid Increasing Attacks, Small Businesses Need More Government Support](https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support)
   - [What We Missed: Chinese Code Found in Air Force's Platform One](https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one)
 - defend.network
   - [PHP Apache RCE patched; Redis breach; Microsoft IIS exploited](https://defend.network/briefings/php-apache-rce-redis-breach-microsoft-iis-exploited-2026-12-18.html)
@@ -95,6 +99,7 @@
   - [Troubleshooting Persistent Docker Containers After Running wp-env Stop](https://hackernoon.com/troubleshooting-persistent-docker-containers-after-running-wp-env-stop?source=rss)
   - [Watching Is Work: Why Overseeing AI Agents Leaves Your Brain Fried](https://hackernoon.com/watching-is-work-why-overseeing-ai-agents-leaves-your-brain-fried?source=rss)
 - infosecurity-magazine.com
+  - [Critical Cisco Vulnerability Under Active Exploitation](https://www.infosecurity-magazine.com/news/critical-cisco-vulnerability/)
   - [Employee Readiness for AI Cyber Threats Falls Short](https://www.infosecurity-magazine.com/news/employee-readiness-ai-threats/)
 - johndcook.com
   - [Pell’s equation and Chebyshev’s polynomials](https://www.johndcook.com/blog/2026/12/17/pell-chebyshev/)
@@ -133,6 +138,7 @@
   - [Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding](https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008)
   - [Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback](https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053)
   - [Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million](https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966)
+  - [Bittensor moves validators to post-quantum signatures, can activate emergency switch in under five minutes](https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121)
   - [CleanSpark sells 7,442 BTC and secures 585 MW in Texas from ERCOT](https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953)
   - [Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI](https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974)
   - [Ethereum earns top score in S&P Global blockchain risk report, Base ranks last](https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943)
@@ -143,6 +149,7 @@
   - [JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears](https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018)
   - [JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more](https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033)
   - [Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla](https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969)
+  - [Standard Chartered sticks with bullish Arbitrum outlook despite crypto selloff](https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108)
   - [‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus](https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043)
 - The Decoder
   - [Anthropic publishes hundreds of AI-generated biology hypotheses](https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/)
@@ -151,6 +158,7 @@
   - [Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China](https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/)
   - [OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues](https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/)
   - [Perplexity wades into the AI coding wars with model-agnostic agents](https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/)
+  - [Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests](https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/)
   - [Suspected AI-powered cyberattacks continue to hit the private sector and US government](https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/)
 - The Verge
   - [Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’](https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses)
@@ -719,6 +727,9 @@
   - [2026 年度单词：AI 时代，我们更需要「能动性」](https://www.ifanr.com/1701933?utm_source=rss&utm_medium=rss&utm_campaign)
   - [AI 助理帮我们做了很多，但让我们更自由了吗？｜2026 明日产品榜单年度对话](https://www.ifanr.com/1702586?utm_source=rss&utm_medium=rss&utm_campaign)
   - [博主教我学 AI，ChatGPT 却说这是在毁掉我？](https://www.ifanr.com/1702504?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [地平线公布新一代旗舰智驾芯片征程 7P，下一代 HSD 冲击千公里一次接管](https://www.ifanr.com/1702630?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜全球手机产量同比降近两成/微信语音新增清晰度增强/GTA6创美国首发销售纪录](https://www.ifanr.com/1702325?utm_source=rss&utm_medium=rss&utm_campaign)
   - [给汽车智驾开会员，为什么让人这么别扭？](https://www.ifanr.com/1702556?utm_source=rss&utm_medium=rss&utm_campaign)
   - [页问 Tabbit 深度体验：好看的皮囊，实用的全能 AI 工作台](https://www.ifanr.com/1702137?utm_source=rss&utm_medium=rss&utm_campaign)
+- 黑海洋
+  - [OpenAI Skydive：Freefall 开源克隆版怎么本地部署，动嘴就能操作电脑](https://blog.upx8.com/OpenAI-Skydive-Freefall)
