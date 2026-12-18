@@ -3,6 +3,7 @@
 - 2Libra
   - [交个底，用爽了直接赞助了开源的 Kettu：聊聊怎么一窗管 Claude Code 和 Codex 还能手机批 Diff](https://2libra.com/post/ai-tools/0cDGKJA)
   - [双开 Claude Code 和 Codex 老把本地分支盖乱，最近换成了开源的 Kettu](https://2libra.com/post/ai-tools/t6nY9PW)
+  - [快过年了，回家相亲吗](https://2libra.com/post/matchmaking-corner/sqz5lWs)
 - 404 Media
   - [A Physicist Investigated the Christmas Story by Simulating Millions of Astronomical Objects. This Is What He Found.](https://www.404media.co/christmas-story-astronomical-objects-study/)
   - [Gift Subscription Discount and a Very Sloppy Doomsday](https://www.404media.co/gift-subscription-discount-and-a-very-sloppy-doomsday/)
@@ -24,6 +25,7 @@
   - [Base forms quantum security group with Coinbase, Ledger and Uniswap](https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin holds above $45K as tech stocks rally, ECB raises rates](https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Block agrees to $964M penalty over Cash App anti-money laundering failures](https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Coinbase joins OKX in offering retail perpetual futures in Australia](https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Crypto lobby resets Washington strategy as Democrats take Congress](https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Japan’s megabanks near stablecoin trading approval: Report](https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -82,6 +84,7 @@
   - [Small pipes could be a big business—if Autofac can automate it](https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/)
   - [Suno’s new Spin feature lets users remix AI music without writing prompts](https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/)
   - [Tesla Cybercab crash in Texas comes amid robotaxi expansion](https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/)
+  - [Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/)
 - The Block
   - [Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding](https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008)
   - [Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million](https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966)
