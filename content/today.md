@@ -1,6 +1,7 @@
 # 今日安全资讯（2026-12-18）
 
 - 2Libra
+  - [12 月 18 日微语报，星期五，农历十一月初十，工作愉快，生活喜乐！](https://2libra.com/post/hotspot-tracking/M42jg_S)
   - [NetNewsWire 已支持 Miniflux](https://2libra.com/post/tool-sharing/sckRDn0)
   - [Windows 装了个灵动岛，消息和 AI 额度都帮你盯着](https://2libra.com/post/open-source-tools/0lwuRPh)
   - [【兑换码】圣诞礼物提前发！Proxy001 4 个 1GB CDK 免费送，1 亿 + 住宅 IP/$0.55/GB 起，每号限 1 个](https://2libra.com/post/promotion/CGvNRsP)
@@ -20,6 +21,7 @@
   - [我认为现在 一人公司 OPC = 家庭联产承包制单身版，两者太相似了，你们觉得呢。](https://2libra.com/post/startup-logs/NQx5bNI)
   - [用本地 MCP 工具给独立站做 GEO 体检，两周后扒出四份日志的完整记录](https://2libra.com/post/ai-tools/f1xb0bO)
   - [继续下雪了，早上下到现在了](https://2libra.com/post/personal-life/Kx4eAi3)
+  - [谁写一个 2libra 年度报告的插件](https://2libra.com/post/forum-function/ThFGaTh)
   - [这企 e 现在都这么 low 了，发这种通知吸引眼球](https://2libra.com/post/social-observation/wKKEwBC)
 - 360 Netlab Blog - 360
   - [AI安全专题周报（20261218）](https://blog.netlab.360.com/aian-quan-zhuan-ti-zhou-bao-20261218/)
@@ -53,6 +55,7 @@
   - [Japan’s megabanks near stablecoin trading approval: Report](https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Russia, Brazil move to close gaps in crypto regulation](https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
+  - [Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum](https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Base forms quantum security group with Coinbase, Ledger and Uniswap](https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft](https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Crypto firms make case for flexibility in Ethereum’s quantum upgrade](https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
@@ -79,6 +82,7 @@
   - [Cloudflare warrant cannary **RSS FEED** last updated 2024](https://www.cloudflare.com/transparency/rss.xml)
   - [Go 1.28 Release Candidate is released](https://go.dev/doc/go1.28)
   - [I Miss My Humans](https://www.parand.com/i-miss-my-humans.html)
+  - [IP address retention by ISPs approved in Germany](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328)
   - [Mathocalypse Tracker](https://defensesindepth.bio/mathocalypse-tracker/)
   - [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)
   - [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup)
@@ -129,6 +133,7 @@
   - [FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion](https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080)
   - [Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade](https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093)
   - [Jack Dorsey’s Block to pay $964 million to settle DOJ anti-money laundering charges](https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074)
+  - [Japan’s ruling parties propose easing tax reporting for trust-type stablecoins, paving the way for open onchain circulation](https://www.theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092)
   - [JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears](https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018)
   - [JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more](https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033)
   - [Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla](https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969)
@@ -137,17 +142,21 @@
   - [Anthropic publishes hundreds of AI-generated biology hypotheses](https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/)
   - [Arm and Anthropic want one standard for AI agents in robotics and industry](https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/)
   - [Google will ban AI agents from accessing its ad platforms starting in January 2027](https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/)
+  - [Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China](https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/)
   - [OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues](https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/)
   - [Perplexity wades into the AI coding wars with model-agnostic agents](https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/)
   - [Suspected AI-powered cyberattacks continue to hit the private sector and US government](https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/)
 - The Verge
   - [Congress found a guy they’re madder at than Jensen Huang](https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing)
   - [Hoto’s electric PixelDrive screwdriver is matching its lowest price to date](https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale)
+  - [In 2026, we asked what TVs were really doing with our data](https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying)
   - [Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays](https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026)
   - [NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries](https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon)
   - [People are going viral turning GPT-6.3 Astra into a surveillance machine](https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine)
+  - [Rivian thinks it can shrink Tesla’s self-driving lead — here’s how](https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day)
   - [The Fitbit Air and Fitbit Edge are both on sale for the first time](https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals)
   - [The latest MacBook Air is now as cheap as it was on Black Friday](https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale)
+  - [TP-Link changed its name to Arqorem in the US](https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban)
   - [You can use Claude to dictate text in other apps and websites now](https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation)
 - Vulnerabilities and Threat Research – Qualys Security Blog
   - [PHP December 2026 Security Release: Root Cause Analysis and Qualys Detection](https://blog.qualys.com/category/product-tech)
