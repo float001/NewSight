@@ -2,9 +2,11 @@
 
 - 404 Media
   - [Behind the Blog: Internet Road Rage](https://www.404media.co/behind-the-blog-internet-road-rage/)
+  - [Flock To Delete Records That Show What Cops Use Flock For](https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/)
 - Ars Technica
   - [A new era of meaner, stealthier payment card skimming attacks is dawning](https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/)
   - [Dozens of ICE critics may be unmasked as judge declines to block data demands](https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/)
+  - [Foxfire is the key to this wooden necklace's green glow](https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/)
   - [Reminder: Donate to win swag in our annual Charity Drive sweepstakes](https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/)
 - CoinTelegraph
   - [Bitcoin reclaims $45K as Japan raises interest rates to 31-year high](https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -22,16 +24,19 @@
   - [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
   - [Gemini Helium](https://docs.cloud.google.com/gemini/platform/models/gemini/helium)
   - [Major US retailers pull AI chatbot toys after troubling consumer tests](https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc)
+  - [Personal data of 600k Belgians stolen in cyberattack on tax authority](https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/)
 - Sec-News 安全文摘
   - [探寻 Agent 的本质——Cairn 与 sapper-v2 的底层分析](https://govuln.com/news/url/Ll1K)
 - TechCrunch
   - [OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/)
+  - [TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt](https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/)
 - The Block
   - [Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security](https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159)
   - [‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin](https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171)
 - The Decoder
   - [Google launches Gemini Helium, a fast new AI model for everyday work and AI agents](https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/)
   - [GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time](https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/)
+  - [Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks](https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/)
 - The Verge
   - [Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday](https://www.theverge.com/games/1059335/vampire-survivors-party-poncle)
 - Vulners.com RSS Feed
