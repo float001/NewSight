@@ -32,6 +32,7 @@
   - [North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Hodler’s Digest](https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - daringfireball.net
   - [In-Store Good vs. At-Home Good](https://medium.com/signal-v-noise/in-store-good-vs-at-home-good-ffc9001824b9)
+  - [Reminder: Version Numbering Is Off-by-One in the OS 27 Cycle](https://eclecticlight.co/2026/12/14/apple-has-just-released-updates-to-macos-golden-gate-27-3-tahoe-26-7-4-sequoia-15-8-4/)
   - [★ Skydemo](https://daringfireball.net/2026/12/skydemo)
 - darkreading
   - [Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall](https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall)
@@ -53,6 +54,8 @@
   - [Pell’s equation and Chebyshev’s polynomials](https://www.johndcook.com/blog/2026/12/17/pell-chebyshev/)
 - MIT Technology Review
   - [Longevity seekers are usually the bad guys. One couple wants to flip the script.](https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/)
+- seangoedecke.com
+  - [The internet didn't get worse, you just got old](https://seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/)
 - simonwillison.net
   - [Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)](https://simonwillison.net/2026/Dec/17/datasette-paper/)
 - TechCrunch
@@ -90,6 +93,7 @@
   - [Congress found a guy they’re madder at than Jensen Huang](https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing)
   - [Hoto’s electric PixelDrive screwdriver is matching its lowest price to date](https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale)
   - [Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays](https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026)
+  - [NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries](https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon)
   - [People are going viral turning GPT-6.3 Astra into a surveillance machine](https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine)
   - [The Fitbit Air and Fitbit Edge are both on sale for the first time](https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals)
   - [The latest MacBook Air is now as cheap as it was on Black Friday](https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale)
@@ -300,4 +304,5 @@
   - [An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him](https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/)
   - [Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault But His Own](https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/)
   - [Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s](https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/)
+  - [The Gear That’s Helping Me Become a Minimalist Traveler](https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler/)
   - [Why Do Feds Care About AI Researchers’ Sex Lives?](https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/)
