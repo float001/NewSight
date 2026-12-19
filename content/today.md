@@ -92,6 +92,7 @@
   - [Google launches Gemini Helium, a fast new AI model for everyday work and AI agents](https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/)
   - [GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation](https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/)
   - [GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time](https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/)
+  - [Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory](https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/)
   - [Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks](https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/)
 - The Verge
   - [FTC and DOJ say that reverse acquihires need to go through antitrust review](https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust)
@@ -437,7 +438,9 @@
 - wheresyoured.at
   - [Premium: The Hater's Guide to Supermicro](https://www.wheresyoured.at/premium-the-haters-guide-to-supermicro/)
 - Wired
+  - [I Spent Months in Strutt’s Smart Wheelchair. Here’s What It’s Actually Like](https://www.wired.com/story/i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually-like/)
   - [Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case](https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/)
+  - [The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing](https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing/)
   - [Verizon Is Offering Bundles on Our Favorite Android Phones](https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/)
 - 博客
   - [云开大山山系](https://dyrnq.com/%e4%ba%91%e5%bc%80%e5%a4%a7%e5%b1%b1%e5%b1%b1%e7%b3%bb/)
