@@ -1,6 +1,7 @@
 # 今日安全资讯（2026-12-19）
 
 - 2Libra
+  - [Haircut Identifier: Honest Limits and Clear Barber Specs](https://2libra.com/post/tools-sharing/pV23ugV)
   - [Photoshoot Lab: Free Daily Preview From One Selfie](https://2libra.com/post/tools-sharing/gHncwkH)
   - [The Invoice Creator: Mobile-Ready Invoicing in Any Browser](https://2libra.com/post/tools-sharing/odFD3TN)
 - 404 Media
@@ -8,6 +9,7 @@
   - [Flock To Delete Records That Show What Cops Use Flock For](https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/)
 - Ars Technica
   - [A new era of meaner, stealthier payment card skimming attacks is dawning](https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/)
+  - [Chemists turn carbon dioxide from the air into recyclable plastic](https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/)
   - [Dozens of ICE critics may be unmasked as judge declines to block data demands](https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/)
   - [Foxfire is the key to this wooden necklace's green glow](https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/)
   - [Here's the roadmap for Starship's first flight from Florida's Space Coast](https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/)
@@ -42,11 +44,13 @@
   - [British tax agency was hacked and never told 8.5M people their data was stolen](https://therecord.media/british-tax-agency-hacked-and-never-told-victims)
   - [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
   - [Gemini Helium](https://docs.cloud.google.com/gemini/platform/models/gemini/helium)
+  - [LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels](https://arxiv.org/abs/2612.14168)
   - [Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO](https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/)
   - [Major US retailers pull AI chatbot toys after troubling consumer tests](https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc)
   - [Muse Glimmer 30B](https://dev.meta.ai/models/muse-glimmer)
   - [Personal data of 600k Belgians stolen in cyberattack on tax authority](https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/)
   - [The Issue with Nvidia No One Is Talking About](https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking)
+  - [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
 - Linux Foundation Blogs
   - [A Banner Year for Insights: Reflecting on The State of Open Source Key Findings From 29 Studies, Including Return on Investment, Governance, and the Impact of AI](https://www.linuxfoundation.org/blog/a-banner-year-for-insights-reflecting-on-2026-research)
 - Sec-News 安全文摘
@@ -54,6 +58,7 @@
 - simonwillison.net
   - [Search open data portals and import data into Datasette (Datasette Advent Day 18)](https://simonwillison.net/2026/Dec/18/search-open-data-portals/)
 - TechCrunch
+  - [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/)
   - [Anthropic wants to pace AI development. Wall Street is betting on acceleration.](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/)
   - [EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/)
   - [OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/)
@@ -71,6 +76,7 @@
   - [Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks](https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/)
 - The Verge
   - [FTC and DOJ say that reverse acquihires need to go through antitrust review](https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust)
+  - [Linux app support fixes one of the Googlebooks’ biggest problems](https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab)
   - [Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday](https://www.theverge.com/games/1059335/vampire-survivors-party-poncle)
 - Vulners.com RSS Feed
   - [CVE-2026-102528 justniffer has a Buffer Over-Read Vulnerability in Undersized IP Fragment Handling](https://vulners.com/cvelist/CVELIST:CVE-2026-102528?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -276,4 +282,5 @@
 - wheresyoured.at
   - [Premium: The Hater's Guide to Supermicro](https://www.wheresyoured.at/premium-the-haters-guide-to-supermicro/)
 - Wired
+  - [Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case](https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/)
   - [Verizon Is Offering Bundles on Our Favorite Android Phones](https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/)
