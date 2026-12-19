@@ -12,6 +12,15 @@
   - [Fermat’s Latest Theorem](https://www.johndcook.com/blog/2026/12/19/fermats-latest-theorem/)
 - Recent Commits to cve:main
   - [Update Sat Dec 19 16:13:51 UTC 2026](https://github.com/trickest/cve/commit/84b2dcd2661020bdc82885fd88742bcaa4eedfcc)
+- righto.com
+  - [Brilliant Computer Chip Diné Weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html)
+- Sploitus.com Exploits RSS Feed
+  - [Honor Play3 Android 4.14 Kernel Privilege Escalation Exploit](https://sploitus.com/exploit?id=FF6AAE91-7993-54AE-AE56-6D6D29198A69&utm_source=rss&utm_medium=rss)
+- TechCrunch
+  - [The best gadgets to make traveling easier this holiday season](https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/)
+  - [The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free](https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/)
+- The Verge
+  - [These are our favorite on-sale gifts you can still grab ahead of Christmas](https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026)
 - Vulners.com RSS Feed
   - [CVE-2026-125928](https://vulners.com/redhatcve/RH:CVE-2026-125928?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-125928 Quay: red hat quay: v1 image ids resolved without a repository check allow cross-repository tag writes](https://vulners.com/cve/CVE-2026-125928?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -49,3 +58,4 @@
   - [CVE-2026-91976](https://vulners.com/circl/CIRCL:CVE-2026-91976?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - 奇客Solidot–传递最新科技情报
   - [YouTube 将电视端视频队列功能设为付费会员专用](https://www.solidot.org/story?sid=86211)
+  - [中国开始允许大学师生合规访问 Google 等网站](https://www.solidot.org/story?sid=86213)
