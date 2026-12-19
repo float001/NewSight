@@ -33,6 +33,7 @@
   - [Ben Sandofsky’s iPhone 18 Pro Camera Review: The Everywhere Camera](https://www.lux.camera/iphone-18-pro-review/)
   - [Ben Sandofsky’s iPhone Duo Camera Review](https://www.lux.camera/iphone-duo-camera-review/)
   - [The iPhone Duo Is Marques Brownlee’s Phone of the Year](https://www.youtube.com/watch?v=FKPw0JcmFrE)
+  - [The Talk Show: ‘Scheme Theorists’](https://daringfireball.net/thetalkshow/2026/12/18/ep-460)
   - [Tyler Stalman’s Photographer’s Review of the iPhone Duo](https://www.youtube.com/watch?v=dxF1r2BMqjU)
 - darkreading
   - [Hackers Hit 2 Polish Energy Companies, Cause Disruption](https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption)
