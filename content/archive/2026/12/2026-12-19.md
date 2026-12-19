@@ -75,6 +75,7 @@
 - Sebastian Raschka
   - [Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap](https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4)
 - Sec-News 安全文摘
+  - [Dirty Wrap: any user becomes root through kTLS](https://govuln.com/news/url/EDNE)
   - [探寻 Agent 的本质——Cairn 与 sapper-v2 的底层分析](https://govuln.com/news/url/Ll1K)
 - shkspr.mobi
   - [Book Review: The End of Everything by M. John Harrison ★⯪☆☆☆](https://shkspr.mobi/blog/2026/12/book-review-the-end-of-everything-by-m-john-harrison/)
@@ -111,7 +112,9 @@
   - [US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases](https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/)
 - The Verge
   - [FTC and DOJ say that reverse acquihires need to go through antitrust review](https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust)
+  - [It sure looks like LG tried to cheat on TV benchmarks earlier this year](https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware)
   - [Linux app support fixes one of the Googlebooks’ biggest problems](https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab)
+  - [Of course AI can’t make GTA VI](https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games)
   - [Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday](https://www.theverge.com/games/1059335/vampire-survivors-party-poncle)
 - Vulners.com RSS Feed
   - [Android Framework DoS](https://vulners.com/bdu_fstec/BDU:2026-20503?utm_source=rss&utm_medium=rss&utm_campaign=rss)
