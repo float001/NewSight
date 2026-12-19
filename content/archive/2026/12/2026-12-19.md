@@ -4,6 +4,7 @@
   - [Haircut Identifier: Honest Limits and Clear Barber Specs](https://2libra.com/post/tools-sharing/pV23ugV)
   - [Photoshoot Lab: Free Daily Preview From One Selfie](https://2libra.com/post/tools-sharing/gHncwkH)
   - [The Invoice Creator: Mobile-Ready Invoicing in Any Browser](https://2libra.com/post/tools-sharing/odFD3TN)
+  - [今天周六大家都上班吗](https://2libra.com/post/personal-life/PnKtkPK)
 - 404 Media
   - [Behind the Blog: Internet Road Rage](https://www.404media.co/behind-the-blog-internet-road-rage/)
   - [Flock To Delete Records That Show What Cops Use Flock For](https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/)
@@ -42,12 +43,14 @@
   - [Anthropic's Rattle Language](https://github.com/anthropics/rattle)
   - [Ask HN: Intentional Typos on HN?](https://news.ycombinator.com/item?id=50953555)
   - [British tax agency was hacked and never told 8.5M people their data was stolen](https://therecord.media/british-tax-agency-hacked-and-never-told-victims)
+  - [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html)
   - [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
   - [Gemini Helium](https://docs.cloud.google.com/gemini/platform/models/gemini/helium)
   - [LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels](https://arxiv.org/abs/2612.14168)
   - [Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO](https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/)
   - [Major US retailers pull AI chatbot toys after troubling consumer tests](https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc)
   - [Muse Glimmer 30B](https://dev.meta.ai/models/muse-glimmer)
+  - [Muse Video 2](https://dev.meta.ai/models/muse-video)
   - [Personal data of 600k Belgians stolen in cyberattack on tax authority](https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/)
   - [The Issue with Nvidia No One Is Talking About](https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking)
   - [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
@@ -64,6 +67,7 @@
   - [OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/)
   - [Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates](https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/)
   - [TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt](https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/)
+  - [What Colossal didn’t say about its dire wolves](https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/)
 - The Block
   - [Binance adds USDC-settled perpetuals for chip stocks, gold and silver](https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186)
   - [Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security](https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159)
@@ -321,3 +325,4 @@
   - [Verizon Is Offering Bundles on Our Favorite Android Phones](https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/)
 - 爱范儿
   - [Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线](https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件](https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign)
