@@ -6,7 +6,9 @@
   - [The Invoice Creator: Mobile-Ready Invoicing in Any Browser](https://2libra.com/post/tools-sharing/odFD3TN)
   - [今天周六大家都上班吗](https://2libra.com/post/personal-life/PnKtkPK)
   - [复联五 em](https://2libra.com/post/movie-experience/9dv9c_z)
+  - [有什么低糖零添加的健康零食推荐吗](https://2libra.com/post/recommendations/D0lz0bI)
   - [杭州下雪了，虽然是雨夹雪。](https://2libra.com/post/personal-life/RsYHEOs)
+  - [联通话费羊毛](https://2libra.com/post/deal-hunter/-SeyLoy)
 - 404 Media
   - [Behind the Blog: Internet Road Rage](https://www.404media.co/behind-the-blog-internet-road-rage/)
   - [Flock To Delete Records That Show What Cops Use Flock For](https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/)
