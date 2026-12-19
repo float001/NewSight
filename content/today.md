@@ -2,6 +2,7 @@
 
 - 2Libra
   - [Haircut Identifier: Honest Limits and Clear Barber Specs](https://2libra.com/post/tools-sharing/pV23ugV)
+  - [OAI 还是做人了](https://2libra.com/post/ai-programming/NhNr_E9)
   - [Photoshoot Lab: Free Daily Preview From One Selfie](https://2libra.com/post/tools-sharing/gHncwkH)
   - [The Invoice Creator: Mobile-Ready Invoicing in Any Browser](https://2libra.com/post/tools-sharing/odFD3TN)
   - [今天周六大家都上班吗](https://2libra.com/post/personal-life/PnKtkPK)
@@ -12,6 +13,7 @@
   - [联通话费羊毛](https://2libra.com/post/deal-hunter/-SeyLoy)
 - 404 Media
   - [Behind the Blog: Internet Road Rage](https://www.404media.co/behind-the-blog-internet-road-rage/)
+  - [Dog and Human Behavior Come From the Same Genes, Scientists Discover](https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/)
   - [Flock To Delete Records That Show What Cops Use Flock For](https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/)
 - Ars Technica
   - [A new era of meaner, stealthier payment card skimming attacks is dawning](https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/)
@@ -73,6 +75,7 @@
   - [Search open data portals and import data into Datasette (Datasette Advent Day 18)](https://simonwillison.net/2026/Dec/18/search-open-data-portals/)
 - Sploitus.com Exploits RSS Feed
   - [Collection of CTF 2026 Challenge Writeups and Exploit Scripts](https://sploitus.com/exploit?id=34E19E92-AFE5-5F8A-98A2-871442EDF41A&utm_source=rss&utm_medium=rss)
+  - [ESP32-C5 Apple AirDrop Emulator with AWDL and BLE Beacon exploit](https://sploitus.com/exploit?id=9FE43776-6C61-5518-9A8F-186BEFEC21A0&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/)
   - [Anthropic wants to pace AI development. Wall Street is betting on acceleration.](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/)
@@ -90,6 +93,7 @@
   - [SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens](https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203)
   - [‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin](https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171)
 - The Decoder
+  - [Google Deepmind safety researcher steps down, warns we could lose control of AI](https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/)
   - [Google launches Gemini Helium, a fast new AI model for everyday work and AI agents](https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/)
   - [GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation](https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/)
   - [GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time](https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/)
@@ -489,6 +493,7 @@
 - wheresyoured.at
   - [Premium: The Hater's Guide to Supermicro](https://www.wheresyoured.at/premium-the-haters-guide-to-supermicro/)
 - Wired
+  - [Best AT&T Plan (2026): From Value to Elite](https://www.wired.com/story/best-atandt-plan/)
   - [I Spent Months in Strutt’s Smart Wheelchair. Here’s What It’s Actually Like](https://www.wired.com/story/i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually-like/)
   - [Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case](https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/)
   - [The Best Sonos Deals (2026): 30% Off Soundbars and Speakers](https://www.wired.com/story/best-sonos-deals-december-2026/)
