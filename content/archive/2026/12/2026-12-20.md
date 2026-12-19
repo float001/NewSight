@@ -2,6 +2,8 @@
 
 - 2Libra
   - [《skydive》点评：10 分｜浅度体验了一下 skydive，太强了](https://2libra.com/post/ai-applications/ov8uHAs)
+- Ars Technica
+  - [Review: With Dune Part III, we have a sci-fi trilogy for the ages](https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/)
 - ByteByteGo
   - [EP237: Top AI Lab Model Families](https://blog.bytebytego.com/p/ep237-top-ai-lab-model-families)
 - Hacker News Frontpage
@@ -11,6 +13,7 @@
   - [Mitnc – MIT for everyone except Anthropic license](https://github.com/the-shop/mitnc)
   - [SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say](https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege)
   - [Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code](https://news.ycombinator.com/item?id=50968353)
+  - [You can't stop us all](https://dumpclaude.com/)
 - HackerNoon
   - [AI Shopping Agents Don't Know Too Much; They Ask Too Little](https://hackernoon.com/ai-shopping-agents-dont-know-too-much-they-ask-too-little?source=rss)
   - [Commit History: Akshay Sharma on Data Governance, AI Agents, and Why Judgment is the Future of Engineering](https://hackernoon.com/commit-history-akshay-sharma-on-data-governance-ai-agents-and-why-judgment-is-the-future-of-engineering?source=rss)
@@ -20,14 +23,20 @@
   - [Update Sat Dec 19 16:13:51 UTC 2026](https://github.com/trickest/cve/commit/84b2dcd2661020bdc82885fd88742bcaa4eedfcc)
 - righto.com
   - [Brilliant Computer Chip Diné Weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html)
+- simonwillison.net
+  - [Quoting Maciej Cegłowski](https://simonwillison.net/2026/Dec/19/maciej-ceglowski/)
 - Sploitus.com Exploits RSS Feed
+  - [Camaleon CMS Authenticated RCE Proof of Concept exploit](https://sploitus.com/exploit?id=CC19E81A-A9B2-5B24-AA68-671B2C293C1E&utm_source=rss&utm_medium=rss)
   - [Honor Play3 Android 4.14 Kernel Privilege Escalation Exploit](https://sploitus.com/exploit?id=FF6AAE91-7993-54AE-AE56-6D6D29198A69&utm_source=rss&utm_medium=rss)
+  - [u466 Android root exploit with ADB watcher scripts and SELinux policy tool](https://sploitus.com/exploit?id=F2B87A93-7986-56BB-AE9C-CEF4555E6C15&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/)
   - [Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/)
+  - [Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban](https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/)
   - [The best gadgets to make traveling easier this holiday season](https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/)
   - [The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free](https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/)
 - The Block
+  - [Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits](https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225)
   - [Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack](https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215)
 - The Decoder
   - [OpenAI's AI agents took on more research decisions while humans lost track](https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/)
