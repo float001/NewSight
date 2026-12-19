@@ -1,10 +1,15 @@
 # 今日安全资讯（2026-12-20）
 
+- 2Libra
+  - [《skydive》点评：10 分｜浅度体验了一下 skydive，太强了](https://2libra.com/post/ai-applications/ov8uHAs)
 - ByteByteGo
   - [EP237: Top AI Lab Model Families](https://blog.bytebytego.com/p/ep237-top-ai-lab-model-families)
 - Hacker News Frontpage
+  - [Capitalism and Inefficient Consumption](https://drafts.interfluidity.com/2026/12/15/capitalism-and-inefficient-consumption/index.html)
   - [Low Tech Webring Directory](https://emreed.net/LowTech_Directory)
   - [Mitnc – MIT for everyone except Anthropic license](https://github.com/the-shop/mitnc)
+  - [SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say](https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege)
+  - [Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code](https://news.ycombinator.com/item?id=50968353)
 - HackerNoon
   - [AI Shopping Agents Don't Know Too Much; They Ask Too Little](https://hackernoon.com/ai-shopping-agents-dont-know-too-much-they-ask-too-little?source=rss)
   - [Commit History: Akshay Sharma on Data Governance, AI Agents, and Why Judgment is the Future of Engineering](https://hackernoon.com/commit-history-akshay-sharma-on-data-governance-ai-agents-and-why-judgment-is-the-future-of-engineering?source=rss)
@@ -19,9 +24,19 @@
 - TechCrunch
   - [The best gadgets to make traveling easier this holiday season](https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/)
   - [The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free](https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/)
+- The Block
+  - [Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack](https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215)
+- The Decoder
+  - [OpenAI's AI agents took on more research decisions while humans lost track](https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/)
 - The Verge
   - [These are our favorite on-sale gifts you can still grab ahead of Christmas](https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026)
 - Vulners.com RSS Feed
+  - [Android CVE-143204 Kernel Privilege Escalation Exploit](https://vulners.com/sploithound/65EA78BD-AB58-58F9-8DFF-792020479BDB?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Android Kernel and netd Privilege Escalation Exploit Chain](https://vulners.com/sploithound/96FA61D3-5CEA-58BD-9891-831B73B14690?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-101931](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-101931?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-101932](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-101932?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-115699](https://vulners.com/cve/CVE-2026-115699?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-115699](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-115699?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-125928](https://vulners.com/redhatcve/RH:CVE-2026-125928?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-125928 Quay: red hat quay: v1 image ids resolved without a repository check allow cross-repository tag writes](https://vulners.com/cve/CVE-2026-125928?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-125928 Quay: red hat quay: v1 image ids resolved without a repository check allow cross-repository tag writes](https://vulners.com/cvelist/CVELIST:CVE-2026-125928?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -34,11 +49,39 @@
   - [CVE-2026-125931](https://vulners.com/redhatcve/RH:CVE-2026-125931?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-125962](https://vulners.com/cve/CVE-2026-125962?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-125962](https://vulners.com/redhatcve/RH:CVE-2026-125962?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-152407 WordPress XStore theme < 9.7.12 - SQL Injection vulnerability](https://vulners.com/cve/CVE-2026-152407?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-152407 WordPress XStore theme < 9.7.12 - SQL Injection vulnerability](https://vulners.com/cvelist/CVELIST:CVE-2026-152407?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-153640](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-153640?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-153641](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-153641?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-155269](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-155269?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-155441](https://vulners.com/circl/CIRCL:CVE-2026-155441?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-155679](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-155679?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-155683](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-155683?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-155725](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-155725?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-155765](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-155765?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-155920](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-155920?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156043](https://vulners.com/circl/CIRCL:CVE-2026-156043?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156044](https://vulners.com/circl/CIRCL:CVE-2026-156044?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-156079](https://vulners.com/circl/CIRCL:CVE-2026-156079?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-156092](https://vulners.com/circl/CIRCL:CVE-2026-156092?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-156093](https://vulners.com/circl/CIRCL:CVE-2026-156093?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-156094](https://vulners.com/circl/CIRCL:CVE-2026-156094?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-156098](https://vulners.com/circl/CIRCL:CVE-2026-156098?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-156099](https://vulners.com/circl/CIRCL:CVE-2026-156099?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-156100](https://vulners.com/circl/CIRCL:CVE-2026-156100?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156112](https://vulners.com/circl/CIRCL:CVE-2026-156112?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156125](https://vulners.com/circl/CIRCL:CVE-2026-156125?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156210](https://vulners.com/circl/CIRCL:CVE-2026-156210?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-59476](https://vulners.com/spring/SPRING:CVE-2026-59476?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-59481](https://vulners.com/spring/SPRING:CVE-2026-59481?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-59482](https://vulners.com/spring/SPRING:CVE-2026-59482?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-59483](https://vulners.com/spring/SPRING:CVE-2026-59483?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-59484](https://vulners.com/spring/SPRING:CVE-2026-59484?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-59485](https://vulners.com/spring/SPRING:CVE-2026-59485?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-59486](https://vulners.com/spring/SPRING:CVE-2026-59486?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-59487](https://vulners.com/spring/SPRING:CVE-2026-59487?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-59490](https://vulners.com/spring/SPRING:CVE-2026-59490?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-59491](https://vulners.com/spring/SPRING:CVE-2026-59491?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-85461](https://vulners.com/redhatcve/RH:CVE-2026-85461?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-85461 Quay-builder: quay-builder: registration jwt logged at info level](https://vulners.com/cve/CVE-2026-85461?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-85461 Quay-builder: quay-builder: registration jwt logged at info level](https://vulners.com/cvelist/CVELIST:CVE-2026-85461?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -56,6 +99,7 @@
   - [CVE-2026-91974](https://vulners.com/circl/CIRCL:CVE-2026-91974?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-91975](https://vulners.com/circl/CIRCL:CVE-2026-91975?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-91976](https://vulners.com/circl/CIRCL:CVE-2026-91976?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [PS4 Jailbreak Payload with Kernel Exploits and Web UI](https://vulners.com/sploithound/5C86E58D-C324-5E5E-837B-4B23316ADC2C?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - 奇客Solidot–传递最新科技情报
   - [YouTube 将电视端视频队列功能设为付费会员专用](https://www.solidot.org/story?sid=86211)
   - [中国开始允许大学师生合规访问 Google 等网站](https://www.solidot.org/story?sid=86213)
