@@ -9,6 +9,8 @@
   - [Review: With Dune Part III, we have a sci-fi trilogy for the ages](https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/)
 - ByteByteGo
   - [EP237: Top AI Lab Model Families](https://blog.bytebytego.com/p/ep237-top-ai-lab-model-families)
+- CoinTelegraph
+  - [Korean crypto investors feeling quantum anxiety as they near retirement: Report](https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - defend.network
   - [Barracuda ESG zero-day, PingAM exploited; GitHub fake fixes](https://defend.network/briefings/barracuda-esg-zero-day-pingam-github-fake-fixes-2026-12-20.html)
 - Emergent Minds | paddo.dev
