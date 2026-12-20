@@ -2,6 +2,7 @@
 
 - 2Libra
   - [《skydive》点评：10 分｜浅度体验了一下 skydive，太强了](https://2libra.com/post/ai-applications/ov8uHAs)
+  - [为什么每次发帖的都是这几个 ID](https://2libra.com/post/forum-function/bXJMczK)
 - Ars Technica
   - [Review: With Dune Part III, we have a sci-fi trilogy for the ages](https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/)
 - ByteByteGo
@@ -21,6 +22,8 @@
 - HackerNoon
   - [AI Shopping Agents Don't Know Too Much; They Ask Too Little](https://hackernoon.com/ai-shopping-agents-dont-know-too-much-they-ask-too-little?source=rss)
   - [Commit History: Akshay Sharma on Data Governance, AI Agents, and Why Judgment is the Future of Engineering](https://hackernoon.com/commit-history-akshay-sharma-on-data-governance-ai-agents-and-why-judgment-is-the-future-of-engineering?source=rss)
+- Hexacorn
+  - [Solving practical problems with AI – Part 3 – Renaming photo files using the EXIF data: adding timestamp, country, city](https://www.hexacorn.com/blog/2026/12/20/solving-practical-problems-with-ai-part-3-renaming-photo-files-using-the-exif-data-adding-timestamp-country-city/)
 - johndcook.com
   - [Fermat’s Latest Theorem](https://www.johndcook.com/blog/2026/12/19/fermats-latest-theorem/)
 - Recent Commits to cve:main
@@ -30,6 +33,7 @@
 - simonwillison.net
   - [Quoting Maciej Cegłowski](https://simonwillison.net/2026/Dec/19/maciej-ceglowski/)
 - Sploitus.com Exploits RSS Feed
+  - [Blind SQL Injection Password Extraction Exploit Script](https://sploitus.com/exploit?id=4E0D9BEC-53F8-5A59-AA25-3966504CD974&utm_source=rss&utm_medium=rss)
   - [Camaleon CMS Authenticated RCE Proof of Concept exploit](https://sploitus.com/exploit?id=CC19E81A-A9B2-5B24-AA68-671B2C293C1E&utm_source=rss&utm_medium=rss)
   - [Honor Play3 Android 4.14 Kernel Privilege Escalation Exploit](https://sploitus.com/exploit?id=FF6AAE91-7993-54AE-AE56-6D6D29198A69&utm_source=rss&utm_medium=rss)
   - [u466 Android root exploit with ADB watcher scripts and SELinux policy tool](https://sploitus.com/exploit?id=F2B87A93-7986-56BB-AE9C-CEF4555E6C15&utm_source=rss&utm_medium=rss)
@@ -50,6 +54,7 @@
 - Vulners.com RSS Feed
   - [Android CVE-143204 Kernel Privilege Escalation Exploit](https://vulners.com/sploithound/65EA78BD-AB58-58F9-8DFF-792020479BDB?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Android Kernel and netd Privilege Escalation Exploit Chain](https://vulners.com/sploithound/96FA61D3-5CEA-58BD-9891-831B73B14690?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Blind SQL Injection Password Extraction Exploit Script](https://vulners.com/sploithound/4E0D9BEC-53F8-5A59-AA25-3966504CD974?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-101931](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-101931?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-101932](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-101932?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-103759](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-103759?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -78,6 +83,8 @@
   - [CVE-2026-125962](https://vulners.com/redhatcve/RH:CVE-2026-125962?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-128326](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-128326?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-128327](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-128327?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-146651](https://vulners.com/circl/CIRCL:CVE-2026-146651?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-149685](https://vulners.com/circl/CIRCL:CVE-2026-149685?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-152407 WordPress XStore theme < 9.7.12 - SQL Injection vulnerability](https://vulners.com/cve/CVE-2026-152407?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-152407 WordPress XStore theme < 9.7.12 - SQL Injection vulnerability](https://vulners.com/cvelist/CVELIST:CVE-2026-152407?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-153640](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-153640?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -89,8 +96,11 @@
   - [CVE-2026-155725](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-155725?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-155765](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-155765?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-155920](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-155920?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-155963 DataLinkDC dinky WebSocket Endpoint SqlGateway.java onOpen code injection](https://vulners.com/cve/CVE-2026-155963?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-155963 DataLinkDC dinky WebSocket Endpoint SqlGateway.java onOpen code injection](https://vulners.com/cvelist/CVELIST:CVE-2026-155963?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156000 Rhtas/policy-controller-rhel9-operator: policy-controller-operator: potential privilege escalation due to olmv0 rbac role aggregation](https://vulners.com/cve/CVE-2026-156000?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156000 Rhtas/policy-controller-rhel9-operator: policy-controller-operator: potential privilege escalation due to olmv0 rbac role aggregation](https://vulners.com/cvelist/CVELIST:CVE-2026-156000?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-156001](https://vulners.com/circl/CIRCL:CVE-2026-156001?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156001 Rhtas/rhtas-rhel9-operator: secure-sign-operator: potential privilege escalation due to olmv0 rbac role aggregation](https://vulners.com/cve/CVE-2026-156001?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156001 Rhtas/rhtas-rhel9-operator: secure-sign-operator: potential privilege escalation due to olmv0 rbac role aggregation](https://vulners.com/cvelist/CVELIST:CVE-2026-156001?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156030](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-156030?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -124,6 +134,8 @@
   - [CVE-2026-156180](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-156180?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156195](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-156195?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156210](https://vulners.com/circl/CIRCL:CVE-2026-156210?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-156263](https://vulners.com/cve/CVE-2026-156263?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-156263](https://vulners.com/cvelist/CVELIST:CVE-2026-156263?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-59476](https://vulners.com/spring/SPRING:CVE-2026-59476?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-59481](https://vulners.com/spring/SPRING:CVE-2026-59481?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-59482](https://vulners.com/spring/SPRING:CVE-2026-59482?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -152,6 +164,8 @@
   - [CVE-2026-91975](https://vulners.com/circl/CIRCL:CVE-2026-91975?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-91976](https://vulners.com/circl/CIRCL:CVE-2026-91976?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-91978](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-91978?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [MAL-2026-22110 Malicious code in @corca-org/ceal-win32-x64 (npm)](https://vulners.com/osv_mal/OSV:MAL-2026-22110?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Malicious code in @corca-org/ceal-win32-x64 (npm)](https://vulners.com/ossf/OSSF:MAL-2026-22110?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [MGASA-2026-0743 Updated cups packages fix security vulnerabilities](https://vulners.com/osv_mgasa/OSV:MGASA-2026-0743?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [MGASA-2026-0744 Updated postgis packages fix security vulnerabilities](https://vulners.com/osv_mgasa/OSV:MGASA-2026-0744?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [MGASA-2026-0745 Updated tomcat packages fix security vulnerabilities](https://vulners.com/osv_mgasa/OSV:MGASA-2026-0745?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -159,6 +173,7 @@
   - [MGASA-2026-0747 Updated libass packages fix a security vulnerability](https://vulners.com/osv_mgasa/OSV:MGASA-2026-0747?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [MGASA-2026-0748 Updated smb4k package fixes security vulnerabilities](https://vulners.com/osv_mgasa/OSV:MGASA-2026-0748?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [MGASA-2026-0749 Updated php8.5 & php8.4 packages fix security vulnerabilities](https://vulners.com/osv_mgasa/OSV:MGASA-2026-0749?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [PoolParty — Windows process handle hijacking and remote code injection tool](https://vulners.com/sploithound/78B230BA-8818-5D34-A61F-B4965695DE7C?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [PS4 Jailbreak Payload with Kernel Exploits and Web UI](https://vulners.com/sploithound/5C86E58D-C324-5E5E-837B-4B23316ADC2C?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Updated cups packages fix security vulnerabilities](https://vulners.com/mageia/MGASA-2026-0743?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Updated libass packages fix a security vulnerability](https://vulners.com/mageia/MGASA-2026-0747?utm_source=rss&utm_medium=rss&utm_campaign=rss)
