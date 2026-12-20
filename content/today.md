@@ -11,6 +11,8 @@
   - [EP237: Top AI Lab Model Families](https://blog.bytebytego.com/p/ep237-top-ai-lab-model-families)
 - CoinTelegraph
   - [Korean crypto investors feeling quantum anxiety as they near retirement: Report](https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+- CoinTelegraph Security
+  - [Ethereum wallets should be quantum-safe without moving funds in 2027](https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - defend.network
   - [Barracuda ESG zero-day, PingAM exploited; GitHub fake fixes](https://defend.network/briefings/barracuda-esg-zero-day-pingam-github-fake-fixes-2026-12-20.html)
 - Emergent Minds | paddo.dev
@@ -130,6 +132,13 @@
   - [CVE-2026-155979 open-hand hzero hzero-oauth OauthPageServiceImpl.java renderView code injection](https://vulners.com/cvelist/CVELIST:CVE-2026-155979?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-155980 TRENDnet TEW-921DAP ezmesh_connect.lua handle_request os command injection](https://vulners.com/cve/CVE-2026-155980?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-155980 TRENDnet TEW-921DAP ezmesh_connect.lua handle_request os command injection](https://vulners.com/cvelist/CVELIST:CVE-2026-155980?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-155984](https://vulners.com/circl/CIRCL:CVE-2026-155984?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-155986 asrtech-bd PaymentHub-Gateway-For-WHMCS Webhook Callback paymenthub.php signature verification](https://vulners.com/cve/CVE-2026-155986?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-155986 asrtech-bd PaymentHub-Gateway-For-WHMCS Webhook Callback paymenthub.php signature verification](https://vulners.com/cvelist/CVELIST:CVE-2026-155986?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-155987 elunez eladmin Maintenance ServerDeployDto.java queryAll information disclosure](https://vulners.com/cve/CVE-2026-155987?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-155987 elunez eladmin Maintenance ServerDeployDto.java queryAll information disclosure](https://vulners.com/cvelist/CVELIST:CVE-2026-155987?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-155988 Linksys MR6350 offline-notifier.cron os command injection](https://vulners.com/cve/CVE-2026-155988?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-155988 Linksys MR6350 offline-notifier.cron os command injection](https://vulners.com/cvelist/CVELIST:CVE-2026-155988?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156000 Rhtas/policy-controller-rhel9-operator: policy-controller-operator: potential privilege escalation due to olmv0 rbac role aggregation](https://vulners.com/cve/CVE-2026-156000?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156000 Rhtas/policy-controller-rhel9-operator: policy-controller-operator: potential privilege escalation due to olmv0 rbac role aggregation](https://vulners.com/cvelist/CVELIST:CVE-2026-156000?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156001](https://vulners.com/circl/CIRCL:CVE-2026-156001?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -269,3 +278,6 @@
   - [中国开始允许大学师生合规访问 Google 等网站](https://www.solidot.org/story?sid=86213)
 - 爱范儿
   - [OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了](https://www.ifanr.com/1702743?utm_source=rss&utm_medium=rss&utm_campaign)
+- 黑海洋
+  - [Crit：让 AI 写的代码，像批改作文一样审](https://blog.upx8.com/Crit-AI)
+  - [DeepSeek 当大脑，ChatGPT 当工人：DeepSeek Harness 新手教程](https://blog.upx8.com/DeepSeek-ChatGPT-DeepSeek-Harness)
