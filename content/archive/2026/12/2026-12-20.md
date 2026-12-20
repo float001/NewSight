@@ -15,6 +15,7 @@
   - [License plate cameras appear to violate Pennsylvania law against surveillance](https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/)
   - [Low Tech Webring Directory](https://emreed.net/LowTech_Directory)
   - [Mitnc – MIT for everyone except Anthropic license](https://github.com/the-shop/mitnc)
+  - [OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ](https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026)
   - [SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say](https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege)
   - [SSHush – a policy-aware SSH agent](https://sshu.sh/)
   - [Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code](https://news.ycombinator.com/item?id=50968353)
@@ -182,6 +183,8 @@
   - [Updated smb4k package fixes security vulnerabilities](https://vulners.com/mageia/MGASA-2026-0748?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Updated suricata package fixes security vulnerabilities](https://vulners.com/mageia/MGASA-2026-0746?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Updated tomcat packages fix security vulnerabilities](https://vulners.com/mageia/MGASA-2026-0745?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+- 博客
+  - [Differential Testing](https://dyrnq.com/differential-testing/)
 - 奇客Solidot–传递最新科技情报
   - [YouTube 将电视端视频队列功能设为付费会员专用](https://www.solidot.org/story?sid=86211)
   - [中国开始允许大学师生合规访问 Google 等网站](https://www.solidot.org/story?sid=86213)
