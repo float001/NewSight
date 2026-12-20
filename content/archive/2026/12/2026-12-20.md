@@ -3,8 +3,10 @@
 - 2Libra
   - [《skydive》点评：10 分｜浅度体验了一下 skydive，太强了](https://2libra.com/post/ai-applications/ov8uHAs)
   - [为什么每次发帖的都是这几个 ID](https://2libra.com/post/forum-function/bXJMczK)
+  - [又来造轮子了，冰箱食材管理 & 电子菜单](https://2libra.com/post/personal-works/arLvd8F)
   - [回味经典](https://2libra.com/post/software-tools/NyJDcyC)
   - [恐怖故事，明天周一（惊恐）](https://2libra.com/post/touch-fish/1N7mlz1)
+  - [🏆 2Libra 龙虎榜 2026-12-13 ~ 2026-12-20（本周增加~平均周净增金币数）](https://2libra.com/post/forum-function/bfZ1BoK)
 - Ars Technica
   - [Review: With Dune Part III, we have a sci-fi trilogy for the ages](https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/)
 - ByteByteGo
@@ -16,6 +18,7 @@
 - CoinTelegraph Security
   - [Ethereum wallets should be quantum-safe without moving funds in 2027](https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
+  - [How the fight against financial crime is helping criminals](https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Microsoft accelerates post-quantum encryption development: Reuters](https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - defend.network
   - [Barracuda ESG zero-day, PingAM exploited; GitHub fake fixes](https://defend.network/briefings/barracuda-esg-zero-day-pingam-github-fake-fixes-2026-12-20.html)
@@ -43,6 +46,8 @@
 - johndcook.com
   - [Fermat’s Latest Theorem](https://www.johndcook.com/blog/2026/12/19/fermats-latest-theorem/)
   - [Finding hay in a haystack](https://www.johndcook.com/blog/2026/12/19/finding-hay-in-a-haystack/)
+  - [Tensor rank](https://www.johndcook.com/blog/2026/12/20/tensor-rank/)
+  - [Winter solstice](https://www.johndcook.com/blog/2026/12/20/winter-solstice/)
 - Recent Commits to cve:main
   - [Update Sat Dec 19 16:13:51 UTC 2026](https://github.com/trickest/cve/commit/84b2dcd2661020bdc82885fd88742bcaa4eedfcc)
 - righto.com
@@ -69,12 +74,16 @@
   - [Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack](https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215)
 - The Decoder
   - [China's "World AI Cooperation Organization" officially begins operations in Shanghai](https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/)
+  - [Maybe your AI setup doesn't need a whole team of agents after all](https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/)
+  - [Meta turns your Muse AI chats into personalized Instagram and Facebook ads](https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/)
   - [Neil Lawrence says AI can now handle "almost any abstract deductive thinking" humans have done](https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/)
   - [OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics](https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/)
+  - [OpenAI shows the AI self-optimization potential Anthropic warned about](https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/)
   - [OpenAI's AI agents took on more research decisions while humans lost track](https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/)
   - [Simple AI agents outperform complex analysis tools at detecting software logic bugs](https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/)
 - The Verge
   - [OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem)
+  - [Sonos’ original Ace headphones are a great buy at $120 off](https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale)
   - [The US is supercharging car dependency](https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit)
   - [These are our favorite on-sale gifts you can still grab ahead of Christmas](https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026)
 - Vulners.com RSS Feed
@@ -329,6 +338,7 @@
 - 奇客Solidot–传递最新科技情报
   - [YouTube 将电视端视频队列功能设为付费会员专用](https://www.solidot.org/story?sid=86211)
   - [中国开始允许大学师生合规访问 Google 等网站](https://www.solidot.org/story?sid=86213)
+  - [伊朗以暴力和裸露为由禁售 GTA 6](https://www.solidot.org/story?sid=86215)
   - [大部分 985 高校研究生新生人数超过本科](https://www.solidot.org/story?sid=86214)
 - 爱范儿
   - [OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了](https://www.ifanr.com/1702743?utm_source=rss&utm_medium=rss&utm_campaign)
