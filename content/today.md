@@ -11,8 +11,10 @@
   - [EP237: Top AI Lab Model Families](https://blog.bytebytego.com/p/ep237-top-ai-lab-model-families)
 - CoinTelegraph
   - [Korean crypto investors feeling quantum anxiety as they near retirement: Report](https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Microsoft accelerates post-quantum encryption development: Reuters](https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [Ethereum wallets should be quantum-safe without moving funds in 2027](https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
+  - [Microsoft accelerates post-quantum encryption development: Reuters](https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - defend.network
   - [Barracuda ESG zero-day, PingAM exploited; GitHub fake fixes](https://defend.network/briefings/barracuda-esg-zero-day-pingam-github-fake-fixes-2026-12-20.html)
 - Emergent Minds | paddo.dev
@@ -20,6 +22,7 @@
 - Hacker News Frontpage
   - [Capitalism and Inefficient Consumption](https://drafts.interfluidity.com/2026/12/15/capitalism-and-inefficient-consumption/index.html)
   - [Claudnt: A chatbot that refuses every request](https://www.daniellitt.com/research-preview/)
+  - [Cloudflare blocks users who try to avoid being fingerprinted](https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg)
   - [Don't Pay Claude API Rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)
   - [License plate cameras appear to violate Pennsylvania law against surveillance](https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/)
   - [Low Tech Webring Directory](https://emreed.net/LowTech_Directory)
@@ -61,9 +64,12 @@
   - [Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack](https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215)
 - The Decoder
   - [China's "World AI Cooperation Organization" officially begins operations in Shanghai](https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/)
+  - [Neil Lawrence says AI can now handle "almost any abstract deductive thinking" humans have done](https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/)
+  - [OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics](https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/)
   - [OpenAI's AI agents took on more research decisions while humans lost track](https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/)
   - [Simple AI agents outperform complex analysis tools at detecting software logic bugs](https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/)
 - The Verge
+  - [OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem)
   - [These are our favorite on-sale gifts you can still grab ahead of Christmas](https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026)
 - Vulners.com RSS Feed
   - [Android CVE-143204 Kernel Privilege Escalation Exploit](https://vulners.com/sploithound/65EA78BD-AB58-58F9-8DFF-792020479BDB?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -299,6 +305,9 @@
   - [webdav-fs Directory Traversal Privilege Escalation](https://vulners.com/bdu_fstec/BDU:2026-19125?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
   - [I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up](https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/)
+  - [The Best Aer Deals (2026): 15% Off Travel Backpacks, Slings, and More](https://www.wired.com/story/best-aer-deals-december-2026/)
+  - [The US Has a Poop Problem, and Congress Just Made It Worse](https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/)
+  - [This Screen-Free Digital Camera Makes It Painless to Print Photos](https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/)
 - 博客
   - [Differential Testing](https://dyrnq.com/differential-testing/)
   - [川东平行岭谷](https://dyrnq.com/%e5%b7%9d%e4%b8%9c%e5%b9%b3%e8%a1%8c%e5%b2%ad%e8%b0%b7/)
