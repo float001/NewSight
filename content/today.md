@@ -10,16 +10,19 @@
 - ByteByteGo
   - [EP237: Top AI Lab Model Families](https://blog.bytebytego.com/p/ep237-top-ai-lab-model-families)
 - CoinTelegraph
+  - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Korean crypto investors feeling quantum anxiety as they near retirement: Report](https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Microsoft accelerates post-quantum encryption development: Reuters](https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [Ethereum wallets should be quantum-safe without moving funds in 2027](https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
+  - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Microsoft accelerates post-quantum encryption development: Reuters](https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - defend.network
   - [Barracuda ESG zero-day, PingAM exploited; GitHub fake fixes](https://defend.network/briefings/barracuda-esg-zero-day-pingam-github-fake-fixes-2026-12-20.html)
 - Emergent Minds | paddo.dev
   - [The Proof Held. The Spec Was Wrong: Anthropic's Rattle Language and Three Parser Bugs](https://paddo.dev/blog/rattle-the-proof-held/)
 - Hacker News Frontpage
+  - [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)
   - [Capitalism and Inefficient Consumption](https://drafts.interfluidity.com/2026/12/15/capitalism-and-inefficient-consumption/index.html)
   - [Claudnt: A chatbot that refuses every request](https://www.daniellitt.com/research-preview/)
   - [Cloudflare blocks users who try to avoid being fingerprinted](https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg)
@@ -44,6 +47,8 @@
   - [Update Sat Dec 19 16:13:51 UTC 2026](https://github.com/trickest/cve/commit/84b2dcd2661020bdc82885fd88742bcaa4eedfcc)
 - righto.com
   - [Brilliant Computer Chip Diné Weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html)
+- shkspr.mobi
+  - [Two Years of FIRE - what's worked, what hasn't](https://shkspr.mobi/blog/2026/12/two-years-of-fire-whats-worked-what-hasnt/)
 - simonwillison.net
   - [Quoting Maciej Cegłowski](https://simonwillison.net/2026/Dec/19/maciej-ceglowski/)
 - Sploitus.com Exploits RSS Feed
@@ -70,6 +75,7 @@
   - [Simple AI agents outperform complex analysis tools at detecting software logic bugs](https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/)
 - The Verge
   - [OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem)
+  - [The US is supercharging car dependency](https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit)
   - [These are our favorite on-sale gifts you can still grab ahead of Christmas](https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026)
 - Vulners.com RSS Feed
   - [Android CVE-143204 Kernel Privilege Escalation Exploit](https://vulners.com/sploithound/65EA78BD-AB58-58F9-8DFF-792020479BDB?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -197,7 +203,14 @@
   - [CVE-2026-156150](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-156150?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156179](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-156179?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156180](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-156180?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-156190](https://vulners.com/circl/CIRCL:CVE-2026-156190?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-156193 Symetrix Edge Audio DSP dialer_cgi IsUserAuthenticated out-of-bounds write](https://vulners.com/cve/CVE-2026-156193?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-156193 Symetrix Edge Audio DSP dialer_cgi IsUserAuthenticated out-of-bounds write](https://vulners.com/cvelist/CVELIST:CVE-2026-156193?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156195](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-156195?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-156196 TOTOLINK A720R cstecgi.cgi UploadCustomModule missing authentication](https://vulners.com/cve/CVE-2026-156196?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-156196 TOTOLINK A720R cstecgi.cgi UploadCustomModule missing authentication](https://vulners.com/cvelist/CVELIST:CVE-2026-156196?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-156197 TOTOLINK N600R Validity_check setDiagnosisCfg os command injection](https://vulners.com/cve/CVE-2026-156197?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-156197 TOTOLINK N600R Validity_check setDiagnosisCfg os command injection](https://vulners.com/cvelist/CVELIST:CVE-2026-156197?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156210](https://vulners.com/circl/CIRCL:CVE-2026-156210?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156263](https://vulners.com/cve/CVE-2026-156263?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156263](https://vulners.com/cvelist/CVELIST:CVE-2026-156263?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -291,6 +304,7 @@
   - [PgBouncer handle_auth_query_response Data Compromise](https://vulners.com/bdu_fstec/BDU:2026-20724?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [PoolParty — Windows process handle hijacking and remote code injection tool](https://vulners.com/sploithound/78B230BA-8818-5D34-A61F-B4965695DE7C?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [PS4 Jailbreak Payload with Kernel Exploits and Web UI](https://vulners.com/sploithound/5C86E58D-C324-5E5E-837B-4B23316ADC2C?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [PS4 PS5 GoldHEN Jailbreak Exploit Payloads](https://vulners.com/sploithound/9BEAA931-4A87-560A-838B-E56B9FA2CA5A?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [PS5 WebKit Exploit Autoloader and Deployment Toolkit](https://vulners.com/sploithound/C4510F2E-6913-59FC-8852-41E2E157BA7B?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [QEMU DoS](https://vulners.com/bdu_fstec/BDU:2026-19123?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Security Bulletin:Vulnerability in commons-codec-1.19.0 may affect IBM Infosphere Change Data Capture (CVE-2026-119078)](https://vulners.com/ibm/BFB26C81E5AE90F59936FDDA003D2C1738604AE7CB6E0401BEA40B197F965558?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -306,6 +320,7 @@
 - Wired
   - [I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up](https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/)
   - [The Best Aer Deals (2026): 15% Off Travel Backpacks, Slings, and More](https://www.wired.com/story/best-aer-deals-december-2026/)
+  - [The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models](https://www.wired.com/story/best-atandt-iphone-deal/)
   - [The US Has a Poop Problem, and Congress Just Made It Worse](https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/)
   - [This Screen-Free Digital Camera Makes It Painless to Print Photos](https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/)
 - 博客
@@ -314,6 +329,7 @@
 - 奇客Solidot–传递最新科技情报
   - [YouTube 将电视端视频队列功能设为付费会员专用](https://www.solidot.org/story?sid=86211)
   - [中国开始允许大学师生合规访问 Google 等网站](https://www.solidot.org/story?sid=86213)
+  - [大部分 985 高校研究生新生人数超过本科](https://www.solidot.org/story?sid=86214)
 - 爱范儿
   - [OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了](https://www.ifanr.com/1702743?utm_source=rss&utm_medium=rss&utm_campaign)
 - 黑海洋
