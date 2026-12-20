@@ -4,10 +4,13 @@
   - [《skydive》点评：10 分｜浅度体验了一下 skydive，太强了](https://2libra.com/post/ai-applications/ov8uHAs)
   - [为什么每次发帖的都是这几个 ID](https://2libra.com/post/forum-function/bXJMczK)
   - [回味经典](https://2libra.com/post/software-tools/NyJDcyC)
+  - [恐怖故事，明天周一（惊恐）](https://2libra.com/post/touch-fish/1N7mlz1)
 - Ars Technica
   - [Review: With Dune Part III, we have a sci-fi trilogy for the ages](https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/)
 - ByteByteGo
   - [EP237: Top AI Lab Model Families](https://blog.bytebytego.com/p/ep237-top-ai-lab-model-families)
+- defend.network
+  - [Barracuda ESG zero-day, PingAM exploited; GitHub fake fixes](https://defend.network/briefings/barracuda-esg-zero-day-pingam-github-fake-fixes-2026-12-20.html)
 - Emergent Minds | paddo.dev
   - [The Proof Held. The Spec Was Wrong: Anthropic's Rattle Language and Three Parser Bugs](https://paddo.dev/blog/rattle-the-proof-held/)
 - Hacker News Frontpage
@@ -113,10 +116,18 @@
   - [CVE-2026-155920](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-155920?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-155963 DataLinkDC dinky WebSocket Endpoint SqlGateway.java onOpen code injection](https://vulners.com/cve/CVE-2026-155963?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-155963 DataLinkDC dinky WebSocket Endpoint SqlGateway.java onOpen code injection](https://vulners.com/cvelist/CVELIST:CVE-2026-155963?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-155971](https://vulners.com/circl/CIRCL:CVE-2026-155971?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-155972](https://vulners.com/circl/CIRCL:CVE-2026-155972?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-155972 Uasoft Badaso Table API api.php authorization](https://vulners.com/cve/CVE-2026-155972?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-155972 Uasoft Badaso Table API api.php authorization](https://vulners.com/cvelist/CVELIST:CVE-2026-155972?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-155973](https://vulners.com/circl/CIRCL:CVE-2026-155973?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-155973 DevaslanPHP help-desk Administration Livewire Components authorization](https://vulners.com/cve/CVE-2026-155973?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-155973 DevaslanPHP help-desk Administration Livewire Components authorization](https://vulners.com/cvelist/CVELIST:CVE-2026-155973?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-155974](https://vulners.com/circl/CIRCL:CVE-2026-155974?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-155979 open-hand hzero hzero-oauth OauthPageServiceImpl.java renderView code injection](https://vulners.com/cve/CVE-2026-155979?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-155979 open-hand hzero hzero-oauth OauthPageServiceImpl.java renderView code injection](https://vulners.com/cvelist/CVELIST:CVE-2026-155979?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-155980 TRENDnet TEW-921DAP ezmesh_connect.lua handle_request os command injection](https://vulners.com/cve/CVE-2026-155980?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-155980 TRENDnet TEW-921DAP ezmesh_connect.lua handle_request os command injection](https://vulners.com/cvelist/CVELIST:CVE-2026-155980?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156000 Rhtas/policy-controller-rhel9-operator: policy-controller-operator: potential privilege escalation due to olmv0 rbac role aggregation](https://vulners.com/cve/CVE-2026-156000?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156000 Rhtas/policy-controller-rhel9-operator: policy-controller-operator: potential privilege escalation due to olmv0 rbac role aggregation](https://vulners.com/cvelist/CVELIST:CVE-2026-156000?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156001](https://vulners.com/circl/CIRCL:CVE-2026-156001?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -169,6 +180,7 @@
   - [CVE-2026-59496](https://vulners.com/spring/SPRING:CVE-2026-59496?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-59497](https://vulners.com/spring/SPRING:CVE-2026-59497?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-59498](https://vulners.com/spring/SPRING:CVE-2026-59498?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-68537](https://vulners.com/circl/CIRCL:CVE-2026-68537?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-85461](https://vulners.com/redhatcve/RH:CVE-2026-85461?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-85461 Quay-builder: quay-builder: registration jwt logged at info level](https://vulners.com/cve/CVE-2026-85461?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-85461 Quay-builder: quay-builder: registration jwt logged at info level](https://vulners.com/cvelist/CVELIST:CVE-2026-85461?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -237,6 +249,7 @@
   - [PS4 Jailbreak Payload with Kernel Exploits and Web UI](https://vulners.com/sploithound/5C86E58D-C324-5E5E-837B-4B23316ADC2C?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [PS5 WebKit Exploit Autoloader and Deployment Toolkit](https://vulners.com/sploithound/C4510F2E-6913-59FC-8852-41E2E157BA7B?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [QEMU DoS](https://vulners.com/bdu_fstec/BDU:2026-19123?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Security Bulletin:Vulnerability in commons-codec-1.19.0 may affect IBM Infosphere Change Data Capture (CVE-2026-119078)](https://vulners.com/ibm/BFB26C81E5AE90F59936FDDA003D2C1738604AE7CB6E0401BEA40B197F965558?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Updated cups packages fix security vulnerabilities](https://vulners.com/mageia/MGASA-2026-0743?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Updated libass packages fix a security vulnerability](https://vulners.com/mageia/MGASA-2026-0747?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Updated php8.5 & php8.4 packages fix security vulnerabilities](https://vulners.com/mageia/MGASA-2026-0749?utm_source=rss&utm_medium=rss&utm_campaign=rss)
