@@ -4,10 +4,15 @@
   - [WorkOS: Give AI Agents Their Own Identity](https://www.agentauth.com/?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026)
 - Hacker News Frontpage
   - [It's (Already) Too Late](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html)
+  - [Moral Deskilling: How AI Weakens the People Who Decide](https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide)
+  - [Rozz Games quits the game industry after someone used ChatGPT to clone his game](https://twitter.com/IndieGameJoe/status/2134655237818294442)
+- idiallo.com
+  - [Write What You Understood, Don't Send a Copy and Paste](https://idiallo.com/byte-size/write-what-you-understood-not-a-copy-and-paste)
 - Recent Commits to cve:main
   - [Update Sun Dec 20 16:13:40 UTC 2026](https://github.com/trickest/cve/commit/ede3b52c0b9b31cdbba3e5fe32219c0f7cfde605)
 - TechCrunch
   - [a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld](https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/)
+  - [Timothée Chalamet closes SNL with a plea for AI guardrails](https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/)
 - The Decoder
   - [Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense](https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/)
 - Vulners.com RSS Feed
