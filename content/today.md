@@ -2,6 +2,8 @@
 
 - 2Libra
   - [使用 rust 开发的极致压缩解压软件（HyperZip）](https://2libra.com/post/open-source-sharing/1HO8r2m)
+  - [分享一个支付宝鸡蛋 注册领 6 亿 token](https://2libra.com/post/large-models/CTWXDg6)
+  - [开发了个小游戏，用于培养自己食材如何保存的小技巧——《冰箱使用指南》](https://2libra.com/post/personal-works/vBn3i-w)
 - CoinTelegraph
   - [Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything](https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - daringfireball.net
@@ -21,6 +23,7 @@
   - [The <datasette-lite> Web Component (Datasette Advent Day 20)](https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/)
 - TechCrunch
   - [a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld](https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/)
+  - [In India, astrology apps have overtaken dating apps, with a boost from AI](https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/)
   - [The underrated pleasures of an internet radio](https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/)
   - [Timothée Chalamet closes SNL with a plea for AI guardrails](https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/)
   - [‘Dune’ director says ‘there’s no AI in the film’](https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/)
@@ -157,6 +160,14 @@
   - [CVE-2026-156241 Linksys Velop LN1100 JNAP Action run_central.sh BTRequestGetSmartConnectStatus os command injection](https://vulners.com/cvelist/CVELIST:CVE-2026-156241?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156242](https://vulners.com/circl/CIRCL:CVE-2026-156242?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156242](https://vulners.com/cve/CVE-2026-156242?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-156250](https://vulners.com/circl/CIRCL:CVE-2026-156250?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-156251](https://vulners.com/circl/CIRCL:CVE-2026-156251?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-156251 lakernote EasyAdmin Online Users Function LoginController.java onlineUsers authorization](https://vulners.com/cve/CVE-2026-156251?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-156251 lakernote EasyAdmin Online Users Function LoginController.java onlineUsers authorization](https://vulners.com/cvelist/CVELIST:CVE-2026-156251?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-156252 EMQ Neuron eKuiper plugin read_write.c recv_data_callback out-of-bounds](https://vulners.com/cve/CVE-2026-156252?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-156252 EMQ Neuron eKuiper plugin read_write.c recv_data_callback out-of-bounds](https://vulners.com/cvelist/CVELIST:CVE-2026-156252?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-156253 lakernote EasyAdmin PageVO.java toPage sql injection](https://vulners.com/cve/CVE-2026-156253?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-156253 lakernote EasyAdmin PageVO.java toPage sql injection](https://vulners.com/cvelist/CVELIST:CVE-2026-156253?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156291 Webclaw 0.4.0 before 0.7.4 Permissive CORS Policy in webclaw-server Open Mode](https://vulners.com/cve/CVE-2026-156291?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156291 Webclaw 0.4.0 before 0.7.4 Permissive CORS Policy in webclaw-server Open Mode](https://vulners.com/cvelist/CVELIST:CVE-2026-156291?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156292 Pinry before 2.1.14 Authorization Bypass via image_by_id in Pin Creation](https://vulners.com/cve/CVE-2026-156292?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -202,6 +213,7 @@
   - [CVE-2026-83561](https://vulners.com/circl/CIRCL:CVE-2026-83561?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-89291](https://vulners.com/circl/CIRCL:CVE-2026-89291?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [iOS WebKit Exploit Chain for Kernel and SpringBoard Privilege Escalation](https://vulners.com/sploithound/B1B6DEDB-4DDE-522C-BB31-2F9CB70ADE90?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [libreswan: Denial of Service via empty PKCS#7 certificate payload](https://vulners.com/redhat/RHSA-2026:119818-CVE-2026-110339?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Linux Kernel Exploit Leaking KASLR and Achieving Privilege Escalation](https://vulners.com/sploithound/792F129B-5A10-5F58-9E1B-20D8B6269DF5?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [MAL-2026-22158 Malicious code in cdigits-common (npm)](https://vulners.com/osv_mal/OSV:MAL-2026-22158?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [MAL-2026-22159 Malicious code in daaswebclient-common (npm)](https://vulners.com/osv_mal/OSV:MAL-2026-22159?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -220,3 +232,6 @@
   - [Malicious code in digits-types (npm)](https://vulners.com/ossf/OSSF:MAL-2026-22164?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Malicious code in digits-ui (npm)](https://vulners.com/ossf/OSSF:MAL-2026-22165?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Malicious code in phoenix-commons (npm)](https://vulners.com/ossf/OSSF:MAL-2026-22168?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Moderate: Red Hat Security Advisory: libreswan security update](https://vulners.com/redhat/RHSA-2026:119818?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+- 爱范儿
+  - [早报｜Claude将拦截大模型预训练研究/OpenAI宣称证出千禧年难题/《沙丘3》取消中国首映礼](https://www.ifanr.com/1702764?utm_source=rss&utm_medium=rss&utm_campaign)
