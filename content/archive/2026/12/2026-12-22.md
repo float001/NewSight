@@ -4,27 +4,36 @@
   - [How to install an app on your Commodore 64](https://www.anildash.com/2026/10/08/install-an-app-commodore-64/)
   - [NYC’s venture capitalists need to love themselves](https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/)
 - Ars Technica
+  - [Democrats want to expose terms of shady Trump deals buying stakes in tech firms](https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/)
+  - [Private companies will land astronauts on the Moon. But who's calling the shots?](https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/)
   - [We may have spotted a cluster of the Universe's first stars](https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/)
 - blog.jim-nielsen.com
   - [A Link To Links About Links](https://blog.jim-nielsen.com/2026/links-links-links/)
 - CoinTelegraph
   - [Bitcoin falls toward $45K as Iran vows to break US naval blockade](https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitmine reaches 5% of Ether supply despite $11B in paper losses](https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [BlackRock, VanEck funds rank highest in Solana token risk assessment](https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [TAC bridge suffers 3rd security breach of 2026 as token plunges 88%](https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [TAC bridge suffers 3rd security breach of 2026 as token plunges 88%](https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - GuidePoint Security
   - [Agentic Offensive Frameworks: What Security Teams Can Do Today](https://www.guidepointsecurity.com/blog/agentic-offensive-frameworks/)
 - Hacker News Frontpage
+  - [Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf)
   - [Claude sabotaged latest Strata 0.2.35 release](https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235)
   - [Lost John le Carré novella featuring George Smiley discovered in Oxford](https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford)
+  - [Nvidia and SpaceXSI Join the Frontier Model Forum – Frontier Model Forum](https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/)
+  - [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
   - [Pi Roam](https://pi.dev/roam)
 - IEEE Spectrum
   - [IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs](https://spectrum.ieee.org/career)
 - infosecurity-magazine.com
   - [Eurostar Warns Travelers of Scams After Supplier App Incident](https://www.infosecurity-magazine.com/news/eurostar-supplier-app-incident/)
+- MIT Technology Review
+  - [Why biologists sense an AI reckoning ahead](https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/)
 - TechCrunch
   - [Another AI employee leaves Google over frontier pacing concerns](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/)
+  - [Anthropic releases new Sonnet and Opus models with enhanced 3D skills](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/)
   - [Earendil releases Pi Roam, an open-source agentic operating system](https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/)
   - [OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.](https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/)
   - [Proton takes on Google Translate with a privacy-focused translation service](https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/)
@@ -34,6 +43,7 @@
 - The Decoder
   - [AI chatbot companies are blocking independent tests for mental health risks, study finds](https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/)
   - [New York requires AI developers to disclose what data they train their models on](https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/)
+  - [OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models](https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/)
   - [OpenAI is restricting its new GPT-Ada research model to select "Voyager" partners](https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/)
   - [OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development](https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/)
   - [OpenAI's GPT-Ada solves a research problem that stumped an expert for years](https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/)
