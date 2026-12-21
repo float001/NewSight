@@ -10,6 +10,7 @@
   - [【💰】元旦去哪玩](https://2libra.com/post/festival-things/xXLcgxp)
   - [【💰】我来试试这个等级丰碑效果如何](https://2libra.com/post/forum-function/1w67y67)
   - [【💰】离开多日，甚是想念](https://2libra.com/post/slacking-off/cs6Pp7q)
+  - [乌鲁木齐市发现 3 例经实验室确诊的中东呼吸综合征冠状病毒感染病例](https://2libra.com/post/social-observation/QV3GSph)
   - [使用 rust 开发的极致压缩解压软件（HyperZip）](https://2libra.com/post/open-source-sharing/1HO8r2m)
   - [借用了隔壁站的题词发给 Astra，感觉要泪目了。。。](https://2libra.com/post/ai-emotion-guard/f2cJ2dV)
   - [公司又开始拉起来该死的横幅了](https://2libra.com/post/workplace-stories/K7Wg-1m)
@@ -30,6 +31,8 @@
   - [终于把一直想做东西做出来了！SuperNGP。能够管理多个 NGINX 的面板。](https://2libra.com/post/personal-works/cL_rO4x)
   - [蚂蚁集团官方 AI 中转站，注册送三千积分，国产全模型](https://2libra.com/post/ai-gateway/tpBgVjj)
   - [通缉猫猫头像生成器](https://2libra.com/post/personal-works/89RHAHp)
+- bunnie's blog
+  - [Where Have All the (Good) Pull Requests Gone?](https://www.bunniestudios.com/blog/2026/where-have-all-the-good-pull-requests-gone/)
 - CoinTelegraph
   - [Bitcoin slips below $46k after $900M in weekly ETF outflows](https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything](https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -47,6 +50,9 @@
   - [WorkOS: Give AI Agents Their Own Identity](https://www.agentauth.com/?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026)
 - Darknet – Hacking Tools, Hacker News & Cyber Security
   - [Nuclei – Template-Based Vulnerability Scanner from ProjectDiscovery](https://www.darknet.org.uk/2026/12/nuclei-template-vulnerability-scanner-projectdiscovery/)
+- darkreading
+  - [Hollie Hennessy: OT has no air gap. Here's what leaders must fix](https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix)
+  - [Theresa Lanowitz on AI-driven offensive security and cyber resilience](https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience)
 - defend.network
   - [Acronis cPanel plugin exploited; Keycloak PoC; Mitel KEV](https://defend.network/briefings/acronis-cpanel-keycloak-mitel-micollab-exploited-2026-12-21.html)
 - Hacker News Frontpage
@@ -82,6 +88,8 @@
   - [RTLBridge: RTL-SDR iPad Driver Now Available on the App Store with V4L Support](https://www.rtl-sdr.com/rtlbridge-rtl-sdr-ipad-driver-now-available-on-the-app-store-with-v4l-support/)
   - [SDRSowa: A Free RTL-SDR Scanner and Decoder App for Android and Web Browsers](https://www.rtl-sdr.com/sdrsowa-a-free-rtl-sdr-scanner-and-decoder-app-for-android-and-web-browsers/)
   - [Testing a 5G Uplink Receiver on an ANTSDR E316 Without Building a Full 5G Network](https://www.rtl-sdr.com/testing-a-5g-uplink-receiver-on-an-antsdr-e316-without-building-a-full-5g-network/)
+- Sec-News 安全文摘
+  - [聊聊我们在探索的 AI For Security](https://govuln.com/news/url/bmA7)
 - Securelist
   - [A structured approach to SIEM operations: from onboarding log sources to detecting incidents](https://securelist.com/structured-approach-to-siem-operations/122372/)
 - simonwillison.net
@@ -103,6 +111,8 @@
   - [Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense](https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/)
 - The Verge
   - [OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry](https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift)
+  - [We’re getting a Halo movie and Warcraft TV series](https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series)
+  - [When we look at AI all we see is ourselves](https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know)
 - Vulners.com RSS Feed
   - [Android Framework DoS](https://vulners.com/bdu_fstec/BDU:2026-20503?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Angie Web Server Buffer Overflow DoS](https://vulners.com/bdu_fstec/BDU:2026-23053?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -495,11 +505,13 @@
   - [XSpider PRO MaxPatrol VM Mobile Resource Consumption DoS](https://vulners.com/bdu_fstec/BDU:2026-16702?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
   - [2026 Was the Year of ‘Too Big to Fire’](https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/)
+  - [Best Smart Chess Boards (2026): Chessnut, Millennium, and More](https://www.wired.com/story/best-smart-chess-boards/)
   - [Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way](https://www.wired.com/story/credit-card-skimmer-attacks-on-e-commerce-are-back-in-a-big-way/)
   - [How to Get the Best AT&T Trade-In Deal](https://www.wired.com/story/best-att-trade-in-deals/)
   - [I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work](https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/)
   - [Klipsch Flexus Core 300 Soundbar Review: Great Bass, Clear Dialog](https://www.wired.com/review/klipsch-flexus-core-300/)
   - [Rich People Can’t Buy Elections Like They Used To](https://www.wired.com/story/expired-tired-wired-elon-musk-political-donations/)
+  - [What’s the Winter Solstice? Celebrations, Science, Livestream](https://www.wired.com/story/winter-solstice/)
   - [Why People Hate Data Centers This Time Around](https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/)
   - [‘Pervert Glasses’ Are Just the Start of the Wearable Surveillance Nightmare](https://www.wired.com/story/expired-tired-wired-smartglasses-ethics/)
 - Zdziarski
