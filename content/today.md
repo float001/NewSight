@@ -2,6 +2,7 @@
 
 - 2Libra
   - [[🎄 圣诞特惠] ZooProxy 免费兑换 + 50% OFF：静态 ISP $0.9/IP 起，动态 $0.46/GB 起](https://2libra.com/post/promotion/bzLWzH3)
+  - [DeepSeek 将首次向普通用户收费，但不是包月，而是按量计费](https://2libra.com/post/ai-trends/aW3t7HM)
   - [LibreMath - K12 开源数学教辅 开源源码放到 github](https://2libra.com/post/open-source-sharing/JpKunsW)
   - [v2 账号终于有了](https://2libra.com/post/small-things/uFcKCHZ)
   - [【体验报告】上海宫宴，值得推荐～ 🪭🪭🪭](https://2libra.com/post/local-life/ytifqN6)
@@ -33,7 +34,10 @@
   - [通缉猫猫头像生成器](https://2libra.com/post/personal-works/89RHAHp)
 - bunnie's blog
   - [Where Have All the (Good) Pull Requests Gone?](https://www.bunniestudios.com/blog/2026/where-have-all-the-good-pull-requests-gone/)
+- Chainalysis Blog
+  - [What Is EIP-7702? Smarter Ethereum Wallets, Explained](https://www.chainalysis.com/blog/eip-7702-account-abstraction-ethereum-eoas/)
 - CoinTelegraph
+  - [Aptos community approves post-quantum signatures with 100% support](https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin slips below $46k after $900M in weekly ETF outflows](https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Coinbase, Kakao Pay partner on Korean won stablecoin business](https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything](https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -41,8 +45,10 @@
   - [Late Ondo founder’s mother wins key ruling in battle for control: Report](https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate](https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Microsoft CEO warns AI risks tipping the scales in favor of hackers](https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M](https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [US Senate confirms four new SEC, CFTC commissioners](https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
+  - [Aptos community approves post-quantum signatures with 100% support](https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards](https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate](https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
@@ -54,6 +60,7 @@
 - Darknet – Hacking Tools, Hacker News & Cyber Security
   - [Nuclei – Template-Based Vulnerability Scanner from ProjectDiscovery](https://www.darknet.org.uk/2026/12/nuclei-template-vulnerability-scanner-projectdiscovery/)
 - darkreading
+  - [America's Cybersecurity Wake-Up Call](https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call)
   - [Hollie Hennessy: OT has no air gap. Here's what leaders must fix](https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix)
   - [Theresa Lanowitz on AI-driven offensive security and cyber resilience](https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience)
 - defend.network
@@ -70,9 +77,12 @@
   - [Apache Traffic Server 修复 39 个漏洞，其中包括两个 CVSS 3.1 评分 10.0 的漏洞](http://0.0.0.0:8080/post/65052)
 - idiallo.com
   - [Write What You Understood, Don't Send a Copy and Paste](https://idiallo.com/byte-size/write-what-you-understood-not-a-copy-and-paste)
+- IEEE Spectrum
+  - [Companies Race to Make Their Cochlear Implants Invisible](https://spectrum.ieee.org/fully-implantable-cochlear-implant-device)
 - infosecurity-magazine.com
   - [ICO Warns of Record Year for Cyber-Related Data Breaches](https://www.infosecurity-magazine.com/news/ico-record-year-cyberrelated-data/)
   - [Japanese Gaming Giant Konami Reveals Theft of Over Eight Million Records](https://www.infosecurity-magazine.com/news/japanese-game-konami-theft-eight/)
+  - [Microsoft Moves Post-Quantum Target to 2027, Citing AI Risks](https://www.infosecurity-magazine.com/news/microsoft-post-quantum-target-2027/)
   - [VulnCheck Flags Sharp Rise in Exploited Bugs, Exceeding CISA Figures](https://www.infosecurity-magazine.com/news/vulncheck-rise-kev-cve-2026-cisa/)
 - it-notes.dragas.net
   - [The NetBSD Underneath: Xen, NVMM and ZFS](https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/)
@@ -80,6 +90,10 @@
   - [Top AI Vendors for SOC Automation](https://kalilinuxtutorials.com/top-ai-vendors-for-soc-automation/)
 - minimaxir.com
   - [Nano Banana 3 can reliably generate images that are not “AI Slop”](https://minimaxir.com/2026/12/nano-banana-3/)
+- MIT Technology Review
+  - [The Download: AI’s hidden methane problem and our hunt for young innovators](https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/)
+- OpenAI Blog
+  - [Introducing OpenAI Voyager](https://openai.com/index/voyager)
 - Recent Commits to cve:main
   - [Update Sun Dec 20 16:13:40 UTC 2026](https://github.com/trickest/cve/commit/ede3b52c0b9b31cdbba3e5fe32219c0f7cfde605)
 - rtl-sdr.com
@@ -109,13 +123,16 @@
   - [Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million](https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245)
   - [Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’](https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236)
   - [Ethereum OG moves $152 million in ETH after six years of dormancy](https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264)
+  - [MoonPay to roll out stablecoin-linked Visa debit cards in January, hires former Kulipa execs](https://www.theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292)
   - [ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ](https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249)
   - [Saylor says cracking Bitcoin keys takes 4 quadrillion years, opposes mandatory post-quantum upgrades](https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273)
   - [South Korea’s Kakao Pay partners with Coinbase on won stablecoin push](https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255)
 - The Decoder
   - [Google admits in deleted post that AI answers are breaking the web's 25-year search contract](https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/)
   - [Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense](https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/)
+  - [OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding](https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/)
 - The Verge
+  - [Instinct is the first AI agent given access to Amazon listings](https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration)
   - [OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry](https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift)
   - [We’re getting a Halo movie and Warcraft TV series](https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series)
   - [When we look at AI all we see is ourselves](https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know)
