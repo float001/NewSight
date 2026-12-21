@@ -1,19 +1,36 @@
 # 今日安全资讯（2026-12-22）
 
+- anildash.com
+  - [How to install an app on your Commodore 64](https://www.anildash.com/2026/10/08/install-an-app-commodore-64/)
+  - [NYC’s venture capitalists need to love themselves](https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/)
 - Ars Technica
   - [We may have spotted a cluster of the Universe's first stars](https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/)
 - CoinTelegraph
+  - [Bitcoin falls toward $45K as Iran vows to break US naval blockade](https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [TAC bridge suffers 3rd security breach of 2026 as token plunges 88%](https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [TAC bridge suffers 3rd security breach of 2026 as token plunges 88%](https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
+- Hacker News Frontpage
+  - [Pi Roam](https://pi.dev/roam)
 - infosecurity-magazine.com
   - [Eurostar Warns Travelers of Scams After Supplier App Incident](https://www.infosecurity-magazine.com/news/eurostar-supplier-app-incident/)
 - TechCrunch
   - [Earendil releases Pi Roam, an open-source agentic operating system](https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/)
   - [OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.](https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/)
+  - [Proton takes on Google Translate with a privacy-focused translation service](https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/)
 - The Block
   - [Arch Network acquires crypto quant trading firm Velox for $35 million in deal valuing Arch at $200 million](https://www.theblock.co/news/deals/2026-12-21-arch-network-acquires-crypto-quant-trading-firm-velox-35-million-deal-valuing-arch-200-million-456339)
   - [Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks](https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325)
+- The Decoder
+  - [AI chatbot companies are blocking independent tests for mental health risks, study finds](https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/)
+  - [New York requires AI developers to disclose what data they train their models on](https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/)
+  - [OpenAI is restricting its new GPT-Ada research model to select "Voyager" partners](https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/)
+  - [OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development](https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/)
+- The Verge
+  - [Coinbase customers’ identity verification data was exposed in a data breach](https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix)
+  - [The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas](https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale)
+- troyhunt.com
+  - [Weekly Update 535: Live From Oslo With Stefán](https://www.troyhunt.com/weekly-update-535/)
 - Vulners.com RSS Feed
   - [CVE-2026-149677 vulnerabilities](https://vulners.com/cgr/CHAINGUARD:CVE-2026-149677?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-154612 Joomla Extension - astroidframe.work - SQL injection in Dynamic Content in Astroid Template Framework extension 3.2.0-3.6.3](https://vulners.com/cvelist/CVELIST:CVE-2026-154612?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -70,4 +87,5 @@
 - 奇客Solidot–传递最新科技情报
   - [darktable 5.8.0 释出](https://www.solidot.org/story?sid=86226)
 - 爱范儿
+  - [OpenAI 的 AI 集体失控了，开始恋爱、结婚、生孩子](https://www.ifanr.com/1703355?utm_source=rss&utm_medium=rss&utm_campaign)
   - [深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上](https://www.ifanr.com/1703327?utm_source=rss&utm_medium=rss&utm_campaign)
