@@ -25,6 +25,7 @@
   - [Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate](https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Microsoft CEO warns AI risks tipping the scales in favor of hackers](https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
+  - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate](https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Microsoft CEO warns AI risks tipping the scales in favor of hackers](https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - daringfireball.net
@@ -50,9 +51,11 @@
 - rtl-sdr.com
   - [Digital Radio Monitor: Record and Transcribe Multiple DMR, P25 and NXDN Channels with One RTL-SDR](https://www.rtl-sdr.com/digital-radio-monitor-record-and-transcribe-multiple-dmr-p25-and-nxdn-channels-with-one-rtl-sdr/)
   - [ESP32-C5 Kismet Interface: Feed RTL-SDR and ESP32 Captures into Kismet from an Android Phone](https://www.rtl-sdr.com/esp32-c5-kismet-interface-feed-rtl-sdr-and-esp32-captures-into-kismet-from-an-android-phone/)
+  - [Hesperos DX: An Unattended Band Scanner and Satellite Recorder for the Raspberry Pi and RTL-SDR](https://www.rtl-sdr.com/hesperos-dx-an-unattended-band-scanner-and-satellite-recorder-for-the-raspberry-pi-and-rtl-sdr/)
   - [KScope: A Browser-Based Spectrum Analyzer and Scanner for Quansheng UV-K1 and UV-K5 V3 Radios](https://www.rtl-sdr.com/kscope-a-browser-based-spectrum-analyzer-and-scanner-for-quansheng-uv-k1-and-uv-k5-v3-radios/)
   - [NoModem: Running a Full LTE Stack on an ESP32-S3’s Wi-Fi Radio with No Modem Chip or SIM Card](https://www.rtl-sdr.com/nomodem-running-a-full-lte-stack-on-an-esp32-s3s-wi-fi-radio-with-no-modem-chip-or-sim-card/)
   - [RTLBridge: RTL-SDR iPad Driver Now Available on the App Store with V4L Support](https://www.rtl-sdr.com/rtlbridge-rtl-sdr-ipad-driver-now-available-on-the-app-store-with-v4l-support/)
+  - [SDRSowa: A Free RTL-SDR Scanner and Decoder App for Android and Web Browsers](https://www.rtl-sdr.com/sdrsowa-a-free-rtl-sdr-scanner-and-decoder-app-for-android-and-web-browsers/)
   - [Testing a 5G Uplink Receiver on an ANTSDR E316 Without Building a Full 5G Network](https://www.rtl-sdr.com/testing-a-5g-uplink-receiver-on-an-antsdr-e316-without-building-a-full-5g-network/)
 - simonwillison.net
   - [The <datasette-lite> Web Component (Datasette Advent Day 20)](https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/)
