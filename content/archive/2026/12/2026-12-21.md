@@ -8,6 +8,7 @@
   - [【💰】2026-二站盛典之【2Libra 新锐榜 2026】](https://2libra.com/post/forum-function/4IUMPOX)
   - [【💰】orca 使用](https://2libra.com/post/ai-programming/wIl2ua3)
   - [【💰】元旦去哪玩](https://2libra.com/post/festival-things/xXLcgxp)
+  - [【💰】我来试试这个等级丰碑效果如何](https://2libra.com/post/forum-function/1w67y67)
   - [【💰】离开多日，甚是想念](https://2libra.com/post/slacking-off/cs6Pp7q)
   - [使用 rust 开发的极致压缩解压软件（HyperZip）](https://2libra.com/post/open-source-sharing/1HO8r2m)
   - [借用了隔壁站的题词发给 Astra，感觉要泪目了。。。](https://2libra.com/post/ai-emotion-guard/f2cJ2dV)
@@ -58,6 +59,7 @@
 - idiallo.com
   - [Write What You Understood, Don't Send a Copy and Paste](https://idiallo.com/byte-size/write-what-you-understood-not-a-copy-and-paste)
 - infosecurity-magazine.com
+  - [ICO Warns of Record Year for Cyber-Related Data Breaches](https://www.infosecurity-magazine.com/news/ico-record-year-cyberrelated-data/)
   - [VulnCheck Flags Sharp Rise in Exploited Bugs, Exceeding CISA Figures](https://www.infosecurity-magazine.com/news/vulncheck-rise-kev-cve-2026-cisa/)
 - it-notes.dragas.net
   - [The NetBSD Underneath: Xen, NVMM and ZFS](https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/)
@@ -76,6 +78,8 @@
   - [RTLBridge: RTL-SDR iPad Driver Now Available on the App Store with V4L Support](https://www.rtl-sdr.com/rtlbridge-rtl-sdr-ipad-driver-now-available-on-the-app-store-with-v4l-support/)
   - [SDRSowa: A Free RTL-SDR Scanner and Decoder App for Android and Web Browsers](https://www.rtl-sdr.com/sdrsowa-a-free-rtl-sdr-scanner-and-decoder-app-for-android-and-web-browsers/)
   - [Testing a 5G Uplink Receiver on an ANTSDR E316 Without Building a Full 5G Network](https://www.rtl-sdr.com/testing-a-5g-uplink-receiver-on-an-antsdr-e316-without-building-a-full-5g-network/)
+- Securelist
+  - [A structured approach to SIEM operations: from onboarding log sources to detecting incidents](https://securelist.com/structured-approach-to-siem-operations/122372/)
 - simonwillison.net
   - [The <datasette-lite> Web Component (Datasette Advent Day 20)](https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/)
 - TechCrunch
@@ -457,6 +461,8 @@
   - [黄河几字大弯](https://dyrnq.com/%e9%bb%84%e6%b2%b3%e5%87%a0%e5%ad%97%e5%a4%a7%e5%bc%af/)
 - 奇客Solidot–传递最新科技情报
   - [MIT 研究显示能从太空监视 AI 数据中心的污染排放](https://www.solidot.org/story?sid=86218)
+  - [中国向 WHO 通报中东呼吸综合征病例](https://www.solidot.org/story?sid=86220)
+  - [逾 74 万唐吉诃德客户信息泄漏](https://www.solidot.org/story?sid=86219)
 - 爱范儿
   - [5000 万新手机将装上「二手内存」，但你先别慌](https://www.ifanr.com/1702947?utm_source=rss&utm_medium=rss&utm_campaign)
   - [vivo S70 上手：挂上氙气闪光灯，它想做一台当代「拍立得」](https://www.ifanr.com/1702793?utm_source=rss&utm_medium=rss&utm_campaign)
