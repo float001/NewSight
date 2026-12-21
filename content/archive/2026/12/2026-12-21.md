@@ -3,6 +3,7 @@
 - 2Libra
   - [[🎄 圣诞特惠] ZooProxy 免费兑换 + 50% OFF：静态 ISP $0.9/IP 起，动态 $0.46/GB 起](https://2libra.com/post/promotion/bzLWzH3)
   - [DeepSeek 将首次向普通用户收费，但不是包月，而是按量计费](https://2libra.com/post/ai-trends/aW3t7HM)
+  - [Keycloak 的一个严重漏洞已被利用来劫持账户](https://2libra.com/post/network-security/-i5wYlT)
   - [LibreMath - K12 开源数学教辅 开源源码放到 github](https://2libra.com/post/open-source-sharing/JpKunsW)
   - [v2 账号终于有了](https://2libra.com/post/small-things/uFcKCHZ)
   - [【体验报告】上海宫宴，值得推荐～ 🪭🪭🪭](https://2libra.com/post/local-life/ytifqN6)
@@ -32,6 +33,8 @@
   - [终于把一直想做东西做出来了！SuperNGP。能够管理多个 NGINX 的面板。](https://2libra.com/post/personal-works/cL_rO4x)
   - [蚂蚁集团官方 AI 中转站，注册送三千积分，国产全模型](https://2libra.com/post/ai-gateway/tpBgVjj)
   - [通缉猫猫头像生成器](https://2libra.com/post/personal-works/89RHAHp)
+- Ars Technica
+  - [New heart disease guidelines change how doctors calculate risk—and how you can lower it](https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/)
 - bunnie's blog
   - [Where Have All the (Good) Pull Requests Gone?](https://www.bunniestudios.com/blog/2026/where-have-all-the-good-pull-requests-gone/)
 - Chainalysis Blog
@@ -78,8 +81,10 @@
 - idiallo.com
   - [Write What You Understood, Don't Send a Copy and Paste](https://idiallo.com/byte-size/write-what-you-understood-not-a-copy-and-paste)
 - IEEE Spectrum
+  - [China’s Memory-Chip Makers Will Take on the World in 2027](https://spectrum.ieee.org/chinese-memory-industry)
   - [Companies Race to Make Their Cochlear Implants Invisible](https://spectrum.ieee.org/fully-implantable-cochlear-implant-device)
 - infosecurity-magazine.com
+  - [Fake IT Support Call Precedes Mass SharePoint Download](https://www.infosecurity-magazine.com/news/ontinue-teams-vishing-sharepoint/)
   - [ICO Warns of Record Year for Cyber-Related Data Breaches](https://www.infosecurity-magazine.com/news/ico-record-year-cyberrelated-data/)
   - [Japanese Gaming Giant Konami Reveals Theft of Over Eight Million Records](https://www.infosecurity-magazine.com/news/japanese-game-konami-theft-eight/)
   - [Microsoft Moves Post-Quantum Target to 2027, Citing AI Risks](https://www.infosecurity-magazine.com/news/microsoft-post-quantum-target-2027/)
@@ -115,9 +120,12 @@
   - [The <datasette-lite> Web Component (Datasette Advent Day 20)](https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/)
 - TechCrunch
   - [a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld](https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/)
+  - [AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/)
   - [In India, astrology apps have overtaken dating apps, with a boost from AI](https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/)
+  - [OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots](https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)
   - [The underrated pleasures of an internet radio](https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/)
   - [Timothée Chalamet closes SNL with a plea for AI guardrails](https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/)
+  - [US states secure $59M from AT&T after dual breaches exposed millions of customers’ data](https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/)
   - [‘Dune’ director says ‘there’s no AI in the film’](https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/)
 - The Block
   - [Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million](https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245)
@@ -127,6 +135,7 @@
   - [ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ](https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249)
   - [Saylor says cracking Bitcoin keys takes 4 quadrillion years, opposes mandatory post-quantum upgrades](https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273)
   - [South Korea’s Kakao Pay partners with Coinbase on won stablecoin push](https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255)
+  - [Tom Lee’s Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying](https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310)
 - The Decoder
   - [Google admits in deleted post that AI answers are breaking the web's 25-year search contract](https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/)
   - [Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense](https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/)
@@ -137,6 +146,7 @@
   - [We’re getting a Halo movie and Warcraft TV series](https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series)
   - [When we look at AI all we see is ourselves](https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know)
 - Vulners.com RSS Feed
+  - [**GPAC MP4Box Use-After-Free DoS**](https://vulners.com/bdu_fstec/BDU:2026-17379?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Android Framework DoS](https://vulners.com/bdu_fstec/BDU:2026-20503?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Angie Web Server Buffer Overflow DoS](https://vulners.com/bdu_fstec/BDU:2026-23053?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Apache OFBiz RCE Exploit Script](https://vulners.com/sploithound/4E66D908-6919-5E66-B398-665634FA1C63?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -198,6 +208,7 @@
   - [CVE-2026-133932 Open Redirect in ResourceSpace CMS](https://vulners.com/cvelist/CVELIST:CVE-2026-133932?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-133933 Authentication Bypass in ResourceSpace CMS](https://vulners.com/cve/CVE-2026-133933?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-133933 Authentication Bypass in ResourceSpace CMS](https://vulners.com/cvelist/CVELIST:CVE-2026-133933?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-134742 Apache Roller: Stored cross-site scripting in the rich-text editor through entry content and media file names](https://vulners.com/cvelist/CVELIST:CVE-2026-134742?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-137790 Lack of bruteforce protection in ResourceSpace CMS](https://vulners.com/cve/CVE-2026-137790?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-137790 Lack of bruteforce protection in ResourceSpace CMS](https://vulners.com/cvelist/CVELIST:CVE-2026-137790?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138455](https://vulners.com/circl/CIRCL:CVE-2026-138455?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -494,6 +505,10 @@
   - [GHSA-F65J-M4C2-F5WP](https://vulners.com/circl/CIRCL:GHSA-F65J-M4C2-F5WP?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [GHSA-M74C-JHG9-9FHV](https://vulners.com/circl/CIRCL:GHSA-M74C-JHG9-9FHV?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [GHSA-V723-V5XG-MFW4](https://vulners.com/circl/CIRCL:GHSA-V723-V5XG-MFW4?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [GPAC MP4Box Stack Buffer Overflow](https://vulners.com/bdu_fstec/BDU:2026-17376?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [GPAC MP4Box Use-After-Free](https://vulners.com/bdu_fstec/BDU:2026-17377?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [GPAC MP4Box Use-After-Free DoS](https://vulners.com/bdu_fstec/BDU:2026-17380?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [GPAC MP4Box Use-After-Free DoS](https://vulners.com/bdu_fstec/BDU:2026-19152?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [GPU font rasterizer exploit toolkit with TrueType bytecode payload generation](https://vulners.com/sploithound/8BF6B2F4-FEB7-5AC8-863F-E44CCB6CC274?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Gramax document management tool Cryptographic Key Bypass](https://vulners.com/bdu_fstec/BDU:2026-16556?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [HostCMS Path Traversal](https://vulners.com/bdu_fstec/BDU:2026-16557?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -593,8 +608,11 @@
   - [南宋“平章”双雄](https://dyrnq.com/%e5%8d%97%e5%ae%8b%e5%b9%b3%e7%ab%a0%e5%8f%8c%e9%9b%84/)
   - [黄河几字大弯](https://dyrnq.com/%e9%bb%84%e6%b2%b3%e5%87%a0%e5%ad%97%e5%a4%a7%e5%bc%af/)
 - 奇客Solidot–传递最新科技情报
+  - [AI 辅助论文中的引用错误在 2026 年显著减少](https://www.solidot.org/story?sid=86224)
+  - [Meta 将监视 Muse 用户的会话](https://www.solidot.org/story?sid=86223)
   - [MIT 研究显示能从太空监视 AI 数据中心的污染排放](https://www.solidot.org/story?sid=86218)
   - [中国向 WHO 通报中东呼吸综合征病例](https://www.solidot.org/story?sid=86220)
+  - [为解决网络攻击风险孟加拉国众多银行暂停服务](https://www.solidot.org/story?sid=86222)
   - [因假求职面试导致 Linux 开发机器遭到入侵 1Password 宣布将移除内部 Linux 设备](https://www.solidot.org/story?sid=86221)
   - [逾 74 万唐吉诃德客户信息泄漏](https://www.solidot.org/story?sid=86219)
 - 爱范儿
@@ -603,3 +621,5 @@
   - [全球最大影子图书馆倒下了，互联网「大海贼时代」正在落幕](https://www.ifanr.com/1702827?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜Claude将拦截大模型预训练研究/OpenAI宣称证出千禧年难题/《沙丘3》取消中国首映礼](https://www.ifanr.com/1702764?utm_source=rss&utm_medium=rss&utm_campaign)
   - [让 GPT-6.3 复刻《红楼梦》，我们看清了大语言模型的能力边界](https://www.ifanr.com/1703201?utm_source=rss&utm_medium=rss&utm_campaign)
+- 黑海洋
+  - [AI 指挥 AI：让 WorkBuddy 给 DSH 派单干活](https://blog.upx8.com/AI-AI-MCP-WorkBuddy-DSH)
