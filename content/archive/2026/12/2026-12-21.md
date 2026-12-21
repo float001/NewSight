@@ -20,6 +20,7 @@
   - [支付宝又发红包了](https://2libra.com/post/deal-hunter/blxiLbP)
   - [真冷呀！今天你们迟到了吗](https://2libra.com/post/small-things/W8mjZvy)
   - [终于把一直想做东西做出来了！SuperNGP。能够管理多个 NGINX 的面板。](https://2libra.com/post/personal-works/cL_rO4x)
+  - [通缉猫猫头像生成器](https://2libra.com/post/personal-works/89RHAHp)
 - CoinTelegraph
   - [Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything](https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate](https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -44,6 +45,8 @@
   - [Moral Deskilling: How AI Weakens the People Who Decide](https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide)
   - [Multiple Bangladeshi banks suspend digital services to address cyberattack risks](https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661)
   - [Rozz Games quits the game industry after someone used ChatGPT to clone his game](https://twitter.com/IndieGameJoe/status/2134655237818294442)
+- HackerNews
+  - [Apache Traffic Server 修复 39 个漏洞，其中包括两个 CVSS 3.1 评分 10.0 的漏洞](http://0.0.0.0:8080/post/65052)
 - idiallo.com
   - [Write What You Understood, Don't Send a Copy and Paste](https://idiallo.com/byte-size/write-what-you-understood-not-a-copy-and-paste)
 - Kali Linux Tutorials
@@ -390,6 +393,7 @@
   - [南宋“平章”双雄](https://dyrnq.com/%e5%8d%97%e5%ae%8b%e5%b9%b3%e7%ab%a0%e5%8f%8c%e9%9b%84/)
   - [黄河几字大弯](https://dyrnq.com/%e9%bb%84%e6%b2%b3%e5%87%a0%e5%ad%97%e5%a4%a7%e5%bc%af/)
 - 爱范儿
+  - [5000 万新手机将装上「二手内存」，但你先别慌](https://www.ifanr.com/1702947?utm_source=rss&utm_medium=rss&utm_campaign)
   - [vivo S70 上手：挂上氙气闪光灯，它想做一台当代「拍立得」](https://www.ifanr.com/1702793?utm_source=rss&utm_medium=rss&utm_campaign)
   - [全球最大影子图书馆倒下了，互联网「大海贼时代」正在落幕](https://www.ifanr.com/1702827?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜Claude将拦截大模型预训练研究/OpenAI宣称证出千禧年难题/《沙丘3》取消中国首映礼](https://www.ifanr.com/1702764?utm_source=rss&utm_medium=rss&utm_campaign)
