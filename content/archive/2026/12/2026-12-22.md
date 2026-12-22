@@ -16,6 +16,7 @@
   - [【💰】有哪位在用 command code 嘛，你们那个 10 美元的套餐够嘛？](https://2libra.com/post/ai-programming/XlZSU6u)
   - [【💰】求梯子推荐](https://2libra.com/post/networking/hlGVtU1)
   - [一个人住，冬至会认真过吗](https://2libra.com/post/personal-life/JBJqG6z)
+  - [上班——当一切都被固定下来的时候，时间过的好快，我并不想要这样](https://2libra.com/post/workplace-stories/a08obZZ)
   - [书接上回-关于请假的这件小事](https://2libra.com/post/office-life/6O8IXmH)
   - [今日运势](https://2libra.com/post/forum-function/shXJoAn)
   - [免费羊毛 蚂蚁的 token 阿里旗下的全模型可用包括 deepseek M4](https://2libra.com/post/deal-hunter/TRKgEEu)
@@ -29,6 +30,8 @@
   - [有适合上班时候的 TG 群吗](https://2libra.com/post/recommendations/IP3C4hG)
   - [测试你的灵魂属于哪一国的美食](https://2libra.com/post/sharing-discoveries/3fVoeqR)
   - [确定了，离职就在平安夜那天](https://2libra.com/post/job-hunting/Sc5ritV)
+- 404 Media
+  - [Please Stop Talking to Me with AI](https://www.404media.co/please-stop-talking-to-me-with-ai/)
 - anildash.com
   - [How to install an app on your Commodore 64](https://www.anildash.com/2026/10/08/install-an-app-commodore-64/)
   - [NYC’s venture capitalists need to love themselves](https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/)
@@ -58,6 +61,7 @@
   - [JPMorgan extends blockchain deposit services to Japanese lenders](https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Russia passes bill with up to 5 years in prison for illegal crypto mining](https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin](https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Stacks moves up post-quantum upgrade target to Q1 2027](https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [TAC bridge suffers 3rd security breach of 2026 as token plunges 88%](https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [US Congress passes bill to ban prediction market bets on war, death](https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
@@ -66,6 +70,7 @@
   - [Bitcoin wallet provider Casa warns of phishing after customer data breach](https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Bitcoin’s quantum dilemma could split the network in two, Shaulov says](https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
+  - [Stacks moves up post-quantum upgrade target to Q1 2027](https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [TAC bridge suffers 3rd security breach of 2026 as token plunges 88%](https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - daringfireball.net
   - [[Sponsor] Queue: Your New Contacts App](https://queue.community/?ref=df-post)
@@ -73,6 +78,8 @@
   - [What happened to Maxtor hard drives](https://dfarq.homeip.net/what-happened-to-maxtor-hard-drives/?utm_source=rss&utm_medium=rss&utm_campaign=what-happened-to-maxtor-hard-drives)
 - Emergent Minds | paddo.dev
   - [Same Answers, Half the Wait: Gemini Helium vs 3.8 Flash in Production](https://paddo.dev/blog/gemini-helium/)
+- Google DeepMind Blog
+  - [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)
 - GuidePoint Security
   - [Agentic Offensive Frameworks: What Security Teams Can Do Today](https://www.guidepointsecurity.com/blog/agentic-offensive-frameworks/)
   - [People on the Loop: Defending in the Age of Offensive AI](https://www.guidepointsecurity.com/blog/people-on-the-loop-offensive-ai/)
@@ -85,6 +92,7 @@
   - [Claude sabotaged latest Strata 0.2.35 release](https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235)
   - [Cwaude's Constitution](https://anthwopic.com/constitution-2026)
   - [I'm canceling my Anthropic Max subscription](https://news.ycombinator.com/item?id=51002983)
+  - [Linux on Apple Silicon M1-M6](https://aurorasilicon.org/)
   - [Lost John le Carré novella featuring George Smiley discovered in Oxford](https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford)
   - [Nvidia and SpaceXSI Join the Frontier Model Forum – Frontier Model Forum](https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/)
   - [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
@@ -106,6 +114,7 @@
 - infosecurity-magazine.com
   - [Eurostar Warns Travelers of Scams After Supplier App Incident](https://www.infosecurity-magazine.com/news/eurostar-supplier-app-incident/)
   - [ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw](https://www.infosecurity-magazine.com/news/ico-reprimands-hmrc-sixyearold/)
+  - [Thousands of Fake AI Agent Skills Push Windows Infostealer](https://www.infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills/)
 - johndcook.com
   - [Post-quantum digital signatures](https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/)
 - Kali Linux Tutorials
@@ -113,7 +122,10 @@
 - krebsonsecurity.com
   - [Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge](https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/)
 - MIT Technology Review
+  - [The Download: The year’s worst tech and biology’s AI reckoning](https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/)
   - [Why biologists sense an AI reckoning ahead](https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/)
+- PortSwigger Research
+  - [XSS golfing with AI](https://portswigger.net/research/xss-golfing-with-ai)
 - rtl-sdr.com
   - [Detecting the Geminids Meteor Shower with an Indoor Dipole, RTL-SDR and the GRAVES Radar](https://www.rtl-sdr.com/detecting-the-geminids-meteor-shower-with-an-indoor-dipole-rtl-sdr-and-the-graves-radar/)
   - [Midnight SDR: A Free Windows Receiver Program for Shortwave Listeners with Built-In Decoders](https://www.rtl-sdr.com/midnight-sdr-a-free-windows-receiver-program-for-shortwave-listeners-with-built-in-decoders/)
@@ -134,6 +146,7 @@
   - [Anthropic releases new Sonnet and Opus models with enhanced 3D skills](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/)
   - [Earendil releases Pi Roam, an open-source agentic operating system](https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/)
   - [Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/)
+  - [Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed](https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/)
   - [Less diligence, smaller stakes — how VC has changed in the last decade](https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/)
   - [Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it](https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/)
   - [OpenAI is loosening restrictions on its models for cybersecurity pros](https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/)
@@ -164,6 +177,7 @@
   - [Anthropic debuts new models with controversial restrictions on AI research](https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions)
   - [Coinbase customers’ identity verification data was exposed in a data breach](https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix)
   - [Congress approves warrantless surveillance — but swears change is coming](https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed)
+  - [Google admits AI search is making ‘far fewer people’ visit websites](https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites)
   - [Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards](https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1)
   - [Meta Muses can now talk to each other](https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces)
   - [The Arc browser is dead. It’s also everywhere](https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy)
