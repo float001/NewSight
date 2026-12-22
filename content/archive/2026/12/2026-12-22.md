@@ -11,6 +11,7 @@
   - [【💰】【2Libra 新锐榜 2026】金奖答谢贴，500+500/50% 概率](https://2libra.com/post/forum-function/SuFemb2)
   - [【💰】冬至概率拉满散个金币](https://2libra.com/post/festival-things/aLL6pGw)
   - [【💰】感谢 2 友们为 StarDots 测试 MCP 功能](https://2libra.com/post/promotion/iDHHqhy)
+  - [【💰】有哪位在用 command code 嘛，你们那个 10 美元的套餐够嘛？](https://2libra.com/post/ai-programming/XlZSU6u)
   - [【💰】求梯子推荐](https://2libra.com/post/networking/hlGVtU1)
   - [一个人住，冬至会认真过吗](https://2libra.com/post/personal-life/JBJqG6z)
   - [书接上回-关于请假的这件小事](https://2libra.com/post/office-life/6O8IXmH)
@@ -21,6 +22,7 @@
   - [小宇宙年度总结来了，推荐下你的年度播客吧](https://2libra.com/post/music-sharing/QihQz9o)
   - [换了新键盘，就迫不及待分享给大家](https://2libra.com/post/computers-accessories/NUiRbg7)
   - [是通知有 bug 还是幸运值会掉啊](https://2libra.com/post/community/V8u8szC)
+  - [有适合上班时候的 TG 群吗](https://2libra.com/post/recommendations/IP3C4hG)
   - [测试你的灵魂属于哪一国的美食](https://2libra.com/post/sharing-discoveries/3fVoeqR)
 - anildash.com
   - [How to install an app on your Commodore 64](https://www.anildash.com/2026/10/08/install-an-app-commodore-64/)
@@ -62,9 +64,11 @@
   - [Agentic Offensive Frameworks: What Security Teams Can Do Today](https://www.guidepointsecurity.com/blog/agentic-offensive-frameworks/)
 - Hacker News Frontpage
   - [An Update from the GameMaker Team](https://gamemaker.io/en/blog/gamemaker-team-update)
+  - [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896)
   - [Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf)
   - [Claude sabotaged latest Strata 0.2.35 release](https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235)
   - [Cwaude's Constitution](https://anthwopic.com/constitution-2026)
+  - [I'm canceling my Anthropic Max subscription](https://news.ycombinator.com/item?id=51002983)
   - [Lost John le Carré novella featuring George Smiley discovered in Oxford](https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford)
   - [Nvidia and SpaceXSI Join the Frontier Model Forum – Frontier Model Forum](https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/)
   - [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
@@ -76,6 +80,8 @@
   - [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html)
 - HackerNews
   - [欧洲铁路运营商 Eurostar 披露数据泄露事件](http://0.0.0.0:8080/post/65060)
+- idiallo.com
+  - [What's that file on your computer?](https://idiallo.com/blog/whats-that-file-on-your-computer)
 - IEEE Spectrum
   - [IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs](https://spectrum.ieee.org/career)
 - infosecurity-magazine.com
@@ -111,6 +117,7 @@
   - [This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory](https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/)
 - The Block
   - [Arch Network acquires crypto quant trading firm Velox for $35 million in deal valuing Arch at $200 million](https://www.theblock.co/news/deals/2026-12-21-arch-network-acquires-crypto-quant-trading-firm-velox-35-million-deal-valuing-arch-200-million-456339)
+  - [BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger](https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490)
   - [DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme](https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459)
   - [Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks](https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325)
   - [House passes bill banning prediction market bets on war and death, sending it to Trump’s desk](https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425)
@@ -543,6 +550,7 @@
   - [广西的黔江和重庆黔江区](https://dyrnq.com/%e5%b9%bf%e8%a5%bf%e7%9a%84%e9%bb%94%e6%b1%9f%e5%92%8c%e9%87%8d%e5%ba%86%e9%bb%94%e6%b1%9f%e5%8c%ba/)
 - 奇客Solidot–传递最新科技情报
   - [darktable 5.8.0 释出](https://www.solidot.org/story?sid=86226)
+  - [Meta 被控上传了 82 TiB 安娜的档案盗版书库](https://www.solidot.org/story?sid=86230)
 - 爱范儿
   - [AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大](https://www.ifanr.com/1703472?utm_source=rss&utm_medium=rss&utm_campaign)
   - [Claude 5.6 深夜登场：能力越来越强，禁区越来越多](https://www.ifanr.com/1703387?utm_source=rss&utm_medium=rss&utm_campaign)
