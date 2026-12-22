@@ -36,6 +36,7 @@
   - [How to install an app on your Commodore 64](https://www.anildash.com/2026/10/08/install-an-app-commodore-64/)
   - [NYC’s venture capitalists need to love themselves](https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/)
 - Ars Technica
+  - ["Pervert glasses" are just the start of the wearable surveillance nightmare](https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/)
   - [Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie](https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/)
   - [Democrats want to expose terms of shady Trump deals buying stakes in tech firms](https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/)
   - [EFF's new browser extension strips Google and Bing down to Just the Links](https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/)
@@ -112,6 +113,7 @@
 - IEEE Spectrum
   - [IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs](https://spectrum.ieee.org/career)
 - infosecurity-magazine.com
+  - [Card Skimmer Hides Stolen Data in WebRTC Channels, Evading Logs](https://www.infosecurity-magazine.com/news/jscrambler-webrtc-card-skimmer/)
   - [Eurostar Warns Travelers of Scams After Supplier App Incident](https://www.infosecurity-magazine.com/news/eurostar-supplier-app-incident/)
   - [ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw](https://www.infosecurity-magazine.com/news/ico-reprimands-hmrc-sixyearold/)
   - [Thousands of Fake AI Agent Skills Push Windows Infostealer](https://www.infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills/)
@@ -144,6 +146,7 @@
 - TechCrunch
   - [Another AI employee leaves Google over frontier pacing concerns](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/)
   - [Anthropic releases new Sonnet and Opus models with enhanced 3D skills](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/)
+  - [Are we in the middle of the next crypto war?](https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/)
   - [Earendil releases Pi Roam, an open-source agentic operating system](https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/)
   - [Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/)
   - [Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed](https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/)
@@ -163,10 +166,13 @@
   - [Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more](https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446)
 - The Decoder
   - [AI chatbot companies are blocking independent tests for mental health risks, study finds](https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/)
+  - [Amazon opens its product catalog to AI assistant Instinct](https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/)
+  - [Anthropic filters out select training data that could turn Claude against the company](https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/)
   - [Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning](https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/)
   - [Around 9,100 malicious skills trick AI agents into installing malware](https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/)
   - [Claude Code creator Boris Cherny says the "software singularity" has arrived](https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/)
   - [How to prompt Claude Opus 5.6 according to Anthropic's new guide](https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/)
+  - [Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens](https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/)
   - [New York requires AI developers to disclose what data they train their models on](https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/)
   - [OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models](https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/)
   - [OpenAI is restricting its new GPT-Ada research model to select "Voyager" partners](https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/)
@@ -175,6 +181,7 @@
   - [Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans](https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/)
 - The Verge
   - [Anthropic debuts new models with controversial restrictions on AI research](https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions)
+  - [Cheap stuff that doesn’t suck, take 4](https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers)
   - [Coinbase customers’ identity verification data was exposed in a data breach](https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix)
   - [Congress approves warrantless surveillance — but swears change is coming](https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed)
   - [Google admits AI search is making ‘far fewer people’ visit websites](https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites)
@@ -185,6 +192,8 @@
   - [The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored](https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended)
   - [The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas](https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale)
   - [The smart home in 2026 was all talk](https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk)
+- Threatninja.net
+  - [IIS2BLEED (CVE-2026-145705) Vulnerability Analysis and SOC Detection Report](https://threatninja.net/iis2bleed-cve-2026-145705-vulnerability-analysis-and-soc-detection-report/)
 - troyhunt.com
   - [Weekly Update 535: Live From Oslo With Stefán](https://www.troyhunt.com/weekly-update-535/)
 - Vulnerabilities and Threat Research – Qualys Security Blog
@@ -361,6 +370,7 @@
   - [CVE-2026-152584](https://vulners.com/nvd/NVD:CVE-2026-152584?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-152586](https://vulners.com/nvd/NVD:CVE-2026-152586?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-152738](https://vulners.com/nvd/NVD:CVE-2026-152738?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-152878](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-152878?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-154612 Joomla Extension - astroidframe.work - SQL injection in Dynamic Content in Astroid Template Framework extension 3.2.0-3.6.3](https://vulners.com/cvelist/CVELIST:CVE-2026-154612?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-154643 Joomla Extension - astroidframe.work - Math captcha bypass in Form Builder and Astroid Captcha plugin in Astroid Template Framework extension 3.1.9-3.6.3](https://vulners.com/cvelist/CVELIST:CVE-2026-154643?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-154646 Joomla Extension - astroidframe.work - Reflected XSS in the body class in Astroid Template Framework extension 2.0.0-3.6.3](https://vulners.com/cvelist/CVELIST:CVE-2026-154646?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -644,6 +654,7 @@
   - [GPAC MP4Box Use-After-Free DoS](https://vulners.com/bdu_fstec/BDU:2026-17380?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [GPAC MP4Box Use-After-Free DoS](https://vulners.com/bdu_fstec/BDU:2026-19152?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Guitar Center Data Breach Exposes Financial Information of 4.4 Million People](https://vulners.com/hackread/HACKREAD:B679D60C4505735AC76DF9C9F36517CA?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials](https://vulners.com/thn/THN:F13510DD1D73CF5527DB5640A144C29D?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [How to Buy Crypto Safely Online: A Security Checklist for First-Time Buyers](https://vulners.com/hackread/HACKREAD:77BC666EC1CBBF6D285026DB2153D65D?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Important: Red Hat Security Advisory: kernel security update](https://vulners.com/redhat/RHSA-2026:121454?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Important: Red Hat Security Advisory: tigervnc security update](https://vulners.com/redhat/RHSA-2026:121336?utm_source=rss&utm_medium=rss&utm_campaign=rss)
