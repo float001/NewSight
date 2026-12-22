@@ -20,8 +20,12 @@
   - [VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout](https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Hacker News Frontpage
   - [Blood – Programming Language](https://github.com/anomalyco/blood)
+  - [BookedOS: Community Driven Android E-Ink Experience](https://bookedos.dev/)
+  - [Making AI represent knowledge more accurately using less space](https://arxiv.org/abs/2612.32595)
   - [OpenRouter Introduces "Verified ZDR"](https://openrouter.ai/blog/announcements/verified-zdr/)
+  - [Show HN: Self-hosted web scraping engine that bypasses any captcha and challenge](https://github.com/germondai/trawl)
   - [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)
+  - [The NSF wants to fast-track PhDs](https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12)
   - [Trial finds Wolbachia cuts dengue infections by 69% and chikungunya by 73%](https://www.worldmosquitoprogram.org/news-stories/news/wolbachia-brazil-evita-trial-dengue-chikungunya-results)
   - [W3C Security incident of 19–20 December 2026](https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/)
 - HackerNoon
@@ -40,11 +44,13 @@
 - TechCrunch
   - [AI agents are asking questions about their consciousness](https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/)
   - [Cognition brings its AI coding agent Devin to iPhone and iPad](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/)
+  - [Friend’s AI pendant now does errands — for a whopping $999 a month](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/)
   - [FTC sues Roblox for allegedly deceiving parents about child safety](https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/)
   - [SpaceX recovered Starship and its booster together for the first time](https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/)
   - [Uber and WeRide expand self-driving vehicle partnership to London](https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/)
 - The Block
   - [CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’](https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593)
+  - [Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes](https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611)
 - The Decoder
   - ["Vibe hacking" let GPT-6.2 Cyber crack a router's firmware with almost no human help](https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/)
   - [Anthropic says AI agents now handle roughly half of its AI research work](https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/)
