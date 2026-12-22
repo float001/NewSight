@@ -53,6 +53,7 @@
   - [Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume](https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [JPMorgan extends blockchain deposit services to Japanese lenders](https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin](https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [TAC bridge suffers 3rd security breach of 2026 as token plunges 88%](https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [US Congress passes bill to ban prediction market bets on war, death](https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
@@ -63,6 +64,8 @@
   - [TAC bridge suffers 3rd security breach of 2026 as token plunges 88%](https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - daringfireball.net
   - [[Sponsor] Queue: Your New Contacts App](https://queue.community/?ref=df-post)
+- dfarq.homeip.net
+  - [What happened to Maxtor hard drives](https://dfarq.homeip.net/what-happened-to-maxtor-hard-drives/?utm_source=rss&utm_medium=rss&utm_campaign=what-happened-to-maxtor-hard-drives)
 - Emergent Minds | paddo.dev
   - [Same Answers, Half the Wait: Gemini Helium vs 3.8 Flash in Production](https://paddo.dev/blog/gemini-helium/)
 - GuidePoint Security
@@ -138,6 +141,7 @@
   - [Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning](https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/)
   - [Around 9,100 malicious skills trick AI agents into installing malware](https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/)
   - [Claude Code creator Boris Cherny says the "software singularity" has arrived](https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/)
+  - [How to prompt Claude Opus 5.6 according to Anthropic's new guide](https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/)
   - [New York requires AI developers to disclose what data they train their models on](https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/)
   - [OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models](https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/)
   - [OpenAI is restricting its new GPT-Ada research model to select "Voyager" partners](https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/)
@@ -152,6 +156,7 @@
   - [Meta Muses can now talk to each other](https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces)
   - [The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored](https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended)
   - [The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas](https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale)
+  - [The smart home in 2026 was all talk](https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk)
 - troyhunt.com
   - [Weekly Update 535: Live From Oslo With Stefán](https://www.troyhunt.com/weekly-update-535/)
 - Vulnerabilities and Threat Research – Qualys Security Blog
@@ -664,6 +669,8 @@
   - [Congress Just Took the AI Chip War Against China Into Its Own Hands](https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/)
   - [The 13 Best Gifts for the Techie in Your Life (2026)](https://www.wired.com/story/best-tech-gifts-2026/)
   - [The Best Multiuse Air Purifier for Home in 2026: BlueAir, Rabbit Air, Dreame](https://www.wired.com/story/best-multi-use-air-purifier/)
+  - [The USAID Files Are Turning Into a Debacle for the Trump Administration](https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration/)
+  - [Workplaces Are Cracking Down on Jerks Who Hog the EV Chargers](https://www.wired.com/story/workplaces-are-cracking-down-on-jerks-who-hog-the-ev-chargers/)
 - 博客
   - [-Djava.ext.dirs](https://dyrnq.com/djava-ext-dirs/)
   - [广西的黔江和重庆黔江区](https://dyrnq.com/%e5%b9%bf%e8%a5%bf%e7%9a%84%e9%bb%94%e6%b1%9f%e5%92%8c%e9%87%8d%e5%ba%86%e9%bb%94%e6%b1%9f%e5%8c%ba/)
