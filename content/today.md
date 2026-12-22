@@ -1,7 +1,13 @@
 # 今日安全资讯（2026-12-23）
 
+- Ars Technica
+  - [Congress just made it a lot harder for Trump to keep his trade truce with China](https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/)
+- buttondown.com/hillelwayne
+  - [My challenge to everyone making TLA+ model checkers](https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/)
 - ByteByteGo
   - [How To Make A Stronger Model By Stitching Together Multiple Models](https://blog.bytebytego.com/p/how-to-make-a-stronger-model-by-stitching)
+- CoinTelegraph
+  - [Bitcoin holds near $45K as chip stocks fall, investors await US inflation data](https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Hacker News Frontpage
   - [W3C Security incident of 19–20 December 2026](https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/)
 - HackerNoon
@@ -11,11 +17,14 @@
   - [Obama Is Right: AI Is a Mirror of Who We Are. But What Have We Taught It?](https://hackernoon.com/obama-is-right-ai-is-a-mirror-of-who-we-are-but-what-have-we-taught-it?source=rss)
   - [Satoshi-Era Bitcoin Is Waking Up. Did Satoshi Already Write the Playbook?](https://hackernoon.com/satoshi-era-bitcoin-is-waking-up-did-satoshi-already-write-the-playbook?source=rss)
   - [Stop Pitching Your AI Startup Like It’s 2005!](https://hackernoon.com/stop-pitching-your-ai-startup-like-its-2005?source=rss)
+- InfoSec Write-ups - Medium
+  - [HAR-CTF-01 | The HARvested Secret](https://infosecwriteups.com/har-ctf-01-the-harvested-secret-87099d805e1b?source=rss----7b722bfd1b8d---4)
 - Recent Commits to cve:main
   - [Update Tue Dec 22 16:09:45 UTC 2026](https://github.com/trickest/cve/commit/5c2d73fc4e2fa0d557cfe5f1f5df774d24592da2)
 - TechCrunch
   - [Cognition brings its AI coding agent Devin to iPhone and iPad](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/)
   - [FTC sues Roblox for allegedly deceiving parents about child safety](https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/)
+  - [Uber and WeRide expand self-driving vehicle partnership to London](https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/)
 - The Block
   - [CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’](https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593)
 - The Verge
@@ -71,6 +80,8 @@
   - [GHSA-WP8C-JM64-5G84 vulnerabilities](https://vulners.com/cgr/CHAINGUARD:GHSA-WP8C-JM64-5G84?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [GHSA-X45W-3QCQ-682F vulnerabilities](https://vulners.com/cgr/CHAINGUARD:GHSA-X45W-3QCQ-682F?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [WordPress Modula Image Gallery – Photo Grid & Video Gallery plugin <= 3.0.22 - Authenticated (Author+) Arbitrary Media File Deletion to Arbitrary Image File Deletion vulnerability](https://vulners.com/patchstack/PATCHSTACK:01C29FA4576BDDE9388D7690A5BD2184?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+- Wired
+  - [Silicon Valley’s Most Well-Connected Chip CEO Is Expanding His Empire](https://www.wired.com/story/intel-ceo-lip-bu-tan-venture-capital-firm-salience-capital/)
 - 奇客Solidot–传递最新科技情报
   - [化学家将空气中的二氧化碳转变为可回收塑料](https://www.solidot.org/story?sid=86234)
   - [研究人员开发出最节能的大模型](https://www.solidot.org/story?sid=86233)
