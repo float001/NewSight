@@ -17,6 +17,7 @@
   - [书接上回-关于请假的这件小事](https://2libra.com/post/office-life/6O8IXmH)
   - [今日运势](https://2libra.com/post/forum-function/shXJoAn)
   - [免费羊毛 蚂蚁的 token 阿里旗下的全模型可用包括 deepseek M4](https://2libra.com/post/deal-hunter/TRKgEEu)
+  - [冬至吃饺子想起来一个事！](https://2libra.com/post/small-things/8HQ5LjB)
   - [单身的 2 友多吗？](https://2libra.com/post/love/-AfINDb)
   - [定制你的料理胃：food-soul-cheatsheet](https://2libra.com/post/sharing-discoveries/edlMsJA)
   - [小宇宙年度总结来了，推荐下你的年度播客吧](https://2libra.com/post/music-sharing/QihQz9o)
@@ -46,6 +47,7 @@
   - [BitGo wins $100M ruling against Galaxy Digital over failed merger](https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitmine reaches 5% of Ether supply despite $11B in paper losses](https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [BlackRock, VanEck funds rank highest in Solana token risk assessment](https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume](https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [JPMorgan extends blockchain deposit services to Japanese lenders](https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [TAC bridge suffers 3rd security breach of 2026 as token plunges 88%](https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -64,6 +66,7 @@
   - [Agentic Offensive Frameworks: What Security Teams Can Do Today](https://www.guidepointsecurity.com/blog/agentic-offensive-frameworks/)
 - Hacker News Frontpage
   - [An Update from the GameMaker Team](https://gamemaker.io/en/blog/gamemaker-team-update)
+  - [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044)
   - [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896)
   - [Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf)
   - [Claude sabotaged latest Strata 0.2.35 release](https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235)
@@ -86,6 +89,7 @@
   - [IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs](https://spectrum.ieee.org/career)
 - infosecurity-magazine.com
   - [Eurostar Warns Travelers of Scams After Supplier App Incident](https://www.infosecurity-magazine.com/news/eurostar-supplier-app-incident/)
+  - [ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw](https://www.infosecurity-magazine.com/news/ico-reprimands-hmrc-sixyearold/)
 - Kali Linux Tutorials
   - [Best Platforms for Improving MTTR in SOC Workflows](https://kalilinuxtutorials.com/best-platforms-for-improving-mttr-in-soc-workflows/)
 - krebsonsecurity.com
@@ -126,6 +130,7 @@
   - [AI chatbot companies are blocking independent tests for mental health risks, study finds](https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/)
   - [Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning](https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/)
   - [Around 9,100 malicious skills trick AI agents into installing malware](https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/)
+  - [Claude Code creator Boris Cherny says the "software singularity" has arrived](https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/)
   - [New York requires AI developers to disclose what data they train their models on](https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/)
   - [OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models](https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/)
   - [OpenAI is restricting its new GPT-Ada research model to select "Voyager" partners](https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/)
@@ -602,6 +607,7 @@
   - [广西的黔江和重庆黔江区](https://dyrnq.com/%e5%b9%bf%e8%a5%bf%e7%9a%84%e9%bb%94%e6%b1%9f%e5%92%8c%e9%87%8d%e5%ba%86%e9%bb%94%e6%b1%9f%e5%8c%ba/)
 - 奇客Solidot–传递最新科技情报
   - [darktable 5.8.0 释出](https://www.solidot.org/story?sid=86226)
+  - [EFF 发布浏览器扩展从搜索结果里过滤 AI 生成内容](https://www.solidot.org/story?sid=86231)
   - [Meta 被控上传了 82 TiB 安娜的档案盗版书库](https://www.solidot.org/story?sid=86230)
 - 爱范儿
   - [AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大](https://www.ifanr.com/1703472?utm_source=rss&utm_medium=rss&utm_campaign)
@@ -610,6 +616,7 @@
   - [上岛送 Token！全国首个「Token自由岛」开服了，速来打卡](https://www.ifanr.com/1703561?utm_source=rss&utm_medium=rss&utm_campaign)
   - [使用 Claude 的最好方法就是卸载 Claude](https://www.ifanr.com/1703684?utm_source=rss&utm_medium=rss&utm_campaign)
   - [刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了](https://www.ifanr.com/1703424?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [实测 Kimi 首款 Flash 模型，养一只鹈鹕的钱，现在可以开一家动物园了](https://www.ifanr.com/1703628?utm_source=rss&utm_medium=rss&utm_campaign)
   - [对话本末科技创始人张笛：当 AI 开始为自己挑选身体，身体也要靠近 AI](https://www.ifanr.com/1703599?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队](https://www.ifanr.com/1703418?utm_source=rss&utm_medium=rss&utm_campaign)
   - [深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上](https://www.ifanr.com/1703327?utm_source=rss&utm_medium=rss&utm_campaign)
