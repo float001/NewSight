@@ -2,6 +2,8 @@
 
 - Ars Technica
   - [Congress just made it a lot harder for Trump to keep his trade truce with China](https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/)
+  - [Live-action Legend of Zelda gets first trailer](https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/)
+  - [US unseals indictment unmasking two allegedly key ShinyHunters hackers](https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/)
 - Articles | InfoStealers
   - [AI Coding Skills Are Now Delivering Infostealers & and Exposing AI Secrets](https://www.infostealers.com/article/ai-skills-infostealers-and-the-secrets-on-developer-machines/)
 - buttondown.com/hillelwayne
@@ -10,7 +12,12 @@
   - [How To Make A Stronger Model By Stitching Together Multiple Models](https://blog.bytebytego.com/p/how-to-make-a-stronger-model-by-stitching)
 - CoinTelegraph
   - [Bitcoin holds near $45K as chip stocks fall, investors await US inflation data](https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [CoinDesk sale talk surfaces 3 years after Bullish takeover](https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Nomura’s crypto trading freeze sends staff to padel courts: Report](https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout](https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Hacker News Frontpage
+  - [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)
+  - [Trial finds Wolbachia cuts dengue infections by 69% and chikungunya by 73%](https://www.worldmosquitoprogram.org/news-stories/news/wolbachia-brazil-evita-trial-dengue-chikungunya-results)
   - [W3C Security incident of 19–20 December 2026](https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/)
 - HackerNoon
   - [AutoInference Launches TokCAN to Run Frontier-Class AI Entirely on Canadian Soil](https://hackernoon.com/autoinference-launches-tokcan-to-run-frontier-class-ai-entirely-on-canadian-soil?source=rss)
@@ -31,8 +38,14 @@
   - [Uber and WeRide expand self-driving vehicle partnership to London](https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/)
 - The Block
   - [CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’](https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593)
+- The Decoder
+  - ["Vibe hacking" let GPT-6.2 Cyber crack a router's firmware with almost no human help](https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/)
+  - [Anthropic says AI agents now handle roughly half of its AI research work](https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/)
+  - [European banks are getting hit with twice as many cyber incidents in 2026, ECB reports](https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/)
 - The Verge
   - [Amazon is now knocking more than 80 percent off select streaming services](https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale)
+  - [Mathematicians challenge OpenAI to show its receipts](https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize)
+  - [Xbox service is ‘back to normal’ after this morning’s outage](https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues)
 - Vulners.com RSS Feed
   - [CVE-2025-2336 vulnerabilities](https://vulners.com/cgr/CHAINGUARD:CVE-2025-2336?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-1113](https://vulners.com/cve/CVE-2026-1113?utm_source=rss&utm_medium=rss&utm_campaign=rss)
