@@ -5,6 +5,10 @@
   - [【💰】【2Libra 新锐榜 2026】金奖答谢贴，500+500/50% 概率](https://2libra.com/post/forum-function/SuFemb2)
   - [书接上回-关于请假的这件小事](https://2libra.com/post/office-life/6O8IXmH)
   - [免费羊毛 蚂蚁的 token 阿里旗下的全模型可用包括 deepseek M4](https://2libra.com/post/deal-hunter/TRKgEEu)
+  - [小宇宙年度总结来了，推荐下你的年度播客吧](https://2libra.com/post/music-sharing/QihQz9o)
+  - [换了新键盘，就迫不及待分享给大家](https://2libra.com/post/computers-accessories/NUiRbg7)
+  - [是通知有 bug 还是幸运值会掉啊](https://2libra.com/post/community/V8u8szC)
+  - [测试你的灵魂属于哪一国的美食](https://2libra.com/post/sharing-discoveries/3fVoeqR)
 - anildash.com
   - [How to install an app on your Commodore 64](https://www.anildash.com/2026/10/08/install-an-app-commodore-64/)
   - [NYC’s venture capitalists need to love themselves](https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/)
@@ -46,6 +50,7 @@
   - [An Update from the GameMaker Team](https://gamemaker.io/en/blog/gamemaker-team-update)
   - [Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf)
   - [Claude sabotaged latest Strata 0.2.35 release](https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235)
+  - [Cwaude's Constitution](https://anthwopic.com/constitution-2026)
   - [Lost John le Carré novella featuring George Smiley discovered in Oxford](https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford)
   - [Nvidia and SpaceXSI Join the Frontier Model Forum – Frontier Model Forum](https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/)
   - [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
@@ -62,6 +67,9 @@
   - [Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge](https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/)
 - MIT Technology Review
   - [Why biologists sense an AI reckoning ahead](https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/)
+- rtl-sdr.com
+  - [Midnight SDR: A Free Windows Receiver Program for Shortwave Listeners with Built-In Decoders](https://www.rtl-sdr.com/midnight-sdr-a-free-windows-receiver-program-for-shortwave-listeners-with-built-in-decoders/)
+  - [NanoFarfield: Portable Antenna Radiation Pattern Measurement System Now Crowdfunding for $760](https://www.rtl-sdr.com/nanofarfield-portable-antenna-radiation-pattern-measurement-system-now-crowdfunding-for-760/)
 - seangoedecke.com
   - [2026 was another great year for this blog](https://seangoedecke.com/2026-wrapup/)
 - simonwillison.net
@@ -358,6 +366,8 @@
   - [Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed](https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/)
   - [Congress Just Took the AI Chip War Against China Into Its Own Hands](https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/)
   - [The 13 Best Gifts for the Techie in Your Life (2026)](https://www.wired.com/story/best-tech-gifts-2026/)
+- 博客
+  - [-Djava.ext.dirs](https://dyrnq.com/djava-ext-dirs/)
 - 奇客Solidot–传递最新科技情报
   - [darktable 5.8.0 释出](https://www.solidot.org/story?sid=86226)
 - 爱范儿
@@ -369,5 +379,7 @@
   - [深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上](https://www.ifanr.com/1703327?utm_source=rss&utm_medium=rss&utm_campaign)
 - 量子位 QbitAI
   - [Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座](https://www.qbitai.com/2026/12/518477.html)
+  - [元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场](https://www.qbitai.com/2026/12/518584.html)
   - [参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了](https://www.qbitai.com/2026/12/518393.html)
   - [砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027](https://www.qbitai.com/2026/12/518444.html)
+  - [魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车](https://www.qbitai.com/2026/12/518576.html)
