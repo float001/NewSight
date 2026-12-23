@@ -9,7 +9,9 @@
   - [【潘多拉】一周总有那么几个新东西](https://2libra.com/post/forum-function/Ef-et6X)
   - [【💰】[开源] 用 Rust + CPUI 写了个本地 Markdown 编辑器（Windows）](https://2libra.com/post/open-source-sharing/etnkAGT)
   - [【💰】一周过的好快，又周三了](https://2libra.com/post/slacking-off/dbS8w46)
+  - [【💰】学生信用卡](https://2libra.com/post/recommendations/CyCrip6)
   - [【💰】求可长期使用的美区 Apple ID 渠道](https://2libra.com/post/recommendations/U9d50d9)
+  - [临近年终被裁，有点儿迷茫](https://2libra.com/post/workplace-stories/SLELNde)
   - [为什么 TG 老是不让我给非双向好友发消息啊](https://2libra.com/post/help-requests/OZjr8Za)
   - [今年天气真的奇怪 ，变化太大了](https://2libra.com/post/small-things/ovbM9dy)
   - [免费领取 1 个月服务器 4 核 4G / 30G SSD / 10M](https://2libra.com/post/promotion/Ln25erL)
@@ -33,6 +35,7 @@
   - [How To Make A Stronger Model By Stitching Together Multiple Models](https://blog.bytebytego.com/p/how-to-make-a-stronger-model-by-stitching)
 - CoinTelegraph
   - [Bitcoin holds near $45K as chip stocks fall, investors await US inflation data](https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [China takes another swing at Bitcoin mining, this time targets rig production](https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [CoinDesk sale talk surfaces 3 years after Bullish takeover](https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Gemini expands prediction market business as crypto trading slows](https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -112,6 +115,7 @@
   - ["Vibe hacking" let GPT-6.2 Cyber crack a router's firmware with almost no human help](https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/)
   - [Anthropic says AI agents now handle roughly half of its AI research work](https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/)
   - [European banks are getting hit with twice as many cyber incidents in 2026, ECB reports](https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/)
+  - [How a Stanford researcher used the word "may" to expose a flaw in AI-generated hypotheses](https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/)
 - The Verge
   - [Amazon is now knocking more than 80 percent off select streaming services](https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale)
   - [Grammarly settles lawsuit from authors over its AI ‘expert review’ feature](https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement)
@@ -481,6 +485,7 @@
   - [恶紫夺朱](https://dyrnq.com/%e6%81%b6%e7%b4%ab%e5%a4%ba%e6%9c%b1/)
   - [松辽分水岭](https://dyrnq.com/%e6%9d%be%e8%be%bd%e5%88%86%e6%b0%b4%e5%b2%ad/)
 - 奇客Solidot–传递最新科技情报
+  - [Clint Eastwood 去世，享年 96 岁](https://www.solidot.org/story?sid=86238)
   - [任天堂发布《塞尔达传说》真人版的首支预告片](https://www.solidot.org/story?sid=86236)
   - [化学家将空气中的二氧化碳转变为可回收塑料](https://www.solidot.org/story?sid=86234)
   - [国际空间站冷却泵故障，将执行紧急太空行走更换](https://www.solidot.org/story?sid=86237)
@@ -491,6 +496,7 @@
   - [人类首次！星舰实现「一塔双捕」，火箭完全复用时代正在到来](https://www.ifanr.com/1703952?utm_source=rss&utm_medium=rss&utm_campaign)
   - [定价 12888 元，元点把迪士尼「瓦力」搬进现实，这次机器人不急着帮你干活](https://www.ifanr.com/1703809?utm_source=rss&utm_medium=rss&utm_campaign)
   - [我用了一周 ChatGPT 手表，AI 让我的 Apple Watch 重获新生｜AI 器物志](https://www.ifanr.com/1703895?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能](https://www.ifanr.com/1704092?utm_source=rss&utm_medium=rss&utm_campaign)
   - [揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜消费电子](https://www.ifanr.com/1703844?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜星舰首次「一塔双捕」成功/京东注资追觅，金额或达约20亿/中国大陆PC出货量明年或再降14%](https://www.ifanr.com/1703760?utm_source=rss&utm_medium=rss&utm_campaign)
   - [预售 25 万元起，「豆包上车」后，AIVA ME7 想让 AI 接管你的出行](https://www.ifanr.com/1703823?utm_source=rss&utm_medium=rss&utm_campaign)
