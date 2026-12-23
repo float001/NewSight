@@ -27,11 +27,14 @@
   - [笔记本的散热底座有什么好用的](https://2libra.com/post/computers-accessories/LIPavav)
   - [赛博刮刮乐更新了（音效、动画）体验更好](https://2libra.com/post/personal-works/YHgxYnT)
   - [（讲个笑话）七牛：1 亿 token 仅 199 元](https://2libra.com/post/ai-trends/RB-oyF9)
+- 404 Media
+  - [This Is Where Elon Musk Wants To Put the Next SpaceX Data Center](https://www.404media.co/willcox-playa-arizona-sandhill-cranes-spacex-data-center-colossus-3/)
 - Ars Technica
   - [An 8-year-old Linux kernel flaw gives attackers root access](https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/)
   - [Congress just made it a lot harder for Trump to keep his trade truce with China](https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/)
   - [Live-action Legend of Zelda gets first trailer](https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/)
   - [NASA schedules emergency spacewalks for space station due to thermal issue](https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/)
+  - [Slate starts truck production, says deliveries will start in 2026](https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/)
   - [SpaceX just seized the "holy grail" of rocketry on the mudflats of South Texas](https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/)
   - [Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws](https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/)
   - [US unseals indictment unmasking two allegedly key ShinyHunters hackers](https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/)
@@ -69,6 +72,8 @@
   - [Alleged ShinyHunters Members, BreachForums Founders Indicted](https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted)
 - defend.network
   - [Microsoft CSP tenants breached via TAP; ServiceNow RCE exploited](https://defend.network/briefings/microsoft-csp-dicker-data-servicenow-kev-exploit-2026-12-23.html)
+- Fuzzing Labs
+  - [FuzzingLabs joins the Index Blue Tech 2026-2027](https://fuzzinglabs.com/fuzzinglabs-index-blue-tech-2026-2027/)
 - Hacker News Frontpage
   - [A woman who mapped the moon](https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/)
   - [An update on OpenAI's approach to safety cases](https://openai.com/index/openai-safety-cases-update/)
@@ -83,8 +88,10 @@
   - [Happy Birthday, London Underground](https://plus.maths.org/happy-birthday-london-underground)
   - [I love you, William Morris](https://www.deadlanguagesociety.com/p/i-love-you-william-morris)
   - [Insectothopter, a tiny robot from the 70s by the CIA](https://www.cia.gov/legacy/museum/artifact/insectothopter/)
+  - [Is Technological Stagnation Behind Construction's Poor Productivity?](https://www.construction-physics.com/p/is-technological-stagnation-behind)
   - [letting go of an identity](https://jaronpate.com/writing/2026/letting-go)
   - [Making AI represent knowledge more accurately using less space](https://arxiv.org/abs/2612.32595)
+  - [Mark Cuban's $150-a-month primary care proposal](https://www.beckerspayer.com/payer/mark-cubans-150-a-month-primary-care-proposal/?origin=PayerE&utm_source=PayerE&utm_medium=email&utm_content=newsletter&oly_enc_id=2547H3733001F6G)
   - [METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)
   - [OpenRouter Introduces "Verified ZDR"](https://openrouter.ai/blog/announcements/verified-zdr/)
   - [Revisiting Windows NT circa April 1991](https://www.pcjs.org/blog/2026/12/21/)
@@ -123,6 +130,7 @@
   - [CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix](https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow/)
   - [Duke University and CMU Restrict Online Access After AI Attacks](https://www.infosecurity-magazine.com/news/duke-university-cmu-restrict/)
   - [Ivanti Takes ITSM Service Offline After ARTEX Attack](https://www.infosecurity-magazine.com/news/ivanti-takes-itsm-service-offline/)
+  - [MOTT Botnet Targets Exposed Android Devices in 83 Countries](https://www.infosecurity-magazine.com/news/mott-botnet-android-phones-tv-boxes/)
 - Kali Linux Tutorials
   - [Best SOC as a Service Packages with Scalable Pricing](https://kalilinuxtutorials.com/best-soc-as-a-service-packages-with-scalable-pricing/)
 - MIT Technology Review
@@ -151,10 +159,12 @@
   - [Cognition brings its AI coding agent Devin to iPhone and iPad](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/)
   - [Friend’s AI pendant now does errands — for a whopping $999 a month](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/)
   - [FTC sues Roblox for allegedly deceiving parents about child safety](https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/)
+  - [Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side](https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/)
   - [SpaceX recovered Starship and its booster together for the first time](https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/)
   - [Uber and WeRide expand self-driving vehicle partnership to London](https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/)
 - The Block
   - [CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’](https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593)
+  - [Ethereum Foundation tests whether AI can handle the network’s future upgrades](https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647)
   - [Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes](https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611)
   - [Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more](https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621)
   - [‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness](https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632)
@@ -176,6 +186,8 @@
   - [The year wearables got creepy](https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap)
   - [This $99 phone has a vibe-codable OS](https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os)
   - [Xbox service is ‘back to normal’ after this morning’s outage](https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues)
+- Threatninja.net
+  - [Dirty Wrap CVE-2026-145930: Linux Privilege Escalation](https://threatninja.net/dirty-wrap-cve-2026-145930-linux-privilege-escalation/)
 - Trail of Bits Blog
   - [It’s 10 p.m. Do you know what your crypto is doing?](https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/)
 - Vulners.com RSS Feed
@@ -623,6 +635,7 @@
   - [任天堂发布《塞尔达传说》真人版的首支预告片](https://www.solidot.org/story?sid=86236)
   - [化学家将空气中的二氧化碳转变为可回收塑料](https://www.solidot.org/story?sid=86234)
   - [国际空间站冷却泵故障，将执行紧急太空行走更换](https://www.solidot.org/story?sid=86237)
+  - [子宫内并非漆黑一片](https://www.solidot.org/story?sid=86240)
   - [法官裁决索尼无需向 PS5 买家退还关税](https://www.solidot.org/story?sid=86239)
   - [研究人员开发出最节能的大模型](https://www.solidot.org/story?sid=86233)
 - 爱范儿
