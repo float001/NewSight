@@ -19,9 +19,11 @@
   - [免费领取 1 个月服务器 4 核 4G / 30G SSD / 10M](https://2libra.com/post/promotion/Ln25erL)
   - [同一台电脑登两个 Claude 账号，会互相影响吗？](https://2libra.com/post/tech-qa/C8SklgQ)
   - [地摊骗局“摸珠子”（摸球）游戏](https://2libra.com/post/personal-works/k-NEAmO)
+  - [好多短剧制作跟屎一样，好评如此之多！](https://2libra.com/post/social-observation/7IbPx_b)
   - [我买的 土区 Google AI Pro 被退了！你们的呢？](https://2libra.com/post/ai-tools/I6dcmHV)
   - [来玩 v 站的世界](https://2libra.com/post/sharing-discoveries/6BQnElz)
   - [笔记本的散热底座有什么好用的](https://2libra.com/post/computers-accessories/LIPavav)
+  - [赛博刮刮乐更新了（音效、动画）体验更好](https://2libra.com/post/personal-works/YHgxYnT)
   - [（讲个笑话）七牛：1 亿 token 仅 199 元](https://2libra.com/post/ai-trends/RB-oyF9)
 - Ars Technica
   - [An 8-year-old Linux kernel flaw gives attackers root access](https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/)
@@ -42,14 +44,17 @@
   - [Bitcoin pares gains after rallying to $49K on Anthropic quantum review](https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [China takes another swing at Bitcoin mining, this time targets rig production](https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [CoinDesk sale talk surfaces 3 years after Bullish takeover](https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [French working group wants Paris to become a tokenized stock hub by 2030](https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Gemini expands prediction market business as crypto trading slows](https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [How to survive a merry little crypto interrogation this Christmas](https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Nomura’s crypto trading freeze sends staff to padel courts: Report](https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’](https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout](https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [Bitcoin pares gains after rallying to $49K on Anthropic quantum review](https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
+  - [How to survive a merry little crypto interrogation this Christmas](https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’](https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - darkreading
   - [Alleged ShinyHunters Members, BreachForums Founders Indicted](https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted)
@@ -89,9 +94,12 @@
   - [Stop Pitching Your AI Startup Like It’s 2005!](https://hackernoon.com/stop-pitching-your-ai-startup-like-its-2005?source=rss)
 - InfoSec Write-ups - Medium
   - [Attacking AI & LLM Infrastructure: How I Stole 30-Day MCP OAuth Tokens and Pivoted to the Core…](https://infosecwriteups.com/attacking-ai-llm-infrastructure-how-i-stole-30-day-mcp-oauth-tokens-and-pivoted-to-the-core-d16819230238?source=rss----7b722bfd1b8d---4)
+  - [Blind OS Command Injection with Time Delays](https://infosecwriteups.com/blind-os-command-injection-with-time-delays-35c0775044a0?source=rss----7b722bfd1b8d---4)
   - [From Password Reset to Account Takeover: The Ultimate Bug Bounty Checklist](https://infosecwriteups.com/from-password-reset-to-account-takeover-the-ultimate-bug-bounty-checklist-002ecefded54?source=rss----7b722bfd1b8d---4)
   - [HAR-CTF-01 | The HARvested Secret](https://infosecwriteups.com/har-ctf-01-the-harvested-secret-87099d805e1b?source=rss----7b722bfd1b8d---4)
   - [How I Escalated to ROLE_ADMIN and Accessed the Internal Admin Panel on a Hackerone Program](https://infosecwriteups.com/how-i-escalated-to-role-admin-and-accessed-the-internal-admin-panel-on-a-hackerone-program-5598bef05a09?source=rss----7b722bfd1b8d---4)
+  - [Investigating the APK Supply Chain Behind Fake e-Challan Portals](https://infosecwriteups.com/investigating-the-apk-supply-chain-behind-fake-e-challan-portals-ab7def41e8dd?source=rss----7b722bfd1b8d---4)
+  - [Red Team Polymorphic Engine in Python](https://infosecwriteups.com/red-team-polymorphic-engine-in-python-167878a0f1cc?source=rss----7b722bfd1b8d---4)
   - [TryHackMe: Wgel CTF](https://infosecwriteups.com/tryhackme-wgel-ctf-cb86d1fbed2d?source=rss----7b722bfd1b8d---4)
 - infosecurity-magazine.com
   - [Duke University and CMU Restrict Online Access After AI Attacks](https://www.infosecurity-magazine.com/news/duke-university-cmu-restrict/)
@@ -111,6 +119,7 @@
   - [The signed checkpoint that told two different stories: the Verus-Ethereum incident](https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/)
 - simonwillison.net
   - [asgi-gzip 0.4](https://simonwillison.net/2026/Dec/22/asgi-gzip/)
+  - [Quoting Boris Cherny](https://simonwillison.net/2026/Dec/23/boris-cherny/)
 - Sploitus.com Exploits RSS Feed
   - [Android Kernel Timer Exploit for Privilege Escalation and Root](https://sploitus.com/exploit?id=3954A3BE-DC52-512F-9589-0227723C35CA&utm_source=rss&utm_medium=rss)
   - [LiteLLM CVE-2026-40217 Metasploit exploit and proof of concept](https://sploitus.com/exploit?id=6E7FC252-6BBB-5B46-8B12-2B05C4698E47&utm_source=rss&utm_medium=rss)
@@ -135,6 +144,7 @@
   - [Amazon is now knocking more than 80 percent off select streaming services](https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale)
   - [Grammarly settles lawsuit from authors over its AI ‘expert review’ feature](https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement)
   - [Mathematicians challenge OpenAI to show its receipts](https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize)
+  - [This $99 phone has a vibe-codable OS](https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os)
   - [Xbox service is ‘back to normal’ after this morning’s outage](https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues)
 - Vulners.com RSS Feed
   - [APM Server 8.19.27, 9.5.8 Security Update (ESA-2026-7xqr-w7hv)](https://vulners.com/elastic/ELASTIC:392685?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -519,6 +529,9 @@
   - [RHSA-2026:122069 Red Hat Security Advisory: kernel security update](https://vulners.com/osv_rhsa/OSV:RHSA-2026:122069?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [WordPress Modula Image Gallery – Photo Grid & Video Gallery plugin <= 3.0.22 - Authenticated (Author+) Arbitrary Media File Deletion to Arbitrary Image File Deletion vulnerability](https://vulners.com/patchstack/PATCHSTACK:01C29FA4576BDDE9388D7690A5BD2184?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
+  - [A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point](https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/)
+  - [Best Dell Laptops and Monitors (2026)](https://www.wired.com/story/best-dell-laptops-and-monitors/)
+  - [Bose Lifestyle Ultra Speaker Review: Modern Makeover](https://www.wired.com/review/bose-lifestyle-ultra-speaker/)
   - [Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place](https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/)
   - [Silicon Valley’s Most Well-Connected Chip CEO Is Expanding His Empire](https://www.wired.com/story/intel-ceo-lip-bu-tan-venture-capital-firm-salience-capital/)
 - 博客
@@ -542,6 +555,7 @@
   - [揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能](https://www.ifanr.com/1704092?utm_source=rss&utm_medium=rss&utm_campaign)
   - [揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜消费电子](https://www.ifanr.com/1703844?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜星舰首次「一塔双捕」成功/京东注资追觅，金额或达约20亿/中国大陆PC出货量明年或再降14%](https://www.ifanr.com/1703760?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [让 ChatGPT 给你写一封年终信，可能是今年最流行的赛博算命](https://www.ifanr.com/1704107?utm_source=rss&utm_medium=rss&utm_campaign)
   - [预售 25 万元起，「豆包上车」后，AIVA ME7 想让 AI 接管你的出行](https://www.ifanr.com/1703823?utm_source=rss&utm_medium=rss&utm_campaign)
 - 量子位 QbitAI
   - [WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点](https://www.qbitai.com/2026/12/519046.html)
