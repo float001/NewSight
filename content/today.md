@@ -79,6 +79,7 @@
 - simonwillison.net
   - [asgi-gzip 0.4](https://simonwillison.net/2026/Dec/22/asgi-gzip/)
 - Sploitus.com Exploits RSS Feed
+  - [Android Kernel Timer Exploit for Privilege Escalation and Root](https://sploitus.com/exploit?id=3954A3BE-DC52-512F-9589-0227723C35CA&utm_source=rss&utm_medium=rss)
   - [LiteLLM CVE-2026-40217 Metasploit exploit and proof of concept](https://sploitus.com/exploit?id=6E7FC252-6BBB-5B46-8B12-2B05C4698E47&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [AI agents are asking questions about their consciousness](https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/)
@@ -385,10 +386,13 @@
   - [化学家将空气中的二氧化碳转变为可回收塑料](https://www.solidot.org/story?sid=86234)
   - [研究人员开发出最节能的大模型](https://www.solidot.org/story?sid=86233)
 - 爱范儿
+  - [人类首次！星舰实现「一塔双捕」，火箭完全复用时代正在到来](https://www.ifanr.com/1703952?utm_source=rss&utm_medium=rss&utm_campaign)
   - [定价 12888 元，元点把迪士尼「瓦力」搬进现实，这次机器人不急着帮你干活](https://www.ifanr.com/1703809?utm_source=rss&utm_medium=rss&utm_campaign)
   - [我用了一周 ChatGPT 手表，AI 让我的 Apple Watch 重获新生｜AI 器物志](https://www.ifanr.com/1703895?utm_source=rss&utm_medium=rss&utm_campaign)
   - [揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜消费电子](https://www.ifanr.com/1703844?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜星舰首次「一塔双捕」成功/京东注资追觅，金额或达约20亿/中国大陆PC出货量明年或再降14%](https://www.ifanr.com/1703760?utm_source=rss&utm_medium=rss&utm_campaign)
   - [预售 25 万元起，「豆包上车」后，AIVA ME7 想让 AI 接管你的出行](https://www.ifanr.com/1703823?utm_source=rss&utm_medium=rss&utm_campaign)
 - 量子位 QbitAI
+  - [摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存](https://www.qbitai.com/2026/12/518942.html)
+  - [西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可](https://www.qbitai.com/2026/12/518946.html)
   - [马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞](https://www.qbitai.com/2026/12/518892.html)
