@@ -21,6 +21,8 @@
   - [Firebase Studio Is Shutting Down on March 22, 2027](https://hackernoon.com/firebase-studio-is-shutting-down-on-march-22-2027?source=rss)
 - Recent Commits to cve:main
   - [Update Wed Dec 23 16:23:50 UTC 2026](https://github.com/trickest/cve/commit/cce48692381e7d41320ecc798ba78e96eef8ea3d)
+- Sploitus.com Exploits RSS Feed
+  - [CVE-2026-145459 SQLite FTS5 exploit toolkit for iOS MobileBackup](https://sploitus.com/exploit?id=32D4F82A-AA1E-561E-A63B-17B849A2B2BE&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/)
   - [Inside Anthropic, AI agents run the show and humans try to catch up](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)
@@ -29,6 +31,8 @@
 - The Block
   - [Bitcoin’s Attention Vacuum](https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563)
   - [SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation](https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028)
+- The Decoder
+  - [Anthropic's "shadow company" of AI agents shows just how weird the future of work could get](https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/)
 - The Verge
   - [Anthropic’s AI models could get better at evading oversight, safety researchers warn](https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards)
   - [The Kobo Libra Colour is a great Kindle alternative that’s $30 off today](https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale)
