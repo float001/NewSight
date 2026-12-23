@@ -1,5 +1,10 @@
 # 今日安全资讯（2026-12-23）
 
+- 2Libra
+  - [【油猴脚本】T2 Chat 闲聊室](https://2libra.com/post/personal-works/BqhT4sa)
+  - [【潘多拉】一周总有那么几个新东西](https://2libra.com/post/forum-function/Ef-et6X)
+  - [同一台电脑登两个 Claude 账号，会互相影响吗？](https://2libra.com/post/tech-qa/C8SklgQ)
+  - [我买的 土区 Google AI Pro 被退了！你们的呢？](https://2libra.com/post/ai-tools/I6dcmHV)
 - Ars Technica
   - [An 8-year-old Linux kernel flaw gives attackers root access](https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/)
   - [Congress just made it a lot harder for Trump to keep his trade truce with China](https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/)
@@ -335,10 +340,16 @@
   - [WordPress Modula Image Gallery – Photo Grid & Video Gallery plugin <= 3.0.22 - Authenticated (Author+) Arbitrary Media File Deletion to Arbitrary Image File Deletion vulnerability](https://vulners.com/patchstack/PATCHSTACK:01C29FA4576BDDE9388D7690A5BD2184?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
   - [Silicon Valley’s Most Well-Connected Chip CEO Is Expanding His Empire](https://www.wired.com/story/intel-ceo-lip-bu-tan-venture-capital-firm-salience-capital/)
+- 博客
+  - [accessible access](https://dyrnq.com/accessible-access/)
+  - [cache-from: type=gha](https://dyrnq.com/cache-from-typegha/)
 - 奇客Solidot–传递最新科技情报
   - [化学家将空气中的二氧化碳转变为可回收塑料](https://www.solidot.org/story?sid=86234)
   - [研究人员开发出最节能的大模型](https://www.solidot.org/story?sid=86233)
 - 爱范儿
+  - [定价 12888 元，元点把迪士尼「瓦力」搬进现实，这次机器人不急着帮你干活](https://www.ifanr.com/1703809?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜消费电子](https://www.ifanr.com/1703844?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜星舰首次「一塔双捕」成功/京东注资追觅，金额或达约20亿/中国大陆PC出货量明年或再降14%](https://www.ifanr.com/1703760?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [预售 25 万元起，「豆包上车」后，AIVA ME7 想让 AI 接管你的出行](https://www.ifanr.com/1703823?utm_source=rss&utm_medium=rss&utm_campaign)
 - 量子位 QbitAI
   - [马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞](https://www.qbitai.com/2026/12/518892.html)
