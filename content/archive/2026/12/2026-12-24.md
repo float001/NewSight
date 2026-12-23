@@ -14,6 +14,8 @@
   - [Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits](https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
+- daringfireball.net
+  - [Clint Eastwood Dies at 96](https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c?st=j6c3FT)
 - Hacker News Frontpage
   - [500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet](https://blog.okturtles.org/2026/12/chelonia-bounty/)
   - [Inference Engineering for Decision Models](https://www.baseten.co/blog/inference-engineering-for-decision-models/)
@@ -31,6 +33,7 @@
   - [Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/)
   - [Inside Anthropic, AI agents run the show and humans try to catch up](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)
   - [Palo Alto Networks to acquire Terra Security to tackle AI security threats](https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/)
+  - [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)
   - [Tesla delivers its first Cybercab to a private customer](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/)
 - The Block
   - [Bitcoin’s Attention Vacuum](https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563)
