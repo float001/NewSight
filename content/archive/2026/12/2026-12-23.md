@@ -4,6 +4,7 @@
   - [An 8-year-old Linux kernel flaw gives attackers root access](https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/)
   - [Congress just made it a lot harder for Trump to keep his trade truce with China](https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/)
   - [Live-action Legend of Zelda gets first trailer](https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/)
+  - [NASA schedules emergency spacewalks for space station due to thermal issue](https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/)
   - [SpaceX just seized the "holy grail" of rocketry on the mudflats of South Texas](https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/)
   - [Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws](https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/)
   - [US unseals indictment unmasking two allegedly key ShinyHunters hackers](https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/)
@@ -26,8 +27,10 @@
   - [An update on OpenAI's approach to safety cases](https://openai.com/index/openai-safety-cases-update/)
   - [Blood – Programming Language](https://github.com/anomalyco/blood)
   - [BookedOS: Community Driven Android E-Ink Experience](https://bookedos.dev/)
+  - [Insectothopter, a tiny robot from the 70s by the CIA](https://www.cia.gov/legacy/museum/artifact/insectothopter/)
   - [Making AI represent knowledge more accurately using less space](https://arxiv.org/abs/2612.32595)
   - [OpenRouter Introduces "Verified ZDR"](https://openrouter.ai/blog/announcements/verified-zdr/)
+  - [Revisiting Windows NT circa April 1991](https://www.pcjs.org/blog/2026/12/21/)
   - [Show HN: Self-hosted web scraping engine that bypasses any captcha and challenge](https://github.com/germondai/trawl)
   - [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)
   - [The NSF wants to fast-track PhDs](https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12)
@@ -46,6 +49,10 @@
   - [Update Tue Dec 22 16:09:45 UTC 2026](https://github.com/trickest/cve/commit/5c2d73fc4e2fa0d557cfe5f1f5df774d24592da2)
 - rtl-sdr.com
   - [Air Watch: A Passive Wi-Fi and BLE Attack Monitor for the Raspberry Pi 4](https://www.rtl-sdr.com/air-watch-a-passive-wi-fi-and-ble-attack-monitor-for-the-raspberry-pi-4/)
+  - [An RTL-SDR Driver Fork with Multi-Client rtl_tcp, Web Control and Multi-Dongle Management](https://www.rtl-sdr.com/an-rtl-sdr-driver-fork-with-multi-client-rtl_tcp-web-control-and-multi-dongle-management/)
+  - [SkyMeter: 3D Flight Replays and Runway Analysis from Historical ADS-B Data](https://www.rtl-sdr.com/skymeter-3d-flight-replays-and-runway-analysis-from-historical-ads-b-data/)
+- simonwillison.net
+  - [asgi-gzip 0.4](https://simonwillison.net/2026/Dec/22/asgi-gzip/)
 - Sploitus.com Exploits RSS Feed
   - [LiteLLM CVE-2026-40217 Metasploit exploit and proof of concept](https://sploitus.com/exploit?id=6E7FC252-6BBB-5B46-8B12-2B05C4698E47&utm_source=rss&utm_medium=rss)
 - TechCrunch
@@ -273,3 +280,5 @@
 - 奇客Solidot–传递最新科技情报
   - [化学家将空气中的二氧化碳转变为可回收塑料](https://www.solidot.org/story?sid=86234)
   - [研究人员开发出最节能的大模型](https://www.solidot.org/story?sid=86233)
+- 量子位 QbitAI
+  - [马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞](https://www.qbitai.com/2026/12/518892.html)
