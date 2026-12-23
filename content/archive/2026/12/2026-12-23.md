@@ -4,6 +4,7 @@
   - [2 站访问很卡](https://2libra.com/post/community/P7OkO5a)
   - [2026 年末超绝 AI 提示词！一段把你暖哭，一段把你骂醒](https://2libra.com/post/prompts/G_rwnEe)
   - [switch 游戏推荐](https://2libra.com/post/game-share/5bKS9_x)
+  - [【2026 年终盘点】MacOS 常用 App 更新 💻💻💻](https://2libra.com/post/software-tools/Vv07C_N)
   - [【油猴脚本】T2 Chat 闲聊室](https://2libra.com/post/personal-works/BqhT4sa)
   - [【潘多拉】一周总有那么几个新东西](https://2libra.com/post/forum-function/Ef-et6X)
   - [【💰】[开源] 用 Rust + CPUI 写了个本地 Markdown 编辑器（Windows）](https://2libra.com/post/open-source-sharing/etnkAGT)
@@ -38,6 +39,8 @@
   - [US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’](https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - darkreading
   - [Alleged ShinyHunters Members, BreachForums Founders Indicted](https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted)
+- defend.network
+  - [Microsoft CSP tenants breached via TAP; ServiceNow RCE exploited](https://defend.network/briefings/microsoft-csp-dicker-data-servicenow-kev-exploit-2026-12-23.html)
 - Hacker News Frontpage
   - [A woman who mapped the moon](https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/)
   - [An update on OpenAI's approach to safety cases](https://openai.com/index/openai-safety-cases-update/)
@@ -45,10 +48,12 @@
   - [Blood – Programming Language](https://github.com/anomalyco/blood)
   - [BookedOS: Community Driven Android E-Ink Experience](https://bookedos.dev/)
   - [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411)
+  - [Happy Birthday, London Underground](https://plus.maths.org/happy-birthday-london-underground)
   - [I love you, William Morris](https://www.deadlanguagesociety.com/p/i-love-you-william-morris)
   - [Insectothopter, a tiny robot from the 70s by the CIA](https://www.cia.gov/legacy/museum/artifact/insectothopter/)
   - [letting go of an identity](https://jaronpate.com/writing/2026/letting-go)
   - [Making AI represent knowledge more accurately using less space](https://arxiv.org/abs/2612.32595)
+  - [METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)
   - [OpenRouter Introduces "Verified ZDR"](https://openrouter.ai/blog/announcements/verified-zdr/)
   - [Revisiting Windows NT circa April 1991](https://www.pcjs.org/blog/2026/12/21/)
   - [Show HN: Self-hosted web scraping engine that bypasses any captcha and challenge](https://github.com/germondai/trawl)
@@ -431,6 +436,7 @@
   - [RHSA-2026:121970 Red Hat Security Advisory: nodejs:24 security update](https://vulners.com/osv_rhsa/OSV:RHSA-2026:121970?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [WordPress Modula Image Gallery – Photo Grid & Video Gallery plugin <= 3.0.22 - Authenticated (Author+) Arbitrary Media File Deletion to Arbitrary Image File Deletion vulnerability](https://vulners.com/patchstack/PATCHSTACK:01C29FA4576BDDE9388D7690A5BD2184?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
+  - [Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place](https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/)
   - [Silicon Valley’s Most Well-Connected Chip CEO Is Expanding His Empire](https://www.wired.com/story/intel-ceo-lip-bu-tan-venture-capital-firm-salience-capital/)
 - 博客
   - [accessible access](https://dyrnq.com/accessible-access/)
@@ -448,6 +454,7 @@
   - [早报｜星舰首次「一塔双捕」成功/京东注资追觅，金额或达约20亿/中国大陆PC出货量明年或再降14%](https://www.ifanr.com/1703760?utm_source=rss&utm_medium=rss&utm_campaign)
   - [预售 25 万元起，「豆包上车」后，AIVA ME7 想让 AI 接管你的出行](https://www.ifanr.com/1703823?utm_source=rss&utm_medium=rss&utm_campaign)
 - 量子位 QbitAI
+  - [WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点](https://www.qbitai.com/2026/12/519046.html)
   - [摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存](https://www.qbitai.com/2026/12/518942.html)
   - [西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可](https://www.qbitai.com/2026/12/518946.html)
   - [马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞](https://www.qbitai.com/2026/12/518892.html)
