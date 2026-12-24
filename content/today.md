@@ -7,6 +7,8 @@
   - [【💰】如果有一天，一个超级 AI 能够让全球 80 亿人生活得更好，犯罪更少、疾病更少、贫困更少、资源分配更合理，但代价是人类必须交出绝大部分自主决策权，你认为人类会愿意吗？](https://2libra.com/post/idea/2uAxrWl)
   - [【💰】老司机们 请教一下](https://2libra.com/post/automobile/Puo9NIi)
   - [从签到功能推出开始就一直坚持签到，没想到昨天断了](https://2libra.com/post/forum-function/Rh5llhF)
+  - [令人意外的鲜切花订单](https://2libra.com/post/small-things/lBhlUgX)
+  - [刚逛完 V 站，发现里面只要发,纠结买油车还是电车都会吵起来](https://2libra.com/post/automobile/-A43FNl)
   - [各位洗牙都去哪里洗，去三甲医院口腔科还是专门的口腔医院](https://2libra.com/post/recommendations/9R0q9HT)
   - [在非机动车道正常等红绿灯，后面有机动车开到该非机动车道滴滴你，你会怎么做？](https://2libra.com/post/social-observation/o1P_zim)
   - [建行信用卡微信立减金，3 元购 14 元](https://2libra.com/post/deal-hunter/lNk3WrR)
@@ -56,6 +58,8 @@
   - [Shellvetica](https://eieio.games/shellvetica/)
 - HackerNoon
   - [Firebase Studio Is Shutting Down on March 22, 2027](https://hackernoon.com/firebase-studio-is-shutting-down-on-march-22-2027?source=rss)
+- infosecurity-magazine.com
+  - [Demon Cookies Kit Fakes Adobe Sign to Target Microsoft 365](https://www.infosecurity-magazine.com/news/demon-cookies-fake-adobe-sign/)
 - Recent Commits to cve:main
   - [Update Wed Dec 23 16:23:50 UTC 2026](https://github.com/trickest/cve/commit/cce48692381e7d41320ecc798ba78e96eef8ea3d)
 - Sec-News 安全文摘
@@ -75,9 +79,11 @@
   - [Bitcoin’s Attention Vacuum](https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563)
   - [Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs](https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655)
   - [From CZ to Crypto Mom: 10 standout interviews from The Block in 2026](https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017)
+  - [Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs](https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681)
   - [SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation](https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028)
 - The Decoder
   - [Anthropic's "shadow company" of AI agents shows just how weird the future of work could get](https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/)
+  - [ChatGPT and Codex now turn text prompts into layered stereo audio tracks](https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/)
 - The Verge
   - [Anthropic’s AI models could get better at evading oversight, safety researchers warn](https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards)
   - [SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’](https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown)
@@ -315,15 +321,19 @@
   - [The 2026 Hater's Guide To The AI Bubble](https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/)
   - [The 2026 Hater's Guide To The AI Bubble [Ad-Free]](https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble-ad-free/)
 - 博客
+  - [晋太宗司马昱](https://dyrnq.com/%e6%99%8b%e5%a4%aa%e5%ae%97%e5%8f%b8%e9%a9%ac%e6%98%b1/)
   - [长江分流](https://dyrnq.com/%e9%95%bf%e6%b1%9f%e5%88%86%e6%b5%81/)
 - 奇客Solidot–传递最新科技情报
   - [巴基斯坦航天员掌握 1000 个中文专业术语](https://www.solidot.org/story?sid=86244)
+  - [微软将询问 Edge 用户自愿将密码和浏览记录同步到 Copilot](https://www.solidot.org/story?sid=86245)
   - [我们开始像 AI 聊天机器人那样说话？](https://www.solidot.org/story?sid=86242)
   - [泰坦星发现甲亚胺](https://www.solidot.org/story?sid=86243)
 - 爱范儿
   - [今年最让我心动的 AI 手机，没有应用商店，连电话都打不了](https://www.ifanr.com/1704327?utm_source=rss&utm_medium=rss&utm_campaign)
   - [从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？](https://www.ifanr.com/1704211?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [大疆用无人机给世界文化遗产「哈尼梯田」做了一个数字备份，想让它实现赛博永生](https://www.ifanr.com/1704326?utm_source=rss&utm_medium=rss&utm_campaign)
   - [我玩了一周的「红果游戏」，有点停不下来了](https://www.ifanr.com/1704267?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜智能出行](https://www.ifanr.com/1704194?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜微博CEO质疑Claude中文「降智」/蔚来李斌怼折叠方向盘：折叠起来干嘛/B站公布年度弹幕「懂你意思」](https://www.ifanr.com/1704142?utm_source=rss&utm_medium=rss&utm_campaign)
 - 量子位 QbitAI
   - [Claude Code之父自曝已告别命令行](https://www.qbitai.com/2026/12/519147.html)
