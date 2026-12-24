@@ -26,6 +26,9 @@
   - [这也行...](https://2libra.com/post/slacking-off/z0kbx7q)
   - [这也行？是摇骰子运气变好，还是回帖得金币的概率提升了？](https://2libra.com/post/forum-function/gLvDsIB)
   - [🎄 圣诞福利到！Proxy001 全球住宅 / 静态 IP 开放，新用户注册即领 500M 动态流量免费测](https://2libra.com/post/promotion/LJpNvDE)
+- 404 Media
+  - [Meta Has Created a Circular Dead Internet of AI Advertising Hell](https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/)
+  - [The Dead Internet Is Worse Than We Could Have Ever Imagined](https://www.404media.co/the-dead-internet-is-worse-than-we-could-have-ever-imagined/)
 - Ars Technica
   - ["Avoid Americanisms": Drowning in AI complaints, UK judge suggests better prompts](https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/)
   - [Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”](https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/)
@@ -34,6 +37,8 @@
   - [Researchers find many papers have randomly generated data](https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/)
   - [Roku's home screen is recommending Fox apps following acquisition](https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/)
   - [What 2026 taught me about doing more with less](https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/)
+- backlion
+  - [横向-跨平台横向– SSH [Linux] - 渗透测试中心](https://www.cnblogs.com/backlion/p/24070552)
 - CoinTelegraph
   - [5 unsettling ways AI could change privacy forever](https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin trades near $47K as US inflation fuels rate hike expectations](https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -55,6 +60,8 @@
   - [Singapore police, Tether recover $3.8M in stolen crypto in 6 hours](https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - daringfireball.net
   - [Clint Eastwood Dies at 96](https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c?st=j6c3FT)
+- darkreading
+  - [As AI Finds More Flaws, Insurers Debate the Breach Risk](https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk)
 - defend.network
   - [Trellix HX zero-day; W3C breached; Movable Type, CatDV KEV](https://defend.network/briefings/trellix-hx-zero-day-w3c-breach-movable-type-catdv-2026-12-24.html)
 - Hacker News Frontpage
@@ -64,11 +71,13 @@
   - [Inference Engineering for Decision Models](https://www.baseten.co/blog/inference-engineering-for-decision-models/)
   - [Is the booming of 2nd hand GPU market a sign that AI demand is stalling?](https://gpumart.com/listings)
   - [Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
+  - [Loyal Puli 1.5](https://loyal.ai/puli1.5)
   - [New technology can diagnose four deadly diseases in an hour with little blood](https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/)
   - [Ono-Sendai Model 7](https://runbeyondreality.com/)
   - [OpenAI also becomes unusable – what next?](https://news.ycombinator.com/item?id=51025085)
   - [OpenAI just banned Codex from composing music through code](https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/)
   - [Shellvetica](https://eieio.games/shellvetica/)
+  - [Show HN: BUSE – Block Devices in Userspace](https://github.com/guilt/buse)
 - HackerNoon
   - [Firebase Studio Is Shutting Down on March 22, 2027](https://hackernoon.com/firebase-studio-is-shutting-down-on-march-22-2027?source=rss)
 - infosecurity-magazine.com
@@ -88,11 +97,13 @@
   - [Xiaomi Robot Vacuum Exploit and Root Access Script](https://sploitus.com/exploit?id=E4A2D4AC-F0B6-5BC2-BF9C-D253E8168C29&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/)
+  - [Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks](https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/)
   - [Inside Anthropic, AI agents run the show and humans try to catch up](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)
   - [Palo Alto Networks to acquire Terra Security to tackle AI security threats](https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/)
   - [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)
   - [Tesla delivers its first Cybercab to a private customer](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/)
 - The Block
+  - [Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage](https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121)
   - [Bitcoin’s Attention Vacuum](https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563)
   - [Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs](https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655)
   - [From CZ to Crypto Mom: 10 standout interviews from The Block in 2026](https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017)
@@ -170,6 +181,9 @@
   - [CVE-2026-129499 Lemonldap::NG::Portal versions before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow server-side request forgery via URLs supplied through OpenID Connect dynamic client registration](https://vulners.com/cvelist/CVELIST:CVE-2026-129499?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-130487](https://vulners.com/nvd/NVD:CVE-2026-130487?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-130564](https://vulners.com/nvd/NVD:CVE-2026-130564?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-133808](https://vulners.com/cve/CVE-2026-133808?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-133808](https://vulners.com/cvelist/CVELIST:CVE-2026-133808?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-133808](https://vulners.com/nvd/NVD:CVE-2026-133808?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-134502](https://vulners.com/nvd/NVD:CVE-2026-134502?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-135672 Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow bypass of a mandatory second factor by replaying a second factor login token as a registration token](https://vulners.com/cve/CVE-2026-135672?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-135672 Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow bypass of a mandatory second factor by replaying a second factor login token as a registration token](https://vulners.com/cvelist/CVELIST:CVE-2026-135672?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -203,6 +217,10 @@
   - [CVE-2026-152706](https://vulners.com/nvd/NVD:CVE-2026-152706?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-153512](https://vulners.com/nvd/NVD:CVE-2026-153512?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-153513](https://vulners.com/nvd/NVD:CVE-2026-153513?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-154062](https://vulners.com/cve/CVE-2026-154062?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-154062](https://vulners.com/cvelist/CVELIST:CVE-2026-154062?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-154063](https://vulners.com/cve/CVE-2026-154063?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-154063](https://vulners.com/cvelist/CVELIST:CVE-2026-154063?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-154440](https://vulners.com/nvd/NVD:CVE-2026-154440?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-154672](https://vulners.com/nvd/NVD:CVE-2026-154672?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-154673](https://vulners.com/cve/CVE-2026-154673?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -241,6 +259,12 @@
   - [CVE-2026-155327](https://vulners.com/nvd/NVD:CVE-2026-155327?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-155573](https://vulners.com/nvd/NVD:CVE-2026-155573?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-155574](https://vulners.com/nvd/NVD:CVE-2026-155574?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-155576](https://vulners.com/nvd/NVD:CVE-2026-155576?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-155577](https://vulners.com/nvd/NVD:CVE-2026-155577?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-155578](https://vulners.com/cve/CVE-2026-155578?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-155578](https://vulners.com/nvd/NVD:CVE-2026-155578?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-155578 Joomla Extension - joomcoder.com - Unauthenticated arbitrary file deletion through Image field in JoomCCK extension 1.0-6.4.8](https://vulners.com/cvelist/CVELIST:CVE-2026-155578?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-155579](https://vulners.com/nvd/NVD:CVE-2026-155579?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-155818](https://vulners.com/nvd/NVD:CVE-2026-155818?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-155831](https://vulners.com/nvd/NVD:CVE-2026-155831?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-155832](https://vulners.com/nvd/NVD:CVE-2026-155832?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -358,6 +382,7 @@
   - [CVE-2026-159200](https://vulners.com/nvd/NVD:CVE-2026-159200?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159259 Reflected Cross-Site Scripting (XSS) via Unescaped Request Path in MISP Page Layouts](https://vulners.com/cve/CVE-2026-159259?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159259 Reflected Cross-Site Scripting (XSS) via Unescaped Request Path in MISP Page Layouts](https://vulners.com/cvelist/CVELIST:CVE-2026-159259?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159265](https://vulners.com/nvd/NVD:CVE-2026-159265?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159268](https://vulners.com/nvd/NVD:CVE-2026-159268?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159276](https://vulners.com/nvd/NVD:CVE-2026-159276?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159278](https://vulners.com/nvd/NVD:CVE-2026-159278?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -366,6 +391,10 @@
   - [CVE-2026-159304](https://vulners.com/nvd/NVD:CVE-2026-159304?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159306](https://vulners.com/nvd/NVD:CVE-2026-159306?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159308](https://vulners.com/nvd/NVD:CVE-2026-159308?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159388](https://vulners.com/nvd/NVD:CVE-2026-159388?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159391](https://vulners.com/cve/CVE-2026-159391?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159391](https://vulners.com/nvd/NVD:CVE-2026-159391?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159391 WordPress Support Genix plugin < 1.4.61 - Broken Access Control vulnerability](https://vulners.com/cvelist/CVELIST:CVE-2026-159391?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-46422](https://vulners.com/nvd/NVD:CVE-2026-46422?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-50533](https://vulners.com/nvd/NVD:CVE-2026-50533?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-50537](https://vulners.com/nvd/NVD:CVE-2026-50537?utm_source=rss&utm_medium=rss&utm_campaign=rss)
