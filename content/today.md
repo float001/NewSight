@@ -1,5 +1,7 @@
 # 今日安全资讯（2026-12-25）
 
+- Ars Technica
+  - [Celebrate nature's wild and wacky creatures with Animal Oddballs](https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/)
 - ByteByteGo
   - [The Different Database Shapes and Why They Exist](https://blog.bytebytego.com/p/the-different-database-shapes-and)
 - CoinTelegraph
@@ -8,6 +10,9 @@
 - CoinTelegraph Security
   - [AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan](https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Butter Network urges users to revoke token approvals as exploit losses top $3 million](https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
+- Hacker News Frontpage
+  - [An Ode to Header Files](https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html)
+  - [NitroUI builds native iOS and Android apps with React and TypeScript](https://github.com/margelo/nitro-ui)
 - Recent Commits to cve:main
   - [Update Thu Dec 24 16:20:05 UTC 2026](https://github.com/trickest/cve/commit/f7bc37176248398d28c262fca329a77b102c604e)
 - TechCrunch
