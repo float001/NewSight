@@ -29,12 +29,14 @@
   - [Evernode to shut down and relaunch after hack, warns against buying EVR](https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [OCC weighs easing stablecoin rules ahead of GENIUS Act rollout](https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Over 70% of surveyed Korean banks, brokers eye stablecoin deals](https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Singapore police, Tether recover $3.8M in stolen crypto in 6 hours](https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits](https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [5 unsettling ways AI could change privacy forever](https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Evernode to shut down and relaunch after hack, warns against buying EVR](https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
+  - [Over 70% of surveyed Korean banks, brokers eye stablecoin deals](https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Singapore police, Tether recover $3.8M in stolen crypto in 6 hours](https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - daringfireball.net
   - [Clint Eastwood Dies at 96](https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c?st=j6c3FT)
