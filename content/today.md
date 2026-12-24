@@ -10,6 +10,7 @@
   - [【💰】老司机们 请教一下](https://2libra.com/post/automobile/Puo9NIi)
   - [从签到功能推出开始就一直坚持签到，没想到昨天断了](https://2libra.com/post/forum-function/Rh5llhF)
   - [令人意外的鲜切花订单](https://2libra.com/post/small-things/lBhlUgX)
+  - [关于 我连续 3 天金币回收](https://2libra.com/post/forum-function/7UTPjOz)
   - [刚逛完 V 站，发现里面只要发,纠结买油车还是电车都会吵起来](https://2libra.com/post/automobile/-A43FNl)
   - [各位洗牙都去哪里洗，去三甲医院口腔科还是专门的口腔医院](https://2libra.com/post/recommendations/9R0q9HT)
   - [回复旧贴将消耗更多金币](https://2libra.com/post/product-updates/a5lqFXg)
@@ -56,8 +57,10 @@
 - Hacker News Frontpage
   - [500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet](https://blog.okturtles.org/2026/12/chelonia-bounty/)
   - [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1/)
+  - [Dutch court orders Meta to halt sales of smart glasses in the Netherlands](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/)
   - [Inference Engineering for Decision Models](https://www.baseten.co/blog/inference-engineering-for-decision-models/)
   - [Is the booming of 2nd hand GPU market a sign that AI demand is stalling?](https://gpumart.com/listings)
+  - [Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
   - [New technology can diagnose four deadly diseases in an hour with little blood](https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/)
   - [Ono-Sendai Model 7](https://runbeyondreality.com/)
   - [OpenAI also becomes unusable – what next?](https://news.ycombinator.com/item?id=51025085)
@@ -66,6 +69,7 @@
 - HackerNoon
   - [Firebase Studio Is Shutting Down on March 22, 2027](https://hackernoon.com/firebase-studio-is-shutting-down-on-march-22-2027?source=rss)
 - infosecurity-magazine.com
+  - [Com-Linked Murder Plot Not an Isolated Incident, Researcher Warns](https://www.infosecurity-magazine.com/news/comlinked-murder-plot-not-isolated/)
   - [Demon Cookies Kit Fakes Adobe Sign to Target Microsoft 365](https://www.infosecurity-magazine.com/news/demon-cookies-fake-adobe-sign/)
   - [HAECHI VII Operation Yields $142m in Seized Assets](https://www.infosecurity-magazine.com/news/haechi-vii-operation-yields-142m/)
 - Recent Commits to cve:main
@@ -90,8 +94,10 @@
   - [Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs](https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681)
   - [SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation](https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028)
 - The Decoder
+  - [Anthropic requires Claude grant applicants to waive claims over similar independent research](https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/)
   - [Anthropic's "shadow company" of AI agents shows just how weird the future of work could get](https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/)
   - [ChatGPT and Codex now turn text prompts into layered stereo audio tracks](https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/)
+  - [Gemini Helium for cyber is Google's latest AI model for cyber defense](https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/)
   - [Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as "Leanslop"](https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/)
   - [OpenAI is pushing for a federal agency to oversee the world's most powerful AI](https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/)
 - The Verge
@@ -99,7 +105,9 @@
   - [OpenAI resumes testing model that wrote poetry and held a wedding](https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident)
   - [SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’](https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown)
   - [Tesla delivers first steering-wheel-less Cybercab to private buyer](https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet)
+  - [The FCC is retroactively banning ‘DJI white-label’ products](https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban)
   - [The Kobo Libra Colour is a great Kindle alternative that’s $30 off today](https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale)
+  - [The night sky is not your server farm](https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky)
 - Vulners.com RSS Feed
   - [Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw](https://vulners.com/thn/THN:9175E6D99CC1B601C777E1B740FF9F02?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Backward Sprint Patch DLL for Minecraft Windows](https://vulners.com/sploithound/86ABCA74-98EF-5694-9DAB-4E24C0ACE368?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -129,6 +137,8 @@
   - [CVE-2026-107883 NextGen Healthcare Mirth Connect Administrator Launcher: User truststore stored under the working directory without restricted permissions](https://vulners.com/cvelist/CVELIST:CVE-2026-107883?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-108293](https://vulners.com/nvd/NVD:CVE-2026-108293?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-110722](https://vulners.com/nvd/NVD:CVE-2026-110722?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-110953](https://vulners.com/nvd/NVD:CVE-2026-110953?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-110954](https://vulners.com/nvd/NVD:CVE-2026-110954?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-111553](https://vulners.com/nvd/NVD:CVE-2026-111553?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-111599](https://vulners.com/nvd/NVD:CVE-2026-111599?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-115500](https://vulners.com/nvd/NVD:CVE-2026-115500?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -378,13 +388,16 @@
   - [Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure](https://vulners.com/thn/THN:35DD9AFA886DE3C1A70301F74F5B83C0?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Samba: local privilege escalation via ncalrpc_as_system](https://vulners.com/mscve/MS:CVE-2026-135115?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Springboard Certificate Bypass PoC Script](https://vulners.com/sploithound/CBBA1E4F-315D-57FA-B5D2-05DF94BFF1EE?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Webmin: Auth Bypass](https://vulners.com/1dayexploit/1DAYEXPLOIT:CVE-2026-158983?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - wheresyoured.at
   - [The 2026 Hater's Guide To The AI Bubble](https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/)
   - [The 2026 Hater's Guide To The AI Bubble [Ad-Free]](https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble-ad-free/)
 - Wired
+  - [6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More](https://www.wired.com/gallery/best-prepaid-phone-plans/)
   - [KLH Audio Model Four Speakers Review (2026): Crisp, Clear Sound](https://www.wired.com/review/klh-audio-model-four/)
   - [Pebble Index 01 Review: The Smart Ring for Voice Notes](https://www.wired.com/review/pebble-index-01/)
 - 博客
+  - [北魏两次迁都和六镇的关系](https://dyrnq.com/%e5%8c%97%e9%ad%8f%e4%b8%a4%e6%ac%a1%e8%bf%81%e9%83%bd%e5%92%8c%e5%85%ad%e9%95%87%e7%9a%84%e5%85%b3%e7%b3%bb/)
   - [晋太宗司马昱](https://dyrnq.com/%e6%99%8b%e5%a4%aa%e5%ae%97%e5%8f%b8%e9%a9%ac%e6%98%b1/)
   - [长江分流](https://dyrnq.com/%e9%95%bf%e6%b1%9f%e5%88%86%e6%b5%81/)
 - 奇客Solidot–传递最新科技情报
@@ -395,6 +408,10 @@
   - [数百篇论文包含随机生成的数据](https://www.solidot.org/story?sid=86247)
   - [泰坦星发现甲亚胺](https://www.solidot.org/story?sid=86243)
 - 安全客
+  - [13家券商被黑，香港证监会点名微软IIS](https://www.anquanke.com/post/id/316695)
+  - [1400万客户信息泄露后，澳洲最大超市线上业务停摆到2027年](https://www.anquanke.com/post/id/316701)
+  - [AI智能体技能投毒：财富500强员工让AI自己下载了攻击者的包](https://www.anquanke.com/post/id/316698)
+  - [两小时迭代7个版本，AI把供应链攻击做成流水线](https://www.anquanke.com/post/id/316704)
   - [装个AI技能，浏览器密码和钱包全被偷](https://www.anquanke.com/post/id/316692)
 - 爱范儿
   - [今年最让我心动的 AI 手机，没有应用商店，连电话都打不了](https://www.ifanr.com/1704327?utm_source=rss&utm_medium=rss&utm_campaign)
