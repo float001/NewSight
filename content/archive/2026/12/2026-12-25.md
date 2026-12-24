@@ -13,6 +13,7 @@
 - Hacker News Frontpage
   - [An Ode to Header Files](https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html)
   - [NitroUI builds native iOS and Android apps with React and TypeScript](https://github.com/margelo/nitro-ui)
+  - [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/)
 - Recent Commits to cve:main
   - [Update Thu Dec 24 16:20:05 UTC 2026](https://github.com/trickest/cve/commit/f7bc37176248398d28c262fca329a77b102c604e)
 - TechCrunch
