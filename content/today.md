@@ -47,6 +47,7 @@
   - [Is the booming of 2nd hand GPU market a sign that AI demand is stalling?](https://gpumart.com/listings)
   - [Ono-Sendai Model 7](https://runbeyondreality.com/)
   - [OpenAI also becomes unusable – what next?](https://news.ycombinator.com/item?id=51025085)
+  - [OpenAI just banned Codex from composing music through code](https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/)
   - [Shellvetica](https://eieio.games/shellvetica/)
 - HackerNoon
   - [Firebase Studio Is Shutting Down on March 22, 2027](https://hackernoon.com/firebase-studio-is-shutting-down-on-march-22-2027?source=rss)
@@ -113,6 +114,9 @@
   - [CVE-2026-135672 Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow bypass of a mandatory second factor by replaying a second factor login token as a registration token](https://vulners.com/cvelist/CVELIST:CVE-2026-135672?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-146708](https://vulners.com/nvd/NVD:CVE-2026-146708?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-146782](https://vulners.com/nvd/NVD:CVE-2026-146782?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-149253](https://vulners.com/circl/CIRCL:CVE-2026-149253?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-149253](https://vulners.com/cve/CVE-2026-149253?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-149253](https://vulners.com/cvelist/CVELIST:CVE-2026-149253?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-149376](https://vulners.com/nvd/NVD:CVE-2026-149376?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-149377](https://vulners.com/nvd/NVD:CVE-2026-149377?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-149378](https://vulners.com/nvd/NVD:CVE-2026-149378?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -281,4 +285,5 @@
 - 奇客Solidot–传递最新科技情报
   - [我们开始像 AI 聊天机器人那样说话？](https://www.solidot.org/story?sid=86242)
 - 爱范儿
+  - [从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？](https://www.ifanr.com/1704211?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜微博CEO质疑Claude中文「降智」/蔚来李斌怼折叠方向盘：折叠起来干嘛/B站公布年度弹幕「懂你意思」](https://www.ifanr.com/1704142?utm_source=rss&utm_medium=rss&utm_campaign)
