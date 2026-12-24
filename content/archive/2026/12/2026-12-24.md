@@ -2,7 +2,9 @@
 
 - 2Libra
   - [《请回答 1988》的家庭好温馨，彼此之间关系也很好。](https://2libra.com/post/movie-experience/aHQwuCp)
+  - [【Chrome】Chrome 侧边栏](https://2libra.com/post/usage-tips/0XtSl37)
   - [【💰】如果有一天，一个超级 AI 能够让全球 80 亿人生活得更好，犯罪更少、疾病更少、贫困更少、资源分配更合理，但代价是人类必须交出绝大部分自主决策权，你认为人类会愿意吗？](https://2libra.com/post/idea/2uAxrWl)
+  - [【💰】老司机们 请教一下](https://2libra.com/post/automobile/Puo9NIi)
   - [从签到功能推出开始就一直坚持签到，没想到昨天断了](https://2libra.com/post/forum-function/Rh5llhF)
   - [各位洗牙都去哪里洗，去三甲医院口腔科还是专门的口腔医院](https://2libra.com/post/recommendations/9R0q9HT)
   - [在非机动车道正常等红绿灯，后面有机动车开到该非机动车道滴滴你，你会怎么做？](https://2libra.com/post/social-observation/o1P_zim)
@@ -40,6 +42,8 @@
   - [Singapore police, Tether recover $3.8M in stolen crypto in 6 hours](https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - daringfireball.net
   - [Clint Eastwood Dies at 96](https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c?st=j6c3FT)
+- defend.network
+  - [Trellix HX zero-day; W3C breached; Movable Type, CatDV KEV](https://defend.network/briefings/trellix-hx-zero-day-w3c-breach-movable-type-catdv-2026-12-24.html)
 - Hacker News Frontpage
   - [500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet](https://blog.okturtles.org/2026/12/chelonia-bounty/)
   - [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1/)
@@ -53,6 +57,8 @@
   - [Firebase Studio Is Shutting Down on March 22, 2027](https://hackernoon.com/firebase-studio-is-shutting-down-on-march-22-2027?source=rss)
 - Recent Commits to cve:main
   - [Update Wed Dec 23 16:23:50 UTC 2026](https://github.com/trickest/cve/commit/cce48692381e7d41320ecc798ba78e96eef8ea3d)
+- Sec-News 安全文摘
+  - [从智能渗透比赛到 $15,000 赏金：Heimdall 的长程架构演进](https://govuln.com/news/url/Y1Av)
 - Sploitus.com Exploits RSS Feed
   - [CVE-2026-145459 SQLite FTS5 exploit toolkit for iOS MobileBackup](https://sploitus.com/exploit?id=32D4F82A-AA1E-561E-A63B-17B849A2B2BE&utm_source=rss&utm_medium=rss)
   - [LyaTempRoot Android Kernel Exploit and Temporary Root Toolkit](https://sploitus.com/exploit?id=82527BB2-5435-5B4F-8663-67738B4F1E69&utm_source=rss&utm_medium=rss)
@@ -286,4 +292,8 @@
   - [我们开始像 AI 聊天机器人那样说话？](https://www.solidot.org/story?sid=86242)
 - 爱范儿
   - [从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？](https://www.ifanr.com/1704211?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [我玩了一周的「红果游戏」，有点停不下来了](https://www.ifanr.com/1704267?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜微博CEO质疑Claude中文「降智」/蔚来李斌怼折叠方向盘：折叠起来干嘛/B站公布年度弹幕「懂你意思」](https://www.ifanr.com/1704142?utm_source=rss&utm_medium=rss&utm_campaign)
+- 量子位 QbitAI
+  - [OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化](https://www.qbitai.com/2026/12/519232.html)
+  - [谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？](https://www.qbitai.com/2026/12/519214.html)
