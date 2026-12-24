@@ -12,6 +12,7 @@
   - [令人意外的鲜切花订单](https://2libra.com/post/small-things/lBhlUgX)
   - [刚逛完 V 站，发现里面只要发,纠结买油车还是电车都会吵起来](https://2libra.com/post/automobile/-A43FNl)
   - [各位洗牙都去哪里洗，去三甲医院口腔科还是专门的口腔医院](https://2libra.com/post/recommendations/9R0q9HT)
+  - [回复旧贴将消耗更多金币](https://2libra.com/post/product-updates/a5lqFXg)
   - [在非机动车道正常等红绿灯，后面有机动车开到该非机动车道滴滴你，你会怎么做？](https://2libra.com/post/social-observation/o1P_zim)
   - [建行信用卡微信立减金，3 元购 14 元](https://2libra.com/post/deal-hunter/lNk3WrR)
   - [快到年底了，年终总结速速端上来](https://2libra.com/post/recommendations/AW35lvc)
@@ -40,6 +41,7 @@
   - [OCC weighs easing stablecoin rules ahead of GENIUS Act rollout](https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Over 70% of surveyed Korean banks, brokers eye stablecoin deals](https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Singapore police, Tether recover $3.8M in stolen crypto in 6 hours](https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [US Treasury finalizes rules for state oversight of stablecoins](https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits](https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [5 unsettling ways AI could change privacy forever](https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
@@ -56,6 +58,7 @@
   - [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1/)
   - [Inference Engineering for Decision Models](https://www.baseten.co/blog/inference-engineering-for-decision-models/)
   - [Is the booming of 2nd hand GPU market a sign that AI demand is stalling?](https://gpumart.com/listings)
+  - [New technology can diagnose four deadly diseases in an hour with little blood](https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/)
   - [Ono-Sendai Model 7](https://runbeyondreality.com/)
   - [OpenAI also becomes unusable – what next?](https://news.ycombinator.com/item?id=51025085)
   - [OpenAI just banned Codex from composing music through code](https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/)
@@ -64,6 +67,7 @@
   - [Firebase Studio Is Shutting Down on March 22, 2027](https://hackernoon.com/firebase-studio-is-shutting-down-on-march-22-2027?source=rss)
 - infosecurity-magazine.com
   - [Demon Cookies Kit Fakes Adobe Sign to Target Microsoft 365](https://www.infosecurity-magazine.com/news/demon-cookies-fake-adobe-sign/)
+  - [HAECHI VII Operation Yields $142m in Seized Assets](https://www.infosecurity-magazine.com/news/haechi-vii-operation-yields-142m/)
 - Recent Commits to cve:main
   - [Update Wed Dec 23 16:23:50 UTC 2026](https://github.com/trickest/cve/commit/cce48692381e7d41320ecc798ba78e96eef8ea3d)
 - Sec-News 安全文摘
@@ -92,6 +96,7 @@
   - [OpenAI is pushing for a federal agency to oversee the world's most powerful AI](https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/)
 - The Verge
   - [Anthropic’s AI models could get better at evading oversight, safety researchers warn](https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards)
+  - [OpenAI resumes testing model that wrote poetry and held a wedding](https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident)
   - [SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’](https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown)
   - [Tesla delivers first steering-wheel-less Cybercab to private buyer](https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet)
   - [The Kobo Libra Colour is a great Kindle alternative that’s $30 off today](https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale)
@@ -376,6 +381,9 @@
 - wheresyoured.at
   - [The 2026 Hater's Guide To The AI Bubble](https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/)
   - [The 2026 Hater's Guide To The AI Bubble [Ad-Free]](https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble-ad-free/)
+- Wired
+  - [KLH Audio Model Four Speakers Review (2026): Crisp, Clear Sound](https://www.wired.com/review/klh-audio-model-four/)
+  - [Pebble Index 01 Review: The Smart Ring for Voice Notes](https://www.wired.com/review/pebble-index-01/)
 - 博客
   - [晋太宗司马昱](https://dyrnq.com/%e6%99%8b%e5%a4%aa%e5%ae%97%e5%8f%b8%e9%a9%ac%e6%98%b1/)
   - [长江分流](https://dyrnq.com/%e9%95%bf%e6%b1%9f%e5%88%86%e6%b5%81/)
@@ -384,12 +392,16 @@
   - [巴基斯坦航天员掌握 1000 个中文专业术语](https://www.solidot.org/story?sid=86244)
   - [微软将询问 Edge 用户自愿将密码和浏览记录同步到 Copilot](https://www.solidot.org/story?sid=86245)
   - [我们开始像 AI 聊天机器人那样说话？](https://www.solidot.org/story?sid=86242)
+  - [数百篇论文包含随机生成的数据](https://www.solidot.org/story?sid=86247)
   - [泰坦星发现甲亚胺](https://www.solidot.org/story?sid=86243)
+- 安全客
+  - [装个AI技能，浏览器密码和钱包全被偷](https://www.anquanke.com/post/id/316692)
 - 爱范儿
   - [今年最让我心动的 AI 手机，没有应用商店，连电话都打不了](https://www.ifanr.com/1704327?utm_source=rss&utm_medium=rss&utm_campaign)
   - [从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？](https://www.ifanr.com/1704211?utm_source=rss&utm_medium=rss&utm_campaign)
   - [在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了](https://www.ifanr.com/1704444?utm_source=rss&utm_medium=rss&utm_campaign)
   - [大疆用无人机给世界文化遗产「哈尼梯田」做了一个数字备份，想让它实现赛博永生](https://www.ifanr.com/1704326?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [我不再养虾了，因为所有 AI 都越来越像龙虾了](https://www.ifanr.com/1704413?utm_source=rss&utm_medium=rss&utm_campaign)
   - [我玩了一周的「红果游戏」，有点停不下来了](https://www.ifanr.com/1704267?utm_source=rss&utm_medium=rss&utm_campaign)
   - [揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜智能出行](https://www.ifanr.com/1704194?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜微博CEO质疑Claude中文「降智」/蔚来李斌怼折叠方向盘：折叠起来干嘛/B站公布年度弹幕「懂你意思」](https://www.ifanr.com/1704142?utm_source=rss&utm_medium=rss&utm_campaign)
