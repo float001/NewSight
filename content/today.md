@@ -1,11 +1,16 @@
 # 今日安全资讯（2026-12-24）
 
 - 2Libra
+  - [【💰】如果有一天，一个超级 AI 能够让全球 80 亿人生活得更好，犯罪更少、疾病更少、贫困更少、资源分配更合理，但代价是人类必须交出绝大部分自主决策权，你认为人类会愿意吗？](https://2libra.com/post/idea/2uAxrWl)
   - [从签到功能推出开始就一直坚持签到，没想到昨天断了](https://2libra.com/post/forum-function/Rh5llhF)
   - [在非机动车道正常等红绿灯，后面有机动车开到该非机动车道滴滴你，你会怎么做？](https://2libra.com/post/social-observation/o1P_zim)
+  - [建行信用卡微信立减金，3 元购 14 元](https://2libra.com/post/deal-hunter/lNk3WrR)
   - [想法](https://2libra.com/post/idea/mVvgaxU)
+  - [我用剪纸做了一本能玩的《山海图》](https://2libra.com/post/personal-works/bWLdyIe)
   - [疯狂星期四，抽 3 人，各 100 金币。](https://2libra.com/post/forum-function/1NqsKg2)
   - [表情可以支持整删吗？一个个字符删除有点麻烦，也容易整错](https://2libra.com/post/community/e6kxpsf)
+  - [这也行？是摇骰子运气变好，还是回帖得金币的概率提升了？](https://2libra.com/post/forum-function/gLvDsIB)
+  - [🎄 圣诞福利到！Proxy001 全球住宅 / 静态 IP 开放，新用户注册即领 500M 动态流量免费测](https://2libra.com/post/promotion/LJpNvDE)
 - Ars Technica
   - ["Avoid Americanisms": Drowning in AI complaints, UK judge suggests better prompts](https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/)
   - [Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”](https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/)
@@ -20,15 +25,18 @@
   - [Evernode to shut down and relaunch after hack, warns against buying EVR](https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [OCC weighs easing stablecoin rules ahead of GENIUS Act rollout](https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Singapore police, Tether recover $3.8M in stolen crypto in 6 hours](https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits](https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [5 unsettling ways AI could change privacy forever](https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Evernode to shut down and relaunch after hack, warns against buying EVR](https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
+  - [Singapore police, Tether recover $3.8M in stolen crypto in 6 hours](https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - daringfireball.net
   - [Clint Eastwood Dies at 96](https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c?st=j6c3FT)
 - Hacker News Frontpage
   - [500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet](https://blog.okturtles.org/2026/12/chelonia-bounty/)
+  - [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1/)
   - [Inference Engineering for Decision Models](https://www.baseten.co/blog/inference-engineering-for-decision-models/)
   - [Is the booming of 2nd hand GPU market a sign that AI demand is stalling?](https://gpumart.com/listings)
   - [Ono-Sendai Model 7](https://runbeyondreality.com/)
