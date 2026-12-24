@@ -4,6 +4,10 @@
   - [The Different Database Shapes and Why They Exist](https://blog.bytebytego.com/p/the-different-database-shapes-and)
 - CoinTelegraph
   - [Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks](https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Butter Network urges users to revoke token approvals as exploit losses top $3 million](https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+- CoinTelegraph Security
+  - [AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan](https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
+  - [Butter Network urges users to revoke token approvals as exploit losses top $3 million](https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - Recent Commits to cve:main
   - [Update Thu Dec 24 16:20:05 UTC 2026](https://github.com/trickest/cve/commit/f7bc37176248398d28c262fca329a77b102c604e)
 - TechCrunch
@@ -15,6 +19,29 @@
 - Vulnerabilities and Threat Research – Qualys Security Blog
   - [Strengthening UK Telecommunications Security Compliance with Qualys Policy Audit](https://blog.qualys.com/category/product-tech)
 - Vulners.com RSS Feed
+  - [CVE-2026-135214](https://vulners.com/circl/CIRCL:CVE-2026-135214?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-135215](https://vulners.com/circl/CIRCL:CVE-2026-135215?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-135216](https://vulners.com/circl/CIRCL:CVE-2026-135216?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-135217](https://vulners.com/circl/CIRCL:CVE-2026-135217?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-147464](https://vulners.com/nvd/NVD:CVE-2026-147464?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-152239](https://vulners.com/circl/CIRCL:CVE-2026-152239?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-154865](https://vulners.com/nvd/NVD:CVE-2026-154865?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-157059](https://vulners.com/nvd/NVD:CVE-2026-157059?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-158905](https://vulners.com/nvd/NVD:CVE-2026-158905?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-158906](https://vulners.com/nvd/NVD:CVE-2026-158906?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-158907](https://vulners.com/nvd/NVD:CVE-2026-158907?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159032](https://vulners.com/circl/CIRCL:CVE-2026-159032?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159269](https://vulners.com/nvd/NVD:CVE-2026-159269?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159270](https://vulners.com/nvd/NVD:CVE-2026-159270?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159271](https://vulners.com/nvd/NVD:CVE-2026-159271?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159399](https://vulners.com/nvd/NVD:CVE-2026-159399?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159537](https://vulners.com/nvd/NVD:CVE-2026-159537?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159549](https://vulners.com/cve/CVE-2026-159549?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159549](https://vulners.com/cvelist/CVELIST:CVE-2026-159549?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159549](https://vulners.com/nvd/NVD:CVE-2026-159549?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159550](https://vulners.com/cve/CVE-2026-159550?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159550](https://vulners.com/cvelist/CVELIST:CVE-2026-159550?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [GHSA-6W5R-HR79-GJJ9](https://vulners.com/circl/CIRCL:GHSA-6W5R-HR79-GJJ9?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Security Bulletin: Multiple vulnerabilities affect IBM® SDK, Java™ Technology Edition](https://vulners.com/ibm/750560539A81EB46B9137F924BA2E6FDD9BEAB3707CA8E8E8A7949B587671D64?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - 奇客Solidot–传递最新科技情报
   - [Anthropic 新模型拒绝回答数学问题](https://www.solidot.org/story?sid=86251)
