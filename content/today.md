@@ -20,6 +20,7 @@
   - [Why tech made us feel insane this year](https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/)
 - The Block
   - [One Token Is a Third of Tokenized Commodities](https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598)
+  - [The year in data: 5 charts that show how crypto changed in 2026](https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672)
   - [XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders](https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117)
 - Vulnerabilities and Threat Research – Qualys Security Blog
   - [Strengthening UK Telecommunications Security Compliance with Qualys Policy Audit](https://blog.qualys.com/category/product-tech)
@@ -39,6 +40,10 @@
   - [CVE-2026-159269](https://vulners.com/nvd/NVD:CVE-2026-159269?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159270](https://vulners.com/nvd/NVD:CVE-2026-159270?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159271](https://vulners.com/nvd/NVD:CVE-2026-159271?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159273](https://vulners.com/nvd/NVD:CVE-2026-159273?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159274](https://vulners.com/nvd/NVD:CVE-2026-159274?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159275 bwyxy xy-service-out Blog Dispatch Platform AbstractTemplateDispatchAdapter.java testConnection server-side request forgery](https://vulners.com/cve/CVE-2026-159275?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159275 bwyxy xy-service-out Blog Dispatch Platform AbstractTemplateDispatchAdapter.java testConnection server-side request forgery](https://vulners.com/cvelist/CVELIST:CVE-2026-159275?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159399](https://vulners.com/nvd/NVD:CVE-2026-159399?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159537](https://vulners.com/nvd/NVD:CVE-2026-159537?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159549](https://vulners.com/cve/CVE-2026-159549?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -46,6 +51,14 @@
   - [CVE-2026-159549](https://vulners.com/nvd/NVD:CVE-2026-159549?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159550](https://vulners.com/cve/CVE-2026-159550?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159550](https://vulners.com/cvelist/CVELIST:CVE-2026-159550?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159594 Bluez: bluez: heap buffer overflow in `encode_pdu()` via integer overflow](https://vulners.com/cve/CVE-2026-159594?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159594 Bluez: bluez: heap buffer overflow in `encode_pdu()` via integer overflow](https://vulners.com/cvelist/CVELIST:CVE-2026-159594?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159597](https://vulners.com/nvd/NVD:CVE-2026-159597?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159599](https://vulners.com/cve/CVE-2026-159599?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159599](https://vulners.com/nvd/NVD:CVE-2026-159599?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159599 Server-side template injection via user-supplied webhook FreeMarker templates](https://vulners.com/cvelist/CVELIST:CVE-2026-159599?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159600 Cross-project data read via unscoped feedback-ID lookup in Performance Advisor](https://vulners.com/cve/CVE-2026-159600?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159600 Cross-project data read via unscoped feedback-ID lookup in Performance Advisor](https://vulners.com/cvelist/CVELIST:CVE-2026-159600?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [GHSA-6W5R-HR79-GJJ9](https://vulners.com/circl/CIRCL:GHSA-6W5R-HR79-GJJ9?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Security Bulletin: Multiple vulnerabilities affect IBM® SDK, Java™ Technology Edition](https://vulners.com/ibm/750560539A81EB46B9137F924BA2E6FDD9BEAB3707CA8E8E8A7949B587671D64?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - 奇客Solidot–传递最新科技情报
