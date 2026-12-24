@@ -1,5 +1,8 @@
 # 今日安全资讯（2026-12-24）
 
+- 2Libra
+  - [在非机动车道正常等红绿灯，后面有机动车开到该非机动车道滴滴你，你会怎么做？](https://2libra.com/post/social-observation/o1P_zim)
+  - [疯狂星期四，抽 3 人，各 100 金币。](https://2libra.com/post/forum-function/1NqsKg2)
 - Ars Technica
   - ["Avoid Americanisms": Drowning in AI complaints, UK judge suggests better prompts](https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/)
   - [Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”](https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/)
@@ -8,12 +11,14 @@
   - [Researchers find many papers have randomly generated data](https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/)
   - [Roku's home screen is recommending Fox apps following acquisition](https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/)
 - CoinTelegraph
+  - [5 unsettling ways AI could change privacy forever](https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin trades near $47K as US inflation fuels rate hike expectations](https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Crypto wallet tracker Cielo to shut down five months after trading bot acquisition](https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [OCC weighs easing stablecoin rules ahead of GENIUS Act rollout](https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits](https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
+  - [5 unsettling ways AI could change privacy forever](https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - daringfireball.net
   - [Clint Eastwood Dies at 96](https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c?st=j6c3FT)
@@ -31,6 +36,8 @@
 - Sploitus.com Exploits RSS Feed
   - [CVE-2026-145459 SQLite FTS5 exploit toolkit for iOS MobileBackup](https://sploitus.com/exploit?id=32D4F82A-AA1E-561E-A63B-17B849A2B2BE&utm_source=rss&utm_medium=rss)
   - [LyaTempRoot Android Kernel Exploit and Temporary Root Toolkit](https://sploitus.com/exploit?id=82527BB2-5435-5B4F-8663-67738B4F1E69&utm_source=rss&utm_medium=rss)
+  - [PS4/PS5 WebKit Browser-Based Exploits and GoldHEN Payload Loader](https://sploitus.com/exploit?id=D2CE0B63-66CE-560C-B915-8B1FBFD1369B&utm_source=rss&utm_medium=rss)
+  - [Xiaomi Robot Vacuum Exploit and Root Access Script](https://sploitus.com/exploit?id=E4A2D4AC-F0B6-5BC2-BF9C-D253E8168C29&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/)
   - [Inside Anthropic, AI agents run the show and humans try to catch up](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)
@@ -215,3 +222,5 @@
   - [The 2026 Hater's Guide To The AI Bubble [Ad-Free]](https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble-ad-free/)
 - 奇客Solidot–传递最新科技情报
   - [我们开始像 AI 聊天机器人那样说话？](https://www.solidot.org/story?sid=86242)
+- 爱范儿
+  - [早报｜微博CEO质疑Claude中文「降智」/蔚来李斌怼折叠方向盘：折叠起来干嘛/B站公布年度弹幕「懂你意思」](https://www.ifanr.com/1704142?utm_source=rss&utm_medium=rss&utm_campaign)
