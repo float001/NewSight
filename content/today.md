@@ -62,6 +62,9 @@
   - [Clint Eastwood Dies at 96](https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c?st=j6c3FT)
 - darkreading
   - [As AI Finds More Flaws, Insurers Debate the Breach Risk](https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk)
+  - [The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting](https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting)
+- Data Breach
+  - [Cyberattack on France’s Interior Ministry Exposes Sensitive Police Data](https://securityaffairs.com/206335/data-breach/cyberattack-on-frances-interior-ministry-exposes-sensitive-police-data.html)
 - defend.network
   - [Trellix HX zero-day; W3C breached; Movable Type, CatDV KEV](https://defend.network/briefings/trellix-hx-zero-day-w3c-breach-movable-type-catdv-2026-12-24.html)
 - Hacker News Frontpage
@@ -76,6 +79,7 @@
   - [Ono-Sendai Model 7](https://runbeyondreality.com/)
   - [OpenAI also becomes unusable – what next?](https://news.ycombinator.com/item?id=51025085)
   - [OpenAI just banned Codex from composing music through code](https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/)
+  - [Rust 1.101.0](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/)
   - [Shellvetica](https://eieio.games/shellvetica/)
   - [Show HN: BUSE – Block Devices in Userspace](https://github.com/guilt/buse)
 - HackerNoon
@@ -100,6 +104,7 @@
   - [Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks](https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/)
   - [Inside Anthropic, AI agents run the show and humans try to catch up](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)
   - [Palo Alto Networks to acquire Terra Security to tackle AI security threats](https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/)
+  - [Popular to-do app Things now works with ChatGPT and Claude](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/)
   - [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)
   - [Tesla delivers its first Cybercab to a private customer](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/)
 - The Block
@@ -114,6 +119,7 @@
   - [Anthropic's "shadow company" of AI agents shows just how weird the future of work could get](https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/)
   - [ChatGPT and Codex now turn text prompts into layered stereo audio tracks](https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/)
   - [Gemini Helium for cyber is Google's latest AI model for cyber defense](https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/)
+  - [How Claude Code's creator Boris Cherny changed the way he works with his own tool](https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/)
   - [Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as "Leanslop"](https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/)
   - [OpenAI is pushing for a federal agency to oversee the world's most powerful AI](https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/)
 - The Verge
