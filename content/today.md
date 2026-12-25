@@ -12,6 +12,7 @@
   - [和 codex 做了个个人网站](https://2libra.com/post/ai-programming/ZEM1op3)
   - [圣诞没徽章吗？](https://2libra.com/post/forum-function/1xafuMP)
   - [年假还有五天](https://2libra.com/post/personal-life/BagjJrd)
+  - [星盘分析](https://2libra.com/post/personal-works/sNsBV9y)
   - [潘多拉延期放哪去了？怎么找不到了](https://2libra.com/post/forum-function/R0PxgXj)
   - [简简单单过个圣诞](https://2libra.com/post/festival-things/8u_tzeN)
   - [试试被 AI 吐槽](https://2libra.com/post/ai-applications/oa286vZ)
@@ -184,6 +185,8 @@
   - [CVE-2026-84726](https://vulners.com/nvd/NVD:CVE-2026-84726?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [GHSA-6W5R-HR79-GJJ9](https://vulners.com/circl/CIRCL:GHSA-6W5R-HR79-GJJ9?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Security Bulletin: Multiple vulnerabilities affect IBM® SDK, Java™ Technology Edition](https://vulners.com/ibm/750560539A81EB46B9137F924BA2E6FDD9BEAB3707CA8E8E8A7949B587671D64?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+- 博客
+  - [北魏辽金元朝的汉化](https://dyrnq.com/%e5%8c%97%e9%ad%8f%e8%be%bd%e9%87%91%e5%85%83%e6%9c%9d%e7%9a%84%e6%b1%89%e5%8c%96/)
 - 奇客Solidot–传递最新科技情报
   - [Anthropic 新模型拒绝回答数学问题](https://www.solidot.org/story?sid=86251)
 - 微风的网络日志
