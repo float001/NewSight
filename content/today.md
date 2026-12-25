@@ -4,9 +4,13 @@
   - [Christmas Open Thread: What Is Your Family Using AI For?](https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/)
 - CoinTelegraph
   - [Bitcoin went mainstream, but can it stay revolutionary?](https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Lido operator Launchnodes to exit Ethereum validators following security breach](https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+- CoinTelegraph Security
+  - [Lido operator Launchnodes to exit Ethereum validators following security breach](https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - Data Breach
   - [Nexi Confirms Data Breach Involving Payment Card Details and Some CVVs](https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html)
 - Hacker News Frontpage
+  - [/visualize (open-source skill to visualize anything)](https://aaryan1524.github.io/Visualize/)
   - [Challenging projects every programmer should try (2019)](https://austinhenley.com/blog/challengingprojects.html)
   - [Christmas HN Edition?](https://news.ycombinator.com/item?id=51050983)
   - [Jev 1.16 Released](https://typesafe.ai/blog/jev-1-16)
