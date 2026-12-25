@@ -3,6 +3,7 @@
 - 2Libra
   - [Agy 重置额度且未重置时间，G 善人](https://2libra.com/post/large-models/o_e4hwO)
   - [dsh0.4.0 更新，是不是大的要来了](https://2libra.com/post/large-models/ipitSqX)
+  - [WorkBuddy AI 上的 Kimi-K3.2-Flash 限时免费](https://2libra.com/post/ai-tools/XIWvYhR)
   - [【💰】今天从潘多拉获得“忽冷忽热”勋章，来点金币](https://2libra.com/post/forum-function/y_CXlEq)
   - [【💰】圣诞快乐 🎄](https://2libra.com/post/festival-things/PAnSojE)
   - [【💰】感觉今天的金币池帖子有点少呢，我来开一个。](https://2libra.com/post/forum-function/fbp0mIw)
@@ -24,14 +25,17 @@
   - [6 of the biggest crypto security questions this year](https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks](https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Butter Network urges users to revoke token approvals as exploit losses top $3 million](https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan](https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Butter Network urges users to revoke token approvals as exploit losses top $3 million](https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
+  - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - Data Breach
   - [Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People](https://securityaffairs.com/206378/data-breach/singapore-healthcare-breach-attackers-accessed-data-of-1-1-million-people.html)
 - Hacker News Frontpage
   - [An Ode to Header Files](https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html)
   - [NitroUI builds native iOS and Android apps with React and TypeScript](https://github.com/margelo/nitro-ui)
+  - [Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671)
   - [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/)
   - [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51042923)
 - Recent Commits to cve:main
@@ -105,6 +109,12 @@
   - [CVE-2026-159346](https://vulners.com/nvd/NVD:CVE-2026-159346?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159347](https://vulners.com/nvd/NVD:CVE-2026-159347?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159349 ianare ExifRead JPEG Thumbnail Extraction exif_header.py extract_jpeg_thumbnail uncaught exception](https://vulners.com/cvelist/CVELIST:CVE-2026-159349?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159352](https://vulners.com/nvd/NVD:CVE-2026-159352?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159353](https://vulners.com/nvd/NVD:CVE-2026-159353?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159354](https://vulners.com/nvd/NVD:CVE-2026-159354?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159355](https://vulners.com/nvd/NVD:CVE-2026-159355?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159356 libsndfile AIFF File aiff.c aiff_rewrite_header null pointer dereference](https://vulners.com/cve/CVE-2026-159356?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159356 libsndfile AIFF File aiff.c aiff_rewrite_header null pointer dereference](https://vulners.com/cvelist/CVELIST:CVE-2026-159356?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159399](https://vulners.com/nvd/NVD:CVE-2026-159399?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159537](https://vulners.com/nvd/NVD:CVE-2026-159537?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159549](https://vulners.com/cve/CVE-2026-159549?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -192,6 +202,7 @@
 - 微风的网络日志
   - [习惯的断舍离](https://leybreeze.com/blog/?p=220179)
 - 爱范儿
+  - [中国智能硬件出海，过去要说服消费者，现在还要说服 AI](https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨](https://www.ifanr.com/1704501?utm_source=rss&utm_medium=rss&utm_campaign)
 - 王一航
   - [用手机算摩托车的压弯角度](https://www.overflow.host/posts/camberbox/)
