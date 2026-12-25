@@ -17,6 +17,7 @@
   - [基于 Rust/Swift 原生协议的多端 AI 工作台 hsocial v0.7.2：Noise 加密组网 + 4K/60fps 硬件控屏](https://2libra.com/post/ai-tools/JSF10BX)
   - [如来如是说](https://2libra.com/post/personal-works/fNbi1NQ)
   - [年假还有五天](https://2libra.com/post/personal-life/BagjJrd)
+  - [微软.NET 漏洞已被蠕虫利用，专扫 Windows 服务器](https://2libra.com/post/network-security/ubplzcP)
   - [意外在朋友圈含沙射影了喜欢的女生，会不会被讨厌](https://2libra.com/post/love/m_vB9wB)
   - [感觉相亲比上班还累](https://2libra.com/post/matchmaking-corner/gLbZbMv)
   - [星盘分析](https://2libra.com/post/personal-works/sNsBV9y)
@@ -48,6 +49,7 @@
 - Hacker News Frontpage
   - [An Ode to Header Files](https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html)
   - [NitroUI builds native iOS and Android apps with React and TypeScript](https://github.com/margelo/nitro-ui)
+  - [Object shot down by Finland "highly likely" a Russian cruise missile](https://yle.fi/a/74-20264001)
   - [Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671)
   - [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/)
   - [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51042923)
@@ -57,6 +59,7 @@
 - Recent Commits to cve:main
   - [Update Thu Dec 24 16:20:05 UTC 2026](https://github.com/trickest/cve/commit/f7bc37176248398d28c262fca329a77b102c604e)
 - simonwillison.net
+  - [How I build and release Datasette plugins (Datasette Advent Day 25)](https://simonwillison.net/2026/Dec/25/building-datasette-plugins/)
   - [Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)](https://simonwillison.net/2026/Dec/24/dbshare-town/)
 - TechCrunch
   - [In defense of OpenAI’s anti-capitalist poet AI agents](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/)
@@ -70,6 +73,9 @@
 - The Decoder
   - [AI agents still struggle to turn meeting videos into finished file edits, study shows](https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/)
   - [New text models aim to fool AI detectors into thinking a human wrote the text](https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/)
+- The Verge
+  - [Jensen Huang and the dark side of the founder myth](https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth)
+  - [Volkswagen is the canary in China’s automotive coal mine](https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning)
 - Vulnerabilities and Threat Research – Qualys Security Blog
   - [Strengthening UK Telecommunications Security Compliance with Qualys Policy Audit](https://blog.qualys.com/category/product-tech)
 - Vulners.com RSS Feed
@@ -78,6 +84,9 @@
   - [Combinatorial-blowup DoS in NLTK skipgrams in nltk/nltk](https://vulners.com/mscve/MS:CVE-2026-14595?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Cubic-blowup DoS in NLTK phrase_extraction in nltk/nltk](https://vulners.com/mscve/MS:CVE-2026-12870?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2021-4483](https://vulners.com/nvd/NVD:CVE-2021-4483?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2022-51037](https://vulners.com/nvd/NVD:CVE-2022-51037?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2023-54429](https://vulners.com/nvd/NVD:CVE-2023-54429?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-108509](https://vulners.com/nvd/NVD:CVE-2026-108509?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-135214](https://vulners.com/circl/CIRCL:CVE-2026-135214?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-135215](https://vulners.com/circl/CIRCL:CVE-2026-135215?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-135216](https://vulners.com/circl/CIRCL:CVE-2026-135216?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -245,6 +254,12 @@
   - [CVE-2026-159653](https://vulners.com/nvd/NVD:CVE-2026-159653?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159654 OpenAirInterface oai-cn5g-udr Nudr_DR mysql_db.cpp update_authentication_subscription neutralization](https://vulners.com/cve/CVE-2026-159654?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159654 OpenAirInterface oai-cn5g-udr Nudr_DR mysql_db.cpp update_authentication_subscription neutralization](https://vulners.com/cvelist/CVELIST:CVE-2026-159654?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159658](https://vulners.com/nvd/NVD:CVE-2026-159658?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159659](https://vulners.com/nvd/NVD:CVE-2026-159659?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159660](https://vulners.com/nvd/NVD:CVE-2026-159660?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159661](https://vulners.com/nvd/NVD:CVE-2026-159661?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159662 OpenAirInterface oai-cn5g-amf AMF NGAP Paging Path FiveGSTmsi.cpp encode uncaught exception](https://vulners.com/cve/CVE-2026-159662?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159662 OpenAirInterface oai-cn5g-amf AMF NGAP Paging Path FiveGSTmsi.cpp encode uncaught exception](https://vulners.com/cvelist/CVELIST:CVE-2026-159662?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159666](https://vulners.com/nvd/NVD:CVE-2026-159666?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159668 WordPress Podlove Podcast Publisher plugin < 4.5.11 - Cross Site Scripting (XSS) vulnerability](https://vulners.com/cve/CVE-2026-159668?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159668 WordPress Podlove Podcast Publisher plugin < 4.5.11 - Cross Site Scripting (XSS) vulnerability](https://vulners.com/cvelist/CVELIST:CVE-2026-159668?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -255,10 +270,19 @@
   - [CVE-2026-159677](https://vulners.com/nvd/NVD:CVE-2026-159677?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159681 WordPress GeoDirectory plugin < 2.8.213 - Content Injection vulnerability](https://vulners.com/cve/CVE-2026-159681?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159681 WordPress GeoDirectory plugin < 2.8.213 - Content Injection vulnerability](https://vulners.com/cvelist/CVELIST:CVE-2026-159681?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159683](https://vulners.com/nvd/NVD:CVE-2026-159683?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159684 WordPress Cool Formkit Lite plugin < 2.7.15 - Broken Access Control vulnerability](https://vulners.com/cve/CVE-2026-159684?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159684 WordPress Cool Formkit Lite plugin < 2.7.15 - Broken Access Control vulnerability](https://vulners.com/cvelist/CVELIST:CVE-2026-159684?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159688](https://vulners.com/nvd/NVD:CVE-2026-159688?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159689](https://vulners.com/nvd/NVD:CVE-2026-159689?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159690](https://vulners.com/nvd/NVD:CVE-2026-159690?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159691](https://vulners.com/nvd/NVD:CVE-2026-159691?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159697](https://vulners.com/nvd/NVD:CVE-2026-159697?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159698](https://vulners.com/nvd/NVD:CVE-2026-159698?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159699](https://vulners.com/nvd/NVD:CVE-2026-159699?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159700](https://vulners.com/nvd/NVD:CVE-2026-159700?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159701](https://vulners.com/nvd/NVD:CVE-2026-159701?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159702](https://vulners.com/nvd/NVD:CVE-2026-159702?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-84726](https://vulners.com/nvd/NVD:CVE-2026-84726?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-94234](https://vulners.com/nvd/NVD:CVE-2026-94234?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Denial of Service (DoS) in NLTK CoNLL / CMUdict Readers in nltk/nltk](https://vulners.com/mscve/MS:CVE-2026-14579?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -291,6 +315,8 @@
   - [Uncaught Exception in PropBank Parser in nltk/nltk](https://vulners.com/mscve/MS:CVE-2026-14589?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Uncontrolled Resource Consumption in nltk/nltk ChartParser](https://vulners.com/mscve/MS:CVE-2026-12886?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
+  - [4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro](https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/)
+  - [Element Roku TV Smart Projector Review: Simply Budget](https://www.wired.com/review/element-roku-tv-smart-projector/)
   - [Everything to Look for When Buying a New Laptop Right Now](https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/)
   - [Folding Phones Finally Broke Through in 2026](https://www.wired.com/story/expired-tired-wired-foldable-phones/)
   - [The Year Every Brand Promised to Solve Your Scrolling Problem](https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/)
@@ -309,6 +335,7 @@
   - [习惯的断舍离](https://leybreeze.com/blog/?p=220179)
 - 爱范儿
   - [中国智能硬件出海，过去要说服消费者，现在还要说服 AI](https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [什么样的辅助驾驶，才值得付费？](https://www.ifanr.com/1704616?utm_source=rss&utm_medium=rss&utm_campaign)
   - [揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜先锋榜单](https://www.ifanr.com/1704595?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨](https://www.ifanr.com/1704501?utm_source=rss&utm_medium=rss&utm_campaign)
   - [花5美元就能抄走别人5年心血，AI正在催生一种廉价的优越感](https://www.ifanr.com/1704388?utm_source=rss&utm_medium=rss&utm_campaign)
