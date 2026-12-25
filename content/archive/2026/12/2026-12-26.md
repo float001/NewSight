@@ -13,6 +13,7 @@
   - [/visualize (open-source skill to visualize anything)](https://aaryan1524.github.io/Visualize/)
   - [Challenging projects every programmer should try (2019)](https://austinhenley.com/blog/challengingprojects.html)
   - [Christmas HN Edition?](https://news.ycombinator.com/item?id=51050983)
+  - [IEEE Commemorates 150 Years of the Telephone](https://spectrum.ieee.org/ieee-150-years-telephone)
   - [Jev 1.16 Released](https://typesafe.ai/blog/jev-1-16)
 - Recent Commits to cve:main
   - [Update Fri Dec 25 16:10:20 UTC 2026](https://github.com/trickest/cve/commit/e1a41a15964b413ee5e30e607d861b9dc4c5e964)
