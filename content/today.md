@@ -13,10 +13,13 @@
   - [和 codex 做了个个人网站](https://2libra.com/post/ai-programming/ZEM1op3)
   - [圣诞没徽章吗？](https://2libra.com/post/forum-function/1xafuMP)
   - [年假还有五天](https://2libra.com/post/personal-life/BagjJrd)
+  - [意外在朋友圈含沙射影了喜欢的女生，会不会被讨厌](https://2libra.com/post/love/m_vB9wB)
   - [星盘分析](https://2libra.com/post/personal-works/sNsBV9y)
+  - [昨天看到新闻说 AI 短剧《持械入宋》明年要搬上大银幕了](https://2libra.com/post/ai-trends/LPtXltd)
   - [潘多拉延期放哪去了？怎么找不到了](https://2libra.com/post/forum-function/R0PxgXj)
   - [简简单单过个圣诞](https://2libra.com/post/festival-things/8u_tzeN)
   - [试试被 AI 吐槽](https://2libra.com/post/ai-applications/oa286vZ)
+  - [还有没有天理了](https://2libra.com/post/workplace-stories/eT5qnrJ)
 - Ars Technica
   - [Celebrate nature's wild and wacky creatures with Animal Oddballs](https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/)
 - ByteByteGo
