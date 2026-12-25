@@ -70,6 +70,8 @@
   - [CVE-2026-159290](https://vulners.com/nvd/NVD:CVE-2026-159290?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159291 D-Link DIR-BE3602 uhttpd_ubus.so improper authentication](https://vulners.com/cve/CVE-2026-159291?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159291 D-Link DIR-BE3602 uhttpd_ubus.so improper authentication](https://vulners.com/cvelist/CVELIST:CVE-2026-159291?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159331 Securo-Finance Securo JWT Authentication config.py hard-coded key](https://vulners.com/cve/CVE-2026-159331?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159331 Securo-Finance Securo JWT Authentication config.py hard-coded key](https://vulners.com/cvelist/CVELIST:CVE-2026-159331?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159399](https://vulners.com/nvd/NVD:CVE-2026-159399?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159537](https://vulners.com/nvd/NVD:CVE-2026-159537?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159549](https://vulners.com/cve/CVE-2026-159549?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -118,3 +120,5 @@
   - [Security Bulletin: Multiple vulnerabilities affect IBM® SDK, Java™ Technology Edition](https://vulners.com/ibm/750560539A81EB46B9137F924BA2E6FDD9BEAB3707CA8E8E8A7949B587671D64?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - 奇客Solidot–传递最新科技情报
   - [Anthropic 新模型拒绝回答数学问题](https://www.solidot.org/story?sid=86251)
+- 王一航
+  - [用手机算摩托车的压弯角度](https://www.overflow.host/posts/camberbox/)
