@@ -68,6 +68,7 @@
   - [The year in data: 5 charts that show how crypto changed in 2026](https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672)
   - [XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders](https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117)
 - The Decoder
+  - [AI agents still struggle to turn meeting videos into finished file edits, study shows](https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/)
   - [New text models aim to fool AI detectors into thinking a human wrote the text](https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/)
 - Vulnerabilities and Threat Research – Qualys Security Blog
   - [Strengthening UK Telecommunications Security Compliance with Qualys Policy Audit](https://blog.qualys.com/category/product-tech)
@@ -290,6 +291,9 @@
   - [Uncaught Exception in PropBank Parser in nltk/nltk](https://vulners.com/mscve/MS:CVE-2026-14589?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Uncontrolled Resource Consumption in nltk/nltk ChartParser](https://vulners.com/mscve/MS:CVE-2026-12886?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
+  - [Everything to Look for When Buying a New Laptop Right Now](https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/)
+  - [Folding Phones Finally Broke Through in 2026](https://www.wired.com/story/expired-tired-wired-foldable-phones/)
+  - [The Year Every Brand Promised to Solve Your Scrolling Problem](https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/)
   - [This Is What a Quantum Guitar Sounds Like](https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/)
 - 先知技术社区
   - [Windows 文件替换的句柄与文件身份：从 WinError 32 到两代 DLL](https://xz.aliyun.com/news/93846)
@@ -299,6 +303,7 @@
   - [2026 年日本网络攻击受害数两倍多于 2025 年](https://www.solidot.org/story?sid=86255)
   - [Anthropic 新模型拒绝回答数学问题](https://www.solidot.org/story?sid=86251)
   - [大语言模型会在患者抵触时放弃安全医疗建议](https://www.solidot.org/story?sid=86253)
+  - [招商银行否认客户信息泄漏](https://www.solidot.org/story?sid=86256)
   - [英国实体媒介销量大幅增长](https://www.solidot.org/story?sid=86254)
 - 微风的网络日志
   - [习惯的断舍离](https://leybreeze.com/blog/?p=220179)
