@@ -1,10 +1,17 @@
 # 今日安全资讯（2026-12-25）
 
 - 2Libra
+  - [Agy 重置额度且未重置时间，G 善人](https://2libra.com/post/large-models/o_e4hwO)
+  - [【💰】今天从潘多拉获得“忽冷忽热”勋章，来点金币](https://2libra.com/post/forum-function/y_CXlEq)
   - [【💰】圣诞快乐 🎄](https://2libra.com/post/festival-things/PAnSojE)
+  - [【💰】感觉今天的金币池帖子有点少呢，我来开一个。](https://2libra.com/post/forum-function/fbp0mIw)
+  - [不是，怎么现在笔电这么贵啊](https://2libra.com/post/slacking-off/FDX7v10)
   - [为啥隔壁论坛全是服务器的推广和云产品的推广](https://2libra.com/post/social-observation/4NxEm1V)
   - [之前我也以为夫妻同甘共苦、无话不谈，直到......](https://2libra.com/post/family/Ta9-WsL)
+  - [和 codex 做了个个人网站](https://2libra.com/post/ai-programming/ZEM1op3)
   - [潘多拉延期放哪去了？怎么找不到了](https://2libra.com/post/forum-function/R0PxgXj)
+  - [简简单单过个圣诞](https://2libra.com/post/festival-things/8u_tzeN)
+  - [试试被 AI 吐槽](https://2libra.com/post/ai-applications/oa286vZ)
 - Ars Technica
   - [Celebrate nature's wild and wacky creatures with Animal Oddballs](https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/)
 - ByteByteGo
