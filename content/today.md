@@ -1,7 +1,9 @@
 # 今日安全资讯（2026-12-25）
 
 - 2Libra
+  - [【💰】圣诞快乐 🎄](https://2libra.com/post/festival-things/PAnSojE)
   - [为啥隔壁论坛全是服务器的推广和云产品的推广](https://2libra.com/post/social-observation/4NxEm1V)
+  - [潘多拉延期放哪去了？怎么找不到了](https://2libra.com/post/forum-function/R0PxgXj)
 - Ars Technica
   - [Celebrate nature's wild and wacky creatures with Animal Oddballs](https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/)
 - ByteByteGo
@@ -120,5 +122,7 @@
   - [Security Bulletin: Multiple vulnerabilities affect IBM® SDK, Java™ Technology Edition](https://vulners.com/ibm/750560539A81EB46B9137F924BA2E6FDD9BEAB3707CA8E8E8A7949B587671D64?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - 奇客Solidot–传递最新科技情报
   - [Anthropic 新模型拒绝回答数学问题](https://www.solidot.org/story?sid=86251)
+- 爱范儿
+  - [早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨](https://www.ifanr.com/1704501?utm_source=rss&utm_medium=rss&utm_campaign)
 - 王一航
   - [用手机算摩托车的压弯角度](https://www.overflow.host/posts/camberbox/)
