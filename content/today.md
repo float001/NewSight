@@ -3,17 +3,21 @@
 - 2Libra
   - [【💰】圣诞快乐 🎄](https://2libra.com/post/festival-things/PAnSojE)
   - [为啥隔壁论坛全是服务器的推广和云产品的推广](https://2libra.com/post/social-observation/4NxEm1V)
+  - [之前我也以为夫妻同甘共苦、无话不谈，直到......](https://2libra.com/post/family/Ta9-WsL)
   - [潘多拉延期放哪去了？怎么找不到了](https://2libra.com/post/forum-function/R0PxgXj)
 - Ars Technica
   - [Celebrate nature's wild and wacky creatures with Animal Oddballs](https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/)
 - ByteByteGo
   - [The Different Database Shapes and Why They Exist](https://blog.bytebytego.com/p/the-different-database-shapes-and)
 - CoinTelegraph
+  - [6 of the biggest crypto security questions this year](https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks](https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Butter Network urges users to revoke token approvals as exploit losses top $3 million](https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan](https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Butter Network urges users to revoke token approvals as exploit losses top $3 million](https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
+- Data Breach
+  - [Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People](https://securityaffairs.com/206378/data-breach/singapore-healthcare-breach-attackers-accessed-data-of-1-1-million-people.html)
 - Hacker News Frontpage
   - [An Ode to Header Files](https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html)
   - [NitroUI builds native iOS and Android apps with React and TypeScript](https://github.com/margelo/nitro-ui)
@@ -28,6 +32,7 @@
   - [Maven Pet tracks your dog’s vitals so you can chew them over with AI](https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/)
   - [Why tech made us feel insane this year](https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/)
 - The Block
+  - [Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way](https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761)
   - [One Token Is a Third of Tokenized Commodities](https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598)
   - [The year in data: 5 charts that show how crypto changed in 2026](https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672)
   - [XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders](https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117)
@@ -42,6 +47,9 @@
   - [CVE-2026-147464](https://vulners.com/nvd/NVD:CVE-2026-147464?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-152239](https://vulners.com/circl/CIRCL:CVE-2026-152239?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-154865](https://vulners.com/nvd/NVD:CVE-2026-154865?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-156479](https://vulners.com/cve/CVE-2026-156479?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-156479](https://vulners.com/cvelist/CVELIST:CVE-2026-156479?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-156479](https://vulners.com/nvd/NVD:CVE-2026-156479?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-157059](https://vulners.com/nvd/NVD:CVE-2026-157059?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-157853](https://vulners.com/nvd/NVD:CVE-2026-157853?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-157854](https://vulners.com/nvd/NVD:CVE-2026-157854?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -74,6 +82,13 @@
   - [CVE-2026-159291 D-Link DIR-BE3602 uhttpd_ubus.so improper authentication](https://vulners.com/cvelist/CVELIST:CVE-2026-159291?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159331 Securo-Finance Securo JWT Authentication config.py hard-coded key](https://vulners.com/cve/CVE-2026-159331?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159331 Securo-Finance Securo JWT Authentication config.py hard-coded key](https://vulners.com/cvelist/CVELIST:CVE-2026-159331?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159334](https://vulners.com/nvd/NVD:CVE-2026-159334?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159335](https://vulners.com/nvd/NVD:CVE-2026-159335?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159336](https://vulners.com/nvd/NVD:CVE-2026-159336?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159337](https://vulners.com/nvd/NVD:CVE-2026-159337?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159338](https://vulners.com/nvd/NVD:CVE-2026-159338?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159339 DataTables Stock Management System getOrderReport.php cross site scripting](https://vulners.com/cve/CVE-2026-159339?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159339 DataTables Stock Management System getOrderReport.php cross site scripting](https://vulners.com/cvelist/CVELIST:CVE-2026-159339?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159399](https://vulners.com/nvd/NVD:CVE-2026-159399?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159537](https://vulners.com/nvd/NVD:CVE-2026-159537?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159549](https://vulners.com/cve/CVE-2026-159549?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -126,3 +141,5 @@
   - [早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨](https://www.ifanr.com/1704501?utm_source=rss&utm_medium=rss&utm_campaign)
 - 王一航
   - [用手机算摩托车的压弯角度](https://www.overflow.host/posts/camberbox/)
+- 量子位 QbitAI
+  - [OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了](https://www.qbitai.com/2026/12/519354.html)
