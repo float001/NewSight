@@ -13,12 +13,14 @@
   - [和 codex 做了个个人网站](https://2libra.com/post/ai-programming/ZEM1op3)
   - [哈哈右侧这个冰箱模拟器好有意思，好可爱](https://2libra.com/post/slacking-off/RlhWAbA)
   - [圣诞没徽章吗？](https://2libra.com/post/forum-function/1xafuMP)
+  - [基于 Rust/Swift 原生协议的多端 AI 工作台 hsocial v0.7.2：Noise 加密组网 + 4K/60fps 硬件控屏](https://2libra.com/post/ai-tools/JSF10BX)
   - [如来如是说](https://2libra.com/post/personal-works/fNbi1NQ)
   - [年假还有五天](https://2libra.com/post/personal-life/BagjJrd)
   - [意外在朋友圈含沙射影了喜欢的女生，会不会被讨厌](https://2libra.com/post/love/m_vB9wB)
   - [感觉相亲比上班还累](https://2libra.com/post/matchmaking-corner/gLbZbMv)
   - [星盘分析](https://2libra.com/post/personal-works/sNsBV9y)
   - [昨天看到新闻说 AI 短剧《持械入宋》明年要搬上大银幕了](https://2libra.com/post/ai-trends/LPtXltd)
+  - [最近没活跃，因为做了一个超级痛苦的小手术](https://2libra.com/post/health-consultation/uGAs25q)
   - [潘多拉延期放哪去了？怎么找不到了](https://2libra.com/post/forum-function/R0PxgXj)
   - [简简单单过个圣诞](https://2libra.com/post/festival-things/8u_tzeN)
   - [试试被 AI 吐槽](https://2libra.com/post/ai-applications/oa286vZ)
@@ -29,6 +31,7 @@
   - [The Different Database Shapes and Why They Exist](https://blog.bytebytego.com/p/the-different-database-shapes-and)
 - CoinTelegraph
   - [6 of the biggest crypto security questions this year](https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows](https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks](https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Butter Network urges users to revoke token approvals as exploit losses top $3 million](https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -38,12 +41,17 @@
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - Data Breach
   - [Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People](https://securityaffairs.com/206378/data-breach/singapore-healthcare-breach-attackers-accessed-data-of-1-1-million-people.html)
+- filfre.net
+  - [This Week on The Analog Antiquarian](https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian-2/)
 - Hacker News Frontpage
   - [An Ode to Header Files](https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html)
   - [NitroUI builds native iOS and Android apps with React and TypeScript](https://github.com/margelo/nitro-ui)
   - [Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671)
   - [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/)
   - [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51042923)
+  - [You Are in a Simulation](https://simulation.segfaulte.com/)
+- michael.stapelberg.ch
+  - [My vibe-coded Go WiFi supplicant gets me online!](https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/)
 - Recent Commits to cve:main
   - [Update Thu Dec 24 16:20:05 UTC 2026](https://github.com/trickest/cve/commit/f7bc37176248398d28c262fca329a77b102c604e)
 - simonwillison.net
@@ -227,6 +235,8 @@
   - [CVE-2026-84726](https://vulners.com/nvd/NVD:CVE-2026-84726?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [GHSA-6W5R-HR79-GJJ9](https://vulners.com/circl/CIRCL:GHSA-6W5R-HR79-GJJ9?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Security Bulletin: Multiple vulnerabilities affect IBM® SDK, Java™ Technology Edition](https://vulners.com/ibm/750560539A81EB46B9137F924BA2E6FDD9BEAB3707CA8E8E8A7949B587671D64?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+- 先知技术社区
+  - [Windows 文件替换的句柄与文件身份：从 WinError 32 到两代 DLL](https://xz.aliyun.com/news/93846)
 - 博客
   - [北魏辽金元朝的汉化](https://dyrnq.com/%e5%8c%97%e9%ad%8f%e8%be%bd%e9%87%91%e5%85%83%e6%9c%9d%e7%9a%84%e6%b1%89%e5%8c%96/)
 - 奇客Solidot–传递最新科技情报
@@ -238,6 +248,7 @@
 - 爱范儿
   - [中国智能硬件出海，过去要说服消费者，现在还要说服 AI](https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨](https://www.ifanr.com/1704501?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [花5美元就能抄走别人5年心血，AI正在催生一种廉价的优越感](https://www.ifanr.com/1704388?utm_source=rss&utm_medium=rss&utm_campaign)
 - 王一航
   - [用手机算摩托车的压弯角度](https://www.overflow.host/posts/camberbox/)
 - 量子位 QbitAI
