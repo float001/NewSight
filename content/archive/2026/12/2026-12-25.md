@@ -5,6 +5,7 @@
   - [Datawave 紧急安全维护公告-转发](https://2libra.com/post/devops/iBn9CZ2)
   - [dsh0.4.0 更新，是不是大的要来了](https://2libra.com/post/large-models/ipitSqX)
   - [WorkBuddy AI 上的 Kimi-K3.2-Flash 限时免费](https://2libra.com/post/ai-tools/XIWvYhR)
+  - [ZeroTier 官方披露安全事件：内部网络及数据库遭未授权访问，建议用户重建网络](https://2libra.com/post/network-security/i_o2tWD)
   - [【💰】今天从潘多拉获得“忽冷忽热”勋章，来点金币](https://2libra.com/post/forum-function/y_CXlEq)
   - [【💰】圣诞快乐 🎄](https://2libra.com/post/festival-things/PAnSojE)
   - [【💰】感觉今天的金币池帖子有点少呢，我来开一个。](https://2libra.com/post/forum-function/fbp0mIw)
@@ -52,6 +53,7 @@
   - [This Week on The Analog Antiquarian](https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian-2/)
 - Hacker News Frontpage
   - [An Ode to Header Files](https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html)
+  - [Coinbase Hack – $80M+ Stolen](https://crypto.news/coinbase-confirms-corporate-funds-theft/)
   - [NitroUI builds native iOS and Android apps with React and TypeScript](https://github.com/margelo/nitro-ui)
   - [Object shot down by Finland "highly likely" a Russian cruise missile](https://yle.fi/a/74-20264001)
   - [Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671)
@@ -74,12 +76,15 @@
   - [Why tech made us feel insane this year](https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/)
 - The Block
   - [Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way](https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761)
+  - [Crypto DATs in 2026: A year of reckoning and changing business models](https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765)
   - [One Token Is a Third of Tokenized Commodities](https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598)
   - [The year in data: 5 charts that show how crypto changed in 2026](https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672)
   - [XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders](https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117)
 - The Decoder
   - [AI agents still struggle to turn meeting videos into finished file edits, study shows](https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/)
+  - [Dutch court orders Meta to stop selling its AI smart glasses immediately](https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/)
   - [New text models aim to fool AI detectors into thinking a human wrote the text](https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/)
+  - [OpenAI explains how your personal data shapes what ChatGPT finds on the web](https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/)
 - The Verge
   - [I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good](https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni)
   - [Jensen Huang and the dark side of the founder myth](https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth)
