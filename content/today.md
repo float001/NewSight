@@ -8,6 +8,7 @@
   - [Christmas Open Thread: What Is Your Family Using AI For?](https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/)
 - CoinTelegraph
   - [Bitcoin went mainstream, but can it stay revolutionary?](https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [EU’s MiCA crypto register shows cracks 2 years after rollout](https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Lido operator Launchnodes to exit Ethereum validators following security breach](https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [Lido operator Launchnodes to exit Ethereum validators following security breach](https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
@@ -21,6 +22,7 @@
   - [Christmas HN Edition?](https://news.ycombinator.com/item?id=51050983)
   - [IEEE Commemorates 150 Years of the Telephone](https://spectrum.ieee.org/ieee-150-years-telephone)
   - [Jev 1.16 Released](https://typesafe.ai/blog/jev-1-16)
+  - [London's facial recognition cameras blur the lines between security and privacy](https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr)
 - idiallo.com
   - [AI Videos are just like Six Seven](https://idiallo.com/blog/ai-videos-are-six-seven)
 - Recent Commits to cve:main
@@ -33,6 +35,7 @@
 - The Block
   - [Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack](https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061)
 - The Decoder
+  - [AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half](https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/)
   - [Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all](https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/)
   - [Claude Opus 5.6 takes rule-following too far and silently deletes research data](https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/)
   - [FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use](https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/)
@@ -41,9 +44,12 @@
   - [Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact](https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/)
   - [Researchers test AI agents on cloning popular open-source software without source code](https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/)
   - [Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less](https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/)
+- The Verge
+  - [Europe finally builds world-class EVs — but will Americans pay the price?](https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs)
 - Vulners.com RSS Feed
   - [CVE-2026-100226](https://vulners.com/nvd/NVD:CVE-2026-100226?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-103052](https://vulners.com/nvd/NVD:CVE-2026-103052?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-105063](https://vulners.com/nvd/NVD:CVE-2026-105063?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-108172](https://vulners.com/nvd/NVD:CVE-2026-108172?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-109079](https://vulners.com/nvd/NVD:CVE-2026-109079?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-111426](https://vulners.com/nvd/NVD:CVE-2026-111426?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -65,6 +71,9 @@
   - [CVE-2026-152002](https://vulners.com/nvd/NVD:CVE-2026-152002?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-152003](https://vulners.com/nvd/NVD:CVE-2026-152003?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-152004](https://vulners.com/nvd/NVD:CVE-2026-152004?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-156663](https://vulners.com/nvd/NVD:CVE-2026-156663?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-157195](https://vulners.com/nvd/NVD:CVE-2026-157195?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-158522](https://vulners.com/nvd/NVD:CVE-2026-158522?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-158771 WordPress Black Widgets For Elementor plugin < 2.0.1 - Cross Site Scripting (XSS) vulnerability](https://vulners.com/cve/CVE-2026-158771?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-158771 WordPress Black Widgets For Elementor plugin < 2.0.1 - Cross Site Scripting (XSS) vulnerability](https://vulners.com/cvelist/CVELIST:CVE-2026-158771?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-158803](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-158803?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -72,11 +81,13 @@
   - [CVE-2026-159023](https://vulners.com/nvd/NVD:CVE-2026-159023?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159023 WordPress Order Limit for WooCommerce plugin < 4.0.2 - Cross Site Request Forgery (CSRF) vulnerability](https://vulners.com/cvelist/CVELIST:CVE-2026-159023?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159082](https://vulners.com/nvd/NVD:CVE-2026-159082?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159303](https://vulners.com/nvd/NVD:CVE-2026-159303?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159731](https://vulners.com/nvd/NVD:CVE-2026-159731?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159732 WordPress DirectoryPress plugin < 3.7.2 - Local File Inclusion vulnerability](https://vulners.com/cve/CVE-2026-159732?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159732 WordPress DirectoryPress plugin < 3.7.2 - Local File Inclusion vulnerability](https://vulners.com/cvelist/CVELIST:CVE-2026-159732?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159736](https://vulners.com/nvd/NVD:CVE-2026-159736?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159738](https://vulners.com/nvd/NVD:CVE-2026-159738?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160075](https://vulners.com/nvd/NVD:CVE-2026-160075?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160127 wvp-GB28181-pro through v2.7.4-20260107 Privilege Escalation via UserApiKeyController](https://vulners.com/cve/CVE-2026-160127?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160127 wvp-GB28181-pro through v2.7.4-20260107 Privilege Escalation via UserApiKeyController](https://vulners.com/cvelist/CVELIST:CVE-2026-160127?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160128 llm-d-router 0.4.0 through 1.1.0 Memory Exhaustion via pd-sidecar Prefill Buffering](https://vulners.com/cve/CVE-2026-160128?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -87,6 +98,12 @@
   - [CVE-2026-160131 @smenikdov/libreoffice-convert before 1.0.6 OS Command Injection via convertWordFiles](https://vulners.com/cvelist/CVELIST:CVE-2026-160131?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160132 css-select through 7.0.0 Denial of Service via General Sibling Combinator](https://vulners.com/cve/CVE-2026-160132?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160132 css-select through 7.0.0 Denial of Service via General Sibling Combinator](https://vulners.com/cvelist/CVELIST:CVE-2026-160132?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160189 Improper Authentication in Apinizer API Gateway](https://vulners.com/cve/CVE-2026-160189?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160189 Improper Authentication in Apinizer API Gateway](https://vulners.com/cvelist/CVELIST:CVE-2026-160189?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160190 Missing Authentication for Critical Functions in Apinizer API Gateway Cache Module](https://vulners.com/cve/CVE-2026-160190?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160190 Missing Authentication for Critical Functions in Apinizer API Gateway Cache Module](https://vulners.com/cvelist/CVELIST:CVE-2026-160190?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160191 Use of Hard-coded Cryptographic Keys in Apinizer API Gateway Manager](https://vulners.com/cve/CVE-2026-160191?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160191 Use of Hard-coded Cryptographic Keys in Apinizer API Gateway Manager](https://vulners.com/cvelist/CVELIST:CVE-2026-160191?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-50319](https://vulners.com/nvd/NVD:CVE-2026-50319?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-50320](https://vulners.com/nvd/NVD:CVE-2026-50320?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-71196](https://vulners.com/nvd/NVD:CVE-2026-71196?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -100,6 +117,8 @@
   - [Samsung TV exFAT exploit USB image builder in Python](https://vulners.com/sploithound/4812A1F8-C7FA-5CC0-936C-3252664B2ED2?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
   - [AT&T vs. T-Mobile: Unlimited Plans Compared](https://www.wired.com/story/att-vs-tmobile/)
+  - [Best Puffer Jacket (2026): Patagonia, Arc’teryx, REI](https://www.wired.com/gallery/the-best-puffer-jacket/)
+  - [Do You Need the Apple Pencil for Your iPhone Duo?](https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/)
   - [Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use](https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/)
   - [Prediction Markets Are Ruining Reality TV](https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/)
   - [She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change](https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/)
@@ -117,5 +136,7 @@
 - 爱范儿
   - [早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻](https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign)
   - [这套挂在墙上的音响，装下了半个世纪的听歌史](https://www.ifanr.com/1702585?utm_source=rss&utm_medium=rss&utm_campaign)
+- 量子位 QbitAI
+  - [蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜](https://www.qbitai.com/2026/12/519715.html)
 - 黑海洋
   - [藏在错误信息里的 root：Anacron 后门（CVE-2026-159651）技术拆解](https://blog.upx8.com/root-Anacron-CVE-2026-159651)
