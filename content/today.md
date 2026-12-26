@@ -1,6 +1,7 @@
 # 今日安全资讯（2026-12-26）
 
 - 2Libra
+  - [做肠胃镜的痛！！！！](https://2libra.com/post/health-consultation/VXqmEDd)
   - [歪歪歪，在加班吗](https://2libra.com/post/office-life/Jp39n5n)
 - 404 Media
   - [Christmas Open Thread: What Is Your Family Using AI For?](https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/)
