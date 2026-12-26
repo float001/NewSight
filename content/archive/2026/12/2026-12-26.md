@@ -33,6 +33,7 @@
 - The Decoder
   - [FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use](https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/)
   - [Nvidia's open-source nano-code2video agent turns code into editable 3D scenes](https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/)
+  - [Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact](https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/)
 - Vulners.com RSS Feed
   - [CVE-2026-100226](https://vulners.com/nvd/NVD:CVE-2026-100226?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-103052](https://vulners.com/nvd/NVD:CVE-2026-103052?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -57,7 +58,15 @@
   - [CVE-2026-152002](https://vulners.com/nvd/NVD:CVE-2026-152002?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-152003](https://vulners.com/nvd/NVD:CVE-2026-152003?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-152004](https://vulners.com/nvd/NVD:CVE-2026-152004?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-158771 WordPress Black Widgets For Elementor plugin < 2.0.1 - Cross Site Scripting (XSS) vulnerability](https://vulners.com/cve/CVE-2026-158771?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-158771 WordPress Black Widgets For Elementor plugin < 2.0.1 - Cross Site Scripting (XSS) vulnerability](https://vulners.com/cvelist/CVELIST:CVE-2026-158771?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-158803](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-158803?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159082](https://vulners.com/nvd/NVD:CVE-2026-159082?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159731](https://vulners.com/nvd/NVD:CVE-2026-159731?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159732 WordPress DirectoryPress plugin < 3.7.2 - Local File Inclusion vulnerability](https://vulners.com/cve/CVE-2026-159732?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159732 WordPress DirectoryPress plugin < 3.7.2 - Local File Inclusion vulnerability](https://vulners.com/cvelist/CVELIST:CVE-2026-159732?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159736](https://vulners.com/nvd/NVD:CVE-2026-159736?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159738](https://vulners.com/nvd/NVD:CVE-2026-159738?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160127 wvp-GB28181-pro through v2.7.4-20260107 Privilege Escalation via UserApiKeyController](https://vulners.com/cve/CVE-2026-160127?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160127 wvp-GB28181-pro through v2.7.4-20260107 Privilege Escalation via UserApiKeyController](https://vulners.com/cvelist/CVELIST:CVE-2026-160127?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160128 llm-d-router 0.4.0 through 1.1.0 Memory Exhaustion via pd-sidecar Prefill Buffering](https://vulners.com/cve/CVE-2026-160128?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -80,6 +89,7 @@
   - [Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds](https://vulners.com/thn/THN:72D25F67027F44A49385B13DBA57DE41?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Samsung TV exFAT exploit USB image builder in Python](https://vulners.com/sploithound/4812A1F8-C7FA-5CC0-936C-3252664B2ED2?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - 博客
+  - [-XX:+NoSuchFlagAtAll](https://dyrnq.com/xxnosuchflagatall/)
   - [JAVA_TOOL_OPTIONS](https://dyrnq.com/java_tool_options/)
 - 奇客Solidot–传递最新科技情报
   - [Freenet 1.0 释出](https://www.solidot.org/story?sid=86260)
@@ -87,3 +97,5 @@
 - 爱范儿
   - [早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻](https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign)
   - [这套挂在墙上的音响，装下了半个世纪的听歌史](https://www.ifanr.com/1702585?utm_source=rss&utm_medium=rss&utm_campaign)
+- 黑海洋
+  - [藏在错误信息里的 root：Anacron 后门（CVE-2026-159651）技术拆解](https://blog.upx8.com/root-Anacron-CVE-2026-159651)
