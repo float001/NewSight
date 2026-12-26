@@ -10,6 +10,7 @@
 - Recent Commits to cve:main
   - [Update Sat Dec 26 16:09:40 UTC 2026](https://github.com/trickest/cve/commit/ab0e3a59a823cec09d381c2948c81cc26266458a)
 - TechCrunch
+  - [It’s a tough time for influencers](https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/)
   - [Study finds AI chatbots abandon safe medical advice when users push back](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/)
   - [The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/)
 - The Block
