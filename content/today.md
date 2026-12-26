@@ -10,7 +10,10 @@
 - Recent Commits to cve:main
   - [Update Sat Dec 26 16:09:40 UTC 2026](https://github.com/trickest/cve/commit/ab0e3a59a823cec09d381c2948c81cc26266458a)
 - TechCrunch
+  - [Study finds AI chatbots abandon safe medical advice when users push back](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/)
   - [The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/)
+- The Block
+  - [Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data](https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852)
 - Vulners.com RSS Feed
   - [CVE-2026-155584](https://vulners.com/nvd/NVD:CVE-2026-155584?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-155701](https://vulners.com/nvd/NVD:CVE-2026-155701?utm_source=rss&utm_medium=rss&utm_campaign=rss)
