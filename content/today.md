@@ -3,19 +3,23 @@
 - CoinTelegraph
   - [US crypto regulation: The year in review and what’s at stake in 2027](https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - Hacker News Frontpage
+  - [Embrace the suck](https://arslan.io/2026/12/25/embrace-the-suck/)
   - [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
   - [Global Blackboard service outage due to security incident](https://status.blackboard.com/incidents/c35ypdd8l8zq)
+  - [Just 56 neurons drive buffer overflow detection in Qwen3-32B](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b)
 - johndcook.com
   - [Widest possible Möbius strip](https://www.johndcook.com/blog/2026/12/26/widest-possible-mobius-strip/)
 - Recent Commits to cve:main
   - [Update Sat Dec 26 16:09:40 UTC 2026](https://github.com/trickest/cve/commit/ab0e3a59a823cec09d381c2948c81cc26266458a)
 - TechCrunch
   - [It’s a tough time for influencers](https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/)
+  - [North Korean crypto hacks are reportedly powered by AI and social engineering](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)
   - [Study finds AI chatbots abandon safe medical advice when users push back](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/)
   - [The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/)
 - The Block
   - [Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data](https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852)
   - [North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ](https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856)
+  - [UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports](https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863)
 - The Decoder
   - [Anthropic's internal "Model 7" can solve complex problems without showing its work](https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/)
 - Vulners.com RSS Feed
@@ -45,3 +49,7 @@
   - [CVE-2026-156699](https://vulners.com/nvd/NVD:CVE-2026-156699?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-158706](https://vulners.com/nvd/NVD:CVE-2026-158706?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160079](https://vulners.com/nvd/NVD:CVE-2026-160079?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160385](https://vulners.com/nvd/NVD:CVE-2026-160385?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160386](https://vulners.com/nvd/NVD:CVE-2026-160386?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160387](https://vulners.com/nvd/NVD:CVE-2026-160387?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160389](https://vulners.com/nvd/NVD:CVE-2026-160389?utm_source=rss&utm_medium=rss&utm_campaign=rss)
