@@ -33,6 +33,7 @@
 - The Block
   - [Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack](https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061)
 - The Decoder
+  - [Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all](https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/)
   - [Claude Opus 5.6 takes rule-following too far and silently deletes research data](https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/)
   - [FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use](https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/)
   - [Mistral 5 Nano jumps 11 points in coding agent test after Vibe update](https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/)
@@ -99,6 +100,11 @@
   - [Samsung TV exFAT exploit USB image builder in Python](https://vulners.com/sploithound/4812A1F8-C7FA-5CC0-936C-3252664B2ED2?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
   - [AT&T vs. T-Mobile: Unlimited Plans Compared](https://www.wired.com/story/att-vs-tmobile/)
+  - [Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use](https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/)
+  - [Prediction Markets Are Ruining Reality TV](https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/)
+  - [She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change](https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/)
+  - [Social Media Is Experiencing Its Big Tobacco Moment](https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/)
+  - [Uuna Tek iAuto Real-Pen Handwriting Machine Review](https://www.wired.com/review/uuna-tek-iauto-handwriting-machine/)
   - [You’ll Need to Update Your Phone More Often Now](https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/)
 - 博客
   - [-XX:+NoSuchFlagAtAll](https://dyrnq.com/xxnosuchflagatall/)
