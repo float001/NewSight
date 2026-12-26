@@ -13,6 +13,8 @@
   - [Lido operator Launchnodes to exit Ethereum validators following security breach](https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - Data Breach
   - [Nexi Confirms Data Breach Involving Payment Card Details and Some CVVs](https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html)
+- defend.network
+  - [Anacron backdoor hits Debian, Ubuntu; Movable Type exploited](https://defend.network/briefings/anacron-backdoor-debian-ubuntu-movable-type-exploited-2026-12-26.html)
 - Hacker News Frontpage
   - [/visualize (open-source skill to visualize anything)](https://aaryan1524.github.io/Visualize/)
   - [Challenging projects every programmer should try (2019)](https://austinhenley.com/blog/challengingprojects.html)
@@ -80,6 +82,7 @@
 - 博客
   - [JAVA_TOOL_OPTIONS](https://dyrnq.com/java_tool_options/)
 - 奇客Solidot–传递最新科技情报
+  - [Freenet 1.0 释出](https://www.solidot.org/story?sid=86260)
   - [好奇号漫游车创造火星表面运行时长记录](https://www.solidot.org/story?sid=86259)
 - 爱范儿
   - [早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻](https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign)
