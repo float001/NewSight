@@ -65,7 +65,10 @@
   - [CVE-2026-160132 css-select through 7.0.0 Denial of Service via General Sibling Combinator](https://vulners.com/cvelist/CVELIST:CVE-2026-160132?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds](https://vulners.com/thn/THN:72D25F67027F44A49385B13DBA57DE41?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Samsung TV exFAT exploit USB image builder in Python](https://vulners.com/sploithound/4812A1F8-C7FA-5CC0-936C-3252664B2ED2?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+- 博客
+  - [JAVA_TOOL_OPTIONS](https://dyrnq.com/java_tool_options/)
 - 奇客Solidot–传递最新科技情报
   - [好奇号漫游车创造火星表面运行时长记录](https://www.solidot.org/story?sid=86259)
 - 爱范儿
   - [早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻](https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [这套挂在墙上的音响，装下了半个世纪的听歌史](https://www.ifanr.com/1702585?utm_source=rss&utm_medium=rss&utm_campaign)
