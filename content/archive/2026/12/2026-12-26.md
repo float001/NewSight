@@ -21,6 +21,8 @@
   - [Jev 1.16 Released](https://typesafe.ai/blog/jev-1-16)
 - Recent Commits to cve:main
   - [Update Fri Dec 25 16:10:20 UTC 2026](https://github.com/trickest/cve/commit/e1a41a15964b413ee5e30e607d861b9dc4c5e964)
+- simonwillison.net
+  - [Quoting Sholto Douglas, Anthropic](https://simonwillison.net/2026/Dec/26/sholto-douglas/)
 - TechCrunch
   - [2026 was the year AI pace-quitting became a thing](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)
   - [A look back at the European unicorns of 2026](https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/)
@@ -30,6 +32,7 @@
   - [FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use](https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/)
   - [Nvidia's open-source nano-code2video agent turns code into editable 3D scenes](https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/)
 - Vulners.com RSS Feed
+  - [CVE-2026-100226](https://vulners.com/nvd/NVD:CVE-2026-100226?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-103052](https://vulners.com/nvd/NVD:CVE-2026-103052?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-108172](https://vulners.com/nvd/NVD:CVE-2026-108172?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-109079](https://vulners.com/nvd/NVD:CVE-2026-109079?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -63,6 +66,15 @@
   - [CVE-2026-160131 @smenikdov/libreoffice-convert before 1.0.6 OS Command Injection via convertWordFiles](https://vulners.com/cvelist/CVELIST:CVE-2026-160131?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160132 css-select through 7.0.0 Denial of Service via General Sibling Combinator](https://vulners.com/cve/CVE-2026-160132?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160132 css-select through 7.0.0 Denial of Service via General Sibling Combinator](https://vulners.com/cvelist/CVELIST:CVE-2026-160132?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-50319](https://vulners.com/nvd/NVD:CVE-2026-50319?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-50320](https://vulners.com/nvd/NVD:CVE-2026-50320?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-71196](https://vulners.com/nvd/NVD:CVE-2026-71196?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-78120](https://vulners.com/nvd/NVD:CVE-2026-78120?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-90661](https://vulners.com/nvd/NVD:CVE-2026-90661?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-90662](https://vulners.com/nvd/NVD:CVE-2026-90662?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-90663](https://vulners.com/nvd/NVD:CVE-2026-90663?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-90664](https://vulners.com/nvd/NVD:CVE-2026-90664?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-90665](https://vulners.com/nvd/NVD:CVE-2026-90665?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds](https://vulners.com/thn/THN:72D25F67027F44A49385B13DBA57DE41?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Samsung TV exFAT exploit USB image builder in Python](https://vulners.com/sploithound/4812A1F8-C7FA-5CC0-936C-3252664B2ED2?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - 博客
