@@ -1,5 +1,7 @@
 # 今日安全资讯（2026-12-26）
 
+- 2Libra
+  - [歪歪歪，在加班吗](https://2libra.com/post/office-life/Jp39n5n)
 - 404 Media
   - [Christmas Open Thread: What Is Your Family Using AI For?](https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/)
 - CoinTelegraph
@@ -26,13 +28,20 @@
   - [FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use](https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/)
   - [Nvidia's open-source nano-code2video agent turns code into editable 3D scenes](https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/)
 - Vulners.com RSS Feed
+  - [CVE-2026-103052](https://vulners.com/nvd/NVD:CVE-2026-103052?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-108172](https://vulners.com/nvd/NVD:CVE-2026-108172?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-109079](https://vulners.com/nvd/NVD:CVE-2026-109079?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-111426](https://vulners.com/nvd/NVD:CVE-2026-111426?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-111431](https://vulners.com/nvd/NVD:CVE-2026-111431?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-111437](https://vulners.com/nvd/NVD:CVE-2026-111437?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-111796](https://vulners.com/nvd/NVD:CVE-2026-111796?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-124454](https://vulners.com/cve/CVE-2026-124454?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-124454](https://vulners.com/cvelist/CVELIST:CVE-2026-124454?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-131961](https://vulners.com/nvd/NVD:CVE-2026-131961?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-133473](https://vulners.com/cve/CVE-2026-133473?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-133473](https://vulners.com/cvelist/CVELIST:CVE-2026-133473?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-144715](https://vulners.com/nvd/NVD:CVE-2026-144715?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159082](https://vulners.com/nvd/NVD:CVE-2026-159082?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds](https://vulners.com/thn/THN:72D25F67027F44A49385B13DBA57DE41?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Samsung TV exFAT exploit USB image builder in Python](https://vulners.com/sploithound/4812A1F8-C7FA-5CC0-936C-3252664B2ED2?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - 奇客Solidot–传递最新科技情报
