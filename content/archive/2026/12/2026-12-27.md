@@ -14,6 +14,9 @@
   - [The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/)
 - The Block
   - [Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data](https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852)
+  - [North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ](https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856)
+- The Decoder
+  - [Anthropic's internal "Model 7" can solve complex problems without showing its work](https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/)
 - Vulners.com RSS Feed
   - [CVE-2026-155584](https://vulners.com/nvd/NVD:CVE-2026-155584?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-155701](https://vulners.com/nvd/NVD:CVE-2026-155701?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -39,4 +42,5 @@
   - [CVE-2026-156695](https://vulners.com/nvd/NVD:CVE-2026-156695?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156696](https://vulners.com/nvd/NVD:CVE-2026-156696?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156699](https://vulners.com/nvd/NVD:CVE-2026-156699?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-158706](https://vulners.com/nvd/NVD:CVE-2026-158706?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160079](https://vulners.com/nvd/NVD:CVE-2026-160079?utm_source=rss&utm_medium=rss&utm_campaign=rss)
