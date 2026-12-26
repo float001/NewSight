@@ -37,3 +37,5 @@
   - [Samsung TV exFAT exploit USB image builder in Python](https://vulners.com/sploithound/4812A1F8-C7FA-5CC0-936C-3252664B2ED2?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - 奇客Solidot–传递最新科技情报
   - [好奇号漫游车创造火星表面运行时长记录](https://www.solidot.org/story?sid=86259)
+- 爱范儿
+  - [早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻](https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign)
