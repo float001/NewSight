@@ -17,12 +17,22 @@
   - [Jev 1.16 Released](https://typesafe.ai/blog/jev-1-16)
 - Recent Commits to cve:main
   - [Update Fri Dec 25 16:10:20 UTC 2026](https://github.com/trickest/cve/commit/e1a41a15964b413ee5e30e607d861b9dc4c5e964)
+- TechCrunch
+  - [2026 was the year AI pace-quitting became a thing](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)
+  - [A look back at the European unicorns of 2026](https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/)
 - The Block
   - [Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack](https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061)
 - The Decoder
   - [FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use](https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/)
   - [Nvidia's open-source nano-code2video agent turns code into editable 3D scenes](https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/)
 - Vulners.com RSS Feed
+  - [CVE-2026-108172](https://vulners.com/nvd/NVD:CVE-2026-108172?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-111426](https://vulners.com/nvd/NVD:CVE-2026-111426?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-111431](https://vulners.com/nvd/NVD:CVE-2026-111431?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-124454](https://vulners.com/cve/CVE-2026-124454?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-124454](https://vulners.com/cvelist/CVELIST:CVE-2026-124454?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-131961](https://vulners.com/nvd/NVD:CVE-2026-131961?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-144715](https://vulners.com/nvd/NVD:CVE-2026-144715?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds](https://vulners.com/thn/THN:72D25F67027F44A49385B13DBA57DE41?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Samsung TV exFAT exploit USB image builder in Python](https://vulners.com/sploithound/4812A1F8-C7FA-5CC0-936C-3252664B2ED2?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - 奇客Solidot–传递最新科技情报
