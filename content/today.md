@@ -33,10 +33,13 @@
 - The Block
   - [Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack](https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061)
 - The Decoder
+  - [Claude Opus 5.6 takes rule-following too far and silently deletes research data](https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/)
   - [FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use](https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/)
+  - [Mistral 5 Nano jumps 11 points in coding agent test after Vibe update](https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/)
   - [Nvidia's open-source nano-code2video agent turns code into editable 3D scenes](https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/)
   - [Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact](https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/)
   - [Researchers test AI agents on cloning popular open-source software without source code](https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/)
+  - [Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less](https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/)
 - Vulners.com RSS Feed
   - [CVE-2026-100226](https://vulners.com/nvd/NVD:CVE-2026-100226?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-103052](https://vulners.com/nvd/NVD:CVE-2026-103052?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -64,6 +67,9 @@
   - [CVE-2026-158771 WordPress Black Widgets For Elementor plugin < 2.0.1 - Cross Site Scripting (XSS) vulnerability](https://vulners.com/cve/CVE-2026-158771?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-158771 WordPress Black Widgets For Elementor plugin < 2.0.1 - Cross Site Scripting (XSS) vulnerability](https://vulners.com/cvelist/CVELIST:CVE-2026-158771?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-158803](https://vulners.com/debiancve/DEBIANCVE:CVE-2026-158803?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159023](https://vulners.com/cve/CVE-2026-159023?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159023](https://vulners.com/nvd/NVD:CVE-2026-159023?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159023 WordPress Order Limit for WooCommerce plugin < 4.0.2 - Cross Site Request Forgery (CSRF) vulnerability](https://vulners.com/cvelist/CVELIST:CVE-2026-159023?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159082](https://vulners.com/nvd/NVD:CVE-2026-159082?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159731](https://vulners.com/nvd/NVD:CVE-2026-159731?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159732 WordPress DirectoryPress plugin < 3.7.2 - Local File Inclusion vulnerability](https://vulners.com/cve/CVE-2026-159732?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -91,6 +97,9 @@
   - [CVE-2026-90665](https://vulners.com/nvd/NVD:CVE-2026-90665?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds](https://vulners.com/thn/THN:72D25F67027F44A49385B13DBA57DE41?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Samsung TV exFAT exploit USB image builder in Python](https://vulners.com/sploithound/4812A1F8-C7FA-5CC0-936C-3252664B2ED2?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+- Wired
+  - [AT&T vs. T-Mobile: Unlimited Plans Compared](https://www.wired.com/story/att-vs-tmobile/)
+  - [You’ll Need to Update Your Phone More Often Now](https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/)
 - 博客
   - [-XX:+NoSuchFlagAtAll](https://dyrnq.com/xxnosuchflagatall/)
   - [JAVA_TOOL_OPTIONS](https://dyrnq.com/java_tool_options/)
@@ -98,6 +107,7 @@
 - 奇客Solidot–传递最新科技情报
   - [Freenet 1.0 释出](https://www.solidot.org/story?sid=86260)
   - [好奇号漫游车创造火星表面运行时长记录](https://www.solidot.org/story?sid=86259)
+  - [孟加拉国麻疹疫情致 1468 人死亡](https://www.solidot.org/story?sid=86261)
 - 爱范儿
   - [早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻](https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign)
   - [这套挂在墙上的音响，装下了半个世纪的听歌史](https://www.ifanr.com/1702585?utm_source=rss&utm_medium=rss&utm_campaign)
