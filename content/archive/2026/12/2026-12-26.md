@@ -5,6 +5,7 @@
   - [HBO 2026 年 新剧 〚哈利·波特与魔法石〛开播。没错！是 哈利波特 电视剧](https://2libra.com/post/movie-sharing/iZQ69Zy)
   - [做肠胃镜的痛！！！！](https://2libra.com/post/health-consultation/VXqmEDd)
   - [歪歪歪，在加班吗](https://2libra.com/post/office-life/Jp39n5n)
+  - [老司机求助-甲骨文小鸡](https://2libra.com/post/servers/2KFNKnh)
 - 404 Media
   - [Christmas Open Thread: What Is Your Family Using AI For?](https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/)
   - [Scientists Discover ‘Giant Ring’ In Space That Defies the Laws of the Universe](https://www.404media.co/scientists-discover-giant-ring-in-space-that-defies-the-laws-of-the-universe/)
@@ -14,6 +15,8 @@
   - [Lido operator Launchnodes to exit Ethereum validators following security breach](https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [Lido operator Launchnodes to exit Ethereum validators following security breach](https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
+- construction-physics.com
+  - [Top Construction Physics Posts of 2026, and Suggest a Post Idea](https://www.construction-physics.com/p/top-construction-physics-posts-of)
 - Data Breach
   - [Nexi Confirms Data Breach Involving Payment Card Details and Some CVVs](https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html)
 - defend.network
@@ -25,8 +28,12 @@
   - [IEEE Commemorates 150 Years of the Telephone](https://spectrum.ieee.org/ieee-150-years-telephone)
   - [Jev 1.16 Released](https://typesafe.ai/blog/jev-1-16)
   - [London's facial recognition cameras blur the lines between security and privacy](https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr)
+  - [StarCraft 2 WannaCry Malware: Map Publishing Disabled](https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305)
 - idiallo.com
   - [AI Videos are just like Six Seven](https://idiallo.com/blog/ai-videos-are-six-seven)
+- johndcook.com
+  - [Good Integers](https://www.johndcook.com/blog/2026/12/26/good-integers/)
+  - [Solving configuration issues](https://www.johndcook.com/blog/2026/12/26/configuration-issue/)
 - Recent Commits to cve:main
   - [Update Fri Dec 25 16:10:20 UTC 2026](https://github.com/trickest/cve/commit/e1a41a15964b413ee5e30e607d861b9dc4c5e964)
 - shkspr.mobi
@@ -42,6 +49,7 @@
   - [AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half](https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/)
   - [Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all](https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/)
   - [Claude Opus 5.6 takes rule-following too far and silently deletes research data](https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/)
+  - [Don't push ChatGPT and other chatbots too hard on medical advice, study warns](https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/)
   - [FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use](https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/)
   - [Mistral 5 Nano jumps 11 points in coding agent test after Vibe update](https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/)
   - [Nvidia's open-source nano-code2video agent turns code into editable 3D scenes](https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/)
@@ -87,12 +95,15 @@
   - [CVE-2026-159023 WordPress Order Limit for WooCommerce plugin < 4.0.2 - Cross Site Request Forgery (CSRF) vulnerability](https://vulners.com/cvelist/CVELIST:CVE-2026-159023?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159082](https://vulners.com/nvd/NVD:CVE-2026-159082?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159303](https://vulners.com/nvd/NVD:CVE-2026-159303?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159325](https://vulners.com/nvd/NVD:CVE-2026-159325?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159731](https://vulners.com/nvd/NVD:CVE-2026-159731?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159732 WordPress DirectoryPress plugin < 3.7.2 - Local File Inclusion vulnerability](https://vulners.com/cve/CVE-2026-159732?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159732 WordPress DirectoryPress plugin < 3.7.2 - Local File Inclusion vulnerability](https://vulners.com/cvelist/CVELIST:CVE-2026-159732?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159736](https://vulners.com/nvd/NVD:CVE-2026-159736?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159738](https://vulners.com/nvd/NVD:CVE-2026-159738?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160075](https://vulners.com/nvd/NVD:CVE-2026-160075?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160076 ThinkCMF cmf-install common.php sp_create_db_config code injection](https://vulners.com/cve/CVE-2026-160076?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160076 ThinkCMF cmf-install common.php sp_create_db_config code injection](https://vulners.com/cvelist/CVELIST:CVE-2026-160076?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160127 wvp-GB28181-pro through v2.7.4-20260107 Privilege Escalation via UserApiKeyController](https://vulners.com/cve/CVE-2026-160127?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160127 wvp-GB28181-pro through v2.7.4-20260107 Privilege Escalation via UserApiKeyController](https://vulners.com/cvelist/CVELIST:CVE-2026-160127?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160128 llm-d-router 0.4.0 through 1.1.0 Memory Exhaustion via pd-sidecar Prefill Buffering](https://vulners.com/cve/CVE-2026-160128?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -109,6 +120,9 @@
   - [CVE-2026-160190 Missing Authentication for Critical Functions in Apinizer API Gateway Cache Module](https://vulners.com/cvelist/CVELIST:CVE-2026-160190?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160191 Use of Hard-coded Cryptographic Keys in Apinizer API Gateway Manager](https://vulners.com/cve/CVE-2026-160191?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160191 Use of Hard-coded Cryptographic Keys in Apinizer API Gateway Manager](https://vulners.com/cvelist/CVELIST:CVE-2026-160191?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160203](https://vulners.com/nvd/NVD:CVE-2026-160203?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160204](https://vulners.com/nvd/NVD:CVE-2026-160204?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160205](https://vulners.com/nvd/NVD:CVE-2026-160205?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-50319](https://vulners.com/nvd/NVD:CVE-2026-50319?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-50320](https://vulners.com/nvd/NVD:CVE-2026-50320?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-71196](https://vulners.com/nvd/NVD:CVE-2026-71196?utm_source=rss&utm_medium=rss&utm_campaign=rss)
