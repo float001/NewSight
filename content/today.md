@@ -21,6 +21,8 @@
   - [Christmas HN Edition?](https://news.ycombinator.com/item?id=51050983)
   - [IEEE Commemorates 150 Years of the Telephone](https://spectrum.ieee.org/ieee-150-years-telephone)
   - [Jev 1.16 Released](https://typesafe.ai/blog/jev-1-16)
+- idiallo.com
+  - [AI Videos are just like Six Seven](https://idiallo.com/blog/ai-videos-are-six-seven)
 - Recent Commits to cve:main
   - [Update Fri Dec 25 16:10:20 UTC 2026](https://github.com/trickest/cve/commit/e1a41a15964b413ee5e30e607d861b9dc4c5e964)
 - simonwillison.net
@@ -34,6 +36,7 @@
   - [FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use](https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/)
   - [Nvidia's open-source nano-code2video agent turns code into editable 3D scenes](https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/)
   - [Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact](https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/)
+  - [Researchers test AI agents on cloning popular open-source software without source code](https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/)
 - Vulners.com RSS Feed
   - [CVE-2026-100226](https://vulners.com/nvd/NVD:CVE-2026-100226?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-103052](https://vulners.com/nvd/NVD:CVE-2026-103052?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -91,6 +94,7 @@
 - 博客
   - [-XX:+NoSuchFlagAtAll](https://dyrnq.com/xxnosuchflagatall/)
   - [JAVA_TOOL_OPTIONS](https://dyrnq.com/java_tool_options/)
+  - [陇山（六盘山脉）分水岭](https://dyrnq.com/%e9%99%87%e5%b1%b1%ef%bc%88%e5%85%ad%e7%9b%98%e5%b1%b1%e8%84%89%ef%bc%89%e5%88%86%e6%b0%b4%e5%b2%ad/)
 - 奇客Solidot–传递最新科技情报
   - [Freenet 1.0 释出](https://www.solidot.org/story?sid=86260)
   - [好奇号漫游车创造火星表面运行时长记录](https://www.solidot.org/story?sid=86259)
