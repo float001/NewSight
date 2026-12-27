@@ -22,6 +22,7 @@
   - [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
   - [Global Blackboard service outage due to security incident](https://status.blackboard.com/incidents/c35ypdd8l8zq)
   - [Just 56 neurons drive buffer overflow detection in Qwen3-32B](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b)
+  - [Managers, here's why you should still hire human engineers](https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/)
   - [New Collision Attacks on SHA-512 (37- and 38-step practical collisions)](https://eprint.iacr.org/2026/3595)
   - [New Model Decay](https://jeremycai.com/writing/new-model-decay)
   - [Nvidia GPUs and foundation models are obsolete](https://momandpop.network/posts/nvidia-is-obsolete-local-ai/)
@@ -33,8 +34,11 @@
   - [Widest possible Möbius strip](https://www.johndcook.com/blog/2026/12/26/widest-possible-mobius-strip/)
 - Recent Commits to cve:main
   - [Update Sat Dec 26 16:09:40 UTC 2026](https://github.com/trickest/cve/commit/ab0e3a59a823cec09d381c2948c81cc26266458a)
+- shkspr.mobi
+  - ["Goodbye, World!" A funeral for coding](https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/)
 - simonwillison.net
   - [Endings and Beginnings](https://simonwillison.net/2026/Dec/27/endings-and-beginnings/)
+  - [Publishing Git repos with a static site generator](https://simonwillison.net/2026/Dec/27/git-repos-static/)
 - TechCrunch
   - [It’s a tough time for influencers](https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/)
   - [North Korean crypto hacks are reportedly powered by AI and social engineering](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)
