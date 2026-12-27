@@ -1,5 +1,7 @@
 # 今日安全资讯（2026-12-27）
 
+- 2Libra
+  - [热知识：下周四跨年](https://2libra.com/post/personal-life/bvUsm7m)
 - CoinTelegraph
   - [US crypto regulation: The year in review and what’s at stake in 2027](https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - daringfireball.net
