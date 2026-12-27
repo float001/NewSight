@@ -2,11 +2,14 @@
 
 - CoinTelegraph
   - [US crypto regulation: The year in review and what’s at stake in 2027](https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+- daringfireball.net
+  - [★ Textism, Retooled and Rejoiced](https://daringfireball.net/2026/12/textism_retooled_and_rejoiced)
 - Hacker News Frontpage
   - [Embrace the suck](https://arslan.io/2026/12/25/embrace-the-suck/)
   - [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
   - [Global Blackboard service outage due to security incident](https://status.blackboard.com/incidents/c35ypdd8l8zq)
   - [Just 56 neurons drive buffer overflow detection in Qwen3-32B](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b)
+  - [The Art of the Holzhausen](https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html)
 - johndcook.com
   - [Widest possible Möbius strip](https://www.johndcook.com/blog/2026/12/26/widest-possible-mobius-strip/)
 - Recent Commits to cve:main
@@ -23,9 +26,29 @@
 - The Decoder
   - [Anthropic's internal "Model 7" can solve complex problems without showing its work](https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/)
 - Vulners.com RSS Feed
+  - [CVE-2026-120363](https://vulners.com/nvd/NVD:CVE-2026-120363?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-120603](https://vulners.com/nvd/NVD:CVE-2026-120603?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-120604](https://vulners.com/nvd/NVD:CVE-2026-120604?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-120605](https://vulners.com/nvd/NVD:CVE-2026-120605?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-120606](https://vulners.com/nvd/NVD:CVE-2026-120606?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-120607](https://vulners.com/nvd/NVD:CVE-2026-120607?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-120608](https://vulners.com/nvd/NVD:CVE-2026-120608?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-120609](https://vulners.com/nvd/NVD:CVE-2026-120609?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-120610](https://vulners.com/nvd/NVD:CVE-2026-120610?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-120614](https://vulners.com/nvd/NVD:CVE-2026-120614?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-120615](https://vulners.com/nvd/NVD:CVE-2026-120615?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-120616](https://vulners.com/nvd/NVD:CVE-2026-120616?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-120617](https://vulners.com/nvd/NVD:CVE-2026-120617?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-133554](https://vulners.com/nvd/NVD:CVE-2026-133554?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-140865](https://vulners.com/nvd/NVD:CVE-2026-140865?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-147603](https://vulners.com/nvd/NVD:CVE-2026-147603?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-147785](https://vulners.com/nvd/NVD:CVE-2026-147785?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-154051](https://vulners.com/nvd/NVD:CVE-2026-154051?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-154312](https://vulners.com/nvd/NVD:CVE-2026-154312?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-155584](https://vulners.com/nvd/NVD:CVE-2026-155584?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-155701](https://vulners.com/nvd/NVD:CVE-2026-155701?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-155702](https://vulners.com/nvd/NVD:CVE-2026-155702?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-155842](https://vulners.com/nvd/NVD:CVE-2026-155842?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156679](https://vulners.com/nvd/NVD:CVE-2026-156679?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156680](https://vulners.com/nvd/NVD:CVE-2026-156680?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156681](https://vulners.com/nvd/NVD:CVE-2026-156681?utm_source=rss&utm_medium=rss&utm_campaign=rss)
