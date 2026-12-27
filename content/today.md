@@ -12,6 +12,7 @@
   - [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
   - [Global Blackboard service outage due to security incident](https://status.blackboard.com/incidents/c35ypdd8l8zq)
   - [Just 56 neurons drive buffer overflow detection in Qwen3-32B](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b)
+  - [Nvidia GPUs and foundation models are obsolete](https://momandpop.network/posts/nvidia-is-obsolete-local-ai/)
   - [The Art of the Holzhausen](https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html)
 - johndcook.com
   - [Widest possible Möbius strip](https://www.johndcook.com/blog/2026/12/26/widest-possible-mobius-strip/)
@@ -84,3 +85,5 @@
   - [CVE-2026-160387](https://vulners.com/nvd/NVD:CVE-2026-160387?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160389](https://vulners.com/nvd/NVD:CVE-2026-160389?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [PS5 Blu-point Exploit Chain and Disc Drive Fix Tool](https://vulners.com/sploithound/C671FB38-B097-5EC2-A337-1C9283E1E0BA?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+- 爱范儿
+  - [鸿蒙的第一个 1 亿，属于谁？](https://www.ifanr.com/1704626?utm_source=rss&utm_medium=rss&utm_campaign)
