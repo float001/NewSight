@@ -12,6 +12,7 @@
 - defend.network
   - [Coinbase exploit, Orlando Health ARTEX attack, Sompo breach](https://defend.network/briefings/coinbase-exploit-orlando-health-artex-sompo-breach-2026-12-27.html)
 - Hacker News Frontpage
+  - [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)
   - [Embrace the suck](https://arslan.io/2026/12/25/embrace-the-suck/)
   - [Europe builds world-class EVs – but will Americans pay the price?](https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs)
   - [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
@@ -38,6 +39,7 @@
   - [UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports](https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863)
 - The Decoder
   - [Anthropic's internal "Model 7" can solve complex problems without showing its work](https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/)
+  - [OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem](https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/)
   - [Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows](https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/)
 - Vulners.com RSS Feed
   - [CVE-2026-120363](https://vulners.com/nvd/NVD:CVE-2026-120363?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -142,11 +144,14 @@
   - [PS5 Blu-point Exploit Chain and Disc Drive Fix Tool](https://vulners.com/sploithound/C671FB38-B097-5EC2-A337-1C9283E1E0BA?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
   - [AT&T vs. Verizon: Strengths and Weaknesses of the Best Plans](https://www.wired.com/story/att-vs-verizon/)
+  - [Climate Change Is Coming for Your Cup of Coffee](https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee/)
+  - [It’s Official. I’m a Widget Guy Now](https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/)
 - 博客
   - [东北西南走向河流](https://dyrnq.com/%e4%b8%9c%e5%8c%97%e8%a5%bf%e5%8d%97%e8%b5%b0%e5%90%91%e6%b2%b3%e6%b5%81/)
   - [液化气煤气天然气](https://dyrnq.com/%e6%b6%b2%e5%8c%96%e6%b0%94%e7%85%a4%e6%b0%94%e5%a4%a9%e7%84%b6%e6%b0%94/)
 - 奇客Solidot–传递最新科技情报
   - [EZTV 被入侵，电视节目文件被替换为 Windows 恶意程序](https://www.solidot.org/story?sid=86266)
+  - [施乐打印机被认为能帮助抵御网络攻击而股价上涨](https://www.solidot.org/story?sid=86267)
 - 爱范儿
   - [鸿蒙的第一个 1 亿，属于谁？](https://www.ifanr.com/1704626?utm_source=rss&utm_medium=rss&utm_campaign)
 - 黑海洋
