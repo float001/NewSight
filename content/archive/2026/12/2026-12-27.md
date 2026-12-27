@@ -8,6 +8,8 @@
   - [US crypto regulation: The year in review and what’s at stake in 2027](https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - daringfireball.net
   - [★ Textism, Retooled and Rejoiced](https://daringfireball.net/2026/12/textism_retooled_and_rejoiced)
+- defend.network
+  - [Coinbase exploit, Orlando Health ARTEX attack, Sompo breach](https://defend.network/briefings/coinbase-exploit-orlando-health-artex-sompo-breach-2026-12-27.html)
 - Hacker News Frontpage
   - [Embrace the suck](https://arslan.io/2026/12/25/embrace-the-suck/)
   - [Europe builds world-class EVs – but will Americans pay the price?](https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs)
