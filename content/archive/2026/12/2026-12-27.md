@@ -5,10 +5,15 @@
   - [【💰】长沙元旦有什么推荐](https://2libra.com/post/recommendations/bRCXfsC)
   - [你的网易云音乐听歌报告出来了吗](https://2libra.com/post/music-sharing/axnMYml)
   - [刷到视频用小锅煮煲仔饭，然后路径依赖，我也用小锅煮，可是我有电饭锅啊](https://2libra.com/post/small-things/7lZMHdI)
+  - [北京移动：为防控境外电信诈骗风险，将陆续关闭境外来电和短信接收功能，可按需重新开通](https://2libra.com/post/tech-news/pas5q9x)
+  - [据称 iPhone 18 新模具曝光，或于 2027 年 3 月发布](https://2libra.com/post/tech-news/x2E3a9o)
   - [热知识：下周四跨年](https://2libra.com/post/personal-life/bvUsm7m)
+  - [🏆 2Libra 龙虎榜 2026-12-20 ~ 2026-12-27](https://2libra.com/post/forum-function/j5TBwAC)
 - CoinTelegraph
   - [Bitcoin’s government adoption came with a hefty price tag in 2026](https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [US crypto regulation: The year in review and what’s at stake in 2027](https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+- CoinTelegraph Security
+  - [The West is building walls. Build your plan B first](https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - daringfireball.net
   - [★ Textism, Retooled and Rejoiced](https://daringfireball.net/2026/12/textism_retooled_and_rejoiced)
 - defend.network
@@ -54,6 +59,7 @@
   - [Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows](https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/)
 - The Verge
   - [How China’s EVs became an existential threat to the US](https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit)
+  - [The latest Yoto Mini is my kid’s favorite (and only) gadget](https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on)
 - Vulners.com RSS Feed
   - [CVE-2026-120363](https://vulners.com/nvd/NVD:CVE-2026-120363?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-120603](https://vulners.com/nvd/NVD:CVE-2026-120603?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -145,6 +151,13 @@
   - [CVE-2026-160170](https://vulners.com/nvd/NVD:CVE-2026-160170?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160171 Open5GS SMF/AMF conv.c ogs_sbi_bitrate_from_string assertion](https://vulners.com/cve/CVE-2026-160171?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160171 Open5GS SMF/AMF conv.c ogs_sbi_bitrate_from_string assertion](https://vulners.com/cvelist/CVELIST:CVE-2026-160171?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160175](https://vulners.com/nvd/NVD:CVE-2026-160175?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160176](https://vulners.com/nvd/NVD:CVE-2026-160176?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160177](https://vulners.com/nvd/NVD:CVE-2026-160177?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160178](https://vulners.com/nvd/NVD:CVE-2026-160178?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160179 NASA Trick Variable Server VariableReference.cpp stageValue heap-based overflow](https://vulners.com/cve/CVE-2026-160179?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160179 NASA Trick Variable Server VariableReference.cpp stageValue heap-based overflow](https://vulners.com/cvelist/CVELIST:CVE-2026-160179?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160180 Linksys E5600 mod_session improper authentication](https://vulners.com/cvelist/CVELIST:CVE-2026-160180?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160385](https://vulners.com/nvd/NVD:CVE-2026-160385?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160386](https://vulners.com/nvd/NVD:CVE-2026-160386?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160387](https://vulners.com/nvd/NVD:CVE-2026-160387?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -168,6 +181,7 @@
   - [It’s Official. I’m a Widget Guy Now](https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/)
   - [The Dream of Cold Fusion Is Trying to Rise From the Dead](https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/)
 - 博客
+  - [一定要根治海河-独流减河](https://dyrnq.com/%e4%b8%80%e5%ae%9a%e8%a6%81%e6%a0%b9%e6%b2%bb%e6%b5%b7%e6%b2%b3-%e7%8b%ac%e6%b5%81%e5%87%8f%e6%b2%b3/)
   - [东北西南走向河流](https://dyrnq.com/%e4%b8%9c%e5%8c%97%e8%a5%bf%e5%8d%97%e8%b5%b0%e5%90%91%e6%b2%b3%e6%b5%81/)
   - [液化气煤气天然气](https://dyrnq.com/%e6%b6%b2%e5%8c%96%e6%b0%94%e7%85%a4%e6%b0%94%e5%a4%a9%e7%84%b6%e6%b0%94/)
 - 奇客Solidot–传递最新科技情报
