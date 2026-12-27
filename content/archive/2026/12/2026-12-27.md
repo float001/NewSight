@@ -20,6 +20,8 @@
   - [Coinbase exploit, Orlando Health ARTEX attack, Sompo breach](https://defend.network/briefings/coinbase-exploit-orlando-health-artex-sompo-breach-2026-12-27.html)
 - dfarq.homeip.net
   - [Should I take a pay cut for a new job?](https://dfarq.homeip.net/should-i-take-a-pay-cut-for-a-new-job/?utm_source=rss&utm_medium=rss&utm_campaign=should-i-take-a-pay-cut-for-a-new-job)
+- Google DeepMind Blog
+  - [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
 - Hacker News Frontpage
   - [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)
   - [Embrace the suck](https://arslan.io/2026/12/25/embrace-the-suck/)
@@ -49,11 +51,13 @@
   - [North Korean crypto hacks are reportedly powered by AI and social engineering](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)
   - [Study finds AI chatbots abandon safe medical advice when users push back](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/)
   - [The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/)
+  - [The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/)
 - The Block
   - [Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data](https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852)
   - [North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ](https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856)
   - [UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports](https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863)
 - The Decoder
+  - ["Poisonless Poisoning" lets researchers plant backdoors in AI models with tiny tweaks to training prompts](https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/)
   - [Anthropic's internal "Model 7" can solve complex problems without showing its work](https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/)
   - [OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem](https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/)
   - [Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows](https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/)
@@ -183,6 +187,7 @@
 - 博客
   - [一定要根治海河-独流减河](https://dyrnq.com/%e4%b8%80%e5%ae%9a%e8%a6%81%e6%a0%b9%e6%b2%bb%e6%b5%b7%e6%b2%b3-%e7%8b%ac%e6%b5%81%e5%87%8f%e6%b2%b3/)
   - [东北西南走向河流](https://dyrnq.com/%e4%b8%9c%e5%8c%97%e8%a5%bf%e5%8d%97%e8%b5%b0%e5%90%91%e6%b2%b3%e6%b5%81/)
+  - [压咸和挡咸](https://dyrnq.com/%e5%8e%8b%e5%92%b8%e5%92%8c%e6%8c%a1%e5%92%b8/)
   - [液化气煤气天然气](https://dyrnq.com/%e6%b6%b2%e5%8c%96%e6%b0%94%e7%85%a4%e6%b0%94%e5%a4%a9%e7%84%b6%e6%b0%94/)
 - 奇客Solidot–传递最新科技情报
   - [EZTV 被入侵，电视节目文件被替换为 Windows 恶意程序](https://www.solidot.org/story?sid=86266)
