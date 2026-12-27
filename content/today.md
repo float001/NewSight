@@ -1,6 +1,7 @@
 # 今日安全资讯（2026-12-27）
 
 - 2Libra
+  - [你的网易云音乐听歌报告出来了吗](https://2libra.com/post/music-sharing/axnMYml)
   - [热知识：下周四跨年](https://2libra.com/post/personal-life/bvUsm7m)
 - CoinTelegraph
   - [US crypto regulation: The year in review and what’s at stake in 2027](https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -42,6 +43,7 @@
   - [CVE-2026-120616](https://vulners.com/nvd/NVD:CVE-2026-120616?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-120617](https://vulners.com/nvd/NVD:CVE-2026-120617?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-133554](https://vulners.com/nvd/NVD:CVE-2026-133554?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138229](https://vulners.com/nvd/NVD:CVE-2026-138229?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-140865](https://vulners.com/nvd/NVD:CVE-2026-140865?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-147603](https://vulners.com/nvd/NVD:CVE-2026-147603?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-147785](https://vulners.com/nvd/NVD:CVE-2026-147785?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -74,7 +76,11 @@
   - [CVE-2026-156699](https://vulners.com/nvd/NVD:CVE-2026-156699?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-158706](https://vulners.com/nvd/NVD:CVE-2026-158706?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160079](https://vulners.com/nvd/NVD:CVE-2026-160079?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160134](https://vulners.com/nvd/NVD:CVE-2026-160134?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160135](https://vulners.com/nvd/NVD:CVE-2026-160135?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160136](https://vulners.com/nvd/NVD:CVE-2026-160136?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160385](https://vulners.com/nvd/NVD:CVE-2026-160385?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160386](https://vulners.com/nvd/NVD:CVE-2026-160386?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160387](https://vulners.com/nvd/NVD:CVE-2026-160387?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160389](https://vulners.com/nvd/NVD:CVE-2026-160389?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [PS5 Blu-point Exploit Chain and Disc Drive Fix Tool](https://vulners.com/sploithound/C671FB38-B097-5EC2-A337-1C9283E1E0BA?utm_source=rss&utm_medium=rss&utm_campaign=rss)
