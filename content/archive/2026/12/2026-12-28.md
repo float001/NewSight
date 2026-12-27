@@ -8,6 +8,10 @@
   - [Asia-Pacific ends 2026 on high cyber alert](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/)
   - [The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/)
   - [Vodafone says cyberattack affected ‘limited information about some customers’](https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/)
+- The Block
+  - [Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown](https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874)
+- The Decoder
+  - [Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption](https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/)
 - Vulners.com RSS Feed
   - [CVE-2026-160193](https://vulners.com/nvd/NVD:CVE-2026-160193?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160194](https://vulners.com/nvd/NVD:CVE-2026-160194?utm_source=rss&utm_medium=rss&utm_campaign=rss)
