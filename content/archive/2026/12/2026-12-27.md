@@ -4,13 +4,17 @@
   - [TG 账号被限制双向了，也不能发群组信息，有没有解决办法？](https://2libra.com/post/help-requests/KNC28_u)
   - [【💰】长沙元旦有什么推荐](https://2libra.com/post/recommendations/bRCXfsC)
   - [你的网易云音乐听歌报告出来了吗](https://2libra.com/post/music-sharing/axnMYml)
+  - [刷到视频用小锅煮煲仔饭，然后路径依赖，我也用小锅煮，可是我有电饭锅啊](https://2libra.com/post/small-things/7lZMHdI)
   - [热知识：下周四跨年](https://2libra.com/post/personal-life/bvUsm7m)
 - CoinTelegraph
+  - [Bitcoin’s government adoption came with a hefty price tag in 2026](https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [US crypto regulation: The year in review and what’s at stake in 2027](https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - daringfireball.net
   - [★ Textism, Retooled and Rejoiced](https://daringfireball.net/2026/12/textism_retooled_and_rejoiced)
 - defend.network
   - [Coinbase exploit, Orlando Health ARTEX attack, Sompo breach](https://defend.network/briefings/coinbase-exploit-orlando-health-artex-sompo-breach-2026-12-27.html)
+- dfarq.homeip.net
+  - [Should I take a pay cut for a new job?](https://dfarq.homeip.net/should-i-take-a-pay-cut-for-a-new-job/?utm_source=rss&utm_medium=rss&utm_campaign=should-i-take-a-pay-cut-for-a-new-job)
 - Hacker News Frontpage
   - [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)
   - [Embrace the suck](https://arslan.io/2026/12/25/embrace-the-suck/)
@@ -18,6 +22,7 @@
   - [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
   - [Global Blackboard service outage due to security incident](https://status.blackboard.com/incidents/c35ypdd8l8zq)
   - [Just 56 neurons drive buffer overflow detection in Qwen3-32B](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b)
+  - [New Collision Attacks on SHA-512 (37- and 38-step practical collisions)](https://eprint.iacr.org/2026/3595)
   - [New Model Decay](https://jeremycai.com/writing/new-model-decay)
   - [Nvidia GPUs and foundation models are obsolete](https://momandpop.network/posts/nvidia-is-obsolete-local-ai/)
   - [OSAI Defense: AI You Control, Not AI That Controls You](https://osaidefense.org/)
@@ -28,6 +33,8 @@
   - [Widest possible Möbius strip](https://www.johndcook.com/blog/2026/12/26/widest-possible-mobius-strip/)
 - Recent Commits to cve:main
   - [Update Sat Dec 26 16:09:40 UTC 2026](https://github.com/trickest/cve/commit/ab0e3a59a823cec09d381c2948c81cc26266458a)
+- simonwillison.net
+  - [Endings and Beginnings](https://simonwillison.net/2026/Dec/27/endings-and-beginnings/)
 - TechCrunch
   - [It’s a tough time for influencers](https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/)
   - [North Korean crypto hacks are reportedly powered by AI and social engineering](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)
@@ -41,6 +48,8 @@
   - [Anthropic's internal "Model 7" can solve complex problems without showing its work](https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/)
   - [OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem](https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/)
   - [Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows](https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/)
+- The Verge
+  - [How China’s EVs became an existential threat to the US](https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit)
 - Vulners.com RSS Feed
   - [CVE-2026-120363](https://vulners.com/nvd/NVD:CVE-2026-120363?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-120603](https://vulners.com/nvd/NVD:CVE-2026-120603?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -126,6 +135,12 @@
   - [CVE-2026-160162](https://vulners.com/nvd/NVD:CVE-2026-160162?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160163 DEENUU1 property-aggregator auth .env_example hard-coded key](https://vulners.com/cve/CVE-2026-160163?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160163 DEENUU1 property-aggregator auth .env_example hard-coded key](https://vulners.com/cvelist/CVELIST:CVE-2026-160163?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160167](https://vulners.com/nvd/NVD:CVE-2026-160167?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160168](https://vulners.com/nvd/NVD:CVE-2026-160168?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160169](https://vulners.com/nvd/NVD:CVE-2026-160169?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160170](https://vulners.com/nvd/NVD:CVE-2026-160170?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160171 Open5GS SMF/AMF conv.c ogs_sbi_bitrate_from_string assertion](https://vulners.com/cve/CVE-2026-160171?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160171 Open5GS SMF/AMF conv.c ogs_sbi_bitrate_from_string assertion](https://vulners.com/cvelist/CVELIST:CVE-2026-160171?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160385](https://vulners.com/nvd/NVD:CVE-2026-160385?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160386](https://vulners.com/nvd/NVD:CVE-2026-160386?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160387](https://vulners.com/nvd/NVD:CVE-2026-160387?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -141,11 +156,13 @@
   - [CVE-2026-55815](https://vulners.com/cve/CVE-2026-55815?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-55815](https://vulners.com/cvelist/CVELIST:CVE-2026-55815?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-55816](https://vulners.com/cvelist/CVELIST:CVE-2026-55816?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [GoldHEN jailbreak payload for PS4 and PS5 browsers](https://vulners.com/sploithound/8233E7D0-1AE4-5A2A-BBA3-CF0364FC20AC?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [PS5 Blu-point Exploit Chain and Disc Drive Fix Tool](https://vulners.com/sploithound/C671FB38-B097-5EC2-A337-1C9283E1E0BA?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
   - [AT&T vs. Verizon: Strengths and Weaknesses of the Best Plans](https://www.wired.com/story/att-vs-verizon/)
   - [Climate Change Is Coming for Your Cup of Coffee](https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee/)
   - [It’s Official. I’m a Widget Guy Now](https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/)
+  - [The Dream of Cold Fusion Is Trying to Rise From the Dead](https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/)
 - 博客
   - [东北西南走向河流](https://dyrnq.com/%e4%b8%9c%e5%8c%97%e8%a5%bf%e5%8d%97%e8%b5%b0%e5%90%91%e6%b2%b3%e6%b5%81/)
   - [液化气煤气天然气](https://dyrnq.com/%e6%b6%b2%e5%8c%96%e6%b0%94%e7%85%a4%e6%b0%94%e5%a4%a9%e7%84%b6%e6%b0%94/)
