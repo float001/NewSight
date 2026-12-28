@@ -31,6 +31,7 @@
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [No ‘Merry Christmas’ for crypto as holiday hacks hit record high](https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Nomura agrees to sell crypto subsidiary Laser Digital to Marex](https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Strategy pauses Bitcoin purchases, buys back $243M in STRC shares](https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [The $10B question: Where is crypto safe after 2026?](https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [UK clarifies when 0.5% transfer tax applies to tokenized funds](https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Vietnam grants first crypto exchange license to SCEX](https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -51,6 +52,7 @@
   - [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657)
   - [Anthropic trying to hide submissions on HN wrt kill authority for Claude](https://news.ycombinator.com/item?id=51080871)
   - [Ask HN: What does AI 2.0 look like?](https://news.ycombinator.com/item?id=51082303)
+  - [Ask HN: What's your optimistic take on Software Engineering going forward?](https://news.ycombinator.com/item?id=51088098)
   - [OpenSSH 10.7 Released](https://www.openssh.org/releasenotes.html)
   - [Scientists found the missing nutrients bees need, boosting colonies up to 15x](https://www.sciencedaily.com/releases/2026/12/261220203223.htm)
   - [The smallest MNIST classifier (95% in 154 bytes, weights included)](https://twitter.com/MilesCranmer/status/2137236204248764563)
@@ -59,6 +61,8 @@
   - [Meta’s Muse Charm Is a $299 Exercise in Redundancy](https://hackernoon.com/metas-muse-charm-is-a-$299-exercise-in-redundancy?source=rss)
 - idiallo.com
   - [Nobody Complains About Freedom of Speech](https://idiallo.com/byte-size/free-speech-violation)
+- IEEE Spectrum
+  - [Brain-Like Computing Is Coming to Consumers in 2027](https://spectrum.ieee.org/neuromorphic-gadgets)
 - it-notes.dragas.net
   - [I Already Had tmux](https://it-notes.dragas.net/2026/12/28/i-already-had-tmux/)
 - RSS: Hanno's blog -
@@ -67,11 +71,13 @@
   - [Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪](https://shkspr.mobi/blog/2026/12/gadget-review-ebls-usb-c-powered-aa-batteries/)
 - Sploitus.com Exploits RSS Feed
   - [CVE-2026-43499 Android kernel exploit for WLZ-AL10](https://sploitus.com/exploit?id=F55CCA77-FAD3-55FE-AFFF-93896A1D9DD2&utm_source=rss&utm_medium=rss)
+  - [OPPO Pad 4 Pro macOS installation toolkit with rooting scripts exploit](https://sploitus.com/exploit?id=F6DF1B51-92D9-5A30-BD1C-4AC2BFBC0049&utm_source=rss&utm_medium=rss)
   - [PS4 PS5 GoldHEN Browser-Based Jailbreak Exploit Payloads](https://sploitus.com/exploit?id=9B626BDD-EA18-50CA-BD67-E6FF97C282E1&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [Asia-Pacific ends 2026 on high cyber alert](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/)
   - [Elizabeth Holmes has a new legal team](https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/)
   - [Google says it’s adding guardrails to prevent Gemini from weakening cryptography](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/)
+  - [The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/)
   - [The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/)
   - [Tired of doomscrolling? Try these apps instead](https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/)
   - [Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/)
@@ -351,6 +357,8 @@
   - [当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」](https://www.ifanr.com/1704707?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密](https://www.ifanr.com/1704750?utm_source=rss&utm_medium=rss&utm_campaign)
   - [花「中杯」的钱，干「超大杯」的活，这届 Flash 不讲武德](https://www.ifanr.com/1704735?utm_source=rss&utm_medium=rss&utm_campaign)
+- 阿小信的博客
+  - [Token不清零，我就不下班：阿小信的自由职业周记（2026W49-W52）](https://blog.axiaoxin.com/post/weekly-2026-w49-w52/)
 - 黑海洋
   - [Google Workspace 土耳其区 ₺75 单买 .com 域名：完整实操流程](https://blog.upx8.com/Google-Workspace-75-TRY-10-com)
   - [REA：把 Hopper、Ghidra、IDA 接给 AI 智能体的开源逆向工具](https://blog.upx8.com/REA-Hopper-Ghidra-IDA-AI)
