@@ -22,6 +22,7 @@
   - [China warns of crypto mining malware targeting AI developers](https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest](https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week](https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [eCash warns Cashtab breach may have exposed users’ seed phrases](https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [No ‘Merry Christmas’ for crypto as holiday hacks hit record high](https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Nomura agrees to sell crypto subsidiary Laser Digital to Marex](https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -31,9 +32,11 @@
   - [Can crypto self-custody survive the next decade?](https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [China warns of crypto mining malware targeting AI developers](https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest](https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
+  - [eCash warns Cashtab breach may have exposed users’ seed phrases](https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [GOPAX partially resumes crypto deposits and withdrawals after 52-day halt](https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [No ‘Merry Christmas’ for crypto as holiday hacks hit record high](https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
+  - [South Korea plans quantum-risk checks for crypto listings in H2 2027](https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - daringfireball.net
   - [Queue](https://queue.community/?ref=df-post)
 - defend.network
@@ -53,6 +56,8 @@
   - [I Already Had tmux](https://it-notes.dragas.net/2026/12/28/i-already-had-tmux/)
 - RSS: Hanno's blog -
   - [Insecure RSA Keys in China's Passport-issuing certificates](https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html)
+- shkspr.mobi
+  - [Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪](https://shkspr.mobi/blog/2026/12/gadget-review-ebls-usb-c-powered-aa-batteries/)
 - Sploitus.com Exploits RSS Feed
   - [CVE-2026-43499 Android kernel exploit for WLZ-AL10](https://sploitus.com/exploit?id=F55CCA77-FAD3-55FE-AFFF-93896A1D9DD2&utm_source=rss&utm_medium=rss)
   - [PS4 PS5 GoldHEN Browser-Based Jailbreak Exploit Payloads](https://sploitus.com/exploit?id=9B626BDD-EA18-50CA-BD67-E6FF97C282E1&utm_source=rss&utm_medium=rss)
@@ -79,8 +84,10 @@
   - [Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack](https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/)
   - [Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say](https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/)
 - The Verge
+  - [I’m ready to hand my inbox over to AI](https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents)
   - [The AI race to where?](https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win)
   - [The Pixel Tag is almost the best Android tracker around](https://www.theverge.com/tech/1059189/google-pixel-tag-review)
+  - [The year AI broke our faith in the written world](https://www.theverge.com/tech/1062023/pangram-ai-writing-2026)
 - Vulners.com RSS Feed
   - [Advanced Backdoor written in Rust with beaconing and persistence](https://vulners.com/sploithound/8409E673-EB3B-5768-AF37-801D4747DB67?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Android kernel exploit using BPF and perf to gain root](https://vulners.com/sploithound/3B583B3C-CA03-5D9C-BB5A-343C3AE24774?utm_source=rss&utm_medium=rss&utm_campaign=rss)
