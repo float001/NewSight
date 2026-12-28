@@ -20,6 +20,7 @@
   - [Bitcoin slips to $48.5K as Christmas rally loses steam again](https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [China warns of crypto mining malware targeting AI developers](https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest](https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week](https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [No ‘Merry Christmas’ for crypto as holiday hacks hit record high](https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [The $10B question: Where is crypto safe after 2026?](https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -45,6 +46,8 @@
   - [Nobody Complains About Freedom of Speech](https://idiallo.com/byte-size/free-speech-violation)
 - it-notes.dragas.net
   - [I Already Had tmux](https://it-notes.dragas.net/2026/12/28/i-already-had-tmux/)
+- RSS: Hanno's blog -
+  - [Insecure RSA Keys in China's Passport-issuing certificates](https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html)
 - Sploitus.com Exploits RSS Feed
   - [CVE-2026-43499 Android kernel exploit for WLZ-AL10](https://sploitus.com/exploit?id=F55CCA77-FAD3-55FE-AFFF-93896A1D9DD2&utm_source=rss&utm_medium=rss)
   - [PS4 PS5 GoldHEN Browser-Based Jailbreak Exploit Payloads](https://sploitus.com/exploit?id=9B626BDD-EA18-50CA-BD67-E6FF97C282E1&utm_source=rss&utm_medium=rss)
@@ -64,6 +67,8 @@
   - [Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability](https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905)
   - [South Korea unveils post-quantum cryptography plans for financial and crypto sectors](https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910)
 - The Decoder
+  - [AI agents and AI-assisted peer reviews are standardizing statistical methods across science](https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/)
+  - [Deepmind-Forscher: Warum erst bessere KI-Koordination die Wirtschaft umkrempeln könnte](https://the-decoder.com/deepmind-forscher-warum-erst-bessere-ki-koordination-die-wirtschaft-umkrempeln-konnte/)
   - [Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption](https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/)
   - [Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack](https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/)
 - Vulners.com RSS Feed
@@ -258,13 +263,18 @@
   - [Rust Windows RAT with Keylogging, Screenshots, Audio and Chrome Password Exfiltration](https://vulners.com/sploithound/C0A24A53-C438-5809-ADEE-4656CF227FAF?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Samsung Galaxy Fold 6 Bootloader Unlock Toolkit](https://vulners.com/sploithound/EEF67745-E134-5A8D-839C-884A0F2858A0?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
+  - [Carbon Removal’s New Hero? Big Oil](https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/)
+  - [Math Drama Is Officially the Sexiest Drama](https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/)
+  - [The Best Cheap Phone Plans for Calling on a Budget](https://www.wired.com/story/best-cheap-phone-plans/)
   - [The Most Dangerous People on the Internet in 2026](https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/)
+  - [Why Adorable Self-Driving Trash Cans Have Been Unleashed In Japan’s Busiest Train Station](https://www.wired.com/story/why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station/)
 - 博客
   - [flexible scalable elastic](https://dyrnq.com/flexible-scalable-elastic/)
   - [北魏元和元朝元](https://dyrnq.com/%e5%8c%97%e9%ad%8f%e5%85%83%e5%92%8c%e5%85%83%e6%9c%9d%e5%85%83/)
   - [晋武帝两任杨氏皇后](https://dyrnq.com/%e6%99%8b%e6%ad%a6%e5%b8%9d%e4%b8%a4%e4%bb%bb%e6%9d%a8%e6%b0%8f%e7%9a%87%e5%90%8e/)
   - [苏州太湖参合庄](https://dyrnq.com/%e8%8b%8f%e5%b7%9e%e5%a4%aa%e6%b9%96%e5%8f%82%e5%90%88%e5%ba%84/)
 - 奇客Solidot–传递最新科技情报
+  - [人工钻石颠覆全球钻石行业](https://www.solidot.org/story?sid=86276)
   - [自然网站因网络攻击下线四天](https://www.solidot.org/story?sid=86274)
   - [阻断一种蛋白质能显著增强免疫系统抗癌能力](https://www.solidot.org/story?sid=86273)
 - 爱范儿
