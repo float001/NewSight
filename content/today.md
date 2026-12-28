@@ -17,11 +17,13 @@
   - [AI安全专题周报（20261225）](https://blog.netlab.360.com/aian-quan-zhuan-ti-zhou-bao-20261225/)
 - CoinTelegraph
   - [Bitcoin slips to $48.5K as Christmas rally loses steam again](https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [China warns of crypto mining malware targeting AI developers](https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest](https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [No ‘Merry Christmas’ for crypto as holiday hacks hit record high](https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [The $10B question: Where is crypto safe after 2026?](https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
+  - [China warns of crypto mining malware targeting AI developers](https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest](https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [No ‘Merry Christmas’ for crypto as holiday hacks hit record high](https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
@@ -39,7 +41,10 @@
   - [Meta’s Muse Charm Is a $299 Exercise in Redundancy](https://hackernoon.com/metas-muse-charm-is-a-$299-exercise-in-redundancy?source=rss)
 - idiallo.com
   - [Nobody Complains About Freedom of Speech](https://idiallo.com/byte-size/free-speech-violation)
+- it-notes.dragas.net
+  - [I Already Had tmux](https://it-notes.dragas.net/2026/12/28/i-already-had-tmux/)
 - Sploitus.com Exploits RSS Feed
+  - [CVE-2026-43499 Android kernel exploit for WLZ-AL10](https://sploitus.com/exploit?id=F55CCA77-FAD3-55FE-AFFF-93896A1D9DD2&utm_source=rss&utm_medium=rss)
   - [PS4 PS5 GoldHEN Browser-Based Jailbreak Exploit Payloads](https://sploitus.com/exploit?id=9B626BDD-EA18-50CA-BD67-E6FF97C282E1&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [Asia-Pacific ends 2026 on high cyber alert](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/)
@@ -56,6 +61,7 @@
   - [Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause](https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896)
 - The Decoder
   - [Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption](https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/)
+  - [Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack](https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/)
 - Vulners.com RSS Feed
   - [Advanced Backdoor written in Rust with beaconing and persistence](https://vulners.com/sploithound/8409E673-EB3B-5768-AF37-801D4747DB67?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Android kernel exploit using BPF and perf to gain root](https://vulners.com/sploithound/3B583B3C-CA03-5D9C-BB5A-343C3AE24774?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -224,6 +230,9 @@
   - [自然网站因网络攻击下线四天](https://www.solidot.org/story?sid=86274)
   - [阻断一种蛋白质能显著增强免疫系统抗癌能力](https://www.solidot.org/story?sid=86273)
 - 爱范儿
+  - [史上最强 M 来了！四电机纯电宝马 M3 下周首发，全面超越燃油 M3](https://www.ifanr.com/1704934?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [强烈推荐开启 ChatGPT 这个功能，提前感受一下 AGI](https://www.ifanr.com/1704900?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [当 AI 成为密码学「破壁人」，手机安全的底牌是什么？](https://www.ifanr.com/1704864?utm_source=rss&utm_medium=rss&utm_campaign)
   - [当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」](https://www.ifanr.com/1704707?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密](https://www.ifanr.com/1704750?utm_source=rss&utm_medium=rss&utm_campaign)
   - [花「中杯」的钱，干「超大杯」的活，这届 Flash 不讲武德](https://www.ifanr.com/1704735?utm_source=rss&utm_medium=rss&utm_campaign)
