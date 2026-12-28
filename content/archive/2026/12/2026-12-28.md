@@ -2,6 +2,7 @@
 
 - 2Libra
   - [Muse 开通官方小红书账号，有直连使用的风险吗？](https://2libra.com/post/ai-tools/MdtIscB)
+  - [【兑换码·💰】给 2Libra 做了个关键词监听工具 T2 Radar。](https://2libra.com/post/promotion/wc-5kob)
   - [【💰】最近听到好多系统被入侵的消息](https://2libra.com/post/network-security/ZcmuU1K)
   - [元旦马上到了，过去和现在过元旦有什么好玩的？](https://2libra.com/post/festival-things/nxZo5LQ)
   - [冬季皮肤干燥瘙痒，有什么妙招？](https://2libra.com/post/health-consultation/QhENX5q)
@@ -10,6 +11,7 @@
 - 360 Netlab Blog - 360
   - [AI安全专题周报（20261225）](https://blog.netlab.360.com/aian-quan-zhuan-ti-zhou-bao-20261225/)
 - CoinTelegraph
+  - [Bitcoin slips to $48.5K as Christmas rally loses steam again](https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest](https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [The $10B question: Where is crypto safe after 2026?](https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
@@ -41,8 +43,12 @@
 - Vulners.com RSS Feed
   - [Advanced Backdoor written in Rust with beaconing and persistence](https://vulners.com/sploithound/8409E673-EB3B-5768-AF37-801D4747DB67?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CachedCrash — Windows RXact Transaction Cache Overflow Proof-of-Concept](https://vulners.com/sploithound/CB93B8CD-4D8F-5E83-91E7-40BCCDB9742C?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-118872](https://vulners.com/nvd/NVD:CVE-2026-118872?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-137445](https://vulners.com/nvd/NVD:CVE-2026-137445?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-137658](https://vulners.com/nvd/NVD:CVE-2026-137658?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138588](https://vulners.com/nvd/NVD:CVE-2026-138588?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138589](https://vulners.com/nvd/NVD:CVE-2026-138589?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-138592](https://vulners.com/nvd/NVD:CVE-2026-138592?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-144710](https://vulners.com/nvd/NVD:CVE-2026-144710?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-145734](https://vulners.com/nvd/NVD:CVE-2026-145734?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-145740](https://vulners.com/nvd/NVD:CVE-2026-145740?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -94,6 +100,12 @@
   - [CVE-2026-160469](https://vulners.com/nvd/NVD:CVE-2026-160469?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160470 doramart DoraCMS Admin File Manager admin.js fileReName path traversal](https://vulners.com/cve/CVE-2026-160470?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160470 doramart DoraCMS Admin File Manager admin.js fileReName path traversal](https://vulners.com/cvelist/CVELIST:CVE-2026-160470?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160487](https://vulners.com/nvd/NVD:CVE-2026-160487?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160488](https://vulners.com/nvd/NVD:CVE-2026-160488?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160489](https://vulners.com/nvd/NVD:CVE-2026-160489?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160490](https://vulners.com/nvd/NVD:CVE-2026-160490?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160491 eitchtee WYGIWYH installment_plans.py authorization](https://vulners.com/cve/CVE-2026-160491?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160491 eitchtee WYGIWYH installment_plans.py authorization](https://vulners.com/cvelist/CVELIST:CVE-2026-160491?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160589](https://vulners.com/nvd/NVD:CVE-2026-160589?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160592](https://vulners.com/nvd/NVD:CVE-2026-160592?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160609](https://vulners.com/nvd/NVD:CVE-2026-160609?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -132,6 +144,8 @@
   - [CVE-2026-160639 Radar 1.4.4 before 1.21.5 Code Execution via Cluster API Kubeconfig Exec Plugin](https://vulners.com/cve/CVE-2026-160639?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160639 Radar 1.4.4 before 1.21.5 Code Execution via Cluster API Kubeconfig Exec Plugin](https://vulners.com/cvelist/CVELIST:CVE-2026-160639?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160641](https://vulners.com/nvd/NVD:CVE-2026-160641?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160687](https://vulners.com/cve/CVE-2026-160687?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160687](https://vulners.com/cvelist/CVELIST:CVE-2026-160687?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-35678](https://vulners.com/nvd/NVD:CVE-2026-35678?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-55800](https://vulners.com/cve/CVE-2026-55800?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-55800](https://vulners.com/cvelist/CVELIST:CVE-2026-55800?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -139,6 +153,7 @@
   - [CVE-2026-93906](https://vulners.com/nvd/NVD:CVE-2026-93906?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-93910](https://vulners.com/nvd/NVD:CVE-2026-93910?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [IRC-controlled Rust bot with DDoS mining and keylogging](https://vulners.com/sploithound/2F55F961-D664-52EC-9A51-B59C2AEEE9F3?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [PS4 PS5 Browser-Based Kernel Exploits and GoldHEN Payload Loader](https://vulners.com/sploithound/971CB4D9-E950-5331-BA33-567DC97A417C?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Ransomware-Attack Framework with Malware Modules and AI Training](https://vulners.com/sploithound/F46D6BD6-5E5F-5E21-AFAD-5E0E15CFFFD1?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [RaptorCrypt Multi-Vector Malware Framework in Rust and Python](https://vulners.com/sploithound/7F5E6FDC-4187-5A93-B862-ECCC03BC11D1?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Rust Keylogger and Data Exfiltration Tool with AES Encryption](https://vulners.com/sploithound/12AFDC69-C018-5920-A2B5-15FA037BED85?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -149,8 +164,12 @@
   - [Rust Windows RAT with Keylogging, Screenshots, Audio and Chrome Password Exfiltration](https://vulners.com/sploithound/C0A24A53-C438-5809-ADEE-4656CF227FAF?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Samsung Galaxy Fold 6 Bootloader Unlock Toolkit](https://vulners.com/sploithound/EEF67745-E134-5A8D-839C-884A0F2858A0?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - 博客
+  - [flexible scalable elastic](https://dyrnq.com/flexible-scalable-elastic/)
   - [北魏元和元朝元](https://dyrnq.com/%e5%8c%97%e9%ad%8f%e5%85%83%e5%92%8c%e5%85%83%e6%9c%9d%e5%85%83/)
   - [苏州太湖参合庄](https://dyrnq.com/%e8%8b%8f%e5%b7%9e%e5%a4%aa%e6%b9%96%e5%8f%82%e5%90%88%e5%ba%84/)
 - 爱范儿
   - [当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」](https://www.ifanr.com/1704707?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密](https://www.ifanr.com/1704750?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [花「中杯」的钱，干「超大杯」的活，这届 Flash 不讲武德](https://www.ifanr.com/1704735?utm_source=rss&utm_medium=rss&utm_campaign)
+- 黑海洋
+  - [Google Workspace 土耳其区 ₺75 单买 .com 域名：完整实操流程](https://blog.upx8.com/Google-Workspace-75-TRY-10-com)
