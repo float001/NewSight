@@ -3,7 +3,10 @@
 - 2Libra
   - [元旦马上到了，过去和现在过元旦有什么好玩的？](https://2libra.com/post/festival-things/nxZo5LQ)
 - CoinTelegraph
+  - [Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest](https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [The $10B question: Where is crypto safe after 2026?](https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+- CoinTelegraph Security
+  - [Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest](https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - daringfireball.net
   - [Queue](https://queue.community/?ref=df-post)
 - Hacker News Frontpage
@@ -44,6 +47,7 @@
   - [CVE-2026-149385](https://vulners.com/nvd/NVD:CVE-2026-149385?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-149386](https://vulners.com/nvd/NVD:CVE-2026-149386?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-157016](https://vulners.com/nvd/NVD:CVE-2026-157016?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159183](https://vulners.com/nvd/NVD:CVE-2026-159183?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159765](https://vulners.com/nvd/NVD:CVE-2026-159765?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159767](https://vulners.com/nvd/NVD:CVE-2026-159767?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-159768](https://vulners.com/nvd/NVD:CVE-2026-159768?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -72,6 +76,12 @@
   - [CVE-2026-160325](https://vulners.com/nvd/NVD:CVE-2026-160325?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160326 Easypanel License Seat Enforcement backend.js users.updateUser logic error](https://vulners.com/cve/CVE-2026-160326?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160326 Easypanel License Seat Enforcement backend.js users.updateUser logic error](https://vulners.com/cvelist/CVELIST:CVE-2026-160326?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160466](https://vulners.com/nvd/NVD:CVE-2026-160466?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160467](https://vulners.com/nvd/NVD:CVE-2026-160467?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160468](https://vulners.com/nvd/NVD:CVE-2026-160468?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160469](https://vulners.com/nvd/NVD:CVE-2026-160469?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160470 doramart DoraCMS Admin File Manager admin.js fileReName path traversal](https://vulners.com/cve/CVE-2026-160470?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160470 doramart DoraCMS Admin File Manager admin.js fileReName path traversal](https://vulners.com/cvelist/CVELIST:CVE-2026-160470?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160589](https://vulners.com/nvd/NVD:CVE-2026-160589?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160592](https://vulners.com/nvd/NVD:CVE-2026-160592?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160609](https://vulners.com/nvd/NVD:CVE-2026-160609?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -114,6 +124,8 @@
   - [CVE-2026-55800](https://vulners.com/cve/CVE-2026-55800?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-55800](https://vulners.com/cvelist/CVELIST:CVE-2026-55800?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-90644](https://vulners.com/nvd/NVD:CVE-2026-90644?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-93906](https://vulners.com/nvd/NVD:CVE-2026-93906?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-93910](https://vulners.com/nvd/NVD:CVE-2026-93910?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [IRC-controlled Rust bot with DDoS mining and keylogging](https://vulners.com/sploithound/2F55F961-D664-52EC-9A51-B59C2AEEE9F3?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Ransomware-Attack Framework with Malware Modules and AI Training](https://vulners.com/sploithound/F46D6BD6-5E5F-5E21-AFAD-5E0E15CFFFD1?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [RaptorCrypt Multi-Vector Malware Framework in Rust and Python](https://vulners.com/sploithound/7F5E6FDC-4187-5A93-B862-ECCC03BC11D1?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -125,6 +137,8 @@
   - [Rust Windows RAT with Keylogging, Screenshots, Audio and Chrome Password Exfiltration](https://vulners.com/sploithound/C0A24A53-C438-5809-ADEE-4656CF227FAF?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Samsung Galaxy Fold 6 Bootloader Unlock Toolkit](https://vulners.com/sploithound/EEF67745-E134-5A8D-839C-884A0F2858A0?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - 博客
+  - [北魏元和元朝元](https://dyrnq.com/%e5%8c%97%e9%ad%8f%e5%85%83%e5%92%8c%e5%85%83%e6%9c%9d%e5%85%83/)
   - [苏州太湖参合庄](https://dyrnq.com/%e8%8b%8f%e5%b7%9e%e5%a4%aa%e6%b9%96%e5%8f%82%e5%90%88%e5%ba%84/)
 - 爱范儿
+  - [当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」](https://www.ifanr.com/1704707?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密](https://www.ifanr.com/1704750?utm_source=rss&utm_medium=rss&utm_campaign)
