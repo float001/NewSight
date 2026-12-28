@@ -17,6 +17,7 @@
   - [Bitget Wallet denies breach after discovery of fake AI agent tools](https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - daringfireball.net
+  - [[Sponsor] Copilot Money](https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_122826&promo=DARING)
   - [Zack ‘JerryRigEverything’ Nelson: ‘I Am Sorry for Everything I Said About Tesla’](https://www.youtube.com/watch?v=ww4C4RSbaC0)
 - Hacker News Frontpage
   - [A font that turns everything into asterisks, except hunter2](https://github.com/m8urnett/hunter2)
@@ -33,12 +34,14 @@
   - [RedClaw, an open-source red team for AI agents](https://github.com/1clawAI/redclaw)
   - [Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders](https://lamaterial.com/p/x2-six-flags-investigation)
   - [Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises](https://yacht-simulator.up.railway.app)
+  - [The CIA's Covert Playbook in Cuba: An "Amtrunk" Precedent](https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent)
   - [Time to DeClaude](https://de-claude.net/)
   - [US Military attack on Cuba violates international law says UN chief](https://news.un.org/en/story/2026/12/1169081)
   - [What Will Enter the Public Domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/)
 - Sploitus.com Exploits RSS Feed
   - [FusionPBX Bulk-Delete Cross-Tenant Authorization Bypass PoC exploit](https://sploitus.com/exploit?id=956B0862-26E3-5C7B-8561-23EB46EAE854&utm_source=rss&utm_medium=rss)
 - TechCrunch
+  - [AI’s gift to workers in 2027 could be more security holes to patch](https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/)
   - [Can a word-guessing game keep AI under control?](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)
   - [How Hinge is courting an AI-wary Gen Z](https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/)
   - [Megaspeed now faces criminal charges in Singapore](https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/)
