@@ -2,7 +2,9 @@
 
 - 2Libra
   - [Muse 开通官方小红书账号，有直连使用的风险吗？](https://2libra.com/post/ai-tools/MdtIscB)
+  - [Typora 2Libra 图床插件，让 2Libra 图文创作更加沉浸、便捷。](https://2libra.com/post/personal-works/1FtLy9K)
   - [【兑换码·💰】给 2Libra 做了个关键词监听工具 T2 Radar。](https://2libra.com/post/promotion/wc-5kob)
+  - [【相亲续】收到了疑似来自前女友的礼物](https://2libra.com/post/love/dV9Oygl)
   - [【💰】最近听到好多系统被入侵的消息](https://2libra.com/post/network-security/ZcmuU1K)
   - [亲友问你们借钱你们会借吗？](https://2libra.com/post/family/wjGDKjD)
   - [元旦马上到了，过去和现在过元旦有什么好玩的？](https://2libra.com/post/festival-things/nxZo5LQ)
@@ -23,6 +25,8 @@
   - [No ‘Merry Christmas’ for crypto as holiday hacks hit record high](https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - daringfireball.net
   - [Queue](https://queue.community/?ref=df-post)
+- defend.network
+  - [Vodafone, Rogers breaches; Nexi card theft; Drupal exploited](https://defend.network/briefings/vodafone-rogers-nexi-breaches-drupal-exploited-2026-12-28.html)
 - Hacker News Frontpage
   - [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657)
   - [Anthropic trying to hide submissions on HN wrt kill authority for Claude](https://news.ycombinator.com/item?id=51080871)
@@ -32,6 +36,8 @@
   - [Meta’s Muse Charm Is a $299 Exercise in Redundancy](https://hackernoon.com/metas-muse-charm-is-a-$299-exercise-in-redundancy?source=rss)
 - idiallo.com
   - [Nobody Complains About Freedom of Speech](https://idiallo.com/byte-size/free-speech-violation)
+- Sploitus.com Exploits RSS Feed
+  - [PS4 PS5 GoldHEN Browser-Based Jailbreak Exploit Payloads](https://sploitus.com/exploit?id=9B626BDD-EA18-50CA-BD67-E6FF97C282E1&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [Asia-Pacific ends 2026 on high cyber alert](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/)
   - [Elizabeth Holmes has a new legal team](https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/)
@@ -44,6 +50,7 @@
   - [Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown](https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874)
   - [Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever](https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880)
   - [Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning](https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888)
+  - [Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause](https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896)
 - The Decoder
   - [Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption](https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/)
 - Vulners.com RSS Feed
