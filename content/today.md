@@ -1,6 +1,7 @@
 # 今日安全资讯（2026-12-28）
 
 - 2Libra
+  - [2026 最新〘饥饿游戏系列电影〙 之 收获日出 🌞](https://2libra.com/post/movie-sharing/phuWxu1)
   - [Muse 开通官方小红书账号，有直连使用的风险吗？](https://2libra.com/post/ai-tools/MdtIscB)
   - [Typora 2Libra 图床插件，让 2Libra 图文创作更加沉浸、便捷。](https://2libra.com/post/personal-works/1FtLy9K)
   - [【兑换码·💰】给 2Libra 做了个关键词监听工具 T2 Radar。](https://2libra.com/post/promotion/wc-5kob)
@@ -11,6 +12,7 @@
   - [冬季皮肤干燥瘙痒，有什么妙招？](https://2libra.com/post/health-consultation/QhENX5q)
   - [您不可不知的 SOCKS5 proxy 完全解密](https://2libra.com/post/servers/vVHIEsM)
   - [每周日晚辞职冲动达到顶峰](https://2libra.com/post/slacking-off/cIlM-Rl)
+  - [看看各位老哥 QQ 音乐 2026 年度报告](https://2libra.com/post/music-sharing/Eez1qD9)
 - 360 Netlab Blog - 360
   - [AI安全专题周报（20261225）](https://blog.netlab.360.com/aian-quan-zhuan-ti-zhou-bao-20261225/)
 - CoinTelegraph
@@ -32,6 +34,7 @@
   - [Anthropic trying to hide submissions on HN wrt kill authority for Claude](https://news.ycombinator.com/item?id=51080871)
   - [Ask HN: What does AI 2.0 look like?](https://news.ycombinator.com/item?id=51082303)
   - [The smallest MNIST classifier (95% in 154 bytes, weights included)](https://twitter.com/MilesCranmer/status/2137236204248764563)
+  - [US Launches Strike on Cuba](https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk)
 - HackerNoon
   - [Meta’s Muse Charm Is a $299 Exercise in Redundancy](https://hackernoon.com/metas-muse-charm-is-a-$299-exercise-in-redundancy?source=rss)
 - idiallo.com
@@ -91,6 +94,7 @@
   - [CVE-2026-149384](https://vulners.com/nvd/NVD:CVE-2026-149384?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-149385](https://vulners.com/nvd/NVD:CVE-2026-149385?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-149386](https://vulners.com/nvd/NVD:CVE-2026-149386?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-150824](https://vulners.com/circl/CIRCL:CVE-2026-150824?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-157016](https://vulners.com/nvd/NVD:CVE-2026-157016?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-157204](https://vulners.com/nvd/NVD:CVE-2026-157204?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-157205](https://vulners.com/nvd/NVD:CVE-2026-157205?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -145,6 +149,8 @@
   - [CVE-2026-160592](https://vulners.com/nvd/NVD:CVE-2026-160592?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160598 windmill-labs windmill Schedule Creation create_schedule authorization](https://vulners.com/cve/CVE-2026-160598?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160598 windmill-labs windmill Schedule Creation create_schedule authorization](https://vulners.com/cvelist/CVELIST:CVE-2026-160598?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160602](https://vulners.com/nvd/NVD:CVE-2026-160602?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160603](https://vulners.com/nvd/NVD:CVE-2026-160603?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160609](https://vulners.com/nvd/NVD:CVE-2026-160609?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160623 RabbitMQ Server before 3.13.23, 4.1.19, 4.2.14, 4.3.9, and 4.4.2 MQTT Incorrect Authorization](https://vulners.com/cve/CVE-2026-160623?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160623 RabbitMQ Server before 3.13.23, 4.1.19, 4.2.14, 4.3.9, and 4.4.2 MQTT Incorrect Authorization](https://vulners.com/cvelist/CVELIST:CVE-2026-160623?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -212,7 +218,11 @@
 - 博客
   - [flexible scalable elastic](https://dyrnq.com/flexible-scalable-elastic/)
   - [北魏元和元朝元](https://dyrnq.com/%e5%8c%97%e9%ad%8f%e5%85%83%e5%92%8c%e5%85%83%e6%9c%9d%e5%85%83/)
+  - [晋武帝两任杨氏皇后](https://dyrnq.com/%e6%99%8b%e6%ad%a6%e5%b8%9d%e4%b8%a4%e4%bb%bb%e6%9d%a8%e6%b0%8f%e7%9a%87%e5%90%8e/)
   - [苏州太湖参合庄](https://dyrnq.com/%e8%8b%8f%e5%b7%9e%e5%a4%aa%e6%b9%96%e5%8f%82%e5%90%88%e5%ba%84/)
+- 奇客Solidot–传递最新科技情报
+  - [自然网站因网络攻击下线四天](https://www.solidot.org/story?sid=86274)
+  - [阻断一种蛋白质能显著增强免疫系统抗癌能力](https://www.solidot.org/story?sid=86273)
 - 爱范儿
   - [当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」](https://www.ifanr.com/1704707?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密](https://www.ifanr.com/1704750?utm_source=rss&utm_medium=rss&utm_campaign)
