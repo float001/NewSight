@@ -12,10 +12,14 @@
   - [BitMart liquidators, founder clash over unauthorized crypto transfers](https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack](https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Ethereum to pause attester slashing amid AI security concerns](https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Polygon’s $1T stablecoin year follows shift toward payments](https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%](https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [BitMart liquidators, founder clash over unauthorized crypto transfers](https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack](https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Ethereum to pause attester slashing amid AI security concerns](https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
+  - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Solana lender Save to shut down after exploit, citing AI security risks](https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - daringfireball.net
   - [Follow-Up on Last Month’s 1Password Breach](https://mjtsai.com/blog/2026/12/28/1password-breach/)
@@ -35,6 +39,7 @@
   - [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai)
   - [SBCL 2.7.0 Released](https://sbcl.org/news.html#2.7.0)
   - [We have forgotten that privacy is a means, not a goal [video]](https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal)
+  - [Why is everyone making the same game?](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/)
 - HackerNoon
   - [5 Approaches to Integrating Complex Lore Into Modern Fantasy RPGs](https://hackernoon.com/5-approaches-to-integrating-complex-lore-into-modern-fantasy-rpgs?source=rss)
   - [AI, Cryptography and the Digital Transformation Nobody Wants to Pay For](https://hackernoon.com/ai-cryptography-and-the-digital-transformation-nobody-wants-to-pay-for?source=rss)
@@ -55,6 +60,8 @@
   - [The 18 top logistics and industrial startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/)
   - [Why nuclear startups are supersizing their small modular reactors](https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/)
   - [XPeng CEO says humanoid robots could become more profitable than its cars](https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/)
+- text/plain
+  - [Fall Races](https://textslashplain.com/2026/12/29/fall-races-2/)
 - The Block
   - [Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum](https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994)
   - [Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’](https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004)
@@ -62,6 +69,7 @@
   - [Hacker steals code from two of Google's Gemini AI models](https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/)
   - [Someone may have proved part of the "grand unified theory of mathematics" with AI](https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/)
 - The Verge
+  - [Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work](https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording)
   - [The Beats Powerbeats Pro 2 are $80 off, marking a new low price](https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale)
 - Vulners.com RSS Feed
   - [CVE-2026-127210](https://vulners.com/nvd/NVD:CVE-2026-127210?utm_source=rss&utm_medium=rss&utm_campaign=rss)
