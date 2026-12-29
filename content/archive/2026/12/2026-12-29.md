@@ -8,12 +8,14 @@
   - [【投票】对烟粗细的认知，你吸什么烟？](https://2libra.com/post/social-observation/OIvTLdq)
   - [【自荐】放松减压集：一个只做"停几分钟"的微信小程序](https://2libra.com/post/personal-works/voae0Xw)
   - [【💰】终于上架了第一个 Raycast 扩展@Rlibra](https://2libra.com/post/personal-works/-2K8_U2)
+  - [你现在用的频率最多的浏览器脚本是什么？](https://2libra.com/post/browser-extensions/QmVLYFM)
   - [周刊支持切换阅读视图，默认为单栏显示](https://2libra.com/post/product-updates/bM5eHOn)
   - [大家上班都穿什么鞋啊？通勤鞋推荐下啊](https://2libra.com/post/recommendations/ubFGVbJ)
   - [我的 muse 邀请就剩 10 亿了](https://2libra.com/post/invite-code/8jJFcSS)
   - [我的两家梯子都挂了，你们的呢？](https://2libra.com/post/networking/V0ZHagG)
   - [新手机选购-小米系列的。](https://2libra.com/post/phone/XBzegNH)
   - [有没有大水神教我怎么水经验 感觉我等级升的好慢](https://2libra.com/post/forum-function/z4cesBl)
+  - [看到 V 站 有人发 B300 的广告！我寻思，这玩意还需要打广告？难道不是供不应求的状态？](https://2libra.com/post/tech-news/naHrCLA)
 - Ars Technica
   - [Scientists turned fish cells into lasers](https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/)
   - [Trump's attempts to prop up coal aren't working](https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/)
@@ -38,6 +40,8 @@
   - [[Sponsor] Copilot Money](https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_122826&promo=DARING)
   - [In the Bunker With Larry David](https://new.life.com/stories-details/larry-david-golf)
   - [Zack ‘JerryRigEverything’ Nelson: ‘I Am Sorry for Everything I Said About Tesla’](https://www.youtube.com/watch?v=ww4C4RSbaC0)
+- defend.network
+  - [HaloPSA zero-day exploited; Blackboard breach; PaperCut fixes](https://defend.network/briefings/halopsa-zero-day-blackboard-breach-papercut-fixes-2026-12-29.html)
 - Emergent Minds | paddo.dev
   - [There Must Be a Better Way: Is Full-Stack Rust Viable?](https://paddo.dev/blog/full-stack-rust/)
 - Hacker News Frontpage
