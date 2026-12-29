@@ -3,6 +3,7 @@
 - 2Libra
   - [20261229 周二移动灵犀口令: 跨年领好券](https://2libra.com/post/deal-hunter/CoLk0jZ)
   - [9HTTP 海外代理 IP✅ 注册即可免费试用 500M✅ 动态静态 7 折优惠](https://2libra.com/post/promotion/Ts1pQ8L)
+  - [AI 黑客越来越多，请大家及时开启各平台账号的 2FA](https://2libra.com/post/network-security/5QprN_P)
   - [FoxShell —— 基于 NSGo 构建的原生开源 SSH 客户端，类 Xshell 风格，轻量快速、简单易用，内置 AI 助手](https://2libra.com/post/open-source-sharing/gR0w2dQ)
   - [WorkBuddy 的 DeepSeek 故障了？](https://2libra.com/post/ai-tools/oEB_91R)
   - [「干货」静态 IP 与动态 IP 的差别和优劣](https://2libra.com/post/network-security/QuzKBgi)
@@ -43,8 +44,10 @@
   - [Ethereum L2 HPP to shut down mainnet, migrate to Base](https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses](https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Kazakhstan adds mined Bitcoin to crypto reserve, minister says](https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Lido plans January governance vote for post-quantum staking transition](https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Putin signs law requiring crypto exchanges to withhold investor taxes](https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [South Korea’s FTC backs plan to let crypto exchanges hire market makers](https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [Aave approves up to $63M to settle Kelp exploit debt on Ethereum](https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Aave proposal seeks to accelerate $477M leveraged ETH unwind](https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
@@ -94,12 +97,16 @@
   - [US Military attack on Cuba violates international law says UN chief](https://news.un.org/en/story/2026/12/1169081)
   - [What Will Enter the Public Domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/)
   - [Why Did the US Strike Cuba Now? The stated rationale doesn't make sense](https://www.theatlantic.com/ideas/2026/12/five-explanations-what-trump-just-did-cuba/689983/)
+- Kali Linux Tutorials
+  - [Best Identity Intelligence Solutions for SOC Teams](https://kalilinuxtutorials.com/best-identity-intelligence-solutions-for-soc-teams/)
 - rtl-sdr.com
   - [Ether Browser: A Windows Browser-Like FM/AM Receiver for RTL-SDR with a Station Map and Hunt Mode](https://www.rtl-sdr.com/ether-browser-a-windows-browser-like-fm-am-receiver-for-rtl-sdr-with-a-station-map-and-hunt-mode/)
   - [PlaneCam Tracker: Automatically Point a PTZ Camera at Aircraft with ADS-B and an RTL-SDR](https://www.rtl-sdr.com/planecam-tracker-automatically-point-a-ptz-camera-at-aircraft-with-ads-b-and-an-rtl-sdr/)
   - [WinDvb: Watch DVB-T TV on Windows with an RTL-SDR without Changing Drivers](https://www.rtl-sdr.com/windvb-watch-dvb-t-tv-on-windows-with-an-rtl-sdr-without-changing-drivers/)
 - Sec-News 安全文摘
   - [反制 AI 黑客之后，我们撞见了草台班子里的百万富翁](https://govuln.com/news/url/9kWm)
+- shkspr.mobi
+  - [Game Review: Split Fiction ★★★☆☆](https://shkspr.mobi/blog/2026/12/game-review-split-fiction/)
 - Sploitus.com Exploits RSS Feed
   - [FusionPBX Bulk-Delete Cross-Tenant Authorization Bypass PoC exploit](https://sploitus.com/exploit?id=956B0862-26E3-5C7B-8561-23EB46EAE854&utm_source=rss&utm_medium=rss)
 - TechCrunch
@@ -443,10 +450,12 @@
   - [The Truth About Cuba’s ‘Dangerous’ Drone Program](https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/)
 - 博客
   - [乌桓山与鲜卑山](https://dyrnq.com/%e4%b9%8c%e6%a1%93%e5%b1%b1%e4%b8%8e%e9%b2%9c%e5%8d%91%e5%b1%b1/)
+  - [进入华北的六大通道](https://dyrnq.com/%e8%bf%9b%e5%85%a5%e5%8d%8e%e5%8c%97%e7%9a%84%e5%85%ad%e5%a4%a7%e9%80%9a%e9%81%93/)
 - 奇客Solidot–传递最新科技情报
   - [Anthropic 声称将删除从用户机器上收集的“欺诈检测”信息](https://www.solidot.org/story?sid=86281)
   - [LinkedIn 变成约会平台](https://www.solidot.org/story?sid=86287)
   - [《城市之光》将进入公有领域](https://www.solidot.org/story?sid=86285)
+  - [拒绝退休的 NetBSD](https://www.solidot.org/story?sid=86288)
   - [时差反应对睡眠时长的干扰持续较短，但对 REM 睡眠持续较长](https://www.solidot.org/story?sid=86284)
 - 安全客
   - [科技云报到：中国AI的另一场竞争，正在市县展开](https://www.anquanke.com/post/id/316736)
