@@ -1,6 +1,9 @@
 # 今日安全资讯（2026-12-29）
 
 - 2Libra
+  - [20261229 周二移动灵犀口令: 跨年领好券](https://2libra.com/post/deal-hunter/CoLk0jZ)
+  - [9HTTP 海外代理 IP✅ 注册即可免费试用 500M✅ 动态静态 7 折优惠](https://2libra.com/post/promotion/Ts1pQ8L)
+  - [「干货」静态 IP 与动态 IP 的差别和优劣](https://2libra.com/post/network-security/QuzKBgi)
   - [【自荐】放松减压集：一个只做"停几分钟"的微信小程序](https://2libra.com/post/personal-works/voae0Xw)
   - [新手机选购-小米系列的。](https://2libra.com/post/phone/XBzegNH)
   - [有没有大水神教我怎么水经验 感觉我等级升的好慢](https://2libra.com/post/forum-function/z4cesBl)
@@ -287,4 +290,5 @@
   - [Everything We Know About the US Attack on Cuba](https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/)
   - [The Truth About Cuba’s ‘Dangerous’ Drone Program](https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/)
 - 爱范儿
+  - [建议连夜卸载 Claude，这才叫 AI 安全](https://www.ifanr.com/1705064?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架](https://www.ifanr.com/1705017?utm_source=rss&utm_medium=rss&utm_campaign)
