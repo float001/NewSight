@@ -2,6 +2,7 @@
 
 - Ars Technica
   - [Eggs survive 13-meter drop thanks to sponge soaked in hydrogel](https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/)
+  - [Politics overrules personal experience: partisanship and antidepressants](https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/)
 - bunnie's blog
   - [Name that Ware, December 2026](https://www.bunniestudios.com/blog/2026/name-that-ware-december-2026/)
   - [Winner, Name that Ware November 2026](https://www.bunniestudios.com/blog/2026/winner-name-that-ware-november-2026/)
@@ -9,16 +10,23 @@
   - [Argentina rules out crypto payments for citizenship amid economic recession](https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin faces $45K downside risk as US Treasury yields climb](https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack](https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Ethereum to pause attester slashing amid AI security concerns](https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack](https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
+  - [Ethereum to pause attester slashing amid AI security concerns](https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - daringfireball.net
   - [Follow-Up on Last Month’s 1Password Breach](https://mjtsai.com/blog/2026/12/28/1password-breach/)
   - [There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be](https://mbbischoff.com/radars/FB26086302/)
   - [Trust in Claude Is Eroding](https://www.linkedin.com/feed/update/urn:li:activity:7540331406317715456/)
   - [★ Anthropic Removes Spyware Keylogger From Claude Desktop App, for Both Mac and Windows, After It Was Discovered](https://daringfireball.net/2026/12/anthropic_claude_spyware)
 - Hacker News Frontpage
+  - [3D globe showing where 12,000 movies were filmed](https://tenthrow.com/places/)
+  - [5.4M Solar Panels](https://tech.marksblogg.com/american-solar-farms-v3.html)
+  - [AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic](https://news.ycombinator.com/item?id=51109643)
   - [Anthropic: The Terrible, Horrible, No Good, Bad Company](https://osano.ai/words/anthropic-is-evil)
   - [Building language models from scratch [video]](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch)
+  - [ConfusedTCP: Linux remote kernel memory corruption on default configuration](https://www.openwall.com/lists/oss-security/2026/12/29/9)
+  - [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai)
   - [SBCL 2.7.0 Released](https://sbcl.org/news.html#2.7.0)
   - [We have forgotten that privacy is a means, not a goal [video]](https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal)
 - HackerNoon
@@ -30,13 +38,17 @@
 - johndcook.com
   - [Site updates](https://www.johndcook.com/blog/2026/12/29/site-updates/)
 - Kali Linux Tutorials
+  - [How to Set Up an IPsec VPN With strongSwan on Ubuntu](https://kalilinuxtutorials.com/strongswan-ipsec-vpn-ubuntu/)
   - [Permission Denied Publickey: SSH Fix](https://kalilinuxtutorials.com/permission-denied-publickey-ssh-fix/)
 - Recent Commits to cve:main
   - [Update Tue Dec 29 16:50:53 UTC 2026](https://github.com/trickest/cve/commit/c86ff72d42eba47cded84c7938edd92270ae919d)
+- simonwillison.net
+  - [Datasette video advent calendar retrospective](https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/)
 - TechCrunch
   - [SpaceX made Future Ventures’ investors a lot of money. Now they want more.](https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/)
   - [The 18 top logistics and industrial startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/)
   - [Why nuclear startups are supersizing their small modular reactors](https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/)
+  - [XPeng CEO says humanoid robots could become more profitable than its cars](https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/)
 - The Block
   - [Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum](https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994)
   - [Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’](https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004)
