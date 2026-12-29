@@ -31,14 +31,17 @@
 - CoinTelegraph
   - [Aave approves up to $63M to settle Kelp exploit debt on Ethereum](https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Aave proposal seeks to accelerate $477M leveraged ETH unwind](https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%](https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows](https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks](https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitget Wallet denies breach after discovery of fake AI agent tools](https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Coinbase hacker probed crypto exchanges for 19 months before attack](https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Crypto’s biggest market winners and losers of 2026](https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Ethereum L2 HPP to shut down mainnet, migrate to Base](https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses](https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Lido plans January governance vote for post-quantum staking transition](https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Putin signs law requiring crypto exchanges to withhold investor taxes](https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [Aave approves up to $63M to settle Kelp exploit debt on Ethereum](https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Aave proposal seeks to accelerate $477M leveraged ETH unwind](https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
@@ -108,6 +111,8 @@
   - [South Korea to ease restrictions to promote blockchain adoption among financial institutions](https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955)
   - [Vietnam grants SCEX its first crypto exchange license as regulated market takes shape](https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936)
 - The Decoder
+  - [AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest](https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/)
+  - [OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO](https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/)
   - [OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser](https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/)
   - [Vague prompts are holding your AI coding agent back, new benchmark shows](https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/)
 - The Verge
@@ -398,14 +403,19 @@
   - [Vim is an open source, command line text editor. Prior to 9.2.1610, the netrw plugin builds ftp/sftp/dav client scripts and ssh, mx/mX and :Rexplore commands from remote and marked file names without escaping them, so a file or directory whose name is controlled by an attacker runs a shell command when the user opens, copies, runs a command on, or returns to that file.](https://vulners.com/mscve/MS:CVE-2026-160593?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Vim is an open source, command line text editor. Prior to 9.2.1611, the vimgoto plugin passes the import path from an :import or py3 import line to globpath() without escaping it, so a backtick in the path runs as a shell command when the user presses gf, CTRL-W_f or CTRL-W_gf on a crafted filetype=vim file on a Unix-like system.](https://vulners.com/mscve/MS:CVE-2026-160641?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
+  - [AT&T Review: Reliable Service, No Frills](https://www.wired.com/review/att-wireless/)
   - [Everything We Know About the US Attack on Cuba](https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/)
   - [The Truth About Cuba’s ‘Dangerous’ Drone Program](https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/)
 - 博客
   - [乌桓山与鲜卑山](https://dyrnq.com/%e4%b9%8c%e6%a1%93%e5%b1%b1%e4%b8%8e%e9%b2%9c%e5%8d%91%e5%b1%b1/)
 - 奇客Solidot–传递最新科技情报
   - [Anthropic 声称将删除从用户机器上收集的“欺诈检测”信息](https://www.solidot.org/story?sid=86281)
+  - [LinkedIn 变成约会平台](https://www.solidot.org/story?sid=86287)
   - [《城市之光》将进入公有领域](https://www.solidot.org/story?sid=86285)
   - [时差反应对睡眠时长的干扰持续较短，但对 REM 睡眠持续较长](https://www.solidot.org/story?sid=86284)
+- 安全客
+  - [科技云报到：中国AI的另一场竞争，正在市县展开](https://www.anquanke.com/post/id/316736)
+  - [银企直联结算账户遭AI驱动攻击，企业如何守住资金安全？](https://www.anquanke.com/post/id/316734)
 - 爱范儿
   - [刚刚，Codex 要颠覆 iPhone 应用开发，实测发现苹果还留了一手](https://www.ifanr.com/1705161?utm_source=rss&utm_medium=rss&utm_campaign)
   - [建议连夜卸载 Claude，这才叫 AI 安全](https://www.ifanr.com/1705064?utm_source=rss&utm_medium=rss&utm_campaign)
