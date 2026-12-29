@@ -49,6 +49,7 @@
   - [Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card](https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Putin signs law requiring crypto exchanges to withhold investor taxes](https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [South Korea’s FTC backs plan to let crypto exchanges hire market makers](https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO](https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [Aave approves up to $63M to settle Kelp exploit debt on Ethereum](https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Aave proposal seeks to accelerate $477M leveraged ETH unwind](https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
@@ -62,6 +63,7 @@
   - [In the Bunker With Larry David](https://new.life.com/stories-details/larry-david-golf)
   - [Zack ‘JerryRigEverything’ Nelson: ‘I Am Sorry for Everything I Said About Tesla’](https://www.youtube.com/watch?v=ww4C4RSbaC0)
 - darkreading
+  - [3 AI Adoption Risks That Can Be Corrected — If You Act Now](https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now)
   - [Panic, Prepare &amp; Nothing Happens: The Paradox of Crisis Prevention](https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention)
 - Data Breach
   - [Hackers Breached Samsung Through a Vendor, South Korean Lawmaker Says](https://securityaffairs.com/206805/security/hackers-breached-samsung-through-a-vendor-south-korean-lawmaker-says.html)
@@ -82,6 +84,7 @@
   - [Doomerism is more exhausting than AI](https://news.ycombinator.com/item?id=51089986)
   - [Dozens of New Polymarket Accounts Won well-timed Bets on US Attacking Cuba](https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/dozens-of-newly-created-polymarket-accounts-won-bets-on-u-s-cuba-conflict-jODWC6IHOSoYhJbzvy3w)
   - [Federal law enforcement is trying to unmask anonymous online critics of ICE](https://www.cnn.com/2026/12/28/politics/federal-law-enforcement-tries-to-unmask-ice-critics-social-media)
+  - [Google says attacker copied Gemini 4 Hydrogen and Carbon code](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
   - [I am still not convinced](https://news.ycombinator.com/item?id=51092820)
   - [Inference Cooperative](https://inference.coop/)
   - [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)
@@ -91,6 +94,7 @@
   - [Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders](https://lamaterial.com/p/x2-six-flags-investigation)
   - [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
   - [rm -rf /usr (2011)](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123)
+  - [Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model](https://kantiai.com/)
   - [Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises](https://yacht-simulator.up.railway.app)
   - [Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser](https://omalled.com/projects/apps/uncraq/)
   - [Springer Nature websites offline for days after cyberattack](https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack)
@@ -119,6 +123,7 @@
   - [Megaspeed now faces criminal charges in Singapore](https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/)
   - [Talk softly and carry a smart ring? Six dictation gadgets for the new year](https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/)
   - [The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/)
+  - [The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/)
   - [When OpenAI ships your roadmap: 5 lessons for AI founders in 2027](https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/)
 - The Block
   - [Artemis shuts down crypto business following acquisition by Token Terminal](https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964)
@@ -501,6 +506,7 @@
   - [Anthropic 声称将删除从用户机器上收集的“欺诈检测”信息](https://www.solidot.org/story?sid=86281)
   - [LinkedIn 变成约会平台](https://www.solidot.org/story?sid=86287)
   - [《城市之光》将进入公有领域](https://www.solidot.org/story?sid=86285)
+  - [中国在 2026 年完成 99 次发射](https://www.solidot.org/story?sid=86290)
   - [主流媒体的评论版面出现越来越多的 AI 生成内容](https://www.solidot.org/story?sid=86289)
   - [拒绝退休的 NetBSD](https://www.solidot.org/story?sid=86288)
   - [时差反应对睡眠时长的干扰持续较短，但对 REM 睡眠持续较长](https://www.solidot.org/story?sid=86284)
