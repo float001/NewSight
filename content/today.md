@@ -1,6 +1,7 @@
 # 今日安全资讯（2026-12-29）
 
 - 2Libra
+  - [【自荐】放松减压集：一个只做"停几分钟"的微信小程序](https://2libra.com/post/personal-works/voae0Xw)
   - [新手机选购-小米系列的。](https://2libra.com/post/phone/XBzegNH)
 - Ars Technica
   - [Scientists turned fish cells into lasers](https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/)
@@ -9,6 +10,7 @@
   - [How Meta’s Andromeda Evaluates More Than a Billion Ads per Second](https://blog.bytebytego.com/p/how-metas-andromeda-evaluates-more)
 - CoinTelegraph
   - [Aave approves up to $63M to settle Kelp exploit debt on Ethereum](https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Aave proposal seeks to accelerate $477M leveraged ETH unwind](https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks](https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitget Wallet denies breach after discovery of fake AI agent tools](https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Ethereum L2 HPP to shut down mainnet, migrate to Base](https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -16,10 +18,12 @@
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [Aave approves up to $63M to settle Kelp exploit debt on Ethereum](https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
+  - [Aave proposal seeks to accelerate $477M leveraged ETH unwind](https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Bitget Wallet denies breach after discovery of fake AI agent tools](https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - daringfireball.net
   - [[Sponsor] Copilot Money](https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_122826&promo=DARING)
+  - [In the Bunker With Larry David](https://new.life.com/stories-details/larry-david-golf)
   - [Zack ‘JerryRigEverything’ Nelson: ‘I Am Sorry for Everything I Said About Tesla’](https://www.youtube.com/watch?v=ww4C4RSbaC0)
 - Emergent Minds | paddo.dev
   - [There Must Be a Better Way: Is Full-Stack Rust Viable?](https://paddo.dev/blog/full-stack-rust/)
@@ -33,11 +37,13 @@
   - [Dozens of New Polymarket Accounts Won well-timed Bets on US Attacking Cuba](https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/dozens-of-newly-created-polymarket-accounts-won-bets-on-u-s-cuba-conflict-jODWC6IHOSoYhJbzvy3w)
   - [Federal law enforcement is trying to unmask anonymous online critics of ICE](https://www.cnn.com/2026/12/28/politics/federal-law-enforcement-tries-to-unmask-ice-critics-social-media)
   - [I am still not convinced](https://news.ycombinator.com/item?id=51092820)
+  - [Inference Cooperative](https://inference.coop/)
   - [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)
   - [Mistral AI discloses breach, asks users to rotate credentials](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)
   - [RedClaw, an open-source red team for AI agents](https://github.com/1clawAI/redclaw)
   - [Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders](https://lamaterial.com/p/x2-six-flags-investigation)
   - [Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises](https://yacht-simulator.up.railway.app)
+  - [Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser](https://omalled.com/projects/apps/uncraq/)
   - [The CIA's Covert Playbook in Cuba: An "Amtrunk" Precedent](https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent)
   - [Time to DeClaude](https://de-claude.net/)
   - [US Military attack on Cuba violates international law says UN chief](https://news.un.org/en/story/2026/12/1169081)
@@ -226,3 +232,5 @@
 - Wired
   - [Everything We Know About the US Attack on Cuba](https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/)
   - [The Truth About Cuba’s ‘Dangerous’ Drone Program](https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/)
+- 爱范儿
+  - [早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架](https://www.ifanr.com/1705017?utm_source=rss&utm_medium=rss&utm_campaign)
