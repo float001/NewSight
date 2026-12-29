@@ -3,12 +3,16 @@
 - 2Libra
   - [20261229 周二移动灵犀口令: 跨年领好券](https://2libra.com/post/deal-hunter/CoLk0jZ)
   - [9HTTP 海外代理 IP✅ 注册即可免费试用 500M✅ 动态静态 7 折优惠](https://2libra.com/post/promotion/Ts1pQ8L)
+  - [FoxShell —— 基于 NSGo 构建的原生开源 SSH 客户端，类 Xshell 风格，轻量快速、简单易用，内置 AI 助手](https://2libra.com/post/open-source-sharing/gR0w2dQ)
+  - [WorkBuddy 的 DeepSeek 故障了？](https://2libra.com/post/ai-tools/oEB_91R)
   - [「干货」静态 IP 与动态 IP 的差别和优劣](https://2libra.com/post/network-security/QuzKBgi)
   - [【投票】外接显示器放左边还是右边？](https://2libra.com/post/computers-accessories/hBcMkYV)
   - [【投票】对烟粗细的认知，你吸什么烟？](https://2libra.com/post/social-observation/OIvTLdq)
   - [【自荐】放松减压集：一个只做"停几分钟"的微信小程序](https://2libra.com/post/personal-works/voae0Xw)
+  - [【💰】今天 GPT 降智很严重啊，有没有](https://2libra.com/post/large-models/eklqf22)
   - [【💰】终于上架了第一个 Raycast 扩展@Rlibra](https://2libra.com/post/personal-works/-2K8_U2)
   - [你现在用的频率最多的浏览器脚本是什么？](https://2libra.com/post/browser-extensions/QmVLYFM)
+  - [分享一件小摩擦，当个乐子分享给大家](https://2libra.com/post/small-things/1kjc_fM)
   - [又又又给我安排去其他地方了](https://2libra.com/post/workplace-stories/upESbZx)
   - [周刊支持切换阅读视图，默认为单栏显示](https://2libra.com/post/product-updates/bM5eHOn)
   - [大家上班都穿什么鞋啊？通勤鞋推荐下啊](https://2libra.com/post/recommendations/ubFGVbJ)
@@ -26,6 +30,7 @@
 - CoinTelegraph
   - [Aave approves up to $63M to settle Kelp exploit debt on Ethereum](https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Aave proposal seeks to accelerate $477M leveraged ETH unwind](https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows](https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks](https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitget Wallet denies breach after discovery of fake AI agent tools](https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Coinbase hacker probed crypto exchanges for 19 months before attack](https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -38,12 +43,18 @@
   - [Bitget Wallet denies breach after discovery of fake AI agent tools](https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Coinbase hacker probed crypto exchanges for 19 months before attack](https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
+- daniel.haxx.se
+  - [mandatory libcurl examples](https://daniel.haxx.se/blog/2026/12/29/mandatory-libcurl-examples/)
 - daringfireball.net
   - [[Sponsor] Copilot Money](https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_122826&promo=DARING)
   - [In the Bunker With Larry David](https://new.life.com/stories-details/larry-david-golf)
   - [Zack ‘JerryRigEverything’ Nelson: ‘I Am Sorry for Everything I Said About Tesla’](https://www.youtube.com/watch?v=ww4C4RSbaC0)
+- Data Breach
+  - [Hackers Breached Samsung Through a Vendor, South Korean Lawmaker Says](https://securityaffairs.com/206805/security/hackers-breached-samsung-through-a-vendor-south-korean-lawmaker-says.html)
 - defend.network
   - [HaloPSA zero-day exploited; Blackboard breach; PaperCut fixes](https://defend.network/briefings/halopsa-zero-day-blackboard-breach-papercut-fixes-2026-12-29.html)
+- ElcomSoft blog
+  - [Elcomsoft Quick Triage gets AI Image Classifier](https://blog.elcomsoft.com/2026/12/elcomsoft-quick-triage-gets-ai-image-classifier/)
 - Emergent Minds | paddo.dev
   - [There Must Be a Better Way: Is Full-Stack Rust Viable?](https://paddo.dev/blog/full-stack-rust/)
 - Hacker News Frontpage
@@ -91,6 +102,7 @@
   - [When OpenAI ships your roadmap: 5 lessons for AI founders in 2027](https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/)
 - The Block
   - [Putin signs law imposing up to five years in prison for illegal crypto mining](https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944)
+  - [South Korea to ease restrictions to promote blockchain adoption among financial institutions](https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955)
   - [Vietnam grants SCEX its first crypto exchange license as regulated market takes shape](https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936)
 - The Decoder
   - [Vague prompts are holding your AI coding agent back, new benchmark shows](https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/)
@@ -344,9 +356,13 @@
 - Wired
   - [Everything We Know About the US Attack on Cuba](https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/)
   - [The Truth About Cuba’s ‘Dangerous’ Drone Program](https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/)
+- 博客
+  - [乌桓山与鲜卑山](https://dyrnq.com/%e4%b9%8c%e6%a1%93%e5%b1%b1%e4%b8%8e%e9%b2%9c%e5%8d%91%e5%b1%b1/)
 - 奇客Solidot–传递最新科技情报
   - [Anthropic 声称将删除从用户机器上收集的“欺诈检测”信息](https://www.solidot.org/story?sid=86281)
+  - [时差反应对睡眠时长的干扰持续较短，但对 REM 睡眠持续较长](https://www.solidot.org/story?sid=86284)
 - 爱范儿
   - [建议连夜卸载 Claude，这才叫 AI 安全](https://www.ifanr.com/1705064?utm_source=rss&utm_medium=rss&utm_campaign)
   - [当 AI 成为密码学「破壁人」，手机安全的底牌是什么？](https://www.ifanr.com/1704864?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架](https://www.ifanr.com/1705017?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [极飞发布新一代农业无人机，推出 RaaS 计划，农户不用买机器人也能用上机器人](https://www.ifanr.com/1705128?utm_source=rss&utm_medium=rss&utm_campaign)
