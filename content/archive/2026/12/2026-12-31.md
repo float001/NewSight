@@ -14,28 +14,39 @@
   - [Bittensor co-founder pledges to repay users after $39M hack](https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Ethereum researcher claims AI advance that could weaken crypto wallet security](https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Fed officials float larger rate hikes as inflation progress stalls](https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [New York overhauls stablecoin rules ahead of GENIUS Act rollout](https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Trump signs law banning war, death bets on US prediction markets: Report](https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Why Coinbase may need a new clearinghouse for Bitcoin perpetuals](https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [Bittensor co-founder pledges to repay users after $39M hack](https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Ethereum researcher claims AI advance that could weaken crypto wallet security](https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
+  - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - daringfireball.net
   - [David Ortiz, Red Sox Legend, Embroiled in Usury Partnership Scamming Dominican Teens Out of Millions](https://www.propublica.org/article/david-ortiz-interview-dominican-baseball-santo-caraballo?ref=cupofcoffeenews.com)
   - [The Bull Case for Siri Recap and Live Rewind](https://www.curbcuts.co/blog/2026-12-21-emx7fbypzoobjghkpmud9944bguufe)
+  - [The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.GDq8.KX1rPBIQ4Mn3)
   - [‘Clear and Present Danger: The AI Broligarchy’](https://talkingpointsmemo.com/edblog/clear-and-present-danger-the-ai-broligarchy/sharetoken/55f8c471-9d85-4531-891b-8bff8e26565a)
 - gilesthomas.com
   - [A metaverse for the rest of us](https://www.gilesthomas.com/2026/12/the-world-wide-wad)
 - Hacker News Frontpage
   - ['Artificial' Is the True, Terrifying Sequel to 'The Social Network'](https://www.gq.com/story/artificial-movie-the-social-network)
   - [All Oru woodburning stove monitors recalled](https://www.getoru.com/recall#refund)
+  - [BBB(3, 3) > 10 ↑↑↑ 3](https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html)
   - [Claude 5.6 now bans genealogical research](https://imgur.com/a/3YQon9a)
   - [Embracing USB-C](https://chuck.is/usb-c/)
   - [Gucci faces backlash after bosses tell staff to 'milk' top customers 'like cows'](https://www.abc.net.au/news/2026-12-31/gucci-milking-customers-backlash/107546566)
   - [My Dinner with Rasputin (1924)](https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/)
+  - [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
   - [Past Imperfect: The art of telling the full story](https://yalereview.org/article/yiyun-li-past-imperfect)
   - [RSS is the best social media network/platform/protocol](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
+  - [Running Windows NT on a PlayStation 2](https://rgsilva.com/blog/ps2-nt/)
   - [Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale](https://strict.ai/blog/peer-to-peer-mac-screen-sharing)
+  - [SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%](https://arxiv.org/abs/2612.40127)
   - [SpaceX covertly used Anthropic AI to train Grok, New York Times reports](https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/)
+  - [USG Follow-Up Joint Statement on Post Quantum Cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/)
+- idiallo.com
+  - [I was about to delete Ladybird, but they added extensions](https://idiallo.com/byte-size/ladybird-browser-now-runs-extensions)
 - Kali Linux Tutorials
   - [What Is an MD5 Checksum? Linux Guide](https://kalilinuxtutorials.com/what-is-an-md5-checksum/)
   - [xxd Command: Hex Dumps on Kali Linux](https://kalilinuxtutorials.com/xxd-command-linux/)
@@ -45,6 +56,7 @@
   - [Geothermal promises to start reshaping the grid in 2027](https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/)
   - [Is Kalshi stacked against the little guy?](https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/)
 - The Block
+  - [Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market](https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360)
   - [New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout](https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052)
   - [The Trillion-Dollar Haircut](https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572)
   - [Trump signs DEATH BETS Act, banning prediction market bets on war and assassination](https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058)
@@ -54,6 +66,7 @@
   - [Medical journal NEJM AI makes AI checks a standard part of peer review](https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/)
   - [When AI agents call, South Korea says it's OK to hang up](https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/)
 - The Verge
+  - [The EPA won’t pull the plug on its online archive just yet](https://www.theverge.com/policy/1063798/epa-web-archive-delay)
   - [Trump signs ban on prediction market gambling involving war and death](https://www.theverge.com/news/1063637/death-bets-prediction-market-law)
 - Vulners.com RSS Feed
   - [CVE-2026-137675](https://vulners.com/nvd/NVD:CVE-2026-137675?utm_source=rss&utm_medium=rss&utm_campaign=rss)
