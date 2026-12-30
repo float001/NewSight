@@ -4,9 +4,12 @@
   - [2026 年个人总结建议](https://2libra.com/post/help-requests/UxtDcWH)
   - [2026 马上结束了，大家对明年怎么看？](https://2libra.com/post/personal-life/E_Pd6F4)
   - [32 CPU 线程 128 GB DDR5 内存，CNY 881.26 永久](https://2libra.com/post/promotion/DGBjpXj)
+  - [CVE-2026-157840](https://2libra.com/post/network-security/Y9K6Bgv)
   - [WPS 大会员 10 天](https://2libra.com/post/deal-hunter/8eqfAR0)
   - [【建议】发帖习惯](https://2libra.com/post/community/ctKux-y)
+  - [【转载】谷歌证实圣诞期间遭黑客入侵：Gemini 4 Hydrogen 与 Carbon 部分代码被盗（附事实核查与开发者影响）](https://2libra.com/post/ai-trends/dK4fI5m)
   - [【💰】你们谁能点到我的头像](https://2libra.com/post/forum-function/h33WpGD)
+  - [【💰】元旦假期回来的工作日会有 2026 年年度报告](https://2libra.com/post/forum-function/-r9ZIo8)
   - [【💰】有没有程序员就业或者转行的？](https://2libra.com/post/workplace-stories/TCdskx3)
   - [为什么住宅 IP 多样性对于抓取很重要](https://2libra.com/post/network-security/HTwj6uk)
   - [今天不聊什么 AI 技术，也不聊模型有多厉害，单纯分享一个网站。](https://2libra.com/post/ai-tools/eOHT9E5)
@@ -15,6 +18,7 @@
   - [凑凑 🤡 这个难度有点高-非刷任务](https://2libra.com/post/forum-function/50K6CEs)
   - [同事请假回家了，5 天假期真的爽啊！](https://2libra.com/post/office-life/9frGBwZ)
   - [大家都用 muse 来做什么？向佬们学习下（顺便差不多升 10 级了）](https://2libra.com/post/ai-tools/3QOKAwP)
+  - [新的“BunkerBuster”Linux 内核漏洞允许攻击者访问被 IPv6 防火墙规则阻止的服务](https://2libra.com/post/network-security/JRceXmf)
   - [照抄首富的 Rlibra 做了个 Alfred 5 Workflow：Rlibra for Alfred](https://2libra.com/post/personal-works/cT9RoY4)
   - [终于拿到混沌了](https://2libra.com/post/forum-function/KWn4IQA)
   - [要跨年了，已经在排查项目里面的年份问题了，假期专心过年。](https://2libra.com/post/tech-rumination/KLZQqnr)
@@ -37,6 +41,7 @@
   - [Polygon’s $1T stablecoin year follows shift toward payments](https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [South Korea blocks Naver Financial’s bid for Upbit operator Dunamu](https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%](https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [What EU crypto users need to know about the Jan. 1 tax deadline](https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [BitMart liquidators, founder clash over unauthorized crypto transfers](https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Coinbase confirms $87.5M loss from Christmas Day exploit](https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
@@ -55,8 +60,11 @@
   - [Why One-Size-Fits-All AI Governance Fails in APAC](https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac)
 - Data Breach
   - [Hackers Breach Google Testing Environment and Steal Gemini Code](https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html)
+  - [Leaked.cx shuts down after massive data breach exposed 325,000 accounts](https://securityaffairs.com/206862/cyber-crime/leaked-cx-shuts-down-after-massive-data-breach-exposed-325000-accounts.html)
 - defend.network
   - [Google Gemini code stolen; Citrix CEM breach; Wyoming attacks](https://defend.network/briefings/google-gemini-citrix-wyoming-breach-code-theft-2026-12-30.html)
+- ElcomSoft blog
+  - [iOS Forensic Toolkit 10.16: Perfect Acquisition and passcode unlock for iPhone 6s, 6s Plus and the original iPhone SE](https://blog.elcomsoft.com/2026/12/ios-forensic-toolkit-10-16-perfect-acquisition-and-passcode-unlock-for-iphone-6s-6s-plus-and-the-original-iphone-se/)
 - Hacker News Frontpage
   - [3D globe showing where 12,000 movies were filmed](https://tenthrow.com/places/)
   - [5.4M Solar Panels](https://tech.marksblogg.com/american-solar-farms-v3.html)
@@ -109,6 +117,7 @@
 - text/plain
   - [Fall Races](https://textslashplain.com/2026/12/29/fall-races-2/)
 - The Block
+  - [Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama](https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701)
   - [Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum](https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994)
   - [Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’](https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004)
   - [Massachusetts judge holds firm, denies Kalshi’s bid to dismiss state’s sports betting lawsuit](https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013)
@@ -375,3 +384,5 @@
   - [2027 国补最全解读：买手机的抓紧，买车的再等等！](https://www.ifanr.com/1705229?utm_source=rss&utm_medium=rss&utm_campaign)
   - [「没 2.0T 和三电机就是伪旗舰」！阿维塔 T09 开启盲订，要把天花板顶回 50 万级](https://www.ifanr.com/1705357?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体](https://www.ifanr.com/1705285?utm_source=rss&utm_medium=rss&utm_campaign)
+- 量子位 QbitAI
+  - [高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%](https://www.qbitai.com/2026/12/520106.html)
