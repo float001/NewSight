@@ -51,13 +51,19 @@
 - Kali Linux Tutorials
   - [How to Set Up an IPsec VPN With strongSwan on Ubuntu](https://kalilinuxtutorials.com/strongswan-ipsec-vpn-ubuntu/)
   - [Permission Denied Publickey: SSH Fix](https://kalilinuxtutorials.com/permission-denied-publickey-ssh-fix/)
+- krebsonsecurity.com
+  - [Happy 17th Birthday to KrebsOnSecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/)
+- matklad.github.io
+  - [A Brief History of Human Condition](https://matklad.github.io/2026/12/30/history-of-human-condition.html)
 - Recent Commits to cve:main
   - [Update Tue Dec 29 16:50:53 UTC 2026](https://github.com/trickest/cve/commit/c86ff72d42eba47cded84c7938edd92270ae919d)
 - simonwillison.net
   - [Datasette video advent calendar retrospective](https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/)
 - TechCrunch
+  - [Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/)
   - [SpaceX made Future Ventures’ investors a lot of money. Now they want more.](https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/)
   - [The 18 top logistics and industrial startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/)
+  - [We dug, we pestered, we published: our favorite scoops of 2026](https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/)
   - [Why nuclear startups are supersizing their small modular reactors](https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/)
   - [XPeng CEO says humanoid robots could become more profitable than its cars](https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/)
 - text/plain
@@ -71,7 +77,10 @@
 - The Verge
   - [Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work](https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording)
   - [The Beats Powerbeats Pro 2 are $80 off, marking a new low price](https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale)
+  - [Trump’s strikes on Cuba put key energy shipping routes at risk](https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs)
 - Vulners.com RSS Feed
+  - [CVE-2023-54432 PGYER CodeFever before commit 21078db Account Takeover via Predictable Password Reset Code](https://vulners.com/cve/CVE-2023-54432?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2023-54432 PGYER CodeFever before commit 21078db Account Takeover via Predictable Password Reset Code](https://vulners.com/cvelist/CVELIST:CVE-2023-54432?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-127210](https://vulners.com/nvd/NVD:CVE-2026-127210?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-133571](https://vulners.com/nvd/NVD:CVE-2026-133571?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-133655](https://vulners.com/nvd/NVD:CVE-2026-133655?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -119,6 +128,12 @@
   - [CVE-2026-161526](https://vulners.com/nvd/NVD:CVE-2026-161526?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-161527 doramart DoraCMS users.js userInfo missing authentication](https://vulners.com/cve/CVE-2026-161527?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-161527 doramart DoraCMS users.js userInfo missing authentication](https://vulners.com/cvelist/CVELIST:CVE-2026-161527?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-161531](https://vulners.com/nvd/NVD:CVE-2026-161531?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-161535](https://vulners.com/nvd/NVD:CVE-2026-161535?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-161536](https://vulners.com/nvd/NVD:CVE-2026-161536?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-161537](https://vulners.com/nvd/NVD:CVE-2026-161537?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-161538 Star Micronics TSP100 Telnet Service/Web Management hard-coded credentials](https://vulners.com/cve/CVE-2026-161538?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-161538 Star Micronics TSP100 Telnet Service/Web Management hard-coded credentials](https://vulners.com/cvelist/CVELIST:CVE-2026-161538?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-161965](https://vulners.com/nvd/NVD:CVE-2026-161965?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-161966](https://vulners.com/nvd/NVD:CVE-2026-161966?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-161970](https://vulners.com/nvd/NVD:CVE-2026-161970?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -196,12 +211,14 @@
   - [CVE-2026-162208 minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns](https://vulners.com/cvelist/CVELIST:CVE-2026-162208?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-162209 minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap](https://vulners.com/cve/CVE-2026-162209?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-162209 minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap](https://vulners.com/cvelist/CVELIST:CVE-2026-162209?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-18921](https://vulners.com/nvd/NVD:CVE-2026-18921?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-26343](https://vulners.com/nvd/NVD:CVE-2026-26343?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-26344](https://vulners.com/nvd/NVD:CVE-2026-26344?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-34418](https://vulners.com/nvd/NVD:CVE-2026-34418?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-34419](https://vulners.com/nvd/NVD:CVE-2026-34419?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-39930](https://vulners.com/nvd/NVD:CVE-2026-39930?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-61522](https://vulners.com/nvd/NVD:CVE-2026-61522?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-63468](https://vulners.com/nvd/NVD:CVE-2026-63468?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-65691](https://vulners.com/nvd/NVD:CVE-2026-65691?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-65692](https://vulners.com/nvd/NVD:CVE-2026-65692?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-66726](https://vulners.com/nvd/NVD:CVE-2026-66726?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -215,11 +232,16 @@
   - [CVE-2026-77921](https://vulners.com/nvd/NVD:CVE-2026-77921?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-77922](https://vulners.com/nvd/NVD:CVE-2026-77922?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-77925](https://vulners.com/nvd/NVD:CVE-2026-77925?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-87717](https://vulners.com/nvd/NVD:CVE-2026-87717?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-89014](https://vulners.com/nvd/NVD:CVE-2026-89014?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-89015](https://vulners.com/nvd/NVD:CVE-2026-89015?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-89016](https://vulners.com/nvd/NVD:CVE-2026-89016?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-89018 Skyline DataMiner Orchestrator Remote Code Execution via Unauthorized MSI Deployment](https://vulners.com/cve/CVE-2026-89018?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-89018 Skyline DataMiner Orchestrator Remote Code Execution via Unauthorized MSI Deployment](https://vulners.com/cvelist/CVELIST:CVE-2026-89018?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-93350](https://vulners.com/nvd/NVD:CVE-2026-93350?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [DLA-5016-1 samba - security update](https://vulners.com/osv_dla/OSV:DLA-5016-1?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [GHSA-8282-H5G3-523J node-tar ignores the ustar path prefix when the version field isn't '00', unlike GNU tar and Python](https://vulners.com/osv_ghsa/OSV:GHSA-8282-H5G3-523J?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [GHSA-82CR-XV6R-XMMX HTML Minifier: Cross-site scripting via decoded CSS escapes in minified `style` elements](https://vulners.com/osv_ghsa/OSV:GHSA-82CR-XV6R-XMMX?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [GHSA-844H-FXVQ-X544 node-tar prefers a PAX path over a preceding GNU long name, unlike Python tarfile](https://vulners.com/osv_ghsa/OSV:GHSA-844H-FXVQ-X544?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - 爱范儿
   - [2027 国补最全解读：买手机的抓紧，买车的再等等！](https://www.ifanr.com/1705229?utm_source=rss&utm_medium=rss&utm_campaign)
