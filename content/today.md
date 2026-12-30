@@ -1,6 +1,7 @@
 # 今日安全资讯（2026-12-30）
 
 - 2Libra
+  - [2026 年个人总结建议](https://2libra.com/post/help-requests/UxtDcWH)
   - [2026 马上结束了，大家对明年怎么看？](https://2libra.com/post/personal-life/E_Pd6F4)
   - [32 CPU 线程 128 GB DDR5 内存，CNY 881.26 永久](https://2libra.com/post/promotion/DGBjpXj)
   - [WPS 大会员 10 天](https://2libra.com/post/deal-hunter/8eqfAR0)
@@ -9,6 +10,7 @@
   - [【💰】有没有程序员就业或者转行的？](https://2libra.com/post/workplace-stories/TCdskx3)
   - [为什么住宅 IP 多样性对于抓取很重要](https://2libra.com/post/network-security/HTwj6uk)
   - [今天不聊什么 AI 技术，也不聊模型有多厉害，单纯分享一个网站。](https://2libra.com/post/ai-tools/eOHT9E5)
+  - [今天第一次听说烤火桌](https://2libra.com/post/small-things/rdhdM9r)
   - [关于医院挂号的疑问](https://2libra.com/post/health-consultation/MJEN7-G)
   - [凑凑 🤡 这个难度有点高-非刷任务](https://2libra.com/post/forum-function/50K6CEs)
   - [同事请假回家了，5 天假期真的爽啊！](https://2libra.com/post/office-life/9frGBwZ)
@@ -33,6 +35,7 @@
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents](https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Polygon’s $1T stablecoin year follows shift toward payments](https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [South Korea blocks Naver Financial’s bid for Upbit operator Dunamu](https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%](https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [BitMart liquidators, founder clash over unauthorized crypto transfers](https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
@@ -94,6 +97,7 @@
 - Sploitus.com Exploits RSS Feed
   - [NOH Android kernel exploit and root escalation toolkit](https://sploitus.com/exploit?id=1D72C472-1ADB-5661-97CE-6FC96BEC05E3&utm_source=rss&utm_medium=rss)
   - [NOH Android kernel exploit and root escalation toolkit](https://sploitus.com/exploit?id=A16B1228-40D6-5BC0-B1C4-7043409A318C&utm_source=rss&utm_medium=rss)
+  - [NullConsole CVE-2026-152654 SonicWall SMA Auth Bypass Exploit](https://sploitus.com/exploit?id=A85BCD74-095F-5BB9-A24B-DDDCD849BAEC&utm_source=rss&utm_medium=rss)
   - [XE CMS Widget Preview SQL Injection Proof of Concept exploit](https://sploitus.com/exploit?id=BF224D8F-3ACC-58D1-894E-04C0F2403483&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/)
@@ -144,6 +148,10 @@
   - [CVE-2026-155582](https://vulners.com/nvd/NVD:CVE-2026-155582?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-155583](https://vulners.com/nvd/NVD:CVE-2026-155583?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156698](https://vulners.com/nvd/NVD:CVE-2026-156698?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159091](https://vulners.com/nvd/NVD:CVE-2026-159091?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159733](https://vulners.com/nvd/NVD:CVE-2026-159733?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159739](https://vulners.com/nvd/NVD:CVE-2026-159739?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159766](https://vulners.com/nvd/NVD:CVE-2026-159766?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160199](https://vulners.com/nvd/NVD:CVE-2026-160199?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160303](https://vulners.com/nvd/NVD:CVE-2026-160303?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160304](https://vulners.com/nvd/NVD:CVE-2026-160304?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -178,6 +186,7 @@
   - [CVE-2026-160442](https://vulners.com/nvd/NVD:CVE-2026-160442?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160443](https://vulners.com/nvd/NVD:CVE-2026-160443?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160444](https://vulners.com/nvd/NVD:CVE-2026-160444?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160458](https://vulners.com/nvd/NVD:CVE-2026-160458?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160791](https://vulners.com/nvd/NVD:CVE-2026-160791?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160793](https://vulners.com/nvd/NVD:CVE-2026-160793?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160796](https://vulners.com/nvd/NVD:CVE-2026-160796?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -239,6 +248,13 @@
   - [CVE-2026-162035](https://vulners.com/nvd/NVD:CVE-2026-162035?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-162036 Codeholic yii2-ecommerce-website Frontend Cart Management CartController.php actionChangeQuantity improper validation of specified quantity in input](https://vulners.com/cve/CVE-2026-162036?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-162036 Codeholic yii2-ecommerce-website Frontend Cart Management CartController.php actionChangeQuantity improper validation of specified quantity in input](https://vulners.com/cvelist/CVELIST:CVE-2026-162036?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-162039](https://vulners.com/nvd/NVD:CVE-2026-162039?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-162040](https://vulners.com/nvd/NVD:CVE-2026-162040?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-162041](https://vulners.com/nvd/NVD:CVE-2026-162041?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-162042](https://vulners.com/nvd/NVD:CVE-2026-162042?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-162043](https://vulners.com/nvd/NVD:CVE-2026-162043?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-162044 Four-Faith Water Conservancy Informatization Platform download.do path traversal](https://vulners.com/cve/CVE-2026-162044?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-162044 Four-Faith Water Conservancy Informatization Platform download.do path traversal](https://vulners.com/cvelist/CVELIST:CVE-2026-162044?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-162049](https://vulners.com/nvd/NVD:CVE-2026-162049?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-162050](https://vulners.com/nvd/NVD:CVE-2026-162050?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-162051](https://vulners.com/nvd/NVD:CVE-2026-162051?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -353,6 +369,8 @@
   - [游牧帝国](https://dyrnq.com/%e6%b8%b8%e7%89%a7%e5%b8%9d%e5%9b%bd/)
   - [罗马希腊](https://dyrnq.com/%e7%bd%97%e9%a9%ac%e5%b8%8c%e8%85%8a/)
   - [西晋贾裴王](https://dyrnq.com/%e8%a5%bf%e6%99%8b%e8%b4%be%e8%a3%b4%e7%8e%8b/)
+- 奇客Solidot–传递最新科技情报
+  - [AI 音乐人在 Spotify 上大量流失听众](https://www.solidot.org/story?sid=86295)
 - 爱范儿
   - [2027 国补最全解读：买手机的抓紧，买车的再等等！](https://www.ifanr.com/1705229?utm_source=rss&utm_medium=rss&utm_campaign)
   - [「没 2.0T 和三电机就是伪旗舰」！阿维塔 T09 开启盲订，要把天花板顶回 50 万级](https://www.ifanr.com/1705357?utm_source=rss&utm_medium=rss&utm_campaign)
