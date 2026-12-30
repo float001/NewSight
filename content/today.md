@@ -3,7 +3,9 @@
 - 2Libra
   - [2026 马上结束了，大家对明年怎么看？](https://2libra.com/post/personal-life/E_Pd6F4)
   - [32 CPU 线程 128 GB DDR5 内存，CNY 881.26 永久](https://2libra.com/post/promotion/DGBjpXj)
+  - [WPS 大会员 10 天](https://2libra.com/post/deal-hunter/8eqfAR0)
   - [【建议】发帖习惯](https://2libra.com/post/community/ctKux-y)
+  - [【💰】你们谁能点到我的头像](https://2libra.com/post/forum-function/h33WpGD)
   - [【💰】有没有程序员就业或者转行的？](https://2libra.com/post/workplace-stories/TCdskx3)
   - [为什么住宅 IP 多样性对于抓取很重要](https://2libra.com/post/network-security/HTwj6uk)
   - [今天不聊什么 AI 技术，也不聊模型有多厉害，单纯分享一个网站。](https://2libra.com/post/ai-tools/eOHT9E5)
@@ -78,6 +80,8 @@
   - [Happy 17th Birthday to KrebsOnSecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/)
 - matklad.github.io
   - [A Brief History of Human Condition](https://matklad.github.io/2026/12/30/history-of-human-condition.html)
+- NowSecure
+  - [Patch Hermes Bytecode with radare2 to Stop Sensitive Logging](https://www.nowsecure.com/blog/2026/12/30/patch-hermes-bytecode-with-radare2-to-stop-sensitive-logging/)
 - Recent Commits to cve:main
   - [Update Tue Dec 29 16:50:53 UTC 2026](https://github.com/trickest/cve/commit/c86ff72d42eba47cded84c7938edd92270ae919d)
 - simonwillison.net
@@ -109,6 +113,7 @@
   - [The Beats Powerbeats Pro 2 are $80 off, marking a new low price](https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale)
   - [Trump’s strikes on Cuba put key energy shipping routes at risk](https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs)
 - Vulners.com RSS Feed
+  - [CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach](https://vulners.com/thn/THN:1BF721EDAB2F39C4794D886EDA57B1F7?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2023-54432 PGYER CodeFever before commit 21078db Account Takeover via Predictable Password Reset Code](https://vulners.com/cve/CVE-2023-54432?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2023-54432 PGYER CodeFever before commit 21078db Account Takeover via Predictable Password Reset Code](https://vulners.com/cvelist/CVELIST:CVE-2023-54432?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-127210](https://vulners.com/nvd/NVD:CVE-2026-127210?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -136,6 +141,7 @@
   - [CVE-2026-155582](https://vulners.com/nvd/NVD:CVE-2026-155582?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-155583](https://vulners.com/nvd/NVD:CVE-2026-155583?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156698](https://vulners.com/nvd/NVD:CVE-2026-156698?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160199](https://vulners.com/nvd/NVD:CVE-2026-160199?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160303](https://vulners.com/nvd/NVD:CVE-2026-160303?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160304](https://vulners.com/nvd/NVD:CVE-2026-160304?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160305](https://vulners.com/nvd/NVD:CVE-2026-160305?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -208,6 +214,7 @@
   - [CVE-2026-161847](https://vulners.com/nvd/NVD:CVE-2026-161847?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-161848 Xinhu Rainrock RockOA orderAction.php bcstateAction missing authentication](https://vulners.com/cve/CVE-2026-161848?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-161848 Xinhu Rainrock RockOA orderAction.php bcstateAction missing authentication](https://vulners.com/cvelist/CVELIST:CVE-2026-161848?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-161852](https://vulners.com/nvd/NVD:CVE-2026-161852?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-161965](https://vulners.com/nvd/NVD:CVE-2026-161965?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-161966](https://vulners.com/nvd/NVD:CVE-2026-161966?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-161970](https://vulners.com/nvd/NVD:CVE-2026-161970?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -224,6 +231,11 @@
   - [CVE-2026-162004](https://vulners.com/nvd/NVD:CVE-2026-162004?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-162005](https://vulners.com/nvd/NVD:CVE-2026-162005?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-162006](https://vulners.com/nvd/NVD:CVE-2026-162006?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-162033](https://vulners.com/nvd/NVD:CVE-2026-162033?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-162034](https://vulners.com/nvd/NVD:CVE-2026-162034?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-162035](https://vulners.com/nvd/NVD:CVE-2026-162035?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-162036 Codeholic yii2-ecommerce-website Frontend Cart Management CartController.php actionChangeQuantity improper validation of specified quantity in input](https://vulners.com/cve/CVE-2026-162036?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-162036 Codeholic yii2-ecommerce-website Frontend Cart Management CartController.php actionChangeQuantity improper validation of specified quantity in input](https://vulners.com/cvelist/CVELIST:CVE-2026-162036?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-162049](https://vulners.com/nvd/NVD:CVE-2026-162049?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-162050](https://vulners.com/nvd/NVD:CVE-2026-162050?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-162051](https://vulners.com/nvd/NVD:CVE-2026-162051?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -297,6 +309,8 @@
   - [CVE-2026-162309](https://vulners.com/nvd/NVD:CVE-2026-162309?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-162311](https://vulners.com/nvd/NVD:CVE-2026-162311?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-162312](https://vulners.com/nvd/NVD:CVE-2026-162312?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-162324](https://vulners.com/nvd/NVD:CVE-2026-162324?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-162325](https://vulners.com/nvd/NVD:CVE-2026-162325?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-16483](https://vulners.com/nvd/NVD:CVE-2026-16483?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-18921](https://vulners.com/nvd/NVD:CVE-2026-18921?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-26343](https://vulners.com/nvd/NVD:CVE-2026-26343?utm_source=rss&utm_medium=rss&utm_campaign=rss)
