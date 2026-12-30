@@ -11,6 +11,7 @@
   - [今天不聊什么 AI 技术，也不聊模型有多厉害，单纯分享一个网站。](https://2libra.com/post/ai-tools/eOHT9E5)
   - [关于医院挂号的疑问](https://2libra.com/post/health-consultation/MJEN7-G)
   - [凑凑 🤡 这个难度有点高-非刷任务](https://2libra.com/post/forum-function/50K6CEs)
+  - [同事请假回家了，5 天假期真的爽啊！](https://2libra.com/post/office-life/9frGBwZ)
   - [大家都用 muse 来做什么？向佬们学习下（顺便差不多升 10 级了）](https://2libra.com/post/ai-tools/3QOKAwP)
   - [照抄首富的 Rlibra 做了个 Alfred 5 Workflow：Rlibra for Alfred](https://2libra.com/post/personal-works/cT9RoY4)
   - [终于拿到混沌了](https://2libra.com/post/forum-function/KWn4IQA)
@@ -51,6 +52,8 @@
   - [Why One-Size-Fits-All AI Governance Fails in APAC](https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac)
 - Data Breach
   - [Hackers Breach Google Testing Environment and Steal Gemini Code](https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html)
+- defend.network
+  - [Google Gemini code stolen; Citrix CEM breach; Wyoming attacks](https://defend.network/briefings/google-gemini-citrix-wyoming-breach-code-theft-2026-12-30.html)
 - Hacker News Frontpage
   - [3D globe showing where 12,000 movies were filmed](https://tenthrow.com/places/)
   - [5.4M Solar Panels](https://tech.marksblogg.com/american-solar-farms-v3.html)
