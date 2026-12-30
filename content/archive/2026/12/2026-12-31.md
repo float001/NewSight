@@ -4,6 +4,7 @@
   - [How to install an app on your Commodore 64](https://www.anildash.com/2026/10/08/install-an-app-commodore-64/)
   - [NYC’s venture capitalists need to love themselves](https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/)
 - Ars Technica
+  - [Do drummers face higher death risk? An analysis of the Spinal Tap curse](https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/)
   - [The Trump Administration doesn't have a science policy; it has four](https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/)
 - blog.jim-nielsen.com
   - [LLM vs. MP3 Player](https://blog.jim-nielsen.com/2026/llm-vs-mp3-player/)
@@ -12,6 +13,7 @@
 - CoinTelegraph
   - [Bittensor co-founder pledges to repay users after $39M hack](https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Ethereum researcher claims AI advance that could weaken crypto wallet security](https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Fed officials float larger rate hikes as inflation progress stalls](https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [New York overhauls stablecoin rules ahead of GENIUS Act rollout](https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Why Coinbase may need a new clearinghouse for Bitcoin perpetuals](https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
@@ -21,6 +23,8 @@
   - [David Ortiz, Red Sox Legend, Embroiled in Usury Partnership Scamming Dominican Teens Out of Millions](https://www.propublica.org/article/david-ortiz-interview-dominican-baseball-santo-caraballo?ref=cupofcoffeenews.com)
   - [The Bull Case for Siri Recap and Live Rewind](https://www.curbcuts.co/blog/2026-12-21-emx7fbypzoobjghkpmud9944bguufe)
   - [‘Clear and Present Danger: The AI Broligarchy’](https://talkingpointsmemo.com/edblog/clear-and-present-danger-the-ai-broligarchy/sharetoken/55f8c471-9d85-4531-891b-8bff8e26565a)
+- gilesthomas.com
+  - [A metaverse for the rest of us](https://www.gilesthomas.com/2026/12/the-world-wide-wad)
 - Hacker News Frontpage
   - ['Artificial' Is the True, Terrifying Sequel to 'The Social Network'](https://www.gq.com/story/artificial-movie-the-social-network)
   - [All Oru woodburning stove monitors recalled](https://www.getoru.com/recall#refund)
@@ -44,6 +48,7 @@
   - [New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout](https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052)
   - [The Trillion-Dollar Haircut](https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572)
   - [Trump signs DEATH BETS Act, banning prediction market bets on war and assassination](https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058)
+  - [‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets](https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064)
 - The Decoder
   - [Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers](https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/)
   - [Medical journal NEJM AI makes AI checks a standard part of peer review](https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/)
@@ -51,6 +56,8 @@
 - The Verge
   - [Trump signs ban on prediction market gambling involving war and death](https://www.theverge.com/news/1063637/death-bets-prediction-market-law)
 - Vulners.com RSS Feed
+  - [CVE-2026-137675](https://vulners.com/nvd/NVD:CVE-2026-137675?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-156607](https://vulners.com/nvd/NVD:CVE-2026-156607?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160460](https://vulners.com/nvd/NVD:CVE-2026-160460?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160798](https://vulners.com/nvd/NVD:CVE-2026-160798?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-162113 Quay: quay: ssrf via unvalidated foreign/nondistributable layer urls forwarded to clair](https://vulners.com/cve/CVE-2026-162113?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -74,6 +81,12 @@
   - [CVE-2026-162296 Kamal Proxy: Path‑based routing bypass in kamal‑proxy](https://vulners.com/cvelist/CVELIST:CVE-2026-162296?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-162345](https://vulners.com/nvd/NVD:CVE-2026-162345?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-162346](https://vulners.com/nvd/NVD:CVE-2026-162346?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-162405](https://vulners.com/nvd/NVD:CVE-2026-162405?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-162406](https://vulners.com/nvd/NVD:CVE-2026-162406?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-162407](https://vulners.com/nvd/NVD:CVE-2026-162407?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-162408](https://vulners.com/nvd/NVD:CVE-2026-162408?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-162409 SourceCodester Comment System update-comment.php authorization](https://vulners.com/cve/CVE-2026-162409?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-162409 SourceCodester Comment System update-comment.php authorization](https://vulners.com/cvelist/CVELIST:CVE-2026-162409?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-162594](https://vulners.com/nvd/NVD:CVE-2026-162594?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-162596](https://vulners.com/nvd/NVD:CVE-2026-162596?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-162621 CubeCart: Missing Authorization Check in Admin Orders Bulk/Multi-Action Delete Allows Read-Only Staff to Permanently Delete Orders](https://vulners.com/cve/CVE-2026-162621?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -105,9 +118,14 @@
   - [CVE-2026-162675](https://vulners.com/nvd/NVD:CVE-2026-162675?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-162676](https://vulners.com/nvd/NVD:CVE-2026-162676?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-162728](https://vulners.com/nvd/NVD:CVE-2026-162728?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-162737](https://vulners.com/nvd/NVD:CVE-2026-162737?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-68774](https://vulners.com/nvd/NVD:CVE-2026-68774?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-71997](https://vulners.com/nvd/NVD:CVE-2026-71997?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-71998](https://vulners.com/nvd/NVD:CVE-2026-71998?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-71999](https://vulners.com/nvd/NVD:CVE-2026-71999?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-72000](https://vulners.com/nvd/NVD:CVE-2026-72000?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-82030 Invoice Ninja through 5.14.3 Two-Factor Authentication Bypass via OAuth Login](https://vulners.com/cve/CVE-2026-82030?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-82030 Invoice Ninja through 5.14.3 Two-Factor Authentication Bypass via OAuth Login](https://vulners.com/cvelist/CVELIST:CVE-2026-82030?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-85112](https://vulners.com/nvd/NVD:CVE-2026-85112?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [GHSA-49WM-JRHM-7JR8 minimatch: Cache poisoning via `optionsKey()`: `JSON.stringify` maps `null`, `NaN`, and `±Infinity` to the same key for `maxGlobstarRecursion` and `braceExpandMax`](https://vulners.com/osv_ghsa/OSV:GHSA-49WM-JRHM-7JR8?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [PS4/PS5 Browser-Based Kernel Exploit Chain](https://vulners.com/sploithound/3349654F-D2B7-5AAB-950A-769B3C346DB0?utm_source=rss&utm_medium=rss&utm_campaign=rss)
