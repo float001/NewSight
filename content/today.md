@@ -3,17 +3,25 @@
 - anildash.com
   - [How to install an app on your Commodore 64](https://www.anildash.com/2026/10/08/install-an-app-commodore-64/)
   - [NYC’s venture capitalists need to love themselves](https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/)
+- blog.jim-nielsen.com
+  - [LLM vs. MP3 Player](https://blog.jim-nielsen.com/2026/llm-vs-mp3-player/)
 - ByteByteGo
   - [How DoorDash Uses a Transformer to Decide Which Stores We See First](https://blog.bytebytego.com/p/how-doordash-uses-a-transformer-to)
 - CoinTelegraph
+  - [Bittensor co-founder pledges to repay users after $39M hack](https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Why Coinbase may need a new clearinghouse for Bitcoin perpetuals](https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+- CoinTelegraph Security
+  - [Bittensor co-founder pledges to repay users after $39M hack](https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - daringfireball.net
   - [David Ortiz, Red Sox Legend, Embroiled in Usury Partnership Scamming Dominican Teens Out of Millions](https://www.propublica.org/article/david-ortiz-interview-dominican-baseball-santo-caraballo?ref=cupofcoffeenews.com)
   - [The Bull Case for Siri Recap and Live Rewind](https://www.curbcuts.co/blog/2026-12-21-emx7fbypzoobjghkpmud9944bguufe)
+  - [‘Clear and Present Danger: The AI Broligarchy’](https://talkingpointsmemo.com/edblog/clear-and-present-danger-the-ai-broligarchy/sharetoken/55f8c471-9d85-4531-891b-8bff8e26565a)
 - Hacker News Frontpage
   - ['Artificial' Is the True, Terrifying Sequel to 'The Social Network'](https://www.gq.com/story/artificial-movie-the-social-network)
+  - [All Oru woodburning stove monitors recalled](https://www.getoru.com/recall#refund)
   - [Embracing USB-C](https://chuck.is/usb-c/)
   - [Gucci faces backlash after bosses tell staff to 'milk' top customers 'like cows'](https://www.abc.net.au/news/2026-12-31/gucci-milking-customers-backlash/107546566)
+  - [SpaceX covertly used Anthropic AI to train Grok, New York Times reports](https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/)
 - Kali Linux Tutorials
   - [What Is an MD5 Checksum? Linux Guide](https://kalilinuxtutorials.com/what-is-an-md5-checksum/)
   - [xxd Command: Hex Dumps on Kali Linux](https://kalilinuxtutorials.com/xxd-command-linux/)
@@ -21,12 +29,16 @@
   - [Update Wed Dec 30 16:17:12 UTC 2026](https://github.com/trickest/cve/commit/34d7ec81f4246d437da09c27600cd8f8912ece5f)
 - TechCrunch
   - [Geothermal promises to start reshaping the grid in 2027](https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/)
+  - [Is Kalshi stacked against the little guy?](https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/)
 - The Block
   - [New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout](https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052)
   - [The Trillion-Dollar Haircut](https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572)
 - The Decoder
   - [Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers](https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/)
+  - [Medical journal NEJM AI makes AI checks a standard part of peer review](https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/)
   - [When AI agents call, South Korea says it's OK to hang up](https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/)
+- The Verge
+  - [Trump signs ban on prediction market gambling involving war and death](https://www.theverge.com/news/1063637/death-bets-prediction-market-law)
 - Vulners.com RSS Feed
   - [CVE-2026-160460](https://vulners.com/nvd/NVD:CVE-2026-160460?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160798](https://vulners.com/nvd/NVD:CVE-2026-160798?utm_source=rss&utm_medium=rss&utm_campaign=rss)
