@@ -11,6 +11,7 @@
   - [【💰】你们谁能点到我的头像](https://2libra.com/post/forum-function/h33WpGD)
   - [【💰】元旦假期回来的工作日会有 2026 年年度报告](https://2libra.com/post/forum-function/-r9ZIo8)
   - [【💰】关于气运之说](https://2libra.com/post/idea/gE4P4v6)
+  - [【💰】又苟过一年](https://2libra.com/post/personal-life/ZIrGIyT)
   - [【💰】有哪些免费好用的 agent 可以推荐一下吗](https://2libra.com/post/ai-tools/GxDWuq3)
   - [【💰】有没有程序员就业或者转行的？](https://2libra.com/post/workplace-stories/TCdskx3)
   - [为什么住宅 IP 多样性对于抓取很重要](https://2libra.com/post/network-security/HTwj6uk)
@@ -33,6 +34,7 @@
   - [Winner, Name that Ware November 2026](https://www.bunniestudios.com/blog/2026/winner-name-that-ware-november-2026/)
 - CoinTelegraph
   - [Argentina rules out crypto payments for citizenship amid economic recession](https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play](https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin faces $45K downside risk as US Treasury yields climb](https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [BitMart liquidators, founder clash over unauthorized crypto transfers](https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bittensor stops producing blocks amid suspected crypto exploit](https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -80,6 +82,7 @@
   - [I Can't Afford to Quit Facebook](https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/)
   - [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai)
   - [SBCL 2.7.0 Released](https://sbcl.org/news.html#2.7.0)
+  - [Show HN: Websites that closed for the holidays for security reasons](https://www.adriankrebs.ch/blog/holiday-shutdowns/)
   - [We have forgotten that privacy is a means, not a goal [video]](https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal)
   - [Why is everyone making the same game?](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/)
 - HackerNoon
@@ -91,6 +94,8 @@
 - johndcook.com
   - [Site updates](https://www.johndcook.com/blog/2026/12/29/site-updates/)
 - Kali Linux Tutorials
+  - [6 Top Tools for Discovering and Reusing AI Agent Skills Across Engineering Teams](https://kalilinuxtutorials.com/top-tools-for-discovering-and-reusing-ai-agent-skills-across-engineering-teams/)
+  - [8 Agentic Web App Pentesting Tools for Product Security Teams](https://kalilinuxtutorials.com/agentic-web-app-pentesting-tools-for-product-security-teams/)
   - [How to Set Up an IPsec VPN With strongSwan on Ubuntu](https://kalilinuxtutorials.com/strongswan-ipsec-vpn-ubuntu/)
   - [Permission Denied Publickey: SSH Fix](https://kalilinuxtutorials.com/permission-denied-publickey-ssh-fix/)
   - [SQL Injection Prevention Cheat Sheet](https://kalilinuxtutorials.com/sql-injection-prevention-cheat-sheet/)
@@ -104,6 +109,7 @@
   - [Update Tue Dec 29 16:50:53 UTC 2026](https://github.com/trickest/cve/commit/c86ff72d42eba47cded84c7938edd92270ae919d)
 - Sec-News 安全文摘
   - [glibc local root bug, CVE-2026-136270](https://govuln.com/news/url/kbAE)
+  - [Lesser-Known Ways to Break OAuth Flows](https://govuln.com/news/url/MBGL)
 - simonwillison.net
   - [Datasette video advent calendar retrospective](https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/)
   - [Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/)
@@ -128,10 +134,12 @@
   - [Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’](https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004)
   - [Massachusetts judge holds firm, denies Kalshi’s bid to dismiss state’s sports betting lawsuit](https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013)
 - The Decoder
+  - [Alphabet calls the Gemini code theft "material" but won't say whether model weights were stolen too](https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/)
   - [Hacker steals code from two of Google's Gemini AI models](https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/)
   - [Meta AI chief Alexandr Wang says his remarks about humans being "so stupid" that AI will replace them were a thought experiment](https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/)
   - [Someone may have proved part of the "grand unified theory of mathematics" with AI](https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/)
 - The Verge
+  - [Google pulls yet another Pixel AI feature that it hyped at launch](https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature)
   - [Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work](https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording)
   - [The Beats Powerbeats Pro 2 are $80 off, marking a new low price](https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale)
   - [Trump’s strikes on Cuba put key energy shipping routes at risk](https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs)
@@ -431,6 +439,10 @@
   - [Template::VMethods versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a use after free in the list sort method](https://vulners.com/mscve/MS:CVE-2026-155611?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
   - [A NASA Climate Change Program Is Thriving Under Trump. It’ll Also Help With Spying](https://www.wired.com/story/nasa-climate-change-program-thriving-under-trump-help-with-spying/)
+  - [AI Agents Are Destroying Online Privacy in Entirely New Ways](https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/)
+  - [Focal Diva Mezza Utopia Review: A Class of One](https://www.wired.com/review/focal-diva-mezza-utopia/)
+  - [The Year That MAHA Crashed and Burned](https://www.wired.com/story/expired-tired-wired-maha-waning-influence/)
+  - [This Google Earth Alternative for the Mac Is Totally Free to Use](https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use/)
 - 博客
   - [descriptor manifest](https://dyrnq.com/descriptor-manifest/)
   - [元康元年到元康九年](https://dyrnq.com/%e5%85%83%e5%ba%b7%e5%85%83%e5%b9%b4%e5%88%b0%e5%85%83%e5%ba%b7%e4%b9%9d%e5%b9%b4/)
@@ -440,10 +452,13 @@
 - 奇客Solidot–传递最新科技情报
   - [AI 音乐人在 Spotify 上大量流失听众](https://www.solidot.org/story?sid=86295)
   - [原昌宏从围棋中获得 QR 码的灵感](https://www.solidot.org/story?sid=86296)
+  - [监控视频拍到熊本地震断层破裂瞬间](https://www.solidot.org/story?sid=86299)
+  - [自然网站恢复上线](https://www.solidot.org/story?sid=86298)
 - 爱范儿
   - [2027 国补最全解读：买手机的抓紧，买车的再等等！](https://www.ifanr.com/1705229?utm_source=rss&utm_medium=rss&utm_campaign)
   - [「没 2.0T 和三电机就是伪旗舰」！阿维塔 T09 开启盲订，要把天花板顶回 50 万级](https://www.ifanr.com/1705357?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体](https://www.ifanr.com/1705285?utm_source=rss&utm_medium=rss&utm_campaign)
   - [边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5](https://www.ifanr.com/1705424?utm_source=rss&utm_medium=rss&utm_campaign)
 - 量子位 QbitAI
+  - [元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂](https://www.qbitai.com/2026/12/520116.html)
   - [高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%](https://www.qbitai.com/2026/12/520106.html)
