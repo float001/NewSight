@@ -23,6 +23,7 @@
   - [Solana lender Save to shut down after exploit, citing AI security risks](https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - daringfireball.net
   - [Follow-Up on Last Month’s 1Password Breach](https://mjtsai.com/blog/2026/12/28/1password-breach/)
+  - [I Agree With This Part: ‘Humans Are So Stupid’](https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.gpBc.v_bp7RVyahCd)
   - [There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be](https://mbbischoff.com/radars/FB26086302/)
   - [Trust in Claude Is Eroding](https://www.linkedin.com/feed/update/urn:li:activity:7540331406317715456/)
   - [You Can’t Reorder StandBy Faces, Either](https://support.apple.com/guide/iphone/use-standby-iph878d77632/ios)
@@ -51,6 +52,7 @@
 - Kali Linux Tutorials
   - [How to Set Up an IPsec VPN With strongSwan on Ubuntu](https://kalilinuxtutorials.com/strongswan-ipsec-vpn-ubuntu/)
   - [Permission Denied Publickey: SSH Fix](https://kalilinuxtutorials.com/permission-denied-publickey-ssh-fix/)
+  - [SQL Injection Prevention Cheat Sheet](https://kalilinuxtutorials.com/sql-injection-prevention-cheat-sheet/)
 - krebsonsecurity.com
   - [Happy 17th Birthday to KrebsOnSecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/)
 - matklad.github.io
@@ -59,6 +61,9 @@
   - [Update Tue Dec 29 16:50:53 UTC 2026](https://github.com/trickest/cve/commit/c86ff72d42eba47cded84c7938edd92270ae919d)
 - simonwillison.net
   - [Datasette video advent calendar retrospective](https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/)
+- Sploitus.com Exploits RSS Feed
+  - [NOH Android kernel exploit and root escalation toolkit](https://sploitus.com/exploit?id=1D72C472-1ADB-5661-97CE-6FC96BEC05E3&utm_source=rss&utm_medium=rss)
+  - [NOH Android kernel exploit and root escalation toolkit](https://sploitus.com/exploit?id=A16B1228-40D6-5BC0-B1C4-7043409A318C&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/)
   - [SpaceX made Future Ventures’ investors a lot of money. Now they want more.](https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/)
@@ -245,3 +250,4 @@
   - [GHSA-844H-FXVQ-X544 node-tar prefers a PAX path over a preceding GNU long name, unlike Python tarfile](https://vulners.com/osv_ghsa/OSV:GHSA-844H-FXVQ-X544?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - 爱范儿
   - [2027 国补最全解读：买手机的抓紧，买车的再等等！](https://www.ifanr.com/1705229?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体](https://www.ifanr.com/1705285?utm_source=rss&utm_medium=rss&utm_campaign)
