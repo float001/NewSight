@@ -22,6 +22,7 @@
   - [同事请假回家了，5 天假期真的爽啊！](https://2libra.com/post/office-life/9frGBwZ)
   - [大家都用 muse 来做什么？向佬们学习下（顺便差不多升 10 级了）](https://2libra.com/post/ai-tools/3QOKAwP)
   - [新的“BunkerBuster”Linux 内核漏洞允许攻击者访问被 IPv6 防火墙规则阻止的服务](https://2libra.com/post/network-security/JRceXmf)
+  - [明天跨年，你们打算如何度过？如何庆祝这个时间。](https://2libra.com/post/festival-things/uyTdMwq)
   - [模型测试准确吗](https://2libra.com/post/large-models/dbKdISl)
   - [照抄首富的 Rlibra 做了个 Alfred 5 Workflow：Rlibra for Alfred](https://2libra.com/post/personal-works/cT9RoY4)
   - [终于拿到混沌了](https://2libra.com/post/forum-function/KWn4IQA)
@@ -112,10 +113,13 @@
 - Sec-News 安全文摘
   - [glibc local root bug, CVE-2026-136270](https://govuln.com/news/url/kbAE)
   - [Lesser-Known Ways to Break OAuth Flows](https://govuln.com/news/url/MBGL)
+- shkspr.mobi
+  - [Why can't you buy eBooks with National Book Tokens?](https://shkspr.mobi/blog/2026/12/why-cant-you-buy-ebooks-with-national-book-tokens/)
 - simonwillison.net
   - [Datasette video advent calendar retrospective](https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/)
   - [Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/)
   - [Quoting Amos Wenger](https://simonwillison.net/2026/Dec/30/amos-wenger/)
+  - [Quoting Helen Toner](https://simonwillison.net/2026/Dec/30/helen-toner/)
 - Sploitus.com Exploits RSS Feed
   - [NOH Android kernel exploit and root escalation toolkit](https://sploitus.com/exploit?id=1D72C472-1ADB-5661-97CE-6FC96BEC05E3&utm_source=rss&utm_medium=rss)
   - [NOH Android kernel exploit and root escalation toolkit](https://sploitus.com/exploit?id=A16B1228-40D6-5BC0-B1C4-7043409A318C&utm_source=rss&utm_medium=rss)
@@ -144,6 +148,7 @@
 - The Verge
   - [Google pulls yet another Pixel AI feature that it hyped at launch](https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature)
   - [Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work](https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording)
+  - [Nvidia funded an explosion of AI companies — now it might leave them hanging](https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing)
   - [The Beats Powerbeats Pro 2 are $80 off, marking a new low price](https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale)
   - [The year AI hacked it all](https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic)
   - [Trump’s strikes on Cuba put key energy shipping routes at risk](https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs)
@@ -476,3 +481,5 @@
 - 量子位 QbitAI
   - [元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂](https://www.qbitai.com/2026/12/520116.html)
   - [高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%](https://www.qbitai.com/2026/12/520106.html)
+- 黑海洋
+  - [给中文输入法一点选择：水杉输入法（MSIME）上手记](https://blog.upx8.com/MSIME)
