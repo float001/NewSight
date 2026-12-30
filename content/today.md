@@ -11,6 +11,7 @@
   - [大家都用 muse 来做什么？向佬们学习下（顺便差不多升 10 级了）](https://2libra.com/post/ai-tools/3QOKAwP)
   - [照抄首富的 Rlibra 做了个 Alfred 5 Workflow：Rlibra for Alfred](https://2libra.com/post/personal-works/cT9RoY4)
   - [终于拿到混沌了](https://2libra.com/post/forum-function/KWn4IQA)
+  - [要跨年了，已经在排查项目里面的年份问题了，假期专心过年。](https://2libra.com/post/tech-rumination/KLZQqnr)
 - Ars Technica
   - [Eggs survive 13-meter drop thanks to sponge soaked in hydrogel](https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/)
   - [Politics overrules personal experience: partisanship and antidepressants](https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/)
@@ -21,6 +22,7 @@
   - [Argentina rules out crypto payments for citizenship amid economic recession](https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin faces $45K downside risk as US Treasury yields climb](https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [BitMart liquidators, founder clash over unauthorized crypto transfers](https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Coinbase confirms $87.5M loss from Christmas Day exploit](https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack](https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Ethereum to pause attester slashing amid AI security concerns](https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -29,6 +31,7 @@
   - [Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%](https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [BitMart liquidators, founder clash over unauthorized crypto transfers](https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
+  - [Coinbase confirms $87.5M loss from Christmas Day exploit](https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack](https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Ethereum to pause attester slashing amid AI security concerns](https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
@@ -195,6 +198,13 @@
   - [CVE-2026-161584](https://vulners.com/nvd/NVD:CVE-2026-161584?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-161585](https://vulners.com/nvd/NVD:CVE-2026-161585?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-161586](https://vulners.com/nvd/NVD:CVE-2026-161586?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-161591](https://vulners.com/nvd/NVD:CVE-2026-161591?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-161845](https://vulners.com/nvd/NVD:CVE-2026-161845?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-161846](https://vulners.com/nvd/NVD:CVE-2026-161846?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-161847](https://vulners.com/circl/CIRCL:CVE-2026-161847?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-161847](https://vulners.com/nvd/NVD:CVE-2026-161847?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-161848 Xinhu Rainrock RockOA orderAction.php bcstateAction missing authentication](https://vulners.com/cve/CVE-2026-161848?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-161848 Xinhu Rainrock RockOA orderAction.php bcstateAction missing authentication](https://vulners.com/cvelist/CVELIST:CVE-2026-161848?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-161965](https://vulners.com/nvd/NVD:CVE-2026-161965?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-161966](https://vulners.com/nvd/NVD:CVE-2026-161966?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-161970](https://vulners.com/nvd/NVD:CVE-2026-161970?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -319,6 +329,7 @@
   - [GHSA-844H-FXVQ-X544 node-tar prefers a PAX path over a preceding GNU long name, unlike Python tarfile](https://vulners.com/osv_ghsa/OSV:GHSA-844H-FXVQ-X544?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - 博客
   - [descriptor manifest](https://dyrnq.com/descriptor-manifest/)
+  - [游牧帝国](https://dyrnq.com/%e6%b8%b8%e7%89%a7%e5%b8%9d%e5%9b%bd/)
   - [罗马希腊](https://dyrnq.com/%e7%bd%97%e9%a9%ac%e5%b8%8c%e8%85%8a/)
 - 爱范儿
   - [2027 国补最全解读：买手机的抓紧，买车的再等等！](https://www.ifanr.com/1705229?utm_source=rss&utm_medium=rss&utm_campaign)
