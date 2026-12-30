@@ -3,6 +3,8 @@
 - anildash.com
   - [How to install an app on your Commodore 64](https://www.anildash.com/2026/10/08/install-an-app-commodore-64/)
   - [NYC’s venture capitalists need to love themselves](https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/)
+- Ars Technica
+  - [The Trump Administration doesn't have a science policy; it has four](https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/)
 - blog.jim-nielsen.com
   - [LLM vs. MP3 Player](https://blog.jim-nielsen.com/2026/llm-vs-mp3-player/)
 - ByteByteGo
@@ -27,6 +29,7 @@
   - [Gucci faces backlash after bosses tell staff to 'milk' top customers 'like cows'](https://www.abc.net.au/news/2026-12-31/gucci-milking-customers-backlash/107546566)
   - [My Dinner with Rasputin (1924)](https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/)
   - [Past Imperfect: The art of telling the full story](https://yalereview.org/article/yiyun-li-past-imperfect)
+  - [RSS is the best social media network/platform/protocol](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
   - [Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale](https://strict.ai/blog/peer-to-peer-mac-screen-sharing)
   - [SpaceX covertly used Anthropic AI to train Grok, New York Times reports](https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/)
 - Kali Linux Tutorials
