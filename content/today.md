@@ -2,8 +2,13 @@
 
 - 2Libra
   - [2026 马上结束了，大家对明年怎么看？](https://2libra.com/post/personal-life/E_Pd6F4)
+  - [32 CPU 线程 128 GB DDR5 内存，CNY 881.26 永久](https://2libra.com/post/promotion/DGBjpXj)
   - [【建议】发帖习惯](https://2libra.com/post/community/ctKux-y)
+  - [【💰】有没有程序员就业或者转行的？](https://2libra.com/post/workplace-stories/TCdskx3)
+  - [为什么住宅 IP 多样性对于抓取很重要](https://2libra.com/post/network-security/HTwj6uk)
   - [关于医院挂号的疑问](https://2libra.com/post/health-consultation/MJEN7-G)
+  - [凑凑 🤡 这个难度有点高-非刷任务](https://2libra.com/post/forum-function/50K6CEs)
+  - [大家都用 muse 来做什么？向佬们学习下（顺便差不多升 10 级了）](https://2libra.com/post/ai-tools/3QOKAwP)
   - [照抄首富的 Rlibra 做了个 Alfred 5 Workflow：Rlibra for Alfred](https://2libra.com/post/personal-works/cT9RoY4)
   - [终于拿到混沌了](https://2libra.com/post/forum-function/KWn4IQA)
 - Ars Technica
@@ -76,6 +81,7 @@
 - Sploitus.com Exploits RSS Feed
   - [NOH Android kernel exploit and root escalation toolkit](https://sploitus.com/exploit?id=1D72C472-1ADB-5661-97CE-6FC96BEC05E3&utm_source=rss&utm_medium=rss)
   - [NOH Android kernel exploit and root escalation toolkit](https://sploitus.com/exploit?id=A16B1228-40D6-5BC0-B1C4-7043409A318C&utm_source=rss&utm_medium=rss)
+  - [XE CMS Widget Preview SQL Injection Proof of Concept exploit](https://sploitus.com/exploit?id=BF224D8F-3ACC-58D1-894E-04C0F2403483&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/)
   - [SpaceX made Future Ventures’ investors a lot of money. Now they want more.](https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/)
