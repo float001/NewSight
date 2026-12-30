@@ -6,12 +6,14 @@
   - [【建议】发帖习惯](https://2libra.com/post/community/ctKux-y)
   - [【💰】有没有程序员就业或者转行的？](https://2libra.com/post/workplace-stories/TCdskx3)
   - [为什么住宅 IP 多样性对于抓取很重要](https://2libra.com/post/network-security/HTwj6uk)
+  - [今天不聊什么 AI 技术，也不聊模型有多厉害，单纯分享一个网站。](https://2libra.com/post/ai-tools/eOHT9E5)
   - [关于医院挂号的疑问](https://2libra.com/post/health-consultation/MJEN7-G)
   - [凑凑 🤡 这个难度有点高-非刷任务](https://2libra.com/post/forum-function/50K6CEs)
   - [大家都用 muse 来做什么？向佬们学习下（顺便差不多升 10 级了）](https://2libra.com/post/ai-tools/3QOKAwP)
   - [照抄首富的 Rlibra 做了个 Alfred 5 Workflow：Rlibra for Alfred](https://2libra.com/post/personal-works/cT9RoY4)
   - [终于拿到混沌了](https://2libra.com/post/forum-function/KWn4IQA)
   - [要跨年了，已经在排查项目里面的年份问题了，假期专心过年。](https://2libra.com/post/tech-rumination/KLZQqnr)
+  - [说真的，在寻找 AI 中转站这件事情上，我以前没少折腾自己。](https://2libra.com/post/ai-gateway/GJDNZLt)
 - Ars Technica
   - [Eggs survive 13-meter drop thanks to sponge soaked in hydrogel](https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/)
   - [Politics overrules personal experience: partisanship and antidepressants](https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/)
@@ -55,6 +57,7 @@
   - [Building language models from scratch [video]](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch)
   - [ChatGPT is not your friend](http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html)
   - [ConfusedTCP: Linux remote kernel memory corruption on default configuration](https://www.openwall.com/lists/oss-security/2026/12/29/9)
+  - [I Can't Afford to Quit Facebook](https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/)
   - [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai)
   - [SBCL 2.7.0 Released](https://sbcl.org/news.html#2.7.0)
   - [We have forgotten that privacy is a means, not a goal [video]](https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal)
@@ -329,8 +332,10 @@
   - [GHSA-844H-FXVQ-X544 node-tar prefers a PAX path over a preceding GNU long name, unlike Python tarfile](https://vulners.com/osv_ghsa/OSV:GHSA-844H-FXVQ-X544?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - 博客
   - [descriptor manifest](https://dyrnq.com/descriptor-manifest/)
+  - [元康元年到元康九年](https://dyrnq.com/%e5%85%83%e5%ba%b7%e5%85%83%e5%b9%b4%e5%88%b0%e5%85%83%e5%ba%b7%e4%b9%9d%e5%b9%b4/)
   - [游牧帝国](https://dyrnq.com/%e6%b8%b8%e7%89%a7%e5%b8%9d%e5%9b%bd/)
   - [罗马希腊](https://dyrnq.com/%e7%bd%97%e9%a9%ac%e5%b8%8c%e8%85%8a/)
+  - [西晋贾裴王](https://dyrnq.com/%e8%a5%bf%e6%99%8b%e8%b4%be%e8%a3%b4%e7%8e%8b/)
 - 爱范儿
   - [2027 国补最全解读：买手机的抓紧，买车的再等等！](https://www.ifanr.com/1705229?utm_source=rss&utm_medium=rss&utm_campaign)
   - [「没 2.0T 和三电机就是伪旗舰」！阿维塔 T09 开启盲订，要把天花板顶回 50 万级](https://www.ifanr.com/1705357?utm_source=rss&utm_medium=rss&utm_campaign)
