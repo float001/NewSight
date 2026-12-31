@@ -6,6 +6,7 @@
   - [【Custom Emojis】今年的最后一批](https://2libra.com/post/personal-works/uttIZJt)
   - [【兑换码·💰】祝大家元旦快乐，2027 样样好](https://2libra.com/post/festival-things/6cVAJ5T)
   - [【兑换码】提前祝大家元旦快乐，2027 一切都好好的](https://2libra.com/post/festival-things/0pGav63)
+  - [【年终总结】2026 又一年：笔耕不辍 📝📝📝](https://2libra.com/post/personal-life/tyr_1uC)
   - [【💰】2026 总结（+博客引流）](https://2libra.com/post/promotion/b1xLnYn)
   - [【💰】假期求推荐好看的剧](https://2libra.com/post/recommendations/rtY-HiB)
   - [【💰】公司发的 AI 额度，你们够用吗？](https://2libra.com/post/ai-tools/1QoXrzQ)
@@ -37,6 +38,7 @@
 - ByteByteGo
   - [How DoorDash Uses a Transformer to Decide Which Stores We See First](https://blog.bytebytego.com/p/how-doordash-uses-a-transformer-to)
 - CoinTelegraph
+  - [Bitcoin active addresses fall 11% in a week to lowest since 2019](https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin briefly tops $51K as $350M in BTC shorts liquidated](https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin dev stands by Waystone compromise despite NSA warning](https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026](https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -80,6 +82,7 @@
   - [Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale](https://strict.ai/blog/peer-to-peer-mac-screen-sharing)
   - [SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%](https://arxiv.org/abs/2612.40127)
   - [SpaceX covertly used Anthropic AI to train Grok, New York Times reports](https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/)
+  - [Tell HN: Happy New Year](https://news.ycombinator.com/item?id=51130763)
   - [USG Follow-Up Joint Statement on Post Quantum Cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/)
 - idiallo.com
   - [I was about to delete Ladybird, but they added extensions](https://idiallo.com/byte-size/ladybird-browser-now-runs-extensions)
@@ -399,6 +402,8 @@
   - [PS4/PS5 Browser-Based Kernel Exploit Chain](https://vulners.com/sploithound/3349654F-D2B7-5AAB-950A-769B3C346DB0?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Serialize JavaScript: Options are read through the prototype chain, allowing code injection via a polluted Object.prototype.space](https://vulners.com/mscve/MS:CVE-2026-162294?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
+  - [10 Best Travel Cameras (2026), Tested and Reviewed](https://www.wired.com/gallery/best-travel-cameras/)
+  - [I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes](https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/)
   - [The Best US Mobile Phone Carrier: AT&T, T-Mobile, and More](https://www.wired.com/gallery/best-mobile-phone-carrier/)
   - [The QR Code Backlash Is Back](https://www.wired.com/story/the-qr-code-backlash-is-back/)
 - 博客
@@ -407,13 +412,19 @@
 - 奇客Solidot–传递最新科技情报
   - [NSA 证实 ECC、DSA 和 Diffie-Hellman 加密技术存在弱点](https://www.solidot.org/story?sid=86304)
   - [SpaceX 利用 Anthropic 蒸馏训练 Grok](https://www.solidot.org/story?sid=86303)
+  - [朗兰兹纲领可能已部分解决](https://www.solidot.org/story?sid=86305)
+- 安全客
+  - [数百万元被盗划敲响警钟：艺赛旗网银机器人如何让财务自动化“减负不增险”](https://www.anquanke.com/post/id/316748)
 - 爱范儿
   - [2027 年，这可能是你最该为 iPhone 做的第一件事](https://www.ifanr.com/1705642?utm_source=rss&utm_medium=rss&utm_campaign)
   - [2027 汽车国补全解读！最高补 2 万元，第一次买车也能享受](https://www.ifanr.com/1705562?utm_source=rss&utm_medium=rss&utm_campaign)
   - [天价「泡水事故车」！舒马赫亲选的 32 岁绝版布加迪即将上拍，估价超 5000 万](https://www.ifanr.com/1705841?utm_source=rss&utm_medium=rss&utm_campaign)
   - [实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画](https://www.ifanr.com/1705670?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [实测微信云备份：128GB iPhone 有救了？ | 附微信瘦身指南](https://www.ifanr.com/1705951?utm_source=rss&utm_medium=rss&utm_campaign)
   - [影石的第一台微单来了，它能成为中国的富士理光吗？](https://www.ifanr.com/1705584?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可](https://www.ifanr.com/1705509?utm_source=rss&utm_medium=rss&utm_campaign)
   - [比亚迪给 300 万车主免单，但智驾「按月收费」才是更健康的生意](https://www.ifanr.com/1705551?utm_source=rss&utm_medium=rss&utm_campaign)
 - 量子位 QbitAI
   - [威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地](https://www.qbitai.com/2026/12/520260.html)
+- 黑海洋
+  - [拿 freecode 白嫖 DeepSeek 4.1 Flash，再塞进 Claude Code](https://blog.upx8.com/freecode-DeepSeek-4-1-Flash-Claude-Code)
