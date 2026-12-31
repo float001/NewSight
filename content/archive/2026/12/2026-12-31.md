@@ -59,6 +59,7 @@
   - [My Dinner with Rasputin (1924)](https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/)
   - [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
   - [Past Imperfect: The art of telling the full story](https://yalereview.org/article/yiyun-li-past-imperfect)
+  - [Request Your Claude Data](https://declauding.org/)
   - [RSS is the best social media network/platform/protocol](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
   - [Running Windows NT on a PlayStation 2](https://rgsilva.com/blog/ps2-nt/)
   - [Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale](https://strict.ai/blog/peer-to-peer-mac-screen-sharing)
@@ -278,6 +279,7 @@
 - 博客
   - [power AND Idempotence](https://dyrnq.com/power-and-idempotence/)
 - 爱范儿
+  - [2027 年，这可能是你最该为 iPhone 做的第一件事](https://www.ifanr.com/1705642?utm_source=rss&utm_medium=rss&utm_campaign)
   - [2027 汽车国补全解读！最高补 2 万元，第一次买车也能享受](https://www.ifanr.com/1705562?utm_source=rss&utm_medium=rss&utm_campaign)
   - [影石的第一台微单来了，它能成为中国的富士理光吗？](https://www.ifanr.com/1705584?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可](https://www.ifanr.com/1705509?utm_source=rss&utm_medium=rss&utm_campaign)
