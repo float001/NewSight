@@ -75,6 +75,7 @@
   - [‘Clear and Present Danger: The AI Broligarchy’](https://talkingpointsmemo.com/edblog/clear-and-present-danger-the-ai-broligarchy/sharetoken/55f8c471-9d85-4531-891b-8bff8e26565a)
 - darkreading
   - [The Good News: Cybersecurity's Bright Spots in 2026](https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026)
+  - [Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security](https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security)
 - defend.network
   - [Trellix HX, vCenter, PaperCut exploited; NSA crypto warning](https://defend.network/briefings/trellix-hx-vcenter-papercut-kev-nsa-crypto-warning-2026-12-31.html)
 - gilesthomas.com
@@ -118,8 +119,10 @@
   - [Geothermal promises to start reshaping the grid in 2027](https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/)
   - [Is Kalshi stacked against the little guy?](https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/)
 - The Block
+  - [Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says](https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084)
   - [Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report](https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079)
   - [Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market](https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360)
+  - [Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky](https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087)
   - [New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout](https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052)
   - [NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration](https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072)
   - [The Trillion-Dollar Haircut](https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572)
@@ -539,6 +542,7 @@
   - [power AND Idempotence](https://dyrnq.com/power-and-idempotence/)
   - [凉州和梁州](https://dyrnq.com/%e5%87%89%e5%b7%9e%e5%92%8c%e6%a2%81%e5%b7%9e/)
 - 奇客Solidot–传递最新科技情报
+  - [Firefox 通过欧盟的浏览器选择法律获得 800 万新用户](https://www.solidot.org/story?sid=86310)
   - [NSA 证实 ECC、DSA 和 Diffie-Hellman 加密技术存在弱点](https://www.solidot.org/story?sid=86304)
   - [SpaceX 利用 Anthropic 蒸馏训练 Grok](https://www.solidot.org/story?sid=86303)
   - [卫星图像展示厄尔尼诺的全球影响](https://www.solidot.org/story?sid=86308)
