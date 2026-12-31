@@ -1,5 +1,9 @@
 # 今日安全资讯（2026-12-31）
 
+- 2Libra
+  - [用 Rust+GPUI 造了一个 Mihomo 代理客户端](https://2libra.com/post/open-source-sharing/aP_AFr1)
+  - [疯狂星期四，抽 2 人，各 100 金币](https://2libra.com/post/forum-function/4LStngg)
+  - [部分跨年活动遇到不可抗力因素取消](https://2libra.com/post/social-observation/RkP4qlZ)
 - anildash.com
   - [How to install an app on your Commodore 64](https://www.anildash.com/2026/10/08/install-an-app-commodore-64/)
   - [NYC’s venture capitalists need to love themselves](https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/)
@@ -159,3 +163,5 @@
   - [CVE-2026-85112](https://vulners.com/nvd/NVD:CVE-2026-85112?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [GHSA-49WM-JRHM-7JR8 minimatch: Cache poisoning via `optionsKey()`: `JSON.stringify` maps `null`, `NaN`, and `±Infinity` to the same key for `maxGlobstarRecursion` and `braceExpandMax`](https://vulners.com/osv_ghsa/OSV:GHSA-49WM-JRHM-7JR8?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [PS4/PS5 Browser-Based Kernel Exploit Chain](https://vulners.com/sploithound/3349654F-D2B7-5AAB-950A-769B3C346DB0?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+- 爱范儿
+  - [早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可](https://www.ifanr.com/1705509?utm_source=rss&utm_medium=rss&utm_campaign)
