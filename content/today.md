@@ -36,6 +36,7 @@
   - [How to install an app on your Commodore 64](https://www.anildash.com/2026/10/08/install-an-app-commodore-64/)
   - [NYC’s venture capitalists need to love themselves](https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/)
 - Ars Technica
+  - [Amazon's “indigenous breads,” thought to be a fungus, were actually bread](https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/)
   - [Do drummers face higher death risk? An analysis of the Spinal Tap curse](https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/)
   - [The Trump Administration doesn't have a science policy; it has four](https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/)
 - blog.jim-nielsen.com
@@ -43,6 +44,7 @@
 - ByteByteGo
   - [How DoorDash Uses a Transformer to Decide Which Stores We See First](https://blog.bytebytego.com/p/how-doordash-uses-a-transformer-to)
 - CoinTelegraph
+  - [A serial hacker? Bittensor attacker’s wallets linked to 19 incidents](https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin active addresses fall 11% in a week to lowest since 2019](https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin briefly tops $51K as $350M in BTC shorts liquidated](https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin dev stands by Waystone compromise despite NSA warning](https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -51,11 +53,13 @@
   - [Ethereum researcher claims AI advance that could weaken crypto wallet security](https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Fed officials float larger rate hikes as inflation progress stalls](https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock](https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [New York overhauls stablecoin rules ahead of GENIUS Act rollout](https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Trump signs law banning war, death bets on US prediction markets: Report](https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [US agencies name cryptographic algorithms at risk from AI advances](https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Why Coinbase may need a new clearinghouse for Bitcoin perpetuals](https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
+  - [A serial hacker? Bittensor attacker’s wallets linked to 19 incidents](https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Bitcoin dev stands by Waystone compromise despite NSA warning](https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Bittensor co-founder pledges to repay users after $39M hack](https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Ethereum researcher claims AI advance that could weaken crypto wallet security](https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
@@ -81,6 +85,7 @@
   - [My Dinner with Rasputin (1924)](https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/)
   - [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
   - [Past Imperfect: The art of telling the full story](https://yalereview.org/article/yiyun-li-past-imperfect)
+  - [Performance Prompts](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html)
   - [Request Your Claude Data](https://declauding.org/)
   - [RSS is the best social media network/platform/protocol](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
   - [Running Windows NT on a PlayStation 2](https://rgsilva.com/blog/ps2-nt/)
@@ -100,6 +105,8 @@
 - rtl-sdr.com
   - [Quadrawave: An Open-Source SDR Receiver for Linux with ECSS and SigMF Recording](https://www.rtl-sdr.com/quadrawave-an-open-source-sdr-receiver-for-linux-with-ecss-and-sigmf-recording/)
   - [STARSIDE: An Upcoming Shortwave Listening and Ham Radio Game on Steam](https://www.rtl-sdr.com/starside-an-upcoming-shortwave-listening-and-ham-radio-game-on-steam/)
+- shkspr.mobi
+  - [Upgrading an old TV to Bluetooth with the ES-BT30 ★★★★☆](https://shkspr.mobi/blog/2026/12/upgrading-an-old-tv-to-bluetooth-with-the-es-bt30/)
 - TechCrunch
   - [Geothermal promises to start reshaping the grid in 2027](https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/)
   - [Is Kalshi stacked against the little guy?](https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/)
@@ -112,6 +119,7 @@
   - [Trump signs DEATH BETS Act, banning prediction market bets on war and assassination](https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058)
   - [‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets](https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064)
 - The Decoder
+  - [Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human](https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/)
   - [Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers](https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/)
   - [Medical journal NEJM AI makes AI checks a standard part of peer review](https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/)
   - [Washington's latest encryption warning names the algorithms companies should replace first](https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/)
@@ -121,6 +129,8 @@
   - [Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas](https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas)
   - [The EPA won’t pull the plug on its online archive just yet](https://www.theverge.com/policy/1063798/epa-web-archive-delay)
   - [Trump signs ban on prediction market gambling involving war and death](https://www.theverge.com/news/1063637/death-bets-prediction-market-law)
+- Vulnerabilities and Threat Research – Qualys Security Blog
+  - [Qualys Leads the Inaugural Frost Radar™ for Exposure Assessment and Prioritization](https://blog.qualys.com/category/qualys-insights)
 - Vulners.com RSS Feed
   - [CVE-2022-51038](https://vulners.com/nvd/NVD:CVE-2022-51038?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2025-71508](https://vulners.com/nvd/NVD:CVE-2025-71508?utm_source=rss&utm_medium=rss&utm_campaign=rss)
