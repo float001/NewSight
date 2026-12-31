@@ -15,8 +15,11 @@
   - [Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk](https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
   - [7 Best Browserless Alternatives for AI Agents](https://www.cyberkendra.com/2026/12/7-best-browserless-alternatives-for-ai-agents.html)
+- daringfireball.net
+  - [★ The Ten Badge Commandments](https://daringfireball.net/2026/12/the_ten_badge_commandments)
 - Hacker News Frontpage
   - [Anchorsort: Simple Stable In-Place O(n log n) Sorting](https://orlp.net/blog/anchorsort/)
+  - [Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]](https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf)
   - [Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation](https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent)
   - [Microsoft's AI Chief: 15 predictions for 2027](https://news.ycombinator.com/item?id=51135083)
   - [Nimony 6.0.0 – The final evolution of Nim](https://nimony.org/version_6_0_0.html)
