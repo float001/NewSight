@@ -22,6 +22,7 @@
   - [约翰尼·德普 2026 年末 新电影 ﹝寒夜怪谈 - Ebenezer﹞](https://2libra.com/post/movie-sharing/zuloQcy)
   - [网络业务里「IP 纯净度」检测主要看哪些指标？](https://2libra.com/post/network-security/xqvibiq)
   - [部分跨年活动遇到不可抗力因素取消](https://2libra.com/post/social-observation/RkP4qlZ)
+  - [领了 Adaption Labs 的免费额度，不绑卡不充值](https://2libra.com/post/deal-hunter/m3IiYya)
 - anildash.com
   - [How to install an app on your Commodore 64](https://www.anildash.com/2026/10/08/install-an-app-commodore-64/)
   - [NYC’s venture capitalists need to love themselves](https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/)
@@ -35,6 +36,7 @@
 - CoinTelegraph
   - [Bitcoin briefly tops $51K as $350M in BTC shorts liquidated](https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin dev stands by Waystone compromise despite NSA warning](https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026](https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bittensor co-founder pledges to repay users after $39M hack](https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Ethereum researcher claims AI advance that could weaken crypto wallet security](https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Fed officials float larger rate hikes as inflation progress stalls](https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -345,10 +347,12 @@
   - [power AND Idempotence](https://dyrnq.com/power-and-idempotence/)
   - [凉州和梁州](https://dyrnq.com/%e5%87%89%e5%b7%9e%e5%92%8c%e6%a2%81%e5%b7%9e/)
 - 奇客Solidot–传递最新科技情报
+  - [NSA 证实 ECC、DSA 和 Diffie-Hellman 加密技术存在弱点](https://www.solidot.org/story?sid=86304)
   - [SpaceX 利用 Anthropic 蒸馏训练 Grok](https://www.solidot.org/story?sid=86303)
 - 爱范儿
   - [2027 年，这可能是你最该为 iPhone 做的第一件事](https://www.ifanr.com/1705642?utm_source=rss&utm_medium=rss&utm_campaign)
   - [2027 汽车国补全解读！最高补 2 万元，第一次买车也能享受](https://www.ifanr.com/1705562?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [天价「泡水事故车」！舒马赫亲选的 32 岁绝版布加迪即将上拍，估价超 5000 万](https://www.ifanr.com/1705841?utm_source=rss&utm_medium=rss&utm_campaign)
   - [实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画](https://www.ifanr.com/1705670?utm_source=rss&utm_medium=rss&utm_campaign)
   - [影石的第一台微单来了，它能成为中国的富士理光吗？](https://www.ifanr.com/1705584?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可](https://www.ifanr.com/1705509?utm_source=rss&utm_medium=rss&utm_campaign)
