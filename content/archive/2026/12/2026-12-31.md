@@ -3,13 +3,17 @@
 - 2Libra
   - [2026 年 12 月 31 日 克劳德今天开个新的 free 号，看能活几天](https://2libra.com/post/ai-tools/BYIpE6I)
   - [WorkBuddy 国内版: 12 月 31 日 - 1 月 14 日 Hy4.1 flash、Deepseek-V4.1-Flash、GLM-5.3-Flash 限免](https://2libra.com/post/ai-updates/m3__iCa)
+  - [【Custom Emojis】今年的最后一批](https://2libra.com/post/personal-works/uttIZJt)
   - [【兑换码】提前祝大家元旦快乐，2027 一切都好好的](https://2libra.com/post/festival-things/0pGav63)
+  - [【💰】2026 总结（+博客引流）](https://2libra.com/post/promotion/b1xLnYn)
+  - [【💰】公司发的 AI 额度，你们够用吗？](https://2libra.com/post/ai-tools/1QoXrzQ)
   - [【💰】决定把升级 Lv.12 的任务留到明年](https://2libra.com/post/forum-function/z3TTejO)
   - [【💰】最后一天了，祝各位新的一年顺顺利利，快快乐乐](https://2libra.com/post/forum-function/QVo3D_1)
   - [【💰】送给各位朋友的新年祝福](https://2libra.com/post/festival-things/lwDcyWb)
   - [上海跨年好去处](https://2libra.com/post/local-life/vcHj108)
   - [不知不觉都快 30 了](https://2libra.com/post/personal-life/lj9kjTC)
   - [今年最后一天了，你想对明年的自己说些什么](https://2libra.com/post/personal-life/9ybuljH)
+  - [写在 2026](https://2libra.com/post/personal-life/YUN2blc)
   - [小程序 幼小衔接启蒙助手 更新到 v2.0.61 版本](https://2libra.com/post/product-updates/DTBoJ0m)
   - [挺有意思的网站](https://2libra.com/post/sharing-discoveries/8-gKATo)
   - [最后一天](https://2libra.com/post/slacking-off/AQTbnML)
@@ -50,6 +54,8 @@
   - [The Bull Case for Siri Recap and Live Rewind](https://www.curbcuts.co/blog/2026-12-21-emx7fbypzoobjghkpmud9944bguufe)
   - [The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.GDq8.KX1rPBIQ4Mn3)
   - [‘Clear and Present Danger: The AI Broligarchy’](https://talkingpointsmemo.com/edblog/clear-and-present-danger-the-ai-broligarchy/sharetoken/55f8c471-9d85-4531-891b-8bff8e26565a)
+- defend.network
+  - [Trellix HX, vCenter, PaperCut exploited; NSA crypto warning](https://defend.network/briefings/trellix-hx-vcenter-papercut-kev-nsa-crypto-warning-2026-12-31.html)
 - gilesthomas.com
   - [A metaverse for the rest of us](https://www.gilesthomas.com/2026/12/the-world-wide-wad)
 - Hacker News Frontpage
@@ -298,6 +304,7 @@
 - 爱范儿
   - [2027 年，这可能是你最该为 iPhone 做的第一件事](https://www.ifanr.com/1705642?utm_source=rss&utm_medium=rss&utm_campaign)
   - [2027 汽车国补全解读！最高补 2 万元，第一次买车也能享受](https://www.ifanr.com/1705562?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画](https://www.ifanr.com/1705670?utm_source=rss&utm_medium=rss&utm_campaign)
   - [影石的第一台微单来了，它能成为中国的富士理光吗？](https://www.ifanr.com/1705584?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可](https://www.ifanr.com/1705509?utm_source=rss&utm_medium=rss&utm_campaign)
   - [比亚迪给 300 万车主免单，但智驾「按月收费」才是更健康的生意](https://www.ifanr.com/1705551?utm_source=rss&utm_medium=rss&utm_campaign)
