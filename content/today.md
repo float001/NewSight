@@ -20,10 +20,15 @@
   - [Nimony 6.0.0 – The final evolution of Nim](https://nimony.org/version_6_0_0.html)
 - HackerNoon
   - [Hackers Used to Need Skill. Now They Need a Prompt.](https://hackernoon.com/hackers-used-to-need-skill-now-they-need-a-prompt?source=rss)
+- IEEE Spectrum
+  - [Engineer Turns Basic Computer Science Into a Family Board Game](https://spectrum.ieee.org/computer-science-board-game)
 - TechCrunch
+  - [Elizabeth Holmes heads into 2027 still fighting her conviction](https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/)
   - [Nearly 190 new unicorns were minted in 2026 — here they are](https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/)
+  - [The AI graveyard: a running list of projects and startups that didn’t make it](https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/)
   - [The next wave of fusion power startups promise to do it cheaper and faster](https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/)
 - The Block
+  - [CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments](https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106)
   - [Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It](https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979)
   - [Sen. Blumenthal presses Polymarket CEO over suspicious bets ahead of US strikes on Cuba](https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102)
 - Vulners.com RSS Feed
