@@ -3,6 +3,7 @@
 - 2Libra
   - [【兑换码】提前祝大家元旦快乐，2027 一切都好好的](https://2libra.com/post/festival-things/0pGav63)
   - [【💰】最后一天了，祝各位新的一年顺顺利利，快快乐乐](https://2libra.com/post/forum-function/QVo3D_1)
+  - [不知不觉都快 30 了](https://2libra.com/post/personal-life/lj9kjTC)
   - [今年最后一天了，你想对明年的自己说些什么](https://2libra.com/post/personal-life/9ybuljH)
   - [用 Rust+GPUI 造了一个 Mihomo 代理客户端](https://2libra.com/post/open-source-sharing/aP_AFr1)
   - [疯狂星期四，抽 2 人，各 100 金币](https://2libra.com/post/forum-function/4LStngg)
@@ -18,6 +19,7 @@
 - ByteByteGo
   - [How DoorDash Uses a Transformer to Decide Which Stores We See First](https://blog.bytebytego.com/p/how-doordash-uses-a-transformer-to)
 - CoinTelegraph
+  - [Bitcoin briefly tops $51K as $350M in BTC shorts liquidated](https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bittensor co-founder pledges to repay users after $39M hack](https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Ethereum researcher claims AI advance that could weaken crypto wallet security](https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Fed officials float larger rate hikes as inflation progress stalls](https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -217,6 +219,10 @@
   - [CVE-2026-85112](https://vulners.com/nvd/NVD:CVE-2026-85112?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [GHSA-49WM-JRHM-7JR8 minimatch: Cache poisoning via `optionsKey()`: `JSON.stringify` maps `null`, `NaN`, and `±Infinity` to the same key for `maxGlobstarRecursion` and `braceExpandMax`](https://vulners.com/osv_ghsa/OSV:GHSA-49WM-JRHM-7JR8?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [PS4/PS5 Browser-Based Kernel Exploit Chain](https://vulners.com/sploithound/3349654F-D2B7-5AAB-950A-769B3C346DB0?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+- 博客
+  - [power AND Idempotence](https://dyrnq.com/power-and-idempotence/)
 - 爱范儿
+  - [2027 汽车国补全解读！最高补 2 万元，第一次买车也能享受](https://www.ifanr.com/1705562?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [影石的第一台微单来了，它能成为中国的富士理光吗？](https://www.ifanr.com/1705584?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可](https://www.ifanr.com/1705509?utm_source=rss&utm_medium=rss&utm_campaign)
   - [比亚迪给 300 万车主免单，但智驾「按月收费」才是更健康的生意](https://www.ifanr.com/1705551?utm_source=rss&utm_medium=rss&utm_campaign)
