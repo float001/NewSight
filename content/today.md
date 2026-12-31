@@ -1,4 +1,25 @@
 # 今日安全资讯（2027-01-01）
 
+- 2Libra
+  - [2026 就像是平时很健康的老人突然就走了，2027 就像没做好安全措施意外怀孕的孩子突然就来了 ！](https://2libra.com/post/idea/xV0M7Y0)
+  - [2027 新年快乐](https://2libra.com/post/festival-things/LFH19Cb)
+  - [ZOHO 数据泄露 - 被社会工程学骗取了登录凭证【转载】](https://2libra.com/post/network-security/2PcS6A7)
+  - [【💰】2027 年大吉大利](https://2libra.com/post/forum-function/XRsrJPn)
+  - [【💰】2027 祝大家三羊开泰](https://2libra.com/post/festival-things/w_ruaUK)
+  - [新年第一天签到大失败哈哈](https://2libra.com/post/forum-function/p5oWbSN)
+- ByteByteGo
+  - [The Hidden Infrastructure of the Internet](https://blog.bytebytego.com/p/the-hidden-infrastructure-of-the)
+- CoinTelegraph Security
+  - [Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk](https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
+- Cyber Kendra
+  - [7 Best Browserless Alternatives for AI Agents](https://www.cyberkendra.com/2026/12/7-best-browserless-alternatives-for-ai-agents.html)
+- Hacker News Frontpage
+  - [Microsoft's AI Chief: 15 predictions for 2027](https://news.ycombinator.com/item?id=51135083)
+  - [Nimony 6.0.0 – The final evolution of Nim](https://nimony.org/version_6_0_0.html)
+- HackerNoon
+  - [Hackers Used to Need Skill. Now They Need a Prompt.](https://hackernoon.com/hackers-used-to-need-skill-now-they-need-a-prompt?source=rss)
 - TechCrunch
   - [Nearly 190 new unicorns were minted in 2026 — here they are](https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/)
+  - [The next wave of fusion power startups promise to do it cheaper and faster](https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/)
+- The Block
+  - [Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It](https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979)
