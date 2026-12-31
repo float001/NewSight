@@ -9,6 +9,8 @@
   - [新年第一天签到大失败哈哈](https://2libra.com/post/forum-function/p5oWbSN)
 - ByteByteGo
   - [The Hidden Infrastructure of the Internet](https://blog.bytebytego.com/p/the-hidden-infrastructure-of-the)
+- CoinTelegraph
+  - [Bitcoin battles for $50K as US stocks fall in last 2026 trading session](https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk](https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
@@ -23,3 +25,20 @@
   - [The next wave of fusion power startups promise to do it cheaper and faster](https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/)
 - The Block
   - [Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It](https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979)
+  - [Sen. Blumenthal presses Polymarket CEO over suspicious bets ahead of US strikes on Cuba](https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102)
+- Vulners.com RSS Feed
+  - [CVE-2026-118099](https://vulners.com/nvd/NVD:CVE-2026-118099?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-154486](https://vulners.com/nvd/NVD:CVE-2026-154486?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160375](https://vulners.com/nvd/NVD:CVE-2026-160375?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160903](https://vulners.com/nvd/NVD:CVE-2026-160903?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160904](https://vulners.com/nvd/NVD:CVE-2026-160904?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160905](https://vulners.com/nvd/NVD:CVE-2026-160905?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160906](https://vulners.com/nvd/NVD:CVE-2026-160906?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160907](https://vulners.com/nvd/NVD:CVE-2026-160907?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160908](https://vulners.com/nvd/NVD:CVE-2026-160908?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160964](https://vulners.com/nvd/NVD:CVE-2026-160964?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-160965](https://vulners.com/nvd/NVD:CVE-2026-160965?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-161488](https://vulners.com/nvd/NVD:CVE-2026-161488?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-162937](https://vulners.com/nvd/NVD:CVE-2026-162937?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-162938 Tenda AC15 httpd formGetPortStatus stack-based overflow](https://vulners.com/cve/CVE-2026-162938?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-162938 Tenda AC15 httpd formGetPortStatus stack-based overflow](https://vulners.com/cvelist/CVELIST:CVE-2026-162938?utm_source=rss&utm_medium=rss&utm_campaign=rss)
