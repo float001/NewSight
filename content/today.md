@@ -2,6 +2,7 @@
 
 - 2Libra
   - [2026 就像是平时很健康的老人突然就走了，2027 就像没做好安全措施意外怀孕的孩子突然就来了 ！](https://2libra.com/post/idea/xV0M7Y0)
+  - [2027 年 1 月 1 日微语报，星期五，农历十一月廿四，元旦快乐！](https://2libra.com/post/social-observation/VnMPPCI)
   - [2027 年，祝在座的各位，万事顺遂，羊羊得意](https://2libra.com/post/festival-things/VYhBFcI)
   - [2027 新年快乐](https://2libra.com/post/festival-things/LFH19Cb)
   - [BotCF 给大家发红包了！新用户瓜分一万刀 GPT-6.3 Astra 等值体验额度](https://2libra.com/post/transfer-station/Z7phCQQ)
@@ -28,6 +29,8 @@
   - [★ The Ten Badge Commandments](https://daringfireball.net/2026/12/the_ten_badge_commandments)
 - defend.network
   - [Zoho, Orlando Health breaches; failed Anthropic attacks; Nu.Validator exploited](https://defend.network/briefings/anthropic-confirms-failed-attacks-alongside-2027-01-01.html)
+- Didier Stevens
+  - [Overview of Content Published in December](https://blog.didierstevens.com/2027/01/01/overview-of-content-published-in-december-11/)
 - eli.thegreenplace.net
   - [Summary of reading: October - December 2026](https://eli.thegreenplace.net/2026/summary-of-reading-october-december-2026/)
 - Hacker News Frontpage
@@ -270,7 +273,10 @@
   - [DHI-SQ7Q-2FEV-7F3U-SM43 JSON::PP versions from 3.99_01 before 4.19 for Perl allow JSON injection via unencoded FREEZE return values under…](https://vulners.com/osv_dhi/OSV:DHI-SQ7Q-2FEV-7F3U-SM43?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [DHI-THRB-AASD-4DGI-KA2Q Net::Config versions from 1.0607 before 3.19 for Perl run the user's .libnetrc file as Perl code in a set-gid process.](https://vulners.com/osv_dhi/OSV:DHI-THRB-AASD-4DGI-KA2Q?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [DHI-ZDJX-L2JN-YIX4-BA2J JSON::PP versions from 4.07 before 4.19 for Perl allow quadratic CPU use on non-ASCII text in decode and incr_parse.](https://vulners.com/osv_dhi/OSV:DHI-ZDJX-L2JN-YIX4-BA2J?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [LibVNCServer through 0.9.15 Heap Buffer Overflow via Stale Scaled Framebuffer Cache](https://vulners.com/mscve/MS:CVE-2026-162669?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Telegram Bot-Based Remote Access Trojan for Windows](https://vulners.com/sploithound/8A68AB62-EE3D-5BD1-9AC2-03064BA35E64?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+- Wired
+  - [How to Start (and Keep) a Healthy Habit (2027)](https://www.wired.com/story/how-to-start-and-keep-a-healthy-habit/)
 - 博客
   - [docker run –init](https://dyrnq.com/docker-run-init/)
 - 爱范儿
