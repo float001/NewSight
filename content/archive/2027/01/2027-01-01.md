@@ -33,6 +33,7 @@
   - [Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]](https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf)
   - [From Requests to Programs: Agent-Aware Scheduling in vLLM-Router](https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling)
   - [Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation](https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent)
+  - [I, Robot – part 10: The Avoidable Conflict (2012)](http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html)
   - [Interesting Research from 1926](https://bcmullins.github.io/research-from-1926/)
   - [Microsoft's AI Chief: 15 predictions for 2027](https://news.ycombinator.com/item?id=51135083)
   - [Nimony 6.0.0 – The final evolution of Nim](https://nimony.org/version_6_0_0.html)
@@ -41,6 +42,7 @@
   - [Opus 5.6 refuses to engage in jokes about Anthropic or Dario](https://twitter.com/thdxr/status/2138493207973376212)
   - [Plaud – Cybersecurity Incident](https://security.plaud.ai/notice)
   - [The $25B Eigenvector [pdf]](https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf)
+  - [The Joy of Kintsugi](https://www.autodidacts.io/the-joy-of-kintsugi/)
   - [Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks](https://pathguided.com/reports/workhorses)
 - HackerNoon
   - [Hackers Used to Need Skill. Now They Need a Prompt.](https://hackernoon.com/hackers-used-to-need-skill-now-they-need-a-prompt?source=rss)
@@ -245,6 +247,8 @@
   - [DHI-SQ7Q-2FEV-7F3U-SM43 JSON::PP versions from 3.99_01 before 4.19 for Perl allow JSON injection via unencoded FREEZE return values under…](https://vulners.com/osv_dhi/OSV:DHI-SQ7Q-2FEV-7F3U-SM43?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [DHI-THRB-AASD-4DGI-KA2Q Net::Config versions from 1.0607 before 3.19 for Perl run the user's .libnetrc file as Perl code in a set-gid process.](https://vulners.com/osv_dhi/OSV:DHI-THRB-AASD-4DGI-KA2Q?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [DHI-ZDJX-L2JN-YIX4-BA2J JSON::PP versions from 4.07 before 4.19 for Perl allow quadratic CPU use on non-ASCII text in decode and incr_parse.](https://vulners.com/osv_dhi/OSV:DHI-ZDJX-L2JN-YIX4-BA2J?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+- 博客
+  - [docker run –init](https://dyrnq.com/docker-run-init/)
 - 爱范儿
   - [刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖](https://www.ifanr.com/1706080?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝](https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign)
