@@ -1,4 +1,21 @@
 # 今日安全资讯（2027-01-02）
 
+- 2Libra
+  - [用 Blood 语言开发了一个压缩软件，我叫他：血压，哈哈哈](https://2libra.com/post/open-source-sharing/CpxvDXE)
+- Ars Technica
+  - [Bacterial debris can reset cells' internal clocks](https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/)
+  - [Meet the NSA's top secret hidden figures: the Queens of Code](https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/)
+- CoinTelegraph
+  - [Bitcoin mining difficulty posts first annual decline as AI reshapes the industry](https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+- Hacker News Frontpage
+  - [Chongqing on Cyberpunk 35mm](https://shellzine.net/chongqing-on-cyberpunk-35mm/)
+- HackerNoon
+  - [Activity Metrics Are a Trap. Measure Outcomes Per Activity.](https://hackernoon.com/activity-metrics-are-a-trap-measure-outcomes-per-activity?source=rss)
+- Recent Commits to cve:main
+  - [Update Fri Jan  1 16:09:36 UTC 2027](https://github.com/trickest/cve/commit/da897027b349b1c5fb85480fcb51173e6a83edfc)
+- TechCrunch
+  - [SPACs are back, and robot makers are lining up to use them](https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/)
 - The Decoder
   - [SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic](https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/)
+- The Verge
+  - [Anthropic says it ‘unintentionally’ sent chat and location data to a third party](https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift)
