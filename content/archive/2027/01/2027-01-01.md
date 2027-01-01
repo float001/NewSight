@@ -6,6 +6,7 @@
   - [2027 新年快乐](https://2libra.com/post/festival-things/LFH19Cb)
   - [BotCF 给大家发红包了！新用户瓜分一万刀 GPT-6.3 Astra 等值体验额度](https://2libra.com/post/transfer-station/Z7phCQQ)
   - [ZOHO 数据泄露 - 被社会工程学骗取了登录凭证【转载】](https://2libra.com/post/network-security/2PcS6A7)
+  - [【新年好】2027 第一劫：自己动手抢救老电脑](https://2libra.com/post/computers-accessories/PCz8CtF)
   - [【💰】2027 年大吉大利](https://2libra.com/post/forum-function/XRsrJPn)
   - [【💰】2027 祝大家三羊开泰](https://2libra.com/post/festival-things/w_ruaUK)
   - [【💰】元旦快乐！T2 Chat 增加金币雨和口令红包的玩法。](https://2libra.com/post/personal-works/qG-7uNz)
@@ -30,6 +31,7 @@
 - eli.thegreenplace.net
   - [Summary of reading: October - December 2026](https://eli.thegreenplace.net/2026/summary-of-reading-october-december-2026/)
 - Hacker News Frontpage
+  - [A toy phone sold on Amazon had a hidden program in it to check in and send texts](https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home)
   - [AI isn't out of control. Its CEOs are](https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are)
   - [Anchorsort: Simple Stable In-Place O(n log n) Sorting](https://orlp.net/blog/anchorsort/)
   - [Chat titles and location data erroneously shared with fraud prevention provider](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider)
@@ -71,6 +73,7 @@
   - [Sen. Blumenthal presses Polymarket CEO over suspicious bets ahead of US strikes on Cuba](https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102)
 - The Decoder
   - [Anthropic discloses a second Claude data leak involving fraud detection vendor Sift](https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/)
+  - [OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs](https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/)
 - The Verge
   - [What made California storms bad enough to postpone the Rose Parade](https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year)
 - Vulners.com RSS Feed
