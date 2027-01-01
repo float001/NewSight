@@ -19,8 +19,10 @@
   - [The Hidden Infrastructure of the Internet](https://blog.bytebytego.com/p/the-hidden-infrastructure-of-the)
 - CoinTelegraph
   - [Bitcoin battles for $50K as US stocks fall in last 2026 trading session](https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Relay halts services as 2027 kicks off with suspected $11M exploit](https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk](https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
+  - [Relay halts services as 2027 kicks off with suspected $11M exploit](https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
   - [7 Best Browserless Alternatives for AI Agents](https://www.cyberkendra.com/2026/12/7-best-browserless-alternatives-for-ai-agents.html)
 - daniel.haxx.se
@@ -33,6 +35,8 @@
   - [Overview of Content Published in December](https://blog.didierstevens.com/2027/01/01/overview-of-content-published-in-december-11/)
 - eli.thegreenplace.net
   - [Summary of reading: October - December 2026](https://eli.thegreenplace.net/2026/summary-of-reading-october-december-2026/)
+- Emergent Minds | paddo.dev
+  - [I Went Too Easy on Anthropic: Claude Sent Chat Titles to Another Company](https://paddo.dev/blog/claude-sent-your-chat-titles/)
 - Hacker News Frontpage
   - [A toy phone sold on Amazon had a hidden program in it to check in and send texts](https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home)
   - [AI isn't out of control. Its CEOs are](https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are)
@@ -99,9 +103,23 @@
   - [CVE-2026-128414](https://vulners.com/nvd/NVD:CVE-2026-128414?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-128415](https://vulners.com/nvd/NVD:CVE-2026-128415?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-138584](https://vulners.com/nvd/NVD:CVE-2026-138584?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-143988](https://vulners.com/nvd/NVD:CVE-2026-143988?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-144109](https://vulners.com/nvd/NVD:CVE-2026-144109?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-154486](https://vulners.com/nvd/NVD:CVE-2026-154486?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156884](https://vulners.com/nvd/NVD:CVE-2026-156884?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-158615](https://vulners.com/nvd/NVD:CVE-2026-158615?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159093](https://vulners.com/nvd/NVD:CVE-2026-159093?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159832](https://vulners.com/nvd/NVD:CVE-2026-159832?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159883](https://vulners.com/nvd/NVD:CVE-2026-159883?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159885](https://vulners.com/nvd/NVD:CVE-2026-159885?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159922](https://vulners.com/nvd/NVD:CVE-2026-159922?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159974](https://vulners.com/nvd/NVD:CVE-2026-159974?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159977](https://vulners.com/nvd/NVD:CVE-2026-159977?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159978](https://vulners.com/nvd/NVD:CVE-2026-159978?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159979](https://vulners.com/nvd/NVD:CVE-2026-159979?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159985](https://vulners.com/nvd/NVD:CVE-2026-159985?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159995](https://vulners.com/nvd/NVD:CVE-2026-159995?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-159999](https://vulners.com/nvd/NVD:CVE-2026-159999?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160375](https://vulners.com/nvd/NVD:CVE-2026-160375?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160903](https://vulners.com/nvd/NVD:CVE-2026-160903?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160904](https://vulners.com/nvd/NVD:CVE-2026-160904?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -259,6 +277,8 @@
   - [CVE-2027-26667 WordPress Directorist plugin < 8.13.3 - Content Injection vulnerability](https://vulners.com/cvelist/CVELIST:CVE-2027-26667?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2027-26668 WordPress DesignSetGo plugin < 2.11.5 - Content Injection vulnerability](https://vulners.com/cve/CVE-2027-26668?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2027-26668 WordPress DesignSetGo plugin < 2.11.5 - Content Injection vulnerability](https://vulners.com/cvelist/CVELIST:CVE-2027-26668?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2027-26709](https://vulners.com/nvd/NVD:CVE-2027-26709?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2027-26714](https://vulners.com/nvd/NVD:CVE-2027-26714?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [DHI-4BRA-WVLU-QDK2-6DBQ Net::Cmd versions before 3.16 for Perl buffer server responses of any size in memory.](https://vulners.com/osv_dhi/OSV:DHI-4BRA-WVLU-QDK2-6DBQ?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [DHI-5DLE-NR6T-Y2SD-SNLA Time::Local versions before 1.37 for Perl return a wrong epoch for a valid date after a call with an out-of-range or…](https://vulners.com/osv_dhi/OSV:DHI-5DLE-NR6T-Y2SD-SNLA?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [DHI-6BM6-4Z7S-QY24-5LVZ Net::SMTP versions before 3.19 for Perl allow ESMTP parameter injection via an envelope address containing >.](https://vulners.com/osv_dhi/OSV:DHI-6BM6-4Z7S-QY24-5LVZ?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -276,7 +296,9 @@
   - [LibVNCServer through 0.9.15 Heap Buffer Overflow via Stale Scaled Framebuffer Cache](https://vulners.com/mscve/MS:CVE-2026-162669?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Telegram Bot-Based Remote Access Trojan for Windows](https://vulners.com/sploithound/8A68AB62-EE3D-5BD1-9AC2-03064BA35E64?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
+  - [Best Humidifier for Home, Travel & More (2026)](https://www.wired.com/story/best-humidifiers/)
   - [How to Start (and Keep) a Healthy Habit (2027)](https://www.wired.com/story/how-to-start-and-keep-a-healthy-habit/)
+  - [Hyte Y50 Review: A PC Case With Endless Aura](https://www.wired.com/review/hyte-y50/)
   - [The 17 Best EVs Coming in 2027](https://www.wired.com/story/best-evs-coming-in-2027/)
 - 博客
   - [docker run –init](https://dyrnq.com/docker-run-init/)
