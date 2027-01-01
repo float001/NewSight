@@ -9,6 +9,7 @@
   - [【💰】2027 祝大家三羊开泰](https://2libra.com/post/festival-things/w_ruaUK)
   - [【💰】元旦快乐！T2 Chat 增加金币雨和口令红包的玩法。](https://2libra.com/post/personal-works/qG-7uNz)
   - [新年第一天签到大失败哈哈](https://2libra.com/post/forum-function/p5oWbSN)
+  - [跨站比较 AI API 报价，为什么要先对齐单位？](https://2libra.com/post/ai-gateway/dsn-Seo)
 - borretti.me
   - [Books I Enjoyed In 2026H2](https://borretti.me/article/books-i-enjoyed-in-2026h2)
 - ByteByteGo
@@ -28,6 +29,7 @@
 - Hacker News Frontpage
   - [AI isn't out of control. Its CEOs are](https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are)
   - [Anchorsort: Simple Stable In-Place O(n log n) Sorting](https://orlp.net/blog/anchorsort/)
+  - [Chat titles and location data erroneously shared with fraud prevention provider](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider)
   - [Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]](https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf)
   - [From Requests to Programs: Agent-Aware Scheduling in vLLM-Router](https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling)
   - [Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation](https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent)
@@ -39,6 +41,7 @@
   - [Opus 5.6 refuses to engage in jokes about Anthropic or Dario](https://twitter.com/thdxr/status/2138493207973376212)
   - [Plaud – Cybersecurity Incident](https://security.plaud.ai/notice)
   - [The $25B Eigenvector [pdf]](https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf)
+  - [Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks](https://pathguided.com/reports/workhorses)
 - HackerNoon
   - [Hackers Used to Need Skill. Now They Need a Prompt.](https://hackernoon.com/hackers-used-to-need-skill-now-they-need-a-prompt?source=rss)
 - idiallo.com
