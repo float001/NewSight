@@ -7,6 +7,7 @@
   - [ZOHO 数据泄露 - 被社会工程学骗取了登录凭证【转载】](https://2libra.com/post/network-security/2PcS6A7)
   - [【💰】2027 年大吉大利](https://2libra.com/post/forum-function/XRsrJPn)
   - [【💰】2027 祝大家三羊开泰](https://2libra.com/post/festival-things/w_ruaUK)
+  - [【💰】元旦快乐！T2 Chat 增加金币雨和口令红包的玩法。](https://2libra.com/post/personal-works/qG-7uNz)
   - [新年第一天签到大失败哈哈](https://2libra.com/post/forum-function/p5oWbSN)
 - borretti.me
   - [Books I Enjoyed In 2026H2](https://borretti.me/article/books-i-enjoyed-in-2026h2)
@@ -22,12 +23,18 @@
   - [Cookies refreshed: RFC 10025](https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/)
 - daringfireball.net
   - [★ The Ten Badge Commandments](https://daringfireball.net/2026/12/the_ten_badge_commandments)
+- eli.thegreenplace.net
+  - [Summary of reading: October - December 2026](https://eli.thegreenplace.net/2026/summary-of-reading-october-december-2026/)
 - Hacker News Frontpage
+  - [AI isn't out of control. Its CEOs are](https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are)
   - [Anchorsort: Simple Stable In-Place O(n log n) Sorting](https://orlp.net/blog/anchorsort/)
   - [Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]](https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf)
+  - [From Requests to Programs: Agent-Aware Scheduling in vLLM-Router](https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling)
   - [Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation](https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent)
+  - [Interesting Research from 1926](https://bcmullins.github.io/research-from-1926/)
   - [Microsoft's AI Chief: 15 predictions for 2027](https://news.ycombinator.com/item?id=51135083)
   - [Nimony 6.0.0 – The final evolution of Nim](https://nimony.org/version_6_0_0.html)
+  - [Open Game Master – Self Hosted D&D Server with AI DM](https://opengamemaster.com/)
   - [Open Problems in History](https://historyproblems.com/about)
   - [Opus 5.6 refuses to engage in jokes about Anthropic or Dario](https://twitter.com/thdxr/status/2138493207973376212)
   - [Plaud – Cybersecurity Incident](https://security.plaud.ai/notice)
@@ -40,6 +47,7 @@
   - [Engineer Turns Basic Computer Science Into a Family Board Game](https://spectrum.ieee.org/computer-science-board-game)
 - simonwillison.net
   - [Grok 5 and River-1-Base](https://simonwillison.net/2026/Dec/31/grok-5-river-1/)
+  - [Quoting Ben Collins](https://simonwillison.net/2027/Jan/1/ben-collins/)
   - [unkernel](https://simonwillison.net/2026/Dec/31/unkernel/)
 - TechCrunch
   - [AI is coming up with math that even experts find strange](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/)
@@ -57,6 +65,20 @@
   - [What made California storms bad enough to postpone the Rose Parade](https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year)
 - Vulners.com RSS Feed
   - [CVE-2026-118099](https://vulners.com/nvd/NVD:CVE-2026-118099?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-128370](https://vulners.com/nvd/NVD:CVE-2026-128370?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-128403](https://vulners.com/nvd/NVD:CVE-2026-128403?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-128404](https://vulners.com/nvd/NVD:CVE-2026-128404?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-128405](https://vulners.com/nvd/NVD:CVE-2026-128405?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-128406](https://vulners.com/nvd/NVD:CVE-2026-128406?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-128407](https://vulners.com/nvd/NVD:CVE-2026-128407?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-128408](https://vulners.com/nvd/NVD:CVE-2026-128408?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-128409](https://vulners.com/nvd/NVD:CVE-2026-128409?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-128410](https://vulners.com/nvd/NVD:CVE-2026-128410?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-128411](https://vulners.com/nvd/NVD:CVE-2026-128411?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-128412](https://vulners.com/nvd/NVD:CVE-2026-128412?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-128413](https://vulners.com/nvd/NVD:CVE-2026-128413?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-128414](https://vulners.com/nvd/NVD:CVE-2026-128414?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-128415](https://vulners.com/nvd/NVD:CVE-2026-128415?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-154486](https://vulners.com/nvd/NVD:CVE-2026-154486?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160375](https://vulners.com/nvd/NVD:CVE-2026-160375?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-160903](https://vulners.com/nvd/NVD:CVE-2026-160903?utm_source=rss&utm_medium=rss&utm_campaign=rss)
