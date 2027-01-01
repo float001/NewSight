@@ -13,12 +13,17 @@
   - [【💰】元旦快乐！T2 Chat 增加金币雨和口令红包的玩法。](https://2libra.com/post/personal-works/qG-7uNz)
   - [新年第一天签到大失败哈哈](https://2libra.com/post/forum-function/p5oWbSN)
   - [跨站比较 AI API 报价，为什么要先对齐单位？](https://2libra.com/post/ai-gateway/dsn-Seo)
+- 404 Media
+  - [Our favorite moments of 2026](https://www.404media.co/our-favorite-moments-of-2026/)
+- Ars Technica
+  - [Strange prehistoric squid was the chunkiest of its kind](https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/)
 - borretti.me
   - [Books I Enjoyed In 2026H2](https://borretti.me/article/books-i-enjoyed-in-2026h2)
 - ByteByteGo
   - [The Hidden Infrastructure of the Internet](https://blog.bytebytego.com/p/the-hidden-infrastructure-of-the)
 - CoinTelegraph
   - [Bitcoin battles for $50K as US stocks fall in last 2026 trading session](https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Bitcoin starts 2027 below $50K as economist warns of familiar risks](https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Relay halts services as 2027 kicks off with suspected $11M exploit](https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk](https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
@@ -62,6 +67,8 @@
   - [You Were Never Getting That Job](https://idiallo.com/byte-size/that-hr-policy-prevents-you-from-getting-the-job)
 - IEEE Spectrum
   - [Engineer Turns Basic Computer Science Into a Family Board Game](https://spectrum.ieee.org/computer-science-board-game)
+- shkspr.mobi
+  - [My ears are getting worse and disk space is getting more expensive](https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/)
 - simonwillison.net
   - [Grok 5 and River-1-Base](https://simonwillison.net/2026/Dec/31/grok-5-river-1/)
   - [Quoting Ben Collins](https://simonwillison.net/2027/Jan/1/ben-collins/)
@@ -82,7 +89,9 @@
   - [Anthropic discloses a second Claude data leak involving fraud detection vendor Sift](https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/)
   - [OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs](https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/)
 - The Verge
+  - [Meet the new tech laws of 2027](https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027)
   - [What made California storms bad enough to postpone the Rose Parade](https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year)
+  - [What to expect at CES 2027](https://www.theverge.com/tech/1063871/ces-2027-what-to-expect)
 - Vulners.com RSS Feed
   - [CVE-2026-111857](https://vulners.com/nvd/NVD:CVE-2026-111857?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-111859](https://vulners.com/nvd/NVD:CVE-2026-111859?utm_source=rss&utm_medium=rss&utm_campaign=rss)
