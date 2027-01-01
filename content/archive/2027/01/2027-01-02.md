@@ -22,22 +22,27 @@
   - [Chongqing on Cyberpunk 35mm](https://shellzine.net/chongqing-on-cyberpunk-35mm/)
   - [Fifty EPUB files of materials entering public domain incl. 1931 Joy of Cooking](https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/)
   - [I Built an Image Forensics Tool. Then It Lost a Boat](https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/)
+  - [Is there anything left in the dream of cold fusion?](https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/)
   - [Oopsie: A new project from Matt Godbolt](https://ooopsie.dev/#program=sum-array)
   - [Tell HN: Cloudflare took our platform offline over one customer's phishing](https://news.ycombinator.com/item?id=51150910)
   - [Travis CI shutting down by July 2027](https://news.ycombinator.com/item?id=51150413)
   - [TRELLIS.3](https://microsoft.github.io/TRELLIS.3/)
+  - [Weirdstuff Warehouse Reopens](https://weirdstuff.com/)
 - HackerNoon
   - [Activity Metrics Are a Trap. Measure Outcomes Per Activity.](https://hackernoon.com/activity-metrics-are-a-trap-measure-outcomes-per-activity?source=rss)
 - Light Blue Touchpaper
   - [Unintended absence](https://www.lightbluetouchpaper.org/2027/01/01/unintended-absence/)
 - Recent Commits to cve:main
   - [Update Fri Jan  1 16:09:36 UTC 2027](https://github.com/trickest/cve/commit/da897027b349b1c5fb85480fcb51173e6a83edfc)
+- Sploitus.com Exploits RSS Feed
+  - [CVE-2026-160013 WordPress Contest Gallery RCE exploit](https://sploitus.com/exploit?id=9C5A4D38-1DDA-5D4A-B581-99154F2AA89C&utm_source=rss&utm_medium=rss)
 - TechCrunch
   - [How to regain control of your feed if you’re sticking with social media](https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/)
   - [SPACs are back, and robot makers are lining up to use them](https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/)
 - The Block
   - [How crypto VC changed in 2026 and how liquid funds traded in a bear market](https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126)
   - [New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge](https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986)
+  - [South Korea’s landmark crypto bill stuck in limbo over two major sticking points](https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105)
 - The Decoder
   - [Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate](https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/)
   - [SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic](https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/)
