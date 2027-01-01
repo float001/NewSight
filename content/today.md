@@ -2,6 +2,7 @@
 
 - 2Libra
   - [2026 就像是平时很健康的老人突然就走了，2027 就像没做好安全措施意外怀孕的孩子突然就来了 ！](https://2libra.com/post/idea/xV0M7Y0)
+  - [2027 年，祝在座的各位，万事顺遂，羊羊得意](https://2libra.com/post/festival-things/VYhBFcI)
   - [2027 新年快乐](https://2libra.com/post/festival-things/LFH19Cb)
   - [ZOHO 数据泄露 - 被社会工程学骗取了登录凭证【转载】](https://2libra.com/post/network-security/2PcS6A7)
   - [【💰】2027 年大吉大利](https://2libra.com/post/forum-function/XRsrJPn)
@@ -30,6 +31,7 @@
   - [Open Problems in History](https://historyproblems.com/about)
   - [Opus 5.6 refuses to engage in jokes about Anthropic or Dario](https://twitter.com/thdxr/status/2138493207973376212)
   - [Plaud – Cybersecurity Incident](https://security.plaud.ai/notice)
+  - [The $25B Eigenvector [pdf]](https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf)
 - HackerNoon
   - [Hackers Used to Need Skill. Now They Need a Prompt.](https://hackernoon.com/hackers-used-to-need-skill-now-they-need-a-prompt?source=rss)
 - idiallo.com
@@ -44,6 +46,7 @@
   - [Elizabeth Holmes heads into 2027 still fighting her conviction](https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/)
   - [Nearly 190 new unicorns were minted in 2026 — here they are](https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/)
   - [The AI graveyard: a running list of projects and startups that didn’t make it](https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/)
+  - [The government squeezes in one more startup stake before 2027](https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/)
   - [The next wave of fusion power startups promise to do it cheaper and faster](https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/)
 - The Block
   - [Crypto VC funding fell 40% in 2026, with fewer but larger deals](https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118)
@@ -169,3 +172,4 @@
   - [DHI-ZDJX-L2JN-YIX4-BA2J JSON::PP versions from 4.07 before 4.19 for Perl allow quadratic CPU use on non-ASCII text in decode and incr_parse.](https://vulners.com/osv_dhi/OSV:DHI-ZDJX-L2JN-YIX4-BA2J?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - 爱范儿
   - [刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖](https://www.ifanr.com/1706080?utm_source=rss&utm_medium=rss&utm_campaign)
+  - [早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝](https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign)
