@@ -277,8 +277,10 @@
   - [Telegram Bot-Based Remote Access Trojan for Windows](https://vulners.com/sploithound/8A68AB62-EE3D-5BD1-9AC2-03064BA35E64?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
   - [How to Start (and Keep) a Healthy Habit (2027)](https://www.wired.com/story/how-to-start-and-keep-a-healthy-habit/)
+  - [The 17 Best EVs Coming in 2027](https://www.wired.com/story/best-evs-coming-in-2027/)
 - 博客
   - [docker run –init](https://dyrnq.com/docker-run-init/)
+  - [trap](https://dyrnq.com/trap/)
 - 爱范儿
   - [刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖](https://www.ifanr.com/1706080?utm_source=rss&utm_medium=rss&utm_campaign)
   - [早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝](https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign)
