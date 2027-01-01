@@ -7,6 +7,8 @@
   - [【💰】2027 年大吉大利](https://2libra.com/post/forum-function/XRsrJPn)
   - [【💰】2027 祝大家三羊开泰](https://2libra.com/post/festival-things/w_ruaUK)
   - [新年第一天签到大失败哈哈](https://2libra.com/post/forum-function/p5oWbSN)
+- borretti.me
+  - [Books I Enjoyed In 2026H2](https://borretti.me/article/books-i-enjoyed-in-2026h2)
 - ByteByteGo
   - [The Hidden Infrastructure of the Internet](https://blog.bytebytego.com/p/the-hidden-infrastructure-of-the)
 - CoinTelegraph
@@ -15,6 +17,8 @@
   - [Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk](https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
   - [7 Best Browserless Alternatives for AI Agents](https://www.cyberkendra.com/2026/12/7-best-browserless-alternatives-for-ai-agents.html)
+- daniel.haxx.se
+  - [Cookies refreshed: RFC 10025](https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/)
 - daringfireball.net
   - [★ The Ten Badge Commandments](https://daringfireball.net/2026/12/the_ten_badge_commandments)
 - Hacker News Frontpage
@@ -25,10 +29,16 @@
   - [Nimony 6.0.0 – The final evolution of Nim](https://nimony.org/version_6_0_0.html)
   - [Open Problems in History](https://historyproblems.com/about)
   - [Opus 5.6 refuses to engage in jokes about Anthropic or Dario](https://twitter.com/thdxr/status/2138493207973376212)
+  - [Plaud – Cybersecurity Incident](https://security.plaud.ai/notice)
 - HackerNoon
   - [Hackers Used to Need Skill. Now They Need a Prompt.](https://hackernoon.com/hackers-used-to-need-skill-now-they-need-a-prompt?source=rss)
+- idiallo.com
+  - [You Were Never Getting That Job](https://idiallo.com/byte-size/that-hr-policy-prevents-you-from-getting-the-job)
 - IEEE Spectrum
   - [Engineer Turns Basic Computer Science Into a Family Board Game](https://spectrum.ieee.org/computer-science-board-game)
+- simonwillison.net
+  - [Grok 5 and River-1-Base](https://simonwillison.net/2026/Dec/31/grok-5-river-1/)
+  - [unkernel](https://simonwillison.net/2026/Dec/31/unkernel/)
 - TechCrunch
   - [AI is coming up with math that even experts find strange](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/)
   - [Elizabeth Holmes heads into 2027 still fighting her conviction](https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/)
@@ -69,6 +79,10 @@
   - [CVE-2026-162952](https://vulners.com/nvd/NVD:CVE-2026-162952?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-162953 code-projects Concert Management System login_check.php sql injection](https://vulners.com/cve/CVE-2026-162953?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-162953 code-projects Concert Management System login_check.php sql injection](https://vulners.com/cvelist/CVELIST:CVE-2026-162953?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-162957](https://vulners.com/nvd/NVD:CVE-2026-162957?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-162958](https://vulners.com/nvd/NVD:CVE-2026-162958?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-162959](https://vulners.com/nvd/NVD:CVE-2026-162959?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-162960](https://vulners.com/nvd/NVD:CVE-2026-162960?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-163623](https://vulners.com/nvd/NVD:CVE-2026-163623?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-163624](https://vulners.com/nvd/NVD:CVE-2026-163624?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-163625](https://vulners.com/nvd/NVD:CVE-2026-163625?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -124,3 +138,34 @@
   - [CVE-2026-163685 bincode-next through 3.2.1 Denial of Service via HashMap and HashSet Decoders](https://vulners.com/cvelist/CVELIST:CVE-2026-163685?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-163686 sandboxd 0.1.0 before 0.3.1 Arbitrary File Read via Symlink Following](https://vulners.com/cve/CVE-2026-163686?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-163686 sandboxd 0.1.0 before 0.3.1 Arbitrary File Read via Symlink Following](https://vulners.com/cvelist/CVELIST:CVE-2026-163686?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-163700](https://vulners.com/cve/CVE-2026-163700?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-163700](https://vulners.com/nvd/NVD:CVE-2026-163700?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-163700 LabyMod 4 4.0.0 before 4.4.12 RCE via InteractionMenuPacket OPEN_BROWSER URL](https://vulners.com/cvelist/CVELIST:CVE-2026-163700?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-163707](https://vulners.com/nvd/NVD:CVE-2026-163707?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-163708](https://vulners.com/nvd/NVD:CVE-2026-163708?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-163709](https://vulners.com/nvd/NVD:CVE-2026-163709?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-163710](https://vulners.com/nvd/NVD:CVE-2026-163710?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-163711](https://vulners.com/nvd/NVD:CVE-2026-163711?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-163712](https://vulners.com/nvd/NVD:CVE-2026-163712?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-163713](https://vulners.com/nvd/NVD:CVE-2026-163713?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-163714](https://vulners.com/nvd/NVD:CVE-2026-163714?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-163715](https://vulners.com/nvd/NVD:CVE-2026-163715?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-163716](https://vulners.com/cve/CVE-2026-163716?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-163716](https://vulners.com/cvelist/CVELIST:CVE-2026-163716?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-163716](https://vulners.com/nvd/NVD:CVE-2026-163716?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [DHI-4BRA-WVLU-QDK2-6DBQ Net::Cmd versions before 3.16 for Perl buffer server responses of any size in memory.](https://vulners.com/osv_dhi/OSV:DHI-4BRA-WVLU-QDK2-6DBQ?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [DHI-5DLE-NR6T-Y2SD-SNLA Time::Local versions before 1.37 for Perl return a wrong epoch for a valid date after a call with an out-of-range or…](https://vulners.com/osv_dhi/OSV:DHI-5DLE-NR6T-Y2SD-SNLA?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [DHI-6BM6-4Z7S-QY24-5LVZ Net::SMTP versions before 3.19 for Perl allow ESMTP parameter injection via an envelope address containing >.](https://vulners.com/osv_dhi/OSV:DHI-6BM6-4Z7S-QY24-5LVZ?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [DHI-7JHV-EBH4-MLV3-VKYT Net::NNTP versions from 3.03 before 3.19 for Perl continue in plaintext after a failed TLS handshake in new.](https://vulners.com/osv_dhi/OSV:DHI-7JHV-EBH4-MLV3-VKYT?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [DHI-EDCD-BRB6-RPMO-HZLW Net::FTP versions before 3.18 for Perl accept an active mode data connection from any peer.](https://vulners.com/osv_dhi/OSV:DHI-EDCD-BRB6-RPMO-HZLW?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [DHI-FPN4-GSEI-67W6-UCQM JSON::PP versions from 3.99_01 before 4.19 for Perl allow memory exhaustion via nested tagged values under allow_tags…](https://vulners.com/osv_dhi/OSV:DHI-FPN4-GSEI-67W6-UCQM?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [DHI-JXQ4-46TO-7VFZ-HPKW JSON::PP versions before 4.19 for Perl allow memory exhaustion by encoding exponent notation as full decimal digits…](https://vulners.com/osv_dhi/OSV:DHI-JXQ4-46TO-7VFZ-HPKW?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [DHI-KW4W-BDSB-K6X5-264M Net::FTP versions from 1.28 before 3.19 for Perl accept plaintext replies sent before the TLS handshake as TLS replies…](https://vulners.com/osv_dhi/OSV:DHI-KW4W-BDSB-K6X5-264M?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [DHI-LSME-K3II-GYK6-O22F JSON::PP versions from 2.91_01 before 4.19 for Perl allow memory exhaustion by buffering input past max_size after a…](https://vulners.com/osv_dhi/OSV:DHI-LSME-K3II-GYK6-O22F?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [DHI-MTNC-3EZL-TH7C-QAU4 JSON::PP versions from 3.99_01 before 4.19 for Perl let input chunking change the decoded value of top-level numbers in…](https://vulners.com/osv_dhi/OSV:DHI-MTNC-3EZL-TH7C-QAU4?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [DHI-QEWK-7UYI-O3LM-ROP7 JSON::PP versions from 4.08 before 4.19 for Perl drop the digit 0 written as \u0030 from strings and object keys in…](https://vulners.com/osv_dhi/OSV:DHI-QEWK-7UYI-O3LM-ROP7?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [DHI-SQ7Q-2FEV-7F3U-SM43 JSON::PP versions from 3.99_01 before 4.19 for Perl allow JSON injection via unencoded FREEZE return values under…](https://vulners.com/osv_dhi/OSV:DHI-SQ7Q-2FEV-7F3U-SM43?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [DHI-THRB-AASD-4DGI-KA2Q Net::Config versions from 1.0607 before 3.19 for Perl run the user's .libnetrc file as Perl code in a set-gid process.](https://vulners.com/osv_dhi/OSV:DHI-THRB-AASD-4DGI-KA2Q?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [DHI-ZDJX-L2JN-YIX4-BA2J JSON::PP versions from 4.07 before 4.19 for Perl allow quadratic CPU use on non-ASCII text in decode and incr_parse.](https://vulners.com/osv_dhi/OSV:DHI-ZDJX-L2JN-YIX4-BA2J?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+- 爱范儿
+  - [刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖](https://www.ifanr.com/1706080?utm_source=rss&utm_medium=rss&utm_campaign)
