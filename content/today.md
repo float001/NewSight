@@ -24,6 +24,8 @@
   - [Cookies refreshed: RFC 10025](https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/)
 - daringfireball.net
   - [★ The Ten Badge Commandments](https://daringfireball.net/2026/12/the_ten_badge_commandments)
+- defend.network
+  - [Zoho, Orlando Health breaches; failed Anthropic attacks; Nu.Validator exploited](https://defend.network/briefings/anthropic-confirms-failed-attacks-alongside-2027-01-01.html)
 - eli.thegreenplace.net
   - [Summary of reading: October - December 2026](https://eli.thegreenplace.net/2026/summary-of-reading-october-december-2026/)
 - Hacker News Frontpage
