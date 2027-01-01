@@ -24,9 +24,12 @@
 - CoinTelegraph
   - [Bitcoin battles for $50K as US stocks fall in last 2026 trading session](https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Bitcoin starts 2027 below $50K as economist warns of familiar risks](https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Relay halts services as 2027 kicks off with suspected $11M exploit](https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [US Bitcoin ETFs post first annual net outflows as investors pull $7.3B](https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk](https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
+  - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Relay halts services as 2027 kicks off with suspected $11M exploit](https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - Cyber Kendra
   - [7 Best Browserless Alternatives for AI Agents](https://www.cyberkendra.com/2026/12/7-best-browserless-alternatives-for-ai-agents.html)
@@ -88,7 +91,9 @@
 - The Decoder
   - [Anthropic discloses a second Claude data leak involving fraud detection vendor Sift](https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/)
   - [OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs](https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/)
+  - [SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic](https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/)
 - The Verge
+  - [Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain](https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein)
   - [Meet the new tech laws of 2027](https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027)
   - [What made California storms bad enough to postpone the Rose Parade](https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year)
   - [What to expect at CES 2027](https://www.theverge.com/tech/1063871/ces-2027-what-to-expect)
@@ -114,6 +119,8 @@
   - [CVE-2026-138584](https://vulners.com/nvd/NVD:CVE-2026-138584?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-143988](https://vulners.com/nvd/NVD:CVE-2026-143988?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-144109](https://vulners.com/nvd/NVD:CVE-2026-144109?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-148694 Cross-Origin Access Vulnerability in eMudhra emBridge](https://vulners.com/cve/CVE-2026-148694?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-148694 Cross-Origin Access Vulnerability in eMudhra emBridge](https://vulners.com/cvelist/CVELIST:CVE-2026-148694?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-154486](https://vulners.com/nvd/NVD:CVE-2026-154486?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-156884](https://vulners.com/nvd/NVD:CVE-2026-156884?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-158615](https://vulners.com/nvd/NVD:CVE-2026-158615?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -288,6 +295,7 @@
   - [CVE-2027-26668 WordPress DesignSetGo plugin < 2.11.5 - Content Injection vulnerability](https://vulners.com/cvelist/CVELIST:CVE-2027-26668?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2027-26709](https://vulners.com/nvd/NVD:CVE-2027-26709?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2027-26714](https://vulners.com/nvd/NVD:CVE-2027-26714?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2027-26722](https://vulners.com/nvd/NVD:CVE-2027-26722?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [DHI-4BRA-WVLU-QDK2-6DBQ Net::Cmd versions before 3.16 for Perl buffer server responses of any size in memory.](https://vulners.com/osv_dhi/OSV:DHI-4BRA-WVLU-QDK2-6DBQ?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [DHI-5DLE-NR6T-Y2SD-SNLA Time::Local versions before 1.37 for Perl return a wrong epoch for a valid date after a call with an out-of-range or…](https://vulners.com/osv_dhi/OSV:DHI-5DLE-NR6T-Y2SD-SNLA?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [DHI-6BM6-4Z7S-QY24-5LVZ Net::SMTP versions before 3.19 for Perl allow ESMTP parameter injection via an envelope address containing >.](https://vulners.com/osv_dhi/OSV:DHI-6BM6-4Z7S-QY24-5LVZ?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -303,12 +311,15 @@
   - [DHI-THRB-AASD-4DGI-KA2Q Net::Config versions from 1.0607 before 3.19 for Perl run the user's .libnetrc file as Perl code in a set-gid process.](https://vulners.com/osv_dhi/OSV:DHI-THRB-AASD-4DGI-KA2Q?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [DHI-ZDJX-L2JN-YIX4-BA2J JSON::PP versions from 4.07 before 4.19 for Perl allow quadratic CPU use on non-ASCII text in decode and incr_parse.](https://vulners.com/osv_dhi/OSV:DHI-ZDJX-L2JN-YIX4-BA2J?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [LibVNCServer through 0.9.15 Heap Buffer Overflow via Stale Scaled Framebuffer Cache](https://vulners.com/mscve/MS:CVE-2026-162669?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [Linux kernel exploit using netlink qdisc and pedit heap spray](https://vulners.com/sploithound/551C1C33-704A-59BD-B079-36B4003481FA?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [Telegram Bot-Based Remote Access Trojan for Windows](https://vulners.com/sploithound/8A68AB62-EE3D-5BD1-9AC2-03064BA35E64?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
   - [Best Humidifier for Home, Travel & More (2026)](https://www.wired.com/story/best-humidifiers/)
   - [How to Start (and Keep) a Healthy Habit (2027)](https://www.wired.com/story/how-to-start-and-keep-a-healthy-habit/)
   - [Hyte Y50 Review: A PC Case With Endless Aura](https://www.wired.com/review/hyte-y50/)
   - [The 17 Best EVs Coming in 2027](https://www.wired.com/story/best-evs-coming-in-2027/)
+- xania.org
+  - [Introducing OoOpsie](http://xania.org/202701/introducing-ooopsie?utm_source=feed&utm_medium=rss)
 - 博客
   - [docker run –init](https://dyrnq.com/docker-run-init/)
   - [trap](https://dyrnq.com/trap/)
