@@ -14,6 +14,8 @@
   - [A list of disposable email domains](https://github.com/disposable-email-domains/disposable-email-domains)
   - [Chongqing on Cyberpunk 35mm](https://shellzine.net/chongqing-on-cyberpunk-35mm/)
   - [I Built an Image Forensics Tool. Then It Lost a Boat](https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/)
+  - [Oopsie: A new project from Matt Godbolt](https://ooopsie.dev/#program=sum-array)
+  - [Travis CI shutting down by July 2027](https://news.ycombinator.com/item?id=51150413)
   - [TRELLIS.3](https://microsoft.github.io/TRELLIS.3/)
 - HackerNoon
   - [Activity Metrics Are a Trap. Measure Outcomes Per Activity.](https://hackernoon.com/activity-metrics-are-a-trap-measure-outcomes-per-activity?source=rss)
