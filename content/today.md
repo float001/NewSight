@@ -11,7 +11,10 @@
 - CoinTelegraph Security
   - [Where crypto’s biggest predictions went wrong in 2026](https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - daringfireball.net
+  - [Matthew Butterick: ‘Domination: A Contrarian View of AI Risk’](https://matthewbutterick.com/chron/domination.html)
   - [‘Will We All Go Together When We Go?’](https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/)
+- Data Breach
+  - [Zoho Confirms Employee Credentials Stolen in Social Engineering Attack](https://securityaffairs.com/207037/data-breach/zoho-confirms-employee-credentials-stolen-in-social-engineering-attack.html)
 - Dhole Moments
   - [Nopilot: Disabling Nonconsensual Code Reviews from GitHub Copilot](https://soatok.blog/2027/01/01/nopilot-disabling-nonconsensual-code-reviews-from-github-copilot/)
 - Hacker News Frontpage
@@ -41,6 +44,7 @@
 - The Verge
   - [Anthropic says it ‘unintentionally’ sent chat and location data to a third party](https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift)
   - [Google raises Pixel 11 prices by up to $350](https://www.theverge.com/tech/1063999/google-pixel-11-price-hike)
+  - [Plaud says a hacker may have accessed your private recordings and conversations](https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder)
 - Vulners.com RSS Feed
   - [CVE-2026-143152 arm64 kTLS strparser exploit and validation harness](https://vulners.com/sploithound/D4E77521-B11E-5DA6-830E-BAC9947CBAF9?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-161593](https://vulners.com/nvd/NVD:CVE-2026-161593?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -48,6 +52,12 @@
   - [CVE-2026-163791](https://vulners.com/nvd/NVD:CVE-2026-163791?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-163793](https://vulners.com/nvd/NVD:CVE-2026-163793?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-163794](https://vulners.com/nvd/NVD:CVE-2026-163794?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-163797](https://vulners.com/nvd/NVD:CVE-2026-163797?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-163798](https://vulners.com/nvd/NVD:CVE-2026-163798?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-163799](https://vulners.com/nvd/NVD:CVE-2026-163799?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-163800](https://vulners.com/nvd/NVD:CVE-2026-163800?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-163801 D-Link DAP-1360 CGI webproc stack-based overflow](https://vulners.com/cve/CVE-2026-163801?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-163801 D-Link DAP-1360 CGI webproc stack-based overflow](https://vulners.com/cvelist/CVELIST:CVE-2026-163801?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-163919](https://vulners.com/nvd/NVD:CVE-2026-163919?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-163920](https://vulners.com/nvd/NVD:CVE-2026-163920?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-163921](https://vulners.com/nvd/NVD:CVE-2026-163921?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -77,6 +87,8 @@
   - [CVE-2027-1984 "elements/save" moves assets into volumes without checking "saveAssets" on the destination](https://vulners.com/cvelist/CVELIST:CVE-2027-1984?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2027-26730](https://vulners.com/nvd/NVD:CVE-2027-26730?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2027-26756](https://vulners.com/nvd/NVD:CVE-2027-26756?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [djl-serving-customoplibrary-rce](https://vulners.com/kitploit/KITPLOIT:TOOLS-GITHUB-XNAMISHX-DJL-SERVING-CUSTOMOPLIBRARY-RCE?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [GhostLock-CVE-2026-43499-Mate-40-Pro-NOH-NX9](https://vulners.com/kitploit/KITPLOIT:TOOLS-GITHUB-DONTURIMON-GHOSTLOCK-CVE-2026-43499-MATE-40-PRO-NOH-NX9?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [MAL-2027-6 Malicious code in cryptonia (npm)](https://vulners.com/osv_mal/OSV:MAL-2027-6?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [MAL-2027-7 Malicious code in kryptonia (npm)](https://vulners.com/osv_mal/OSV:MAL-2027-7?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [MAL-2027-8 Malicious code in cryptonia (PyPI)](https://vulners.com/osv_mal/OSV:MAL-2027-8?utm_source=rss&utm_medium=rss&utm_campaign=rss)
