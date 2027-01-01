@@ -16,6 +16,7 @@
 - 404 Media
   - [Our favorite moments of 2026](https://www.404media.co/our-favorite-moments-of-2026/)
 - Ars Technica
+  - [Disney rings in the new year with full trailer for Ahsoka S2](https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/)
   - [Strange prehistoric squid was the chunkiest of its kind](https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/)
 - borretti.me
   - [Books I Enjoyed In 2026H2](https://borretti.me/article/books-i-enjoyed-in-2026h2)
@@ -70,6 +71,8 @@
   - [You Were Never Getting That Job](https://idiallo.com/byte-size/that-hr-policy-prevents-you-from-getting-the-job)
 - IEEE Spectrum
   - [Engineer Turns Basic Computer Science Into a Family Board Game](https://spectrum.ieee.org/computer-science-board-game)
+- miguelgrinberg.com
+  - [Flask in 2026](https://blog.miguelgrinberg.com/post/flask-in-2026)
 - shkspr.mobi
   - [My ears are getting worse and disk space is getting more expensive](https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/)
 - simonwillison.net
@@ -87,9 +90,11 @@
   - [Crypto VC funding fell 40% in 2026, with fewer but larger deals](https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118)
   - [CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments](https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106)
   - [Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It](https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979)
+  - [Prediction market mania: Where do they go from here?](https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911)
   - [Sen. Blumenthal presses Polymarket CEO over suspicious bets ahead of US strikes on Cuba](https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102)
 - The Decoder
   - [Anthropic discloses a second Claude data leak involving fraud detection vendor Sift](https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/)
+  - [Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training](https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/)
   - [OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs](https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/)
   - [SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic](https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/)
 - The Verge
