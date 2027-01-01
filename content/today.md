@@ -10,11 +10,16 @@
   - [Where crypto’s biggest predictions went wrong in 2026](https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [Where crypto’s biggest predictions went wrong in 2026](https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
+- daringfireball.net
+  - [‘Will We All Go Together When We Go?’](https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/)
+- Dhole Moments
+  - [Nopilot: Disabling Nonconsensual Code Reviews from GitHub Copilot](https://soatok.blog/2027/01/01/nopilot-disabling-nonconsensual-code-reviews-from-github-copilot/)
 - Hacker News Frontpage
   - [A list of disposable email domains](https://github.com/disposable-email-domains/disposable-email-domains)
   - [Chongqing on Cyberpunk 35mm](https://shellzine.net/chongqing-on-cyberpunk-35mm/)
   - [I Built an Image Forensics Tool. Then It Lost a Boat](https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/)
   - [Oopsie: A new project from Matt Godbolt](https://ooopsie.dev/#program=sum-array)
+  - [Tell HN: Cloudflare took our platform offline over one customer's phishing](https://news.ycombinator.com/item?id=51150910)
   - [Travis CI shutting down by July 2027](https://news.ycombinator.com/item?id=51150413)
   - [TRELLIS.3](https://microsoft.github.io/TRELLIS.3/)
 - HackerNoon
@@ -27,6 +32,7 @@
   - [How to regain control of your feed if you’re sticking with social media](https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/)
   - [SPACs are back, and robot makers are lining up to use them](https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/)
 - The Block
+  - [How crypto VC changed in 2026 and how liquid funds traded in a bear market](https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126)
   - [New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge](https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986)
 - The Decoder
   - [Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate](https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/)
@@ -37,7 +43,10 @@
 - Vulners.com RSS Feed
   - [CVE-2026-143152 arm64 kTLS strparser exploit and validation harness](https://vulners.com/sploithound/D4E77521-B11E-5DA6-830E-BAC9947CBAF9?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-161593](https://vulners.com/nvd/NVD:CVE-2026-161593?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-162599](https://vulners.com/nvd/NVD:CVE-2026-162599?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-163791](https://vulners.com/nvd/NVD:CVE-2026-163791?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-163793](https://vulners.com/nvd/NVD:CVE-2026-163793?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-163794](https://vulners.com/nvd/NVD:CVE-2026-163794?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-163919](https://vulners.com/nvd/NVD:CVE-2026-163919?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-163920](https://vulners.com/nvd/NVD:CVE-2026-163920?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-163921](https://vulners.com/nvd/NVD:CVE-2026-163921?utm_source=rss&utm_medium=rss&utm_campaign=rss)
