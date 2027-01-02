@@ -1,6 +1,7 @@
 # 今日安全资讯（2027-01-02）
 
 - 2Libra
+  - [115 网盘又送 18T](https://2libra.com/post/deal-hunter/PAo_UrX)
   - [【吃吃吃】2027 年的第一张全家福～ 🥳🥳🥳](https://2libra.com/post/personal-life/FgrejRs)
   - [怎样给 AI-Ranklist 补一条别人能复核的测试记录？](https://2libra.com/post/ai-gateway/WYUKq5G)
   - [用 Blood 语言开发了一个压缩软件，我叫他：血压，哈哈哈](https://2libra.com/post/open-source-sharing/CpxvDXE)
@@ -42,9 +43,11 @@
   - [A list of disposable email domains](https://github.com/disposable-email-domains/disposable-email-domains)
   - [Chongqing on Cyberpunk 35mm](https://shellzine.net/chongqing-on-cyberpunk-35mm/)
   - [CoMaps release 2026.12.27 – Indoor maps](https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/)
+  - [CP/M 2.2 on Physical Hardware](https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html)
   - [Fifty EPUB files of materials entering public domain incl. 1931 Joy of Cooking](https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/)
   - [Gemini 4 Neon is in a sustained nerf](https://www.nerfcheck.com)
   - [I Built an Image Forensics Tool. Then It Lost a Boat](https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/)
+  - [I don't get the 'Weight-Space Programming' hype](https://char.lt/blog/2027/01/on-weight-space-programming/)
   - [Is there anything left in the dream of cold fusion?](https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/)
   - [Maple Mono 8: open-source rounded monospace font with variable weight](https://font.subf.dev/?v=8)
   - [Oopsie: A new project from Matt Godbolt](https://ooopsie.dev/#program=sum-array)
@@ -52,6 +55,7 @@
   - [StarCraft Ghost Full Game Restored (Mostly)](https://ghost.hack.build)
   - [Stewart Brand Has Died](http://oldvcr.blogspot.com/2027/01/stewart-brand-has-died.html)
   - [Tell HN: Cloudflare took our platform offline over one customer's phishing](https://news.ycombinator.com/item?id=51150910)
+  - [The Death of the Screen, for the Better](https://vedtam.go.ro/blog/the-death-of-the-screen/)
   - [Travis CI shutting down by July 2027](https://news.ycombinator.com/item?id=51150413)
   - [TRELLIS.3](https://microsoft.github.io/TRELLIS.3/)
   - [Weirdstuff Warehouse Reopens](https://weirdstuff.com/)
@@ -88,6 +92,8 @@
 - The Decoder
   - [Developers keep rubber-stamping requests from AI agents, so Google Deepmind is automating the checks](https://the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks/)
   - [Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate](https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/)
+  - [New US limits on China's access to advanced AI chip technology take effect](https://the-decoder.com/new-us-limits-on-chinas-access-to-advanced-ai-chip-technology-take-effect/)
+  - [OpenAI reportedly lets AI agents research math and computer science without fixed goals](https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/)
   - [SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic](https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/)
   - [Why AI isn't out to take over the world, according to a Google Deepmind researcher](https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/)
 - The Verge
@@ -241,6 +247,7 @@
   - [ASUS TUF GAMING B550M-PLUS 卡 DRAM 黄灯](https://dyrnq.com/asus-tuf-gaming-b550m-plus-%e5%8d%a1-dram-%e9%bb%84%e7%81%af/)
   - [东汉马窦邓梁](https://dyrnq.com/%e4%b8%9c%e6%b1%89%e9%a9%ac%e7%aa%a6%e9%82%93%e6%a2%81/)
 - 奇客Solidot–传递最新科技情报
+  - [AI 泡沫会在 2027 年破裂吗？](https://www.solidot.org/story?sid=86323)
   - [Steam 用户使用 Linux 比例达到 4.4%](https://www.solidot.org/story?sid=86319)
   - [希腊禁止 15 岁以下儿童使用社媒的法律生效](https://www.solidot.org/story?sid=86321)
   - [科学家识别两类与抑郁症关联的脑细胞](https://www.solidot.org/story?sid=86322)
