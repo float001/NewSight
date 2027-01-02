@@ -14,10 +14,13 @@
   - [Bitcoin mining difficulty posts first annual decline as AI reshapes the industry](https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [China proposes AI law requiring companies to keep systems under control](https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [December crypto hack losses fall 25% to $206M, PeckShield says](https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [Washington judge holds Kalshi in contempt, levies fines for breaching betting injunction](https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Where crypto’s biggest predictions went wrong in 2026](https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
   - [China proposes AI law requiring companies to keep systems under control](https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [December crypto hack losses fall 25% to $206M, PeckShield says](https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
+  - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Where crypto’s biggest predictions went wrong in 2026](https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - CXSecurity: World Laboratory of Bugtraq 2
   - [ABYSS AI 2.0.0 Unauthenticated Health Endpoint Information Disclosure](https://cxsecurity.com/issue/WLB-2027010001)
@@ -38,18 +41,21 @@
   - [2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/)
   - [A list of disposable email domains](https://github.com/disposable-email-domains/disposable-email-domains)
   - [Chongqing on Cyberpunk 35mm](https://shellzine.net/chongqing-on-cyberpunk-35mm/)
+  - [CoMaps release 2026.12.27 – Indoor maps](https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/)
   - [Fifty EPUB files of materials entering public domain incl. 1931 Joy of Cooking](https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/)
   - [Gemini 4 Neon is in a sustained nerf](https://www.nerfcheck.com)
   - [I Built an Image Forensics Tool. Then It Lost a Boat](https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/)
   - [Is there anything left in the dream of cold fusion?](https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/)
   - [Maple Mono 8: open-source rounded monospace font with variable weight](https://font.subf.dev/?v=8)
   - [Oopsie: A new project from Matt Godbolt](https://ooopsie.dev/#program=sum-array)
+  - [Semaglutide linked to 5 kg weight loss but no increase in daily steps](https://doi.org/10.1001/jamanetworkopen.2026.50838)
   - [StarCraft Ghost Full Game Restored (Mostly)](https://ghost.hack.build)
   - [Stewart Brand Has Died](http://oldvcr.blogspot.com/2027/01/stewart-brand-has-died.html)
   - [Tell HN: Cloudflare took our platform offline over one customer's phishing](https://news.ycombinator.com/item?id=51150910)
   - [Travis CI shutting down by July 2027](https://news.ycombinator.com/item?id=51150413)
   - [TRELLIS.3](https://microsoft.github.io/TRELLIS.3/)
   - [Weirdstuff Warehouse Reopens](https://weirdstuff.com/)
+  - [Yes, you can easily buy followers](https://smmsky.com/)
 - HackerNoon
   - [Activity Metrics Are a Trap. Measure Outcomes Per Activity.](https://hackernoon.com/activity-metrics-are-a-trap-measure-outcomes-per-activity?source=rss)
 - IEEE Spectrum
@@ -80,6 +86,7 @@
   - [New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge](https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986)
   - [South Korea’s landmark crypto bill stuck in limbo over two major sticking points](https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105)
 - The Decoder
+  - [Developers keep rubber-stamping requests from AI agents, so Google Deepmind is automating the checks](https://the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks/)
   - [Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate](https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/)
   - [SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic](https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/)
   - [Why AI isn't out to take over the world, according to a Google Deepmind researcher](https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/)
@@ -143,6 +150,9 @@
   - [CVE-2026-163825](https://vulners.com/nvd/NVD:CVE-2026-163825?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-163826 ISPConfig Language File Import Tool language_import.php unrestricted upload](https://vulners.com/cve/CVE-2026-163826?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-163826 ISPConfig Language File Import Tool language_import.php unrestricted upload](https://vulners.com/cvelist/CVELIST:CVE-2026-163826?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-163832 Tenda HG9/HG10 tftpd missing authentication](https://vulners.com/cve/CVE-2026-163832?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-163832 Tenda HG9/HG10 tftpd missing authentication](https://vulners.com/cvelist/CVELIST:CVE-2026-163832?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-163833 Tenda HG9/HG10 Boa formUploadConfig os command injection](https://vulners.com/cvelist/CVELIST:CVE-2026-163833?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-163919](https://vulners.com/nvd/NVD:CVE-2026-163919?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-163920](https://vulners.com/nvd/NVD:CVE-2026-163920?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-163921](https://vulners.com/nvd/NVD:CVE-2026-163921?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -233,3 +243,4 @@
 - 奇客Solidot–传递最新科技情报
   - [Steam 用户使用 Linux 比例达到 4.4%](https://www.solidot.org/story?sid=86319)
   - [希腊禁止 15 岁以下儿童使用社媒的法律生效](https://www.solidot.org/story?sid=86321)
+  - [科学家识别两类与抑郁症关联的脑细胞](https://www.solidot.org/story?sid=86322)
