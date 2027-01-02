@@ -31,6 +31,7 @@
   - [Is there anything left in the dream of cold fusion?](https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/)
   - [Oopsie: A new project from Matt Godbolt](https://ooopsie.dev/#program=sum-array)
   - [StarCraft Ghost Full Game Restored (Mostly)](https://ghost.hack.build)
+  - [Stewart Brand Has Died](http://oldvcr.blogspot.com/2027/01/stewart-brand-has-died.html)
   - [Tell HN: Cloudflare took our platform offline over one customer's phishing](https://news.ycombinator.com/item?id=51150910)
   - [Travis CI shutting down by July 2027](https://news.ycombinator.com/item?id=51150413)
   - [TRELLIS.3](https://microsoft.github.io/TRELLIS.3/)
@@ -41,6 +42,8 @@
   - [Unintended absence](https://www.lightbluetouchpaper.org/2027/01/01/unintended-absence/)
 - Recent Commits to cve:main
   - [Update Fri Jan  1 16:09:36 UTC 2027](https://github.com/trickest/cve/commit/da897027b349b1c5fb85480fcb51173e6a83edfc)
+- Sebastian Raschka
+  - [My AI Predictions for 2027](https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756)
 - Sploitus.com Exploits RSS Feed
   - [CVE-2026-160013 WordPress Contest Gallery RCE exploit](https://sploitus.com/exploit?id=9C5A4D38-1DDA-5D4A-B581-99154F2AA89C&utm_source=rss&utm_medium=rss)
   - [Linux kernel exploit targeting RXRPC and network subsystems for privilege escalation](https://sploitus.com/exploit?id=E83282AE-B703-5DEB-B51E-1551EB376EAE&utm_source=rss&utm_medium=rss)
@@ -78,6 +81,9 @@
   - [CVE-2026-163807](https://vulners.com/nvd/NVD:CVE-2026-163807?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-163808 deic-dk user_group_admin external_collaborator_signup.php CheckGroup os command injection](https://vulners.com/cve/CVE-2026-163808?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-163808 deic-dk user_group_admin external_collaborator_signup.php CheckGroup os command injection](https://vulners.com/cvelist/CVELIST:CVE-2026-163808?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-163812](https://vulners.com/nvd/NVD:CVE-2026-163812?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-163813 LibRaw TIFF Tag 0xc619 BlackLevelRepeatDim tiff.cpp parse_tiff_ifd integer overflow](https://vulners.com/cve/CVE-2026-163813?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-163813 LibRaw TIFF Tag 0xc619 BlackLevelRepeatDim tiff.cpp parse_tiff_ifd integer overflow](https://vulners.com/cvelist/CVELIST:CVE-2026-163813?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-163919](https://vulners.com/nvd/NVD:CVE-2026-163919?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-163920](https://vulners.com/nvd/NVD:CVE-2026-163920?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-163921](https://vulners.com/nvd/NVD:CVE-2026-163921?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -142,3 +148,13 @@
   - [MAL-2027-6 Malicious code in cryptonia (npm)](https://vulners.com/osv_mal/OSV:MAL-2027-6?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [MAL-2027-7 Malicious code in kryptonia (npm)](https://vulners.com/osv_mal/OSV:MAL-2027-7?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [MAL-2027-8 Malicious code in cryptonia (PyPI)](https://vulners.com/osv_mal/OSV:MAL-2027-8?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+- Wired
+  - [AT&T Promo Codes: $50 Off This January 2027](https://www.wired.com/story/att-promo-code/)
+  - [H&R Block Coupon: 25% Off DIY + Tax Pro Assist](https://www.wired.com/story/hr-block-coupon/)
+  - [HP Coupon Codes and Deals January 2027](https://www.wired.com/story/hp-coupon-code/)
+  - [LegalZoom Promo Code: Exclusive 10% Off LLC Formations](https://www.wired.com/story/legalzoom-promo-code/)
+  - [Newegg Promo Codes and Coupons for January 2027](https://www.wired.com/story/newegg-promo-code/)
+  - [Verizon Promo Codes: $200 Verizon Gift Cards | January 2027](https://www.wired.com/story/verizon-promo-code/)
+- 博客
+  - [ASUS TUF GAMING B550M-PLUS 卡 DRAM 黄灯](https://dyrnq.com/asus-tuf-gaming-b550m-plus-%e5%8d%a1-dram-%e9%bb%84%e7%81%af/)
+  - [东汉马窦邓梁](https://dyrnq.com/%e4%b8%9c%e6%b1%89%e9%a9%ac%e7%aa%a6%e9%82%93%e6%a2%81/)
