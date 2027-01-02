@@ -15,6 +15,8 @@
   - [‘Will We All Go Together When We Go?’](https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/)
 - Data Breach
   - [Zoho Confirms Employee Credentials Stolen in Social Engineering Attack](https://securityaffairs.com/207037/data-breach/zoho-confirms-employee-credentials-stolen-in-social-engineering-attack.html)
+- defend.network
+  - [iOS d0wnp0ur exploit kit, Vim flaw, Vail Resorts breach](https://defend.network/briefings/ios-d0wnp0ur-exploit-kit-vim-vail-resorts-breach-2027-01-02.html)
 - Dhole Moments
   - [Nopilot: Disabling Nonconsensual Code Reviews from GitHub Copilot](https://soatok.blog/2027/01/01/nopilot-disabling-nonconsensual-code-reviews-from-github-copilot/)
 - Didier Stevens
