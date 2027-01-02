@@ -186,12 +186,16 @@
   - [MAL-2027-8 Malicious code in cryptonia (PyPI)](https://vulners.com/osv_mal/OSV:MAL-2027-8?utm_source=rss&utm_medium=rss&utm_campaign=rss)
 - Wired
   - [AT&T Promo Codes: $50 Off This January 2027](https://www.wired.com/story/att-promo-code/)
+  - [Best Laptops (2027): My Top Recommendations After Testing Hundreds](https://www.wired.com/story/best-laptops/)
   - [H&R Block Coupon: 25% Off DIY + Tax Pro Assist](https://www.wired.com/story/hr-block-coupon/)
   - [How to Use Gemini to Save the Location of Anything in Google Find Hub](https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/)
   - [HP Coupon Codes and Deals January 2027](https://www.wired.com/story/hp-coupon-code/)
   - [LegalZoom Promo Code: Exclusive 10% Off LLC Formations](https://www.wired.com/story/legalzoom-promo-code/)
+  - [Meet the Veterinarians Fighting the Illegal Wildlife Trade](https://www.wired.com/story/meet-the-veterinarians-fighting-the-illegal-wildlife-trade/)
   - [Newegg Promo Codes and Coupons for January 2027](https://www.wired.com/story/newegg-promo-code/)
   - [Verizon Promo Codes: $200 Verizon Gift Cards | January 2027](https://www.wired.com/story/verizon-promo-code/)
 - 博客
   - [ASUS TUF GAMING B550M-PLUS 卡 DRAM 黄灯](https://dyrnq.com/asus-tuf-gaming-b550m-plus-%e5%8d%a1-dram-%e9%bb%84%e7%81%af/)
   - [东汉马窦邓梁](https://dyrnq.com/%e4%b8%9c%e6%b1%89%e9%a9%ac%e7%aa%a6%e9%82%93%e6%a2%81/)
+- 奇客Solidot–传递最新科技情报
+  - [Steam 用户使用 Linux 比例达到 4.4%](https://www.solidot.org/story?sid=86319)
