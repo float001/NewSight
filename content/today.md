@@ -30,6 +30,7 @@
   - [I Built an Image Forensics Tool. Then It Lost a Boat](https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/)
   - [Is there anything left in the dream of cold fusion?](https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/)
   - [Oopsie: A new project from Matt Godbolt](https://ooopsie.dev/#program=sum-array)
+  - [StarCraft Ghost Full Game Restored (Mostly)](https://ghost.hack.build)
   - [Tell HN: Cloudflare took our platform offline over one customer's phishing](https://news.ycombinator.com/item?id=51150910)
   - [Travis CI shutting down by July 2027](https://news.ycombinator.com/item?id=51150413)
   - [TRELLIS.3](https://microsoft.github.io/TRELLIS.3/)
