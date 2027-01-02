@@ -52,6 +52,8 @@
   - [Weirdstuff Warehouse Reopens](https://weirdstuff.com/)
 - HackerNoon
   - [Activity Metrics Are a Trap. Measure Outcomes Per Activity.](https://hackernoon.com/activity-metrics-are-a-trap-measure-outcomes-per-activity?source=rss)
+- IEEE Spectrum
+  - [Poetry for Engineers: Uncle Jack’s Last Invention](https://spectrum.ieee.org/poetry-for-engineers-uncle-jacks-last-invention)
 - Light Blue Touchpaper
   - [Unintended absence](https://www.lightbluetouchpaper.org/2027/01/01/unintended-absence/)
 - Recent Commits to cve:main
@@ -60,9 +62,12 @@
   - [My AI Predictions for 2027](https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756)
 - Sec-News 安全文摘
   - [Bypass any CSP with iframes](https://govuln.com/news/url/n9BW)
+- shkspr.mobi
+  - [My First iPhone ★★⯪☆☆](https://shkspr.mobi/blog/2027/01/my-first-iphone/)
 - simonwillison.net
   - [No more trivial problems](https://simonwillison.net/2027/Jan/2/trivial/)
 - Sploitus.com Exploits RSS Feed
+  - [ct261 Mach-O code signing tool with embedded keys and CMS verification exploit](https://sploitus.com/exploit?id=B89A2E9E-6A07-5B76-87EB-7D4EABF1AEC5&utm_source=rss&utm_medium=rss)
   - [CVE-2026-160013 WordPress Contest Gallery RCE exploit](https://sploitus.com/exploit?id=9C5A4D38-1DDA-5D4A-B581-99154F2AA89C&utm_source=rss&utm_medium=rss)
   - [Freeside iOS sideloading app with kernel exploit engine](https://sploitus.com/exploit?id=19760509-5A98-5BEF-A379-988A037016DA&utm_source=rss&utm_medium=rss)
   - [Linux kernel exploit targeting RXRPC and network subsystems for privilege escalation](https://sploitus.com/exploit?id=E83282AE-B703-5DEB-B51E-1551EB376EAE&utm_source=rss&utm_medium=rss)
@@ -227,3 +232,4 @@
   - [东汉马窦邓梁](https://dyrnq.com/%e4%b8%9c%e6%b1%89%e9%a9%ac%e7%aa%a6%e9%82%93%e6%a2%81/)
 - 奇客Solidot–传递最新科技情报
   - [Steam 用户使用 Linux 比例达到 4.4%](https://www.solidot.org/story?sid=86319)
+  - [希腊禁止 15 岁以下儿童使用社媒的法律生效](https://www.solidot.org/story?sid=86321)
