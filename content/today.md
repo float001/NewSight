@@ -7,8 +7,10 @@
   - [Meet the NSA's top secret hidden figures: the Queens of Code](https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/)
 - CoinTelegraph
   - [Bitcoin mining difficulty posts first annual decline as AI reshapes the industry](https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  - [China proposes AI law requiring companies to keep systems under control](https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   - [Where crypto’s biggest predictions went wrong in 2026](https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - CoinTelegraph Security
+  - [China proposes AI law requiring companies to keep systems under control](https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
   - [Where crypto’s biggest predictions went wrong in 2026](https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound)
 - daringfireball.net
   - [Matthew Butterick: ‘Domination: A Contrarian View of AI Risk’](https://matthewbutterick.com/chron/domination.html)
@@ -46,6 +48,8 @@
   - [Update Fri Jan  1 16:09:36 UTC 2027](https://github.com/trickest/cve/commit/da897027b349b1c5fb85480fcb51173e6a83edfc)
 - Sebastian Raschka
   - [My AI Predictions for 2027](https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756)
+- Sec-News 安全文摘
+  - [Bypass any CSP with iframes](https://govuln.com/news/url/n9BW)
 - Sploitus.com Exploits RSS Feed
   - [CVE-2026-160013 WordPress Contest Gallery RCE exploit](https://sploitus.com/exploit?id=9C5A4D38-1DDA-5D4A-B581-99154F2AA89C&utm_source=rss&utm_medium=rss)
   - [Linux kernel exploit targeting RXRPC and network subsystems for privilege escalation](https://sploitus.com/exploit?id=E83282AE-B703-5DEB-B51E-1551EB376EAE&utm_source=rss&utm_medium=rss)
@@ -86,6 +90,9 @@
   - [CVE-2026-163812](https://vulners.com/nvd/NVD:CVE-2026-163812?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-163813 LibRaw TIFF Tag 0xc619 BlackLevelRepeatDim tiff.cpp parse_tiff_ifd integer overflow](https://vulners.com/cve/CVE-2026-163813?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-163813 LibRaw TIFF Tag 0xc619 BlackLevelRepeatDim tiff.cpp parse_tiff_ifd integer overflow](https://vulners.com/cvelist/CVELIST:CVE-2026-163813?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-163815](https://vulners.com/nvd/NVD:CVE-2026-163815?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-163816](https://vulners.com/circl/CIRCL:CVE-2026-163816?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-163816](https://vulners.com/nvd/NVD:CVE-2026-163816?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-163919](https://vulners.com/nvd/NVD:CVE-2026-163919?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-163920](https://vulners.com/nvd/NVD:CVE-2026-163920?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-163921](https://vulners.com/nvd/NVD:CVE-2026-163921?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -109,6 +116,7 @@
   - [CVE-2026-163945](https://vulners.com/cve/CVE-2026-163945?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-163945](https://vulners.com/nvd/NVD:CVE-2026-163945?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-163945 Archery 1.13.0 before 1.14.1 Authorization Bypass via Offline Download file_name](https://vulners.com/cvelist/CVELIST:CVE-2026-163945?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2026-164012](https://vulners.com/nvd/NVD:CVE-2026-164012?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-52047](https://vulners.com/nvd/NVD:CVE-2026-52047?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-52048](https://vulners.com/nvd/NVD:CVE-2026-52048?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2026-52049](https://vulners.com/nvd/NVD:CVE-2026-52049?utm_source=rss&utm_medium=rss&utm_campaign=rss)
@@ -141,6 +149,9 @@
   - [CVE-2027-1983 Asset uploads can write files with disallowed extensions](https://vulners.com/cvelist/CVELIST:CVE-2027-1983?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2027-1984 "elements/save" moves assets into volumes without checking "saveAssets" on the destination](https://vulners.com/cvelist/CVELIST:CVE-2027-1984?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2027-26730](https://vulners.com/nvd/NVD:CVE-2027-26730?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2027-26742](https://vulners.com/cve/CVE-2027-26742?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2027-26742](https://vulners.com/nvd/NVD:CVE-2027-26742?utm_source=rss&utm_medium=rss&utm_campaign=rss)
+  - [CVE-2027-26742 WordPress oik plugin < 4.17.0 - Content Injection vulnerability](https://vulners.com/cvelist/CVELIST:CVE-2027-26742?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [CVE-2027-26756](https://vulners.com/nvd/NVD:CVE-2027-26756?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [djl-serving-customoplibrary-rce](https://vulners.com/kitploit/KITPLOIT:TOOLS-GITHUB-XNAMISHX-DJL-SERVING-CUSTOMOPLIBRARY-RCE?utm_source=rss&utm_medium=rss&utm_campaign=rss)
   - [DLA-5024-1 talloc - security update](https://vulners.com/osv_dla/OSV:DLA-5024-1?utm_source=rss&utm_medium=rss&utm_campaign=rss)
